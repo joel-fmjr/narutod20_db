@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naruto D20 Techniques Database</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #434343 0%, #000000 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #ddd;
+            font-size: 1.1em;
+        }
+
+        .filters {
+            background: #f5f5f5;
+            padding: 20px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .filter-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .filter-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        select, input[type="text"] {
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        select:focus, input[type="text"]:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background: #667eea;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #5568d3;
+        }
+
+        .btn-secondary {
+            background: #e0e0e0;
+            color: #333;
+        }
+
+        .btn-secondary:hover {
+            background: #d0d0d0;
+        }
+
+        .content-area {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            height: calc(100vh - 400px);
+            min-height: 500px;
+        }
+
+        .techniques-list {
+            border-right: 2px solid #e0e0e0;
+            overflow-y: auto;
+        }
+
+        .technique-item {
+            padding: 15px 20px;
+            border-bottom: 1px solid #e0e0e0;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .technique-item:hover {
+            background: #f9f9f9;
+        }
+
+        .technique-item.active {
+            background: #667eea;
+            color: white;
+        }
+
+        .technique-name {
+            font-size: 1.1em;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .technique-meta {
+            font-size: 0.9em;
+            color: #666;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .technique-item.active .technique-meta {
+            color: rgba(255,255,255,0.9);
+        }
+
+        .technique-detail {
+            padding: 30px;
+            overflow-y: auto;
+            background: #fafafa;
+        }
+
+        .detail-empty {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            color: #999;
+            font-size: 1.2em;
+        }
+
+        .detail-content h2 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.8em;
+        }
+
+        .detail-subtitle {
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        .detail-section {
+            margin-bottom: 25px;
+        }
+
+        .detail-section h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 5px;
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .detail-field {
+            background: white;
+            padding: 12px;
+            border-radius: 5px;
+            border-left: 3px solid #667eea;
+        }
+
+        .field-label {
+            font-weight: 600;
+            color: #333;
+            font-size: 0.9em;
+            margin-bottom: 5px;
+        }
+
+        .field-value {
+            color: #666;
+        }
+
+        .description-text {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 3px;
+            font-size: 0.85em;
+            margin-right: 5px;
+        }
+
+        .pagination {
+            padding: 20px;
+            text-align: center;
+            background: #f5f5f5;
+            border-top: 2px solid #e0e0e0;
+        }
+
+        .pagination a, .pagination span {
+            display: inline-block;
+            padding: 8px 12px;
+            margin: 0 5px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            color: #333;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .pagination a:hover {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .pagination .current {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .stats {
+            padding: 15px 20px;
+            background: #f9f9f9;
+            border-bottom: 2px solid #e0e0e0;
+            font-size: 0.95em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Naruto D20 Techniques Database</h1>
+            <p class="subtitle">Browse and search all techniques from the NarutoD20 system</p>
+        </header>
+
+        <div class="filters">
+            <form method="get" id="filterForm">
+                <div class="filter-group">
+                    <div class="filter-item">
+                        <label for="search">Search by Name:</label>
+                        <input type="text" id="search" name="search" value="{{ current_search }}" placeholder="Enter technique name...">
+                    </div>
+                    <div class="filter-item">
+                        <label for="type">Type:</label>
+                        <select id="type" name="type">
+                            <option value="">All Types</option>
+                            {% for t in all_types %}
+                            <option value="{{ t }}" {% if t == current_type %}selected{% endif %}>{{ t }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div class="filter-item">
+                        <label for="subtype">Subtype:</label>
+                        <select id="subtype" name="subtype">
+                            <option value="">All Subtypes</option>
+                            {% for st in all_subtypes %}
+                            <option value="{{ st }}" {% if st == current_subtype %}selected{% endif %}>{{ st }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div class="filter-item">
+                        <label for="rank">Rank:</label>
+                        <select id="rank" name="rank">
+                            <option value="">All Ranks</option>
+                            {% for r in all_ranks %}
+                            <option value="{{ r }}" {% if r == current_rank %}selected{% endif %}>{{ r }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <div class="filter-item">
+                        <label for="order_by">Order By:</label>
+                        <select id="order_by" name="order_by">
+                            <option value="name" {% if current_order == 'name' %}selected{% endif %}>Name</option>
+                            <option value="type" {% if current_order == 'type' %}selected{% endif %}>Type</option>
+                            <option value="subtype" {% if current_order == 'subtype' %}selected{% endif %}>Subtype</option>
+                            <option value="rank_number" {% if current_order == 'rank_number' %}selected{% endif %}>Rank Number</option>
+                            <option value="rank_letter" {% if current_order == 'rank_letter' %}selected{% endif %}>Rank Letter</option>
+                        </select>
+                    </div>
+                    <div class="filter-item">
+                        <label for="direction">Direction:</label>
+                        <select id="direction" name="direction">
+                            <option value="asc" {% if current_direction == 'asc' %}selected{% endif %}>Ascending</option>
+                            <option value="desc" {% if current_direction == 'desc' %}selected{% endif %}>Descending</option>
+                        </select>
+                    </div>
+                    <div class="filter-item" style="display: flex; align-items: flex-end;">
+                        <div class="button-group">
+                            <button type="submit" class="btn-primary">Apply Filters</button>
+                            <button type="button" class="btn-secondary" onclick="resetFilters()">Reset</button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <div class="stats">
+            Showing {{ page_obj.start_index }} - {{ page_obj.end_index }} of {{ page_obj.paginator.count }} techniques
+        </div>
+
+        <div class="content-area">
+            <div class="techniques-list">
+                {% for technique in page_obj %}
+                <div class="technique-item" data-id="{{ technique.id }}" onclick="loadTechnique({{ technique.id }})">
+                    <div class="technique-name">{{ technique.name }}</div>
+                    <div class="technique-meta">
+                        <span>Type: {{ technique.technique_type }}</span>
+                        {% if technique.subtype %}<span>{{ technique.subtype }}</span>{% endif %}
+                        <span>Rank: {{ technique.rank_letter }} ({{ technique.rank_number }})</span>
+                    </div>
+                </div>
+                {% empty %}
+                <div style="padding: 20px; text-align: center; color: #999;">
+                    No techniques found matching your filters.
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="technique-detail" id="detailPanel">
+                <div class="detail-empty">
+                    Click on a technique to view details
+                </div>
+            </div>
+        </div>
+
+        {% if page_obj.has_other_pages %}
+        <div class="pagination">
+            {% if page_obj.has_previous %}
+                <a href="?page=1{% if current_search %}&search={{ current_search }}{% endif %}{% if current_type %}&type={{ current_type }}{% endif %}{% if current_subtype %}&subtype={{ current_subtype }}{% endif %}{% if current_rank %}&rank={{ current_rank }}{% endif %}&order_by={{ current_order }}&direction={{ current_direction }}">&laquo; First</a>
+                <a href="?page={{ page_obj.previous_page_number }}{% if current_search %}&search={{ current_search }}{% endif %}{% if current_type %}&type={{ current_type }}{% endif %}{% if current_subtype %}&subtype={{ current_subtype }}{% endif %}{% if current_rank %}&rank={{ current_rank }}{% endif %}&order_by={{ current_order }}&direction={{ current_direction }}">&lsaquo; Previous</a>
+            {% endif %}
+
+            <span class="current">Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span>
+
+            {% if page_obj.has_next %}
+                <a href="?page={{ page_obj.next_page_number }}{% if current_search %}&search={{ current_search }}{% endif %}{% if current_type %}&type={{ current_type }}{% endif %}{% if current_subtype %}&subtype={{ current_subtype }}{% endif %}{% if current_rank %}&rank={{ current_rank }}{% endif %}&order_by={{ current_order }}&direction={{ current_direction }}">Next &rsaquo;</a>
+                <a href="?page={{ page_obj.paginator.num_pages }}{% if current_search %}&search={{ current_search }}{% endif %}{% if current_type %}&type={{ current_type }}{% endif %}{% if current_subtype %}&subtype={{ current_subtype }}{% endif %}{% if current_rank %}&rank={{ current_rank }}{% endif %}&order_by={{ current_order }}&direction={{ current_direction }}">Last &raquo;</a>
+            {% endif %}
+        </div>
+        {% endif %}
+    </div>
+
+    <script>
+        function loadTechnique(id) {
+            // Remove active class from all items
+            document.querySelectorAll('.technique-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Add active class to clicked item
+            event.currentTarget.classList.add('active');
+
+            // Fetch technique details
+            fetch(`/api/technique/${id}/`)
+                .then(response => response.json())
+                .then(data => {
+                    displayTechniqueDetail(data);
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    document.getElementById('detailPanel').innerHTML = '<div class="detail-empty">Error loading technique details</div>';
+                });
+        }
+
+        function displayTechniqueDetail(tech) {
+            let html = '<div class="detail-content">';
+
+            html += `<h2>${tech.name}</h2>`;
+
+            if (tech.japanese_name || tech.english_name) {
+                html += `<div class="detail-subtitle">`;
+                if (tech.japanese_name) html += `${tech.japanese_name}`;
+                if (tech.english_name && tech.english_name !== tech.japanese_name) {
+                    html += ` (${tech.english_name})`;
+                }
+                html += `</div>`;
+            }
+
+            // Basic Info Section
+            html += '<div class="detail-section"><h3>Basic Information</h3><div class="detail-grid">';
+
+            if (tech.type) {
+                html += `<div class="detail-field"><div class="field-label">Type</div><div class="field-value">${tech.type}</div></div>`;
+            }
+            if (tech.subtype) {
+                html += `<div class="detail-field"><div class="field-label">Subtype</div><div class="field-value">${tech.subtype}</div></div>`;
+            }
+            if (tech.rank_letter) {
+                html += `<div class="detail-field"><div class="field-label">Rank</div><div class="field-value">${tech.rank_letter} (${tech.rank_number})</div></div>`;
+            }
+            if (tech.cost) {
+                html += `<div class="detail-field"><div class="field-label">Cost</div><div class="field-value">${tech.cost}</div></div>`;
+            }
+
+            html += '</div></div>';
+
+            // Tags
+            if (tech.tags && tech.tags.length > 0) {
+                html += '<div class="detail-section"><h3>Tags</h3>';
+                tech.tags.forEach(tag => {
+                    html += `<span class="tag">${tag}</span>`;
+                });
+                html += '</div>';
+            }
+
+            // Requirements
+            if (tech.requirements) {
+                html += `<div class="detail-section"><h3>Requirements</h3><div class="description-text">${tech.requirements}</div></div>`;
+            }
+
+            // Learning & Performance
+            html += '<div class="detail-section"><h3>Learning & Performance</h3><div class="detail-grid">';
+
+            if (tech.learn_dc) {
+                html += `<div class="detail-field"><div class="field-label">Learn DC</div><div class="field-value">${tech.learn_dc}</div></div>`;
+            }
+            if (tech.learn_successes) {
+                html += `<div class="detail-field"><div class="field-label">Learn Successes</div><div class="field-value">${tech.learn_successes}</div></div>`;
+            }
+            if (tech.perform_requirement) {
+                html += `<div class="detail-field"><div class="field-label">Perform Requirement</div><div class="field-value">${tech.perform_requirement}</div></div>`;
+            }
+            if (tech.perform_dc) {
+                html += `<div class="detail-field"><div class="field-label">Perform DC</div><div class="field-value">${tech.perform_dc}</div></div>`;
+            }
+
+            html += '</div></div>';
+
+            // Technique Stats
+            html += '<div class="detail-section"><h3>Technique Stats</h3><div class="detail-grid">';
+
+            if (tech.time) {
+                html += `<div class="detail-field"><div class="field-label">Time</div><div class="field-value">${tech.time}</div></div>`;
+            }
+            if (tech.components) {
+                html += `<div class="detail-field"><div class="field-label">Components</div><div class="field-value">${tech.components}</div></div>`;
+            }
+            if (tech.range) {
+                html += `<div class="detail-field"><div class="field-label">Range</div><div class="field-value">${tech.range}</div></div>`;
+            }
+            if (tech.target) {
+                html += `<div class="detail-field"><div class="field-label">Target</div><div class="field-value">${tech.target}</div></div>`;
+            }
+            if (tech.area) {
+                html += `<div class="detail-field"><div class="field-label">Area</div><div class="field-value">${tech.area}</div></div>`;
+            }
+            if (tech.effect) {
+                html += `<div class="detail-field"><div class="field-label">Effect</div><div class="field-value">${tech.effect}</div></div>`;
+            }
+            if (tech.duration) {
+                html += `<div class="detail-field"><div class="field-label">Duration</div><div class="field-value">${tech.duration}</div></div>`;
+            }
+            if (tech.save) {
+                html += `<div class="detail-field"><div class="field-label">Save</div><div class="field-value">${tech.save}</div></div>`;
+            }
+            if (tech.chakra_resistance) {
+                html += `<div class="detail-field"><div class="field-label">Chakra Resistance</div><div class="field-value">${tech.chakra_resistance}</div></div>`;
+            }
+
+            html += '</div></div>';
+
+            // Description
+            if (tech.description) {
+                html += `<div class="detail-section"><h3>Description</h3><div class="description-text">${tech.description}</div></div>`;
+            }
+
+            // Mastery
+            if (tech.mastery) {
+                html += `<div class="detail-section"><h3>Mastery</h3><div class="description-text">${tech.mastery}</div></div>`;
+            }
+
+            // Empower
+            if (tech.empower) {
+                html += `<div class="detail-section"><h3>Empower</h3><div class="description-text">${tech.empower}</div></div>`;
+            }
+
+            // Material Focus
+            if (tech.material_focus) {
+                html += `<div class="detail-section"><h3>Material Focus</h3><div class="description-text">${tech.material_focus}</div></div>`;
+            }
+
+            html += '</div>';
+            document.getElementById('detailPanel').innerHTML = html;
+        }
+
+        function resetFilters() {
+            window.location.href = '/';
+        }
+    </script>
+</body>
+</html>
