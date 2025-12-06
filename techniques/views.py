@@ -1,74 +1,76 @@
-from django.shortcuts import render
+from django.views.generic import ListView
+from django.views import View
 from django.http import JsonResponse
-from django.core.paginator import Paginator
+from django.shortcuts import get_object_or_404
 from .models import Technique
 
 
-def technique_list(request):
-    techniques = Technique.objects.all()
+class TechniqueListView(ListView):
+    model = Technique
+    template_name = 'techniques/technique_list.html'
+    context_object_name = 'page_obj'
+    paginate_by = 100
+    ordering = 'name'
+    allow_empty = True
 
-    # Filtering
-    type_filter = request.GET.get('type', '')
-    subtype_filter = request.GET.get('subtype', '')
-    rank_filter = request.GET.get('rank', '')
-    search = request.GET.get('search', '')
+    def get_queryset(self):
+        queryset = super().get_queryset()
 
-    if type_filter:
-        techniques = techniques.filter(technique_type__iexact=type_filter)
-    if subtype_filter:
-        techniques = techniques.filter(subtype__iexact=subtype_filter)
-    if rank_filter:
-        techniques = techniques.filter(rank_letter__iexact=rank_filter)
-    if search:
-        techniques = techniques.filter(name__icontains=search)
+        # Apply filters using custom queryset methods
+        technique_type = self.request.GET.get('type')
+        subtype = self.request.GET.get('subtype')
+        rank = self.request.GET.get('rank')
+        search = self.request.GET.get('search')
 
-    # Ordering
-    order_by = request.GET.get('order_by', 'name')
-    direction = request.GET.get('direction', 'asc')
+        if technique_type:
+            queryset = queryset.by_type(technique_type)
+        if subtype:
+            queryset = queryset.by_subtype(subtype)
+        if rank:
+            queryset = queryset.by_rank(rank)
+        if search:
+            queryset = queryset.search_name(search)
 
-    valid_order_fields = ['name', 'type', 'subtype', 'rank_number', 'rank_letter']
-    # Map 'type' to 'technique_type' for ordering
-    if order_by == 'type':
-        order_field = 'technique_type'
-    else:
-        order_field = order_by
+        return queryset
 
-    if order_by in valid_order_fields:
-        if direction == 'desc':
-            order_field = f'-{order_field}'
-        techniques = techniques.order_by(order_field)
+    def get_ordering(self):
+        order_by = self.request.GET.get('order_by', 'name')
+        direction = self.request.GET.get('direction', 'asc')
 
-    # Pagination
-    paginator = Paginator(techniques, 50)
-    page_number = request.GET.get('page', 1)
-    page_obj = paginator.get_page(page_number)
+        valid_order_fields = ['name', 'type', 'subtype', 'rank', 'complexity']
 
-    # Get distinct values for filters
-    all_types = Technique.objects.values_list(
-        'technique_type', flat=True
-    ).distinct().exclude(technique_type='').order_by('technique_type')
-    all_subtypes = Technique.objects.values_list('subtype', flat=True).distinct().exclude(subtype='').order_by('subtype')
-    all_ranks = Technique.objects.values_list('rank_letter', flat=True).distinct().exclude(rank_letter='').order_by('rank_letter')
+        if order_by not in valid_order_fields:
+            return self.ordering
 
-    context = {
-        'page_obj': page_obj,
-        'all_types': all_types,
-        'all_subtypes': all_subtypes,
-        'all_ranks': all_ranks,
-        'current_type': type_filter,
-        'current_subtype': subtype_filter,
-        'current_rank': rank_filter,
-        'current_search': search,
-        'current_order': order_by.lstrip('-'),
-        'current_direction': direction,
-    }
+        # Map 'type' to 'technique_type' for ordering
+        order_field = 'technique_type' if order_by == 'type' else order_by
 
-    return render(request, 'techniques/technique_list.html', context)
+        return f'-{order_field}' if direction == 'desc' else order_field
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+
+        # Add filter options
+        context['all_types'] = Technique.objects.all_types()
+        context['all_subtypes'] = Technique.objects.all_subtypes()
+        context['all_ranks'] = Technique.objects.all_ranks()
+        context['all_complexities'] = Technique.objects.all_complexities()
+
+        # Add current filter/sort values
+        context['current_type'] = self.request.GET.get('type', '')
+        context['current_subtype'] = self.request.GET.get('subtype', '')
+        context['current_rank'] = self.request.GET.get('rank', '')
+        context['current_search'] = self.request.GET.get('search', '')
+        context['current_order'] = self.request.GET.get('order_by', 'name')
+        context['current_direction'] = self.request.GET.get('direction', 'asc')
+
+        return context
 
 
-def technique_detail(request, technique_id):
-    try:
-        technique = Technique.objects.get(id=technique_id)
+class TechniqueDetailView(View):
+    def get(self, request, technique_id):
+        technique = get_object_or_404(Technique, id=technique_id)
+
         data = {
             'id': technique.id,
             'name': technique.name,
@@ -78,8 +80,8 @@ def technique_detail(request, technique_id):
             'subtype': technique.subtype,
             'tags': technique.tags,
             'requirements': technique.requirements,
-            'rank_number': technique.rank_number,
-            'rank_letter': technique.rank_letter,
+            'rank': technique.rank,
+            'complexity': technique.complexity,
             'learn_dc': technique.learn_dc,
             'learn_successes': technique.learn_successes,
             'perform_requirement': technique.perform_requirement,
@@ -99,6 +101,5 @@ def technique_detail(request, technique_id):
             'empower': technique.empower,
             'material_focus': technique.material_focus,
         }
+
         return JsonResponse(data)
-    except Technique.DoesNotExist:
-        return JsonResponse({'error': 'Technique not found'}, status=404)

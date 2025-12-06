@@ -75,7 +75,7 @@ View supports URL parameters:
 - `?subtype=<subtype>` - Filter by subtype
 - `?rank=<letter>` - Filter by rank letter
 - `?search=<name>` - Search by technique name
-- `?order_by=<field>` - Sort field (name, type, subtype, rank_number, rank_letter)
+- `?order_by=<field>` - Sort field (name, type, subtype, rank, complexity)
 - `?direction=<asc|desc>` - Sort direction
 
 ## File Locations
@@ -98,7 +98,7 @@ View supports URL parameters:
 The SQLite database (`db.sqlite3`) contains a single `techniques` table with these indexed fields:
 - `type` (technique_type in Python)
 - `subtype`
-- `rank_number`
-- `rank_letter`
+- `rank`
+- `complexity`
 
 JSON fields store arrays (e.g., `tags`) using Django's JSONField.

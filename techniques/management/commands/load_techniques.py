@@ -10,10 +10,19 @@ class Command(BaseCommand):
         parser.add_argument(
             'json_file',
             type=str,
-            default='techniques_clean.json',
+            default='taijutsu_updated.json',
             nargs='?',
             help='Path to the JSON file containing techniques'
         )
+
+    def get_int_or_none(self, value, default=None):
+        """Convert value to int, returning None for empty strings"""
+        if value == '' or value is None:
+            return default
+        try:
+            return int(value)
+        except (ValueError, TypeError):
+            return default
 
     def handle(self, *args, **options):
         json_file = options['json_file']
@@ -46,12 +55,12 @@ class Command(BaseCommand):
                         'subtype': tech_data.get('subtype', ''),
                         'tags': tech_data.get('tags', []),
                         'requirements': tech_data.get('requirements', ''),
-                        'rank_number': tech_data.get('rank_number', 0),
-                        'rank_letter': tech_data.get('rank_letter', ''),
-                        'learn_dc': tech_data.get('learn_dc', 0),
-                        'learn_successes': tech_data.get('learn_successes', 0),
-                        'perform_requirement': tech_data.get('perform_requirement', 0),
-                        'perform_dc': tech_data.get('perform_dc', 0),
+                        'rank': self.get_int_or_none(tech_data.get('rank'), 0),
+                        'complexity': tech_data.get('complexity', ''),
+                        'learn_dc': self.get_int_or_none(tech_data.get('learn_dc'), 0),
+                        'learn_successes': self.get_int_or_none(tech_data.get('learn_successes'), 0),
+                        'perform_requirement': self.get_int_or_none(tech_data.get('perform_requirement'), 0),
+                        'perform_dc': self.get_int_or_none(tech_data.get('perform_dc'), 0),
                         'time': tech_data.get('time', ''),
                         'components': tech_data.get('components', ''),
                         'range_value': tech_data.get('range', ''),

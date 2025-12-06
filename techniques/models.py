@@ -1,6 +1,87 @@
 from django.db import models
 
 
+class TechniqueQuerySet(models.QuerySet):
+    def by_type(self, technique_type):
+        return self.filter(technique_type__iexact=technique_type)
+
+    def by_subtype(self, subtype):
+        return self.filter(subtype__iexact=subtype)
+
+    def by_rank(self, rank):
+        return self.filter(rank__iexact=rank)
+
+    def by_complexity(self, complexity):
+        return self.filter(complexity__iexact=complexity)
+
+    def search_name(self, search_term):
+        return self.filter(name__icontains=search_term)
+
+    def all_types(self):
+        return (
+            self.values_list('technique_type', flat=True)
+            .distinct()
+            .exclude(technique_type='')
+            .order_by('technique_type')
+        )
+
+    def all_subtypes(self):
+        return (
+            self.values_list('subtype', flat=True)
+            .distinct()
+            .exclude(subtype='')
+            .order_by('subtype')
+        )
+
+    def all_ranks(self):
+        return (
+            self.values_list('rank', flat=True)
+            .distinct()
+            .exclude(rank__isnull=True)
+            .order_by('rank')
+        )
+
+    def all_complexities(self):
+        return (
+            self.values_list('complexity', flat=True)
+            .distinct()
+            .exclude(complexity='')
+            .order_by('complexity')
+        )
+
+
+class TechniqueManager(models.Manager):
+    def get_queryset(self):
+        return TechniqueQuerySet(self.model, using=self._db)
+
+    def by_type(self, technique_type):
+        return self.get_queryset().by_type(technique_type)
+
+    def by_subtype(self, subtype):
+        return self.get_queryset().by_subtype(subtype)
+
+    def by_rank(self, rank):
+        return self.get_queryset().by_rank(rank)
+
+    def by_complexity(self, complexity):
+        return self.get_queryset().by_complexity(complexity)
+
+    def search_name(self, search_term):
+        return self.get_queryset().search_name(search_term)
+
+    def all_types(self):
+        return self.get_queryset().all_types()
+
+    def all_subtypes(self):
+        return self.get_queryset().all_subtypes()
+
+    def all_ranks(self):
+        return self.get_queryset().all_ranks()
+
+    def all_complexities(self):
+        return self.get_queryset().all_complexities()
+
+
 class Technique(models.Model):
     name = models.CharField(max_length=255, unique=True)
     japanese_name = models.CharField(max_length=255, blank=True)
@@ -11,8 +92,8 @@ class Technique(models.Model):
     subtype = models.CharField(max_length=100, blank=True, db_index=True)
     tags = models.JSONField(default=list, blank=True)
     requirements = models.TextField(blank=True)
-    rank_number = models.IntegerField(default=0, db_index=True)
-    rank_letter = models.CharField(max_length=1, blank=True, db_index=True)
+    rank = models.IntegerField(default=0, db_index=True)
+    complexity = models.CharField(max_length=1, blank=True, db_index=True)
     learn_dc = models.IntegerField(default=0)
     learn_successes = models.IntegerField(default=0)
     perform_requirement = models.IntegerField(default=0)
@@ -32,6 +113,8 @@ class Technique(models.Model):
     empower = models.TextField(blank=True)
     material_focus = models.TextField(blank=True)
     raw_text = models.TextField(blank=True)
+
+    objects = TechniqueManager()
 
     class Meta:
         ordering = ['name']

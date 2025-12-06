@@ -27,8 +27,8 @@ class Technique:
         default_factory=list
     )  # [Fire], [Water], [Electric], etc.
     requirements: str = ''
-    rank_number: int = 0
-    rank_letter: str = ''  # E, D, C, B, A, S
+    rank: int = 0
+    complexity: str = ''  # E, D, C, B, A, S
     learn_dc: int = 0
     learn_successes: int = 0
     perform_requirement: int = 0
@@ -201,7 +201,7 @@ def parse_rank_line(rank_text: str) -> tuple[int, str, int, int, int, int]:
     """Parse rank information"""
     # Pattern: Rank: 3 (C); Learn DC: 15, 2 successes; Perform: 4 (DC 16)
     rank_num = 0
-    rank_letter = ''
+    complexity = ''
     learn_dc = 0
     learn_successes = 0
     perform_req = 0
@@ -211,7 +211,7 @@ def parse_rank_line(rank_text: str) -> tuple[int, str, int, int, int, int]:
     rank_match = re.search(r'Rank:\s*(\d+)\s*\(([EDCBAS])\)', rank_text)
     if rank_match:
         rank_num = int(rank_match.group(1))
-        rank_letter = rank_match.group(2)
+        complexity = rank_match.group(2)
 
     # Learn DC and successes
     learn_match = re.search(
@@ -229,7 +229,7 @@ def parse_rank_line(rank_text: str) -> tuple[int, str, int, int, int, int]:
 
     return (
         rank_num,
-        rank_letter,
+        complexity,
         learn_dc,
         learn_successes,
         perform_req,
@@ -278,8 +278,8 @@ def parse_technique_block(block: str) -> Optional[Technique]:
 
     if rank_text:
         (
-            tech.rank_number,
-            tech.rank_letter,
+            tech.rank,
+            tech.complexity,
             tech.learn_dc,
             tech.learn_successes,
             tech.perform_requirement,
@@ -446,8 +446,8 @@ def create_database(db_path: str):
             subtype TEXT,
             tags TEXT,
             requirements TEXT,
-            rank_number INTEGER,
-            rank_letter TEXT,
+            rank INTEGER,
+            complexity TEXT,
             learn_dc INTEGER,
             learn_successes INTEGER,
             perform_requirement INTEGER,
@@ -475,10 +475,10 @@ def create_database(db_path: str):
     # Create indexes for common filters
     cursor.execute('CREATE INDEX IF NOT EXISTS idx_type ON techniques(type)')
     cursor.execute(
-        'CREATE INDEX IF NOT EXISTS idx_rank_letter ON techniques(rank_letter)'
+        'CREATE INDEX IF NOT EXISTS idx_complexity ON techniques(complexity)'
     )
     cursor.execute(
-        'CREATE INDEX IF NOT EXISTS idx_rank_number ON techniques(rank_number)'
+        'CREATE INDEX IF NOT EXISTS idx_rank ON techniques(rank)'
     )
     cursor.execute(
         'CREATE INDEX IF NOT EXISTS idx_subtype ON techniques(subtype)'
@@ -495,7 +495,7 @@ def insert_technique(conn: sqlite3.Connection, tech: Technique):
         """
         INSERT OR REPLACE INTO techniques (
             name, japanese_name, english_name, type, subtype, tags, requirements,
-            rank_number, rank_letter, learn_dc, learn_successes, perform_requirement,
+            rank, complexity, learn_dc, learn_successes, perform_requirement,
             perform_dc, time, components, range, target, area, effect, duration,
             save, chakra_resistance, cost, description, mastery, empower, 
             material_focus, raw_text
@@ -509,8 +509,8 @@ def insert_technique(conn: sqlite3.Connection, tech: Technique):
             tech.subtype,
             json.dumps(tech.tags),
             tech.requirements,
-            tech.rank_number,
-            tech.rank_letter,
+            tech.rank,
+            tech.complexity,
             tech.learn_dc,
             tech.learn_successes,
             tech.perform_requirement,

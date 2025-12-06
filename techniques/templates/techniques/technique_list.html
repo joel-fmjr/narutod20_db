@@ -332,8 +332,8 @@
                             <option value="name" {% if current_order == 'name' %}selected{% endif %}>Name</option>
                             <option value="type" {% if current_order == 'type' %}selected{% endif %}>Type</option>
                             <option value="subtype" {% if current_order == 'subtype' %}selected{% endif %}>Subtype</option>
-                            <option value="rank_number" {% if current_order == 'rank_number' %}selected{% endif %}>Rank Number</option>
-                            <option value="rank_letter" {% if current_order == 'rank_letter' %}selected{% endif %}>Rank Letter</option>
+                            <option value="rank" {% if current_order == 'rank' %}selected{% endif %}>Rank Number</option>
+                            <option value="complexity" {% if current_order == 'complexity' %}selected{% endif %}>Rank Letter</option>
                         </select>
                     </div>
                     <div class="filter-item">
@@ -365,7 +365,7 @@
                     <div class="technique-meta">
                         <span>Type: {{ technique.technique_type }}</span>
                         {% if technique.subtype %}<span>{{ technique.subtype }}</span>{% endif %}
-                        <span>Rank: {{ technique.rank_letter }} ({{ technique.rank_number }})</span>
+                        <span>Rank: {{ technique.rank }} ({{ technique.complexity }})</span>
                     </div>
                 </div>
                 {% empty %}
@@ -444,8 +444,8 @@
             if (tech.subtype) {
                 html += `<div class="detail-field"><div class="field-label">Subtype</div><div class="field-value">${tech.subtype}</div></div>`;
             }
-            if (tech.rank_letter) {
-                html += `<div class="detail-field"><div class="field-label">Rank</div><div class="field-value">${tech.rank_letter} (${tech.rank_number})</div></div>`;
+            if (tech.complexity) {
+                html += `<div class="detail-field"><div class="field-label">Rank</div><div class="field-value">${tech.complexity} (${tech.rank})</div></div>`;
             }
             if (tech.cost) {
                 html += `<div class="detail-field"><div class="field-label">Cost</div><div class="field-value">${tech.cost}</div></div>`;

@@ -60,7 +60,9 @@ Material Focus - A held piercing or slashing weapon.
 
 ## GATOTSU: NISHIKI (PIERCING FANG: SECOND FORM)
 
-Taijutsu (Strike; Requires Gatotsu: Isshiki (t)) [Armed] Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Target: One creature *; Save: Fortitude partial; Cost: 7
+Taijutsu (Strike; Requires Gatotsu: Isshiki (t)) [Armed]
+
+Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Target: One creature *; Save: Fortitude partial; Cost: 7
 
 This technique functions the same as Gatotsu: Isshiki except as above, and if the attack hits, the target must make a save to avoid falling prone and taking 1d6 additional damage. This technique can be used once per encounter, and cannot be used on creatures that are not flying, swimming or moving underground.
 
@@ -435,7 +437,9 @@ While airborne, the target can take no actions involving any movement (even hand
 
 ## KAKUTOU WAZA (GRAPPLING STYLE)
 
-Taijutsu (Stance) [Grapple] Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Swift action; Cost: 1
+Taijutsu (Stance) [Grapple] 
+
+Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Swift action; Cost: 1
 
 You gain a +2 bonus to Grapple checks, and a +1 attack bonus to touch attacks while initiating a grapple.
 
@@ -473,7 +477,9 @@ Material Focus - A slashing or piercing weapon that is light or one-handed, or a
 
 ## KENJUTSU: DACHI - JIGEN RYU (SWORD ART: STANCE - JIGEN RYU)
 
-Taijutsu (Stance; Requires Taijutsu 12 ranks, and Power Attack (f) or BaB +6) [Armed] Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Swift action; Components: C, Mob; Cost: 3
+Taijutsu (Stance; Requires Taijutsu 12 ranks, and Power Attack (f) or BaB +6) [Armed]
+
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Swift action; Components: C, Mob; Cost: 3
 
 Named after the famed Jigen Ryu school of martial arts, this stance trades speed for power. Before each turn, you must choose whether to attack normally or attack by using this stance.
 
