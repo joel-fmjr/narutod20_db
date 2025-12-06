@@ -1,6 +1,8 @@
 ## AMATSU NO KARADA (HEAVENLY BODY)
 
-Taijutsu (Stance; Requires Ninjutsu 8 ranks) [Varies] Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: attack action; Components: C, H, Mas; Cost: 6
+Taijutsu (Stance; Requires Ninjutsu 8 ranks) [Varies] 
+
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: attack action; Components: C, H, Mas; Cost: 6
 
 Choose an element: cold, earth, electricity, fire, water or wind. Your body glows with a faint hue with a color according to your element, and your hands are covered by elemental energy, allowing you to make touch attacks that deal 2d6 damage of the chosen energy type, which benefits from damage bonuses to unarmed attacks or elemental damage you may have (though attack bonuses to unarmed attacks do not apply). While in this stance, you apply your Dexterity bonus to attack rolls instead of your Strength modifier.
 
@@ -28,7 +30,9 @@ Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action;
 
 Make a melee attack that deals normal damage and cannot score a critical hit. If the target is hit, it will lose any benefit from having used the Total Defense action (if it was benefiting from it), and must make a Fortitude save or be unable to use the action until your next turn.
 
-## BUNKAI SABAKI NO JUTSU (MOVEMENT ANALYSIS TECHNIQUE) Taijutsu
+## BUNKAI SABAKI NO JUTSU (MOVEMENT ANALYSIS TECHNIQUE)
+
+Taijutsu
 
 Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: One round; Components: C; Range: 10 ft; Target: One creature *; Duration: Instant *; Save: None; Cost: 4
 
@@ -38,9 +42,7 @@ You study the target, which must be using a Stance technique. As long as the opp
 
 Taijutsu (Strike)
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Cost: 2
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 2
 
 This technique must be used within 1 round of the target having missed a charge attack against you. Make a melee attack against the target that deals normal damage, and allows you to make a free trip attempt against the target without provoking an attack of opportunity.
 
@@ -82,9 +84,7 @@ Material Focus - A held piercing or slashing weapon.
 
 Taijutsu (Strike; Requires Gatotsu: Isshiki (2) and Gatotsu: Nishiki (2)) [Armed]
 
-Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Swift action; Components: F, Mob; Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Cost: 4
+Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Swift action; Components: F, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 4
 
 Only usable after you miss with a charge attack made for Gatotsu: Isshiki or Gatotsu: Nishiki, you salvage the situation and make a normal melee attack with your weapon at your highest attack bonus -5. This technique can be used once per encounter.
 
@@ -104,9 +104,7 @@ The most basic of iron fist strikes, this technique allows you to make a single 
 
 Taijutsu (Strike) [Kick]
 
-Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Full-round action *; Components: Mob; Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Cost: 6
+Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Full-round action *; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 6
 
 Make a Full Attack against the target. Each attack deals normal damage (unless otherwise specified) and gains the following benefits:
 
@@ -130,19 +128,25 @@ This technique functions as Gouken: Konoha Senpuu, except as above. Your reach i
 
 ## GOUKEN: KONOHA KAIGANSHOU (IRON FIST: LEAF'S BOULDER BUSTER)
 
-Taijutsu (Strike; Requires Power Attack (f)) [Punch] Rank: 9 (B); Learn DC: 23, 3 successes; Perform: 11 (DC 24); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature or object *; Duration: Instant; Save: Fortitude partial; Cost: 10
+Taijutsu (Strike; Requires Power Attack (f)) [Punch] 
+
+Rank: 9 (B); Learn DC: 23, 3 successes; Perform: 11 (DC 24); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature or object *; Duration: Instant; Save: Fortitude partial; Cost: 10
 
 You plant your elbow into the target, delivering a powerful blow. The attack cannot target held objects, but ignores any hardness of 8 or lower when striking other objects. Make an unarmed attack that deals 4d6 bonus damage, plus 1d6 per 4 levels (up to 9d6 total bonus damage). If you use the Power Attack feat, you gain a +2 damage bonus per point of attack penalty taken instead of the normal bonuses from that feat. This attack can be made as part of a charge.
 
 If hit, the target is knocked back a number of feet equal to the damage done (rounded down to the nearest 5 ft increment) (Fortitude negates). If the target hits a solid object of its size or larger, it suffers 2d6 fall damage, as though it had fallen 20 ft. You suffer a -4 penalty to Learn checks when learning this technique if you do not have the Gouken feat.
 
-## GOUKEN: KONOHA REPPUU (IRON FIST: LEAF'S VIOLENT WIND) Taijutsu (Strike) [Kick or Punch]
+## GOUKEN: KONOHA REPPUU (IRON FIST: LEAF'S VIOLENT WIND)
+
+Taijutsu (Strike) [Kick or Punch]
 
 Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Attack action; Components: Mob; Range: Touch; Target: One creature; Duration: Instant; Cost: 1
 
 Make a trip attempt against the target that does not provoke an attack of opportunity. If successful, you receive an attack of opportunity against the target. You suffer a -4 penalty to Learn checks when learning this technique if you do not have the Gouken feat.
 
-## GOUKEN: KONOHA SENPUU (IRON FIST: LEAF'S SPINNING WIND) Taijutsu (Strike) [Kick]
+## GOUKEN: KONOHA SENPUU (IRON FIST: LEAF'S SPINNING WIND)
+
+Taijutsu (Strike) [Kick]
 
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Full-round action; Components: Mob; Range: Melee Attack; Target: Adjacent creatures; Duration: Instant; Cost: 4
 
@@ -152,9 +156,7 @@ Make an unarmed attack against all adjacent creatures, which deals normal damage
 
 Taijutsu (Strike) [Kick or Punch]
 
-Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Cost: 4
+Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 4
 
 Make an unarmed attack that, if it hits, deals normal damage and grants you a free disarm attempt against the target,without provoking an attack of opportunity. You suffer a -4 penalty to Learn checks when learning this technique if you do not have the Gouken feat.
 
@@ -192,9 +194,13 @@ This stance requires you wield a single melee weapon of a size category smaller 
 
 Movement through instant transportation (such as the Shunshin no Jutsu or Hiyruusen no Jutsu techniques) will not provoke an attack of opportunity.
 
-## HIKEN DACHI: SHOUJA (SECRET STANCE: SMALL SERPENT) Taijutsu (Stance)
+## HIKEN DACHI: SHOUJA (SECRET STANCE: SMALL SERPENT)
 
-Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Swift action; Components: Mob; Cost: 1 You crouch low, lashing out and retreating as you attack like a cobra. Unarmed attacks have their attack rolls modified by Dexterity instead of Strength, and you gain a +1 bonus to Defense against trip attempts.
+Taijutsu (Stance)
+
+Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Swift action; Components: Mob; Cost: 1 
+
+You crouch low, lashing out and retreating as you attack like a cobra. Unarmed attacks have their attack rolls modified by Dexterity instead of Strength, and you gain a +1 bonus to Defense against trip attempts.
 
 ## HIKEN DACHI: TORAGEKI (SECRET STANCE: STRIKING TIGER)
 
@@ -204,19 +210,19 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Swift action; 
 
 You do not suffer the usual penalties for fighting while prone, and may have your melee attack rolls be modified by Dexterity instead of Strength.
 
-## HIKEN DACHI: YASEI KUMA (SECRET STANCE: WILD BEAR) Taijutsu (Stance)
+## HIKEN DACHI: YASEI KUMA (SECRET STANCE: WILD BEAR)
 
-Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1
+Taijutsu (Stance)
 
-(DC 11); Time: Swift action; Components: Mob; Cost: 2 You move slow but steady, emulating the thrashing attacks of a wild bear. You take a -2 penalty to Defense, but gain a +2 bonus to grapple checks and a +1 bonus to unarmed attack damage. All melee attack rolls are modified by Strength (if they weren't already).
+Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Swift action; Components: Mob; Cost: 2 
+
+You move slow but steady, emulating the thrashing attacks of a wild bear. You take a -2 penalty to Defense, but gain a +2 bonus to grapple checks and a +1 bonus to unarmed attack damage. All melee attack rolls are modified by Strength (if they weren't already).
 
 ## HOKOJUTSU: DAIBUTSU (ARMED TECHNIQUE: POWERFUL BLOW)
 
 Taijutsu (Strike) [Armed]
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration:
-
-Instant; Save: Fortitude partial; Cost: 4
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 4
 
 You make an exceptionally powerful strike with your held weapon, which deals an additional 1d6 damage per 3 levels (maximum 3d6) and knocks the target prone if it fails its save.
 
@@ -226,11 +232,7 @@ Material Focus - A held weapon.
 
 Taijutsu (Strike; Requires BaB +6) [Armed]
 
-Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: F, Mob;
-
-Range: Melee attack; Target: One creature; Duration:
-
-Instant *; Save: Fortitude partial; Cost: 8
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration: Instant *; Save: Fortitude partial; Cost: 8
 
 You make a melee attack with a held weapon, which deals an additional 1d6 damage per 5 levels (maximum 4d6, not multiplied on critical hits). On hit, the target is dealt 1 Strength damage per 2 levels (maximum 8) if it fails its save. This damage lasts 5 minutes. Each time a creature makes a successful save against this technique, it gains a +2 bonus to further saves against it for 24 hours.
 
@@ -246,11 +248,7 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Swift action; 
 
 Taijutsu (Strike; Requires BaB +9) [Armed]
 
-Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: F, Mob;
-
-Range: Melee attack; Target: One creature; Duration:
-
-Instant *; Save: Fortitude partial; Cost: 4
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration: Instant *; Save: Fortitude partial; Cost: 4
 
 You make a focused strike, dealing only half damage. If it hits and the target fails its save, it suffers a -1 penalty to Speed or Strength ranks (your choice) for 5 minutes, stacking up to two times. Each time a creature makes a successful save against this technique, it gains a +2 bonus to further saves against it for 24 hours.
 
@@ -282,19 +280,23 @@ Material Focus - A held weapon.
 
 Taijutsu (Stance) [Armed]
 
-Rank: 10 (A); Learn DC: 25, 4 successes; Perform: 13 (DC 27); Time: Swift action; Components: Mob; Cost: 8 While in this stance, any weapon attack made against a single creature (including Armed techniques) deals 1d6 additional damage (not multiplied on critical hits). If you score a critical hit with such an attack, it deals an additional 1d10 bonus damage per multiplier (so 1d10 on x2, 2d10 on x3, etc). This technique applies only to attacks made with a melee weapon appropriately sized for you.
+Rank: 10 (A); Learn DC: 25, 4 successes; Perform: 13 (DC 27); Time: Swift action; Components: Mob; Cost: 8 
+
+While in this stance, any weapon attack made against a single creature (including Armed techniques) deals 1d6 additional damage (not multiplied on critical hits). If you score a critical hit with such an attack, it deals an additional 1d10 bonus damage per multiplier (so 1d10 on x2, 2d10 on x3, etc). This technique applies only to attacks made with a melee weapon appropriately sized for you.
 
 Material Focus - A held weapon.
 
-## I AIJUTSU :   T SUKIZUKI  (Q UICK  D RAW  T ECHNIQUE :   M OON CLEAVER)
+## IAIJUTSU: TSUKIZUKI (QUICK DRAW TECHNIQUE: MOON CLEAVER)
 
 Taijutsu (Strike) [Armed]
 
-Rank: 7 (B); Learn DC: 22, 3 successes; Perform: 9 (DC 22); Components: E, F, Mob; Cost: 6 This technique is identical to Kenjutsu: Iaido (p219). The attack and damage bonus increases by +1 per 6 levels, and the attack deals an additional 1d6 damage.
+Rank: 7 (B); Learn DC: 22, 3 successes; Perform: 9 (DC 22); Components: E, F, Mob; Cost: 6 
+
+This technique is identical to Kenjutsu: Iaido (p219). The attack and damage bonus increases by +1 per 6 levels, and the attack deals an additional 1d6 damage.
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per 3 levels or 6d6 (whichever is lower).
 
-## I SSEN NO  S HIDEN  (T HOUSAND  S WORD  F LICKERINGS )
+## ISSEN NO SHIDEN (THOUSAND SWORD FLICKERINGS)
 
 Taijutsu (Strike; Requires Speed Rank 4 (a) and Shiden (t))
 
@@ -304,13 +306,15 @@ To use this technique, you must have a Speed Rank of 4 or higher active. You mov
 
 These attacks cannot score a critical hit, and apply a number of sneak attack dice up to your Intelligence modifier (maximum 3d6). You do not provoke attacks of opportunity while moving this way.
 
-## I WAKUZU TAIGEKI (ROCK-SHATTERING STRIKE)
+## IWAKUZU TAIGEKI (ROCK-SHATTERING STRIKE)
 
 Taijutsu (Strike)
 
-Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: C, Mob; Range: 0 ft; Area: 10 ft Burst; Duration: Instant; Save: Reflex negates or Fortitude partial *; Cost: 3 You focus your energy into a limb and strike the ground, sending a shockwave through it. Creatures above ground fall prone and take 1d6 nonlethal damage (Reflex negates). Creatures underground suffer 3d6 nonlethal damage and are stunned for 1 round (Fortitude negates the stun). Creatures with the Tremorsense ability gain a +2 bonus to saves against this technique.
+Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: C, Mob; Range: 0 ft; Area: 10 ft Burst; Duration: Instant; Save: Reflex negates or Fortitude partial *; Cost: 3 
 
-## J IKI - UCHI  (O PPORTUNITY  S TRIKE )
+You focus your energy into a limb and strike the ground, sending a shockwave through it. Creatures above ground fall prone and take 1d6 nonlethal damage (Reflex negates). Creatures underground suffer 3d6 nonlethal damage and are stunned for 1 round (Fortitude negates the stun). Creatures with the Tremorsense ability gain a +2 bonus to saves against this technique.
+
+## JIKI-UCHI (OPPORTUNITY STRIKE)
 
 Taijutsu (Strike)
 
@@ -318,7 +322,7 @@ Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Instant action; 
 
 This technique may be used only when making an attack of opportunity, and grants you a +2 bonus to the attack and damage roll for that attack.
 
-## J UURYU: RAIRI NETTOU (TEN-TON STYLE: LIGHTNING PLOW CLEAVER)
+## JUURYU: RAIRI NETTOU (TEN-TON STYLE: LIGHTNING PLOW CLEAVER) 
 
 Taijutsu (Strike; Requires Combat Martial Arts (f) and Juuryu: Risai Butsu (2)) [Punch]
 
@@ -330,13 +334,11 @@ Mastery - The third step has the target fall prone if they fail their Fortitude 
 
 The fifth step increases the bonus damage by 2d6, and increases the maximum bonus damage to 12d6.
 
-## J UURYU: RISAI BUTSU (TEN-TON STYLE: LARIAT)
+## JUURYU: RISAI BUTSU (TEN-TON STYLE: LARIAT)
 
 Taijutsu (Strike; Requires Combat Martial Arts (f)) [Punch]
 
-Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: Mas, Mob; Range: Melee Attack; Target: One creature *; Duration:
-
-Instant; Cost: 4
+Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: Mas, Mob; Range: Melee Attack; Target: One creature *; Duration: Instant; Cost: 4
 
 You strike a creature up to one size category larger than yourself with a simple lariat, making an unarmed attack that deals damage as though you were one size category larger, and deals 2 additional damage per Strength Rank you are currently benefiting from (maximum +6 damage).
 
@@ -344,11 +346,11 @@ This technique may be used as part of a charge.
 
 Mastery - The third step allows you to make a trip attempt as a free action after the attack, without provoking an attack of opportunity.
 
-## J UURYU NAGE: GANSO BAKUDAN (TEN-TON STYLE THROW: POWERBOMB)
+## JUURYU NAGE: GANSO BAKUDAN (TEN-TON STYLE THROW: POWERBOMB)
 
-Taijutsu (Strike; Requires Combat Throw (f)) [Grapple] Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: E, Mob;
+Taijutsu (Strike; Requires Combat Throw (f)) [Grapple] 
 
-Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 3
+Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: E, Mob; Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 3
 
 This technique can only be used on a target that is a size category no larger than yours, which you must currently be in a grapple with. Make an opposed grapple check against the target. If it hits, you slam the opponent into the ground, dealing your unarmed attack damage, plus 1 per Strength and Speed Rank you are currently benefiting from (maximum +5). In addition, the target is staggered for two rounds (Fortitude negates).
 
@@ -356,17 +358,21 @@ The target is left prone after this technique hits, but both you and the target 
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 4d6 bonus damage.
 
-## J UURYU NAGE: GOKUSHOU TSURIOTOSHI (TEN-TON STYLE THROW: SUPREME BODY SLAM)
+## JUURYU NAGE: GOKUSHOU TSURIOTOSHI (TEN-TON STYLE THROW: SUPREME BODY SLAM)
 
-Taijutsu (Strike; Requires Combat Throw (f) and Juuryu Nage: Tsuriotoshi (1)) [Grapple] Rank: 11 (A); Learn DC: 26, 4 successes; Perform: 14 (DC 28); Time: Attack action; Cost: 12 As Juuryu Nage: Tsuriotoshi, except as above, and the target can also be one size category larger than you. The bonus damage improves to 6d6, and if you throw the target, the distance and additional damage are doubled (to 20 ft and 2d6). You may choose to perform this technique if you are not currently grappling the target. If you do, replace the opposed grapple check with initi- ating a grapple attempt which will not provoke attacks of opportunity.
+Taijutsu (Strike; Requires Combat Throw (f) and Juuryu Nage: Tsuriotoshi (1)) [Grapple] 
+
+Rank: 11 (A); Learn DC: 26, 4 successes; Perform: 14 (DC 28); Time: Attack action; Cost: 12 
+
+As Juuryu Nage: Tsuriotoshi, except as above, and the target can also be one size category larger than you. The bonus damage improves to 6d6, and if you throw the target, the distance and additional damage are doubled (to 20 ft and 2d6). You may choose to perform this technique if you are not currently grappling the target. If you do, replace the opposed grapple check with initi- ating a grapple attempt which will not provoke attacks of opportunity.
 
 Empower - Spend 1 Chakra to increase the bonus damage by 1d6, up to 1d6 per level or 12d6 total bonus damage, whichever is lower.
 
-## J UURYU NAGE: KUBIWARI OTOSHI (TEN-TON STYLE THROW: SUPER CHOKE SLAM)
+## JUURYU NAGE: KUBIWARI OTOSHI (TEN-TON STYLE THROW: SUPER CHOKE SLAM)
 
-Taijutsu (Strike; Requires Combat Throw (f) and Juuryu Nage: Nodowa Otoshi (2)) [Grapple] Range: Melee Attack; Target: One creature *; Duration:
+Taijutsu (Strike; Requires Combat Throw (f) and Juuryu Nage: Nodowa Otoshi (2)) [Grapple] 
 
-Rank: 11 (A); Learn DC: 26, 4 successes; Perform: 14 (DC 28); Time: Attack action; Components: E, Mob; Instant; Save: Fortitude partial; Cost: 10
+Rank: 11 (A); Learn DC: 26, 4 successes; Perform: 14 (DC 28); Time: Attack action; Components: E, Mob; Instant; Save: Fortitude partial; Cost: 10 Range: Melee Attack; Target: One creature *; Duration:
 
 This technique can only be performed if the target is your size category or smaller. You must initiate a grapple attempt as normal against the target that, if successful, deals your unarmed attack damage, as though you were one size category larger, and deals 6d6 bonus damage. You do not provoke an attack of opportunity for trying to start a grapple this way. If hit, the target is knocked unconscious for 2 rounds, though a successful Fortitude save reduces this to being staggered and losing their Dexterity bonus to Defense for 1 round instead.
 
@@ -374,22 +380,21 @@ If you were already grappling the target, you only need to make a successful gra
 
 Empower - Spend 1 Chakra to increase the bonus damage by 1d6, up to 10d6 total bonus damage.
 
-## J UURYU NAGE: NODOWA OTOSHI (TEN-TON STYLE THROW: CHOKE SLAM)
+## JUURYU NAGE: NODOWA OTOSHI (TEN-TON STYLE THROW: CHOKE SLAM)
 
-Taijutsu (Strike; Requires Combat Throw (f)) [Grapple] Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: E, Mob;
+Taijutsu (Strike; Requires Combat Throw (f)) [Grapple]
 
-Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 3
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: E, Mob; Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 3
 
 This technique can only be performed if the target creature is your size category or smaller, and you are in a grapple with them. Make a grapple check. If successful, you deal your normal unarmed attack damage plus 3d6, and the target is left prone and no longer grappled by you. In addition, the target loses their Dexterity bonus to Defense until its next turn (Fortitude negates).
 
 Empower - Spend 1 Chakra to increase the bonus damage by 1d6, up to 5d6 total bonus damage.
 
-## J UURYU NAGE: RAIGA BAKUDAN (TEN-TON STYLE THROW: LIGHTNING CRASH SUPER BOMB)
+## JUURYU NAGE: RAIGA BAKUDAN (TEN-TON STYLE THROW: LIGHTNING CRASH SUPER BOMB)
 
 Taijutsu (Strike; Requires Combat Throw (f) and Juuryu Nage: Ganso Bakudan (2)) [Grapple]
 
 Rank: 14 (A); Learn DC: 29, 4 successes; Perform: 17 (DC 31); Time: Attack action; Components: E, Mob;
-
 Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 14
 
 This technique can only be performed if the target is your size category or smaller. If you are grappling the target, make an opposed grapple check. Otherwise, you must initiate a grapple after a 10 ft drop or while benefiting from Strength Rank 5 or greater. This does not provoke an attack of opportunity. If you succeed, you deal your unarmed attack damage as though you were one size category larger, and deal 1d6 bonus damage for each Strength and Speed Rank you currently benefit from (up to 20d6).
@@ -398,11 +403,9 @@ On hit, the target is left prone and stunned for 2 rounds. A successful Fortitud
 
 Empower - Spend 1 Chakra to increase the bonus damage by 1d6, up to 1d6 per level or 20d6 total bonus damage.
 
-## J UURYUGYAKU: RAIGA HANGEKI (TEN-TON STYLE COUNTER: THUNDER PLOW COUNTER)
+## JUURYUGYAKU: RAIGA HANGEKI (TEN-TON STYLE COUNTER: THUNDER PLOW COUNTER)
 
-Taijutsu (Strike; Requires Combat Martial Arts (f), Shundou (3) and Juryu: Rairi Nettou (3))
-
-[Combination, Punch]
+Taijutsu (Strike; Requires Combat Martial Arts (f), Shundou (3) and Juryu: Rairi Nettou (3)) [Combination, Punch]
 
 Rank: 14 (S); Learn DC: 35, 3 successes; Perform: 18 (DC 34); Save: Fortitude partial; Cost: 18
 
@@ -410,11 +413,11 @@ This technique functions as Shundou, except it can only be used to avoid an atta
 
 If you succeed at avoiding an attack, you can instantly perform Juuryu: Rairi Nettou against the origin of the attack, without having to pay its Cost or meet its Perform Requirements, and you will move to the square behind the attack's source (as per Shundou).
 
-## J UURYU NAGE: TSURIOTOSHI (TEN-TON STYLE THROW: BODY SLAM)
+## JUURYU NAGE: TSURIOTOSHI (TEN-TON STYLE THROW: BODY SLAM)
 
-Taijutsu (Strike; Requires Combat Throw (f)) [Grapple] Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: E, Mob; Range: Melee Attack; Target: One creature *; Duration:
+Taijutsu (Strike; Requires Combat Throw (f)) [Grapple] 
 
-Instant; Cost: 6
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: E, Mob; Range: Melee Attack; Target: One creature *; Duration: Instant; Cost: 6
 
 This technique can only be performed if the target is your size category or smaller and you are in a grapple with them. Make an opposed grapple check. If you succeed, you deal your unarmed attack damage to the target, plus 3d6 bonus damage. In addition, you can either knock the target prone and initiate a pin OR throw the target up to 10 ft away and leave it prone, dealing 1d6 additional damage.
 
@@ -422,15 +425,19 @@ Empower - Spend 1 Chakra to increase the bonus damage by 1d6, up to 6d6 total bo
 
 ## KAGE BUYOU (SHADOW DANCE)
 
-Taijutsu (Strike) [Punch or Kick] Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: C, M; Range: Melee attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 3 lows you to make an unarmed attack that deals normal equal to three times the damage dealt if it fails its save.
+Taijutsu (Strike) [Punch or Kick] 
 
-This technique can be used as part of a charge, and aldamage, sending the target upward a number of feet Once airborne, you may spend a move action to jump, arriving directly behind the target.
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: C, M; Range: Melee attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 3 
+
+This technique can be used as part of a charge, and allows you to make an unarmed attack that deals normal damage, sending the target upward a number of feet equal to three times the damage dealt if it fails its save. Once airborne, you may spend a move action to jump, arriving directly behind the target.
 
 While airborne, the target can take no actions involving any movement (even hand seals), and is denied its Dexterity bonus to Defense. If you take no action other than jumping to the target before your next turn, the target will remain airborne until then. Otherwise, it will fall as normal.
 
 ## KAKUTOU WAZA (GRAPPLING STYLE)
 
-Taijutsu (Stance) [Grapple] Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Swift action; Cost: 1 You gain a +2 bonus to Grapple checks, and a +1 attack bonus to touch attacks while initiating a grapple.
+Taijutsu (Stance) [Grapple] Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Swift action; Cost: 1
+
+You gain a +2 bonus to Grapple checks, and a +1 attack bonus to touch attacks while initiating a grapple.
 
 ## KEIKAI-UCHI (NIMBLE STRIKE)
 
@@ -445,7 +452,6 @@ You make an efficient, graceful strike against the target, gaining a +1 bonus to
 Taijutsu (Strike) [Armed]
 
 Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: F, Mob;
-
 Range: Melee attack; Target: One creature; Duration: Instant; Cost: 1
 
 You perform a basic slashing strike, from the groin upwards, gaining a +1 bonus to your damage roll.
@@ -455,7 +461,6 @@ Material Focus - A held slashing weapon.
 ## KENJUTSU: DACHI - BATTOUJUTSU (SWORD ART: STANCE ART OF QUICKDRAW)
 
 Taijutsu (Stance; Requires Kenjutsu: Ougi - Iaido (5) and BaB +6) [Armed]
-
 Rank: 9 (B); Learn DC: 23, 3 successes; Perform: 11 (DC 24); Time: Swift action; Components: F, Mob; Cost: 4
 
 This stance is the culmination of quickdrawing technique, designed to allow you to to perform a series of quick and powerful strikes that break through an opponent's guard.
@@ -500,9 +505,7 @@ Taijutsu (Strike) [Armed]
 
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: E, F, Mob;
 
-Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Cost: 2
+Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 2
 
 Make a single attack with your held weapon. If the attack hits, you deal normal damage and the target is pushed back 5 ft. If the target is pushed back, you may take a 5 ft step towards them for free as part of this technique. A Samurai with at least 2 class levels may substitute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Kenjutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
 
@@ -514,9 +517,7 @@ Material Focus - Your sword.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: E, F, Mas Mob; Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Cost: 3
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: E, F, Mas Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 3
 
 Make a single attack with your held weapon. If the attack hits, it deals 1d6 bonus damage. A Samurai with at least 6 class levels may substitute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Kenjutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
 
@@ -552,9 +553,7 @@ Taijutsu (Strike; Requires Supreme Path (Kenjutsu) (a)) [Armed]
 
 Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC
 
-26); Time: Attack action; Components: F, Mas Mob; Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Cost: 10
+26); Time: Attack action; Components: F, Mas Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 10
 
 Make one attack per 5 levels (maximum 4), each at your highest attack bonus. Each attack deals half your normal weapon damage on hit, as well as 2 temporary Strength damage, but they cannot score critical hits, nor can you apply sneak attack damage to them. The Strength damage is cumulative from multiple hits, but not from multiple uses of this technique against the same target.
 
@@ -570,7 +569,9 @@ Material Focus - Your sword.
 
 Taijutsu (Strike; Requires Kenjutsu: Iaido (5) and Speed Rank 2 (a)) [Armed]
 
-Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Full-round action; Components: F, Mob; Range: Melee attack; Area: Up to one adjacent square per 3 levels; Duration: Instant; Cost: 2, +2 per target You must be under the effects of Speed Rank 2 or greater, and your weapon must be sheathed. Make a single melee attack against all creatures in the area, which deals an additional 2d4 damage, +1d4 per 4 levels (up to 6d4 total). This additional damage is not multiplied on critical hits, and you cannot apply sneak attack damage with these attacks.
+Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Full-round action; Components: F, Mob; Range: Melee attack; Area: Up to one adjacent square per 3 levels; Duration: Instant; Cost: 2, +2 per target 
+
+You must be under the effects of Speed Rank 2 or greater, and your weapon must be sheathed. Make a single melee attack against all creatures in the area, which deals an additional 2d4 damage, +1d4 per 4 levels (up to 6d4 total). This additional damage is not multiplied on critical hits, and you cannot apply sneak attack damage with these attacks.
 
 After using this technique, the used weapon can be sheathed or left unsheathed (your choice).
 
@@ -590,10 +591,7 @@ Material Focus - A held sword.
 
 Taijutsu (Strike; Requires Two-Weapon Fighting (f) and BaB +3) [Armed]
 
-Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5
-
-(DC 17); Time: Attack action; Components: F, Mas,
-
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: F, Mas,
 Mob; Range: Melee attack; Target: One creature; Duration: Instant; Save: Reflex partial; Cost: 4
 
 You must be wielding a light slashing weapon in both hands to use this technique. You make a melee attack with your main hand at a -4 penalty, which deals damage as though you hit with both weapons. On a critical hit, only the main hand's damage it multiplied.
@@ -602,7 +600,9 @@ Mastery - The third step grants Kawarimi Defense 1 to the attack.
 
 The fifth step reduces the attack penalty to -2. Material Focus - Two light slashing weapons.
 
-## KENJUTSU: KUDARI-UCHI (SWORD ART: DOWNWARD CUT) Taijutsu (Strike) [Armed]
+## KENJUTSU: KUDARI-UCHI (SWORD ART: DOWNWARD CUT)
+
+Taijutsu (Strike) [Armed]
 
 Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration: Instant; Cost: 1
 
@@ -622,9 +622,10 @@ Material Focus - A held slashing or piercing weapon.
 
 ## KENJUTSU: OUGI - MAKEN (SWORD ART: SECRET SKILL - DEMONIC SWORD)
 
-Taijutsu (Strike; Requires allegiance (evil)) [Armed] Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration: Instant *; Save: Fortitude partial; Cost: 8 all damage reductions and any hardness the target may
+Taijutsu (Strike; Requires allegiance (evil)) [Armed] 
+Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration: Instant *; Save: Fortitude partial; Cost: 8
 
-You pour evil intent into a skilful slash, which ignores have. If the target fails its save, it starts bleeding for 1d4+2 rounds, taking 1d6 damage each round until a Treat Injury check (DC 25) is performed, or until it is healed for at least 1 HP by a medical technique. If the used weapon was not of mastercraft quality, it is destroyed beyond repair.
+You pour evil intent into a skilful slash, which ignores all damage reductions and any hardness the target may have. If the target fails its save, it starts bleeding for 1d4+2 rounds, taking 1d6 damage each round until a Treat Injury check (DC 25) is performed, or until it is healed for at least 1 HP by a medical technique. If the used weapon was not of mastercraft quality, it is destroyed beyond repair.
 
 Material Focus - A double katana, chisa-gatana, kodachi, katana, large katana or kodachi.
 
@@ -633,7 +634,6 @@ Material Focus - A double katana, chisa-gatana, kodachi, katana, large katana or
 Taijutsu (Strike; Requires 3 or more Kenjutsu techniques of Rank 4 or higher) [Armed]
 
 Rank: 12 (S); Learn DC: 28, 5 successes; Perform: 16 (DC 32); Time: Attack action; Components: F, Mob;
-
 Range: Melee attack; Target: One creature; Duration: Instant *; Cost: 4
 
 You make a graceful yet powerful strike, against which the target loses its Dexterity bonus to Defense. On hit, the target seems completely unaffected, but it numb to any physical pain for 1 round. On your next turn, a cut suddenly appears on the subject, dealing 3d6 slashing damage, +1 per level (up to 3d6+15) that bypasses all damage reductions. In addition, the target must make a massive damage save. This attack has a critical of (20, x2).
@@ -647,16 +647,15 @@ Material Focus - A double katana, kodachi, chisagatana, katana, large katana or 
 Taijutsu (Strike) [Armed, Kick, Punch]
 
 Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: C, Mob;
-
 Range: Melee attack; Target: One creature; Duration: Instant; Cost: 4
 
 You make an attack using deceptive movements. Make an unarmed attack or melee weapon attack, gaining a +2 bonus to attack and damage. The attack gains Kawarimi Defense 1 per 6 levels (up to 3).
 
 ## KENJUTSU: OUGI - ZANKENTEKI (SWORD ART: SECRET SKILL HAND CUTTER)
 
-Taijutsu (Strike; Requires Kenjutsu: Iaido (3)) [Armed] Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Full-round action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration:
+Taijutsu (Strike; Requires Kenjutsu: Iaido (3)) [Armed]
 
-Instant *; Save: Fortitude partial; Cost: 5
+Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Full-round action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration: Instant *; Save: Fortitude partial; Cost: 5
 
 You perform an Iaido-like attack, which deals damage as though holding the weapon with both hands, and deals an additional 1d6 bonus damage per 2 levels (up to 4d6). If hit, the target suffers 1d4 temporary Dexterity damage for 5 minutes (Fortitude negates). Each time the target is attacked with this technique again within a 24 hour period grants it a cumulative +2 bonus to the save.
 
@@ -687,14 +686,13 @@ Material Focus - A held weapon.
 Taijutsu (Strike) [Armed]
 
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: F, Mob;
-
 Range: Melee attack; Target: One creature; Duration: Instant; Cost: 2
 
 You make a simple thrusting attack, gaining a +1 bonus to your critical threat range for the attack, which does not stack with other non-permanent increases to critical threat range.
 
 Material Focus - A sword.
 
-KENJUTSU: URASHAMEN-UCHI (SWORD ART: REVERSED DIAGONAL CUT)
+## KENJUTSU: URASHAMEN-UCHI (SWORD ART: REVERSED DIAGONAL CUT)
 
 Taijutsu (Strike) [Armed]
 
@@ -706,7 +704,9 @@ Material Focus - A slashing weapon.
 
 ## KENSEI NO WAZA (METHOD OF DIVERSION)
 
-Taijutsu (Strike; Requires 1 Stance technique) Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Instant action; Components: Mas, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 3
+Taijutsu (Strike; Requires 1 Stance technique) 
+
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Instant action; Components: Mas, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 3
 
 This technique is learned for a specific stance, and can only be used while in the stance it was learned for. It can be learned multiple times, choosing a different stance to apply it to each time. You gain a +2 competence bonus to the Learn check if you learn this technique while you already know it. Mastery applies only to a single instance of the technique: it must be learned separately for each stance.
 
@@ -718,8 +718,9 @@ The first, third and fifth steps each increase the circumstance bonus to Defense
 
 ## KENSOKU: IAIKEN (SWIFT FISTS: UNDODGEABLE FIST)
 
-Taijutsu (Strike; Requires Speed Rank 1 (a)) [Punch] Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: Mas, Mob;
+Taijutsu (Strike; Requires Speed Rank 1 (a)) [Punch] 
 
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: Mas, Mob;
 Range: Melee attack; Target: One creature; Duration: Instant; Save: Fortitude partial *; Cost: 4
 
 You make an unarmed attack, gaining a +2 bonus to the attack roll, and dealing 1d4 bonus damage per 3 levels (maximum 4d4), which is not multiplied on critical hits. If the attack scored a critical hit, or if the attack roll exceeded the target's massive damage threshold, it is dazed for 1 round, which can be saved against.
@@ -734,11 +735,15 @@ Mastery - The fifth step allows the technique to extend to a range 5 ft beyond y
 
 Taijutsu (Stance: Requires Speed Rank 3 (a) and Kensoku: Iaiken (3)) [Punch]
 
-Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Swift action; Components: Mob; Cost: 8 All your unarmed attacks count as Kensoku: Iaiken attacks, with the same bonuses. You take a -2 penalty to attack rolls, and gain a +2 bonus to any rolls made to confirm critical hits with such attacks. Inflicting the dazed condition multiple times in a round does not extend its duration.
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Swift action; Components: Mob; Cost: 8
+
+All your unarmed attacks count as Kensoku: Iaiken attacks, with the same bonuses. You take a -2 penalty to attack rolls, and gain a +2 bonus to any rolls made to confirm critical hits with such attacks. Inflicting the dazed condition multiple times in a round does not extend its duration.
 
 ## KENSOKU: OUGI - SHUNSHIN RENDAN (SWIFT FISTS: SECRET SKILL - BODY FLICKER COMBO)
 
-Taijutsu (Strike: Requires Speed Rank 3 (a), BaB +11, Taijutsu 15 ranks and Hirameku (t)) [Armed, Punch] Rank: 9 (S); Learn DC: 25, 5 successes; Perform: 13 (DC 29); Time: Full-round action; Components: C, H; Range: Close; Targets: One primary, plus one per 2 levels *; Duration: Instant; Cost: 16
+Taijutsu (Strike: Requires Speed Rank 3 (a), BaB +11, Taijutsu 15 ranks and Hirameku (t)) [Armed, Punch] 
+
+Rank: 9 (S); Learn DC: 25, 5 successes; Perform: 13 (DC 29); Time: Full-round action; Components: C, H; Range: Close; Targets: One primary, plus one per 2 levels *; Duration: Instant; Cost: 16
 
 You seem to flicker in and out of existence as you make lightning quick strikes against many foes. Make an unarmed or melee weapon attack against the primary target, which deals 8d6 damage of a type according to the weapon used. Then, you leap to a secondary target within 20 ft to make an attack, then to another, attacking up to 1 secondary target per 2 levels, each within 20 ft of the previous one.
 
@@ -774,7 +779,9 @@ Material Focus - One or two battle wires, or 2 or 4 lengths of iron wire.
 
 ## KOUSEN RYU: TETSURYUUHA (IRON WIRE STYLE: STEEL DRAGON BLAST)
 
-Taijutsu (Strike; Requires Kousen Ryu (t)) [Armed] Rank: 9 (B); Learn DC: 23, 3 successes; Perform: 11 (DC 24); Time: Attack action; Components: F, Mob; Range: 20 or 30 ft *; Area: Cone; Duration: Instant; Cost: 2
+Taijutsu (Strike; Requires Kousen Ryu (t)) [Armed]
+
+Rank: 9 (B); Learn DC: 23, 3 successes; Perform: 11 (DC 24); Time: Attack action; Components: F, Mob; Range: 20 or 30 ft *; Area: Cone; Duration: Instant; Cost: 2
 
 You must be in the Kousen Ryu stance to use this technique, which allows you to make a single attack with your wire weapon against all creatures in the area.
 
@@ -816,9 +823,7 @@ Material Focus - A daikyuu, hankyuu or greatbow.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2
-
-(DC 13); Time: Attack action; Components: E, F, Mob; Range: Projectile weapon; Target: One creature; Duration: Instant; Cost: 2
+Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Attack action; Components: E, F, Mob; Range: Projectile weapon; Target: One creature; Duration: Instant; Cost: 2
 
 You make a single attack with the weapon, gaining a +1 bonus to attack and damage rolls.
 
@@ -829,7 +834,6 @@ Material Focus - A bow.
 Taijutsu (Strike) [Armed]
 
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: E, F, Mob;
-
 Range: Projectile weapon; Target: One creature; Duration: Instant; Cost: 3
 
 Make a single attack with your held projectile weapon. If the attack hits, it deals 1d6 bonus piercing damage. A Samurai with at least 6 class levels may substitute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Kyujutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
@@ -838,10 +842,11 @@ Empower - Spend 1 Chakra to increase the bonus damage by 1d6, up to 1d6 per 2 le
 
 Material Focus - A daikyuu, hankyuu or greatbow.
 
-## KYUJUTSU: SASSHI (BOW ART: PIERCING SHOT) Taijutsu (Strike) [Armed]
+## KYUJUTSU: SASSHI (BOW ART: PIERCING SHOT)
+
+Taijutsu (Strike) [Armed]
 
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: E, F, Mob;
-
 Range: Projectile weapon; Target: One creature; Duration: Instant; Cost: 2
 
 Make a single attack with your held projectile weapon. The attack gains a Kawarimi Defense of 1 per 4 levels (up to 5). A Samurai with at least 2 class levels may substitute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Kyujutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
@@ -913,7 +918,8 @@ The second step allows you to increase the perform time to a full-round action, 
 
 The fifth step allows you to use the technique with only a single hand free, and you can throw the target up to 10 feet away (it is still left prone). If it collides with a solid object, it takes 1d6 fall damage, as though they had fallen 10 feet.
 
-## NAGEWAZA: OSAENAGE (THROW TECHNIQUE : P INNING THROW)
+## NAGEWAZA: OSAENAGE (THROW TECHNIQUE : PINNING THROW)
+
 Taijutsu (Strike; Requires Base Attack Bonus +6 and Combat Throw (f)) [Grapple]
 
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Full-round action; Components: Mas,   
@@ -929,7 +935,11 @@ The fourth step allows you to reduce to perform time to an attack action once pe
 
 The fifth step allows you to use this technique against creatures up to one size category larger than you.
 
-NAGEWAZA: TOBINAGE (THROW TECHNIQUE: FLYING THROW) Taijutsu (Strike; Requires Combat Throw (f)) [Grapple] Rank: 3 (D); Learn DC: 15, 1 success; Perform: 3 (DC 14); Time: Attack action; Components: Mas, Mob; Range: Melee Touch; Target: One creature *; Duration: Instant; Save: Reflex partial; Cost: 2
+## NAGEWAZA: TOBINAGE (THROW TECHNIQUE: FLYING THROW)
+
+Taijutsu (Strike; Requires Combat Throw (f)) [Grapple]
+
+Rank: 3 (D); Learn DC: 15, 1 success; Perform: 3 (DC 14); Time: Attack action; Components: Mas, Mob; Range: Melee Touch; Target: One creature *; Duration: Instant; Save: Reflex partial; Cost: 2
 
 To use this technique, the target must be of a size category no larger than you, and must have missed with an armed melee attack against you since your last turn. You must also have both hands free. Initiate a grapple attempt against the target, which does not provoke an attack of opportunity. If successful, you throw the target 10 ft in any direction, other than directly behind you. The creature is also knocked prone upon landing (Reflex negates).
 
@@ -955,10 +965,7 @@ Material Focus - Two held melee weapons.
 
 Taijutsu (Strike; Requires Two-Weapon Fighting (f)) [Armed]
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4
-
-(DC 16); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration:
-
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration:
 Instant; Cost: 3
 
 Make a single melee attack with each of your weapons. Material Focus - Two held melee weapons.
@@ -967,11 +974,15 @@ Make a single melee attack with each of your weapons. Material Focus - Two held 
 
 Taijutsu (Strike)
 
-Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10 (DC 23); Time: Attack action; Components: C, Mob, P; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 2 Make a single attack against the target, which deals normal damage on hit. In addition, the target takes 1d4 Chakra damage (Fortitude negates).
+Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10 (DC 23); Time: Attack action; Components: C, Mob, P; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 2 
+
+Make a single attack against the target, which deals normal damage on hit. In addition, the target takes 1d4 Chakra damage (Fortitude negates).
 
 ## RENSATSU ZANSHIN (REAPING STRIKE)
 
-Taijutsu (Strike; Requires BaB +10) [Armed] Rank: 12 (A); Learn DC: 27, 4 successes; Perform: 15 (DC 29); Time: Attack action; Components: E, F, Mob; Range: Melee attack; Target: One creature *; Duration: Instant; Cost: 10
+Taijutsu (Strike; Requires BaB +10) [Armed]
+
+Rank: 12 (A); Learn DC: 27, 4 successes; Perform: 15 (DC 29); Time: Attack action; Components: E, F, Mob; Range: Melee attack; Target: One creature *; Duration: Instant; Cost: 10
 
 Make an attack against the target, dealing 4d6 additional damage if it hits (not multiplied on critical hits). If the attack hits, you can make a single attack at each other creature adjacent to you, at a -5 penalty, which deals half as much damage as the first attack.
 
@@ -979,16 +990,17 @@ Empower - Spend 1 Chakra to increase the additional damage by 1d6, up to 1d6 per
 
 ## RENZUKI (FLURRY OF BLOWS)
 
-Taijutsu (Strike) [Armed, Kick or Punch] Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Full-round action; Components: Mob; Range: Personal; Duration: Instant; Cost: 4 You make a Full Attack as normal, gaining an additional attack at your highest attack bonus. All attacks you make this round suffer a -3 penalty to hit. Does not stack with other techniques granting additional attacks.
+Taijutsu (Strike) [Armed, Kick or Punch] 
+
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Full-round action; Components: Mob; Range: Personal; Duration: Instant; Cost: 4 
+
+You make a Full Attack as normal, gaining an additional attack at your highest attack bonus. All attacks you make this round suffer a -3 penalty to hit. Does not stack with other techniques granting additional attacks.
 
 ## RYUUSEI MASAI (METEOR DEMON SLASH)
 
 Taijutsu (Strike) [Armed, Kick or Punch]
 
-Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10
-
-(DC 23); Time: Full-round action; Components: Mob;
-
+Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10 (DC 23); Time: Full-round action; Components: Mob;
 Range: 200 ft *; Target: One creature; Duration: Instant; Cost: 6
 
 This technique must be performed when falling down, or during the downward arc of a jump (any jump down, or the second half of a horizontal jump). Make a single attack against the target that deals normal damage, plus 1d4+1 per 10 ft fallen (maximum 1d4+1 per level or 12d4+12, whichever is lower). This damage is not multiplied on critical hits.
@@ -1005,13 +1017,9 @@ You can only use this technique while wearing light or no armor. You make a char
 
 ## SANGEKI HISSATSU WAZA: IGEKI (THREE-HIT KILL TECHNIQUE: FIRST STRIKE)
 
-Taijutsu (Strike; Requires BaB +2)
+Taijutsu (Strike; Requires BaB +2) [Armed, Kick or Punch]
 
-[Armed, Kick or Punch]
-
-Rank: 2 (D); Learn DC: 14, 1 successes; Perform: 2 (DC 13); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Save: Fortitude partial; Cost: 3
+Rank: 2 (D); Learn DC: 14, 1 successes; Perform: 2 (DC 13); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 3
 
 The first of a three-move combination attack, you make an attack against the target that deals an additional 1d4 damage (not multiplied on critical hits), and if hit the target is stunned for 1 round (Fortitude negates).
 
@@ -1035,7 +1043,9 @@ penalty. All attacks benefit from the same bonuses (as Nigeki), and each hit pro
 
 ## SHIDEN (SWORD FLICKER)
 
-Taijutsu (Strike; Requires Speed Rank 3 (a)) [Armed] Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: Mob; Range: 30 ft; Target: One creature; Duration: Instant; Cost: 3
+Taijutsu (Strike; Requires Speed Rank 3 (a)) [Armed] 
+
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: Mob; Range: 30 ft; Target: One creature; Duration: Instant; Cost: 3
 
 You must be able to charge the target in order to use this technique. You swiftly attack the target and return to your previous position, all in the blink of an eye. Make a single attack with a held weapon, which gains Kawarimi Defense 1 and cannot score a critical hit. The firs time this technique is used against a target in a 24 hour period, they are considered flat-footed against the attack, but you cannot apply more sneak attack dice than your Intelligence modifier +1 (maximum 5).
 
@@ -1119,7 +1129,9 @@ The target must make a Spot check (DC 20) or be denied its Dexterity bonus to De
 
 Material Focus - Two throwing weapons of the same type and size.
 
-## SHURIKENJUTSU: NAGERIKI (SHURIKEN SKILL: POWER THROW) Taijutsu (Strike) [Armed]
+## SHURIKENJUTSU: NAGERIKI (SHURIKEN SKILL: POWER THROW)
+
+Taijutsu (Strike) [Armed]
 
 Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Attack action; Components: C, F, Mas, Mob; Range: Thrown weapon; Target: One creature;
 
@@ -1171,13 +1183,8 @@ Material Focus - A held polearm (spear, naginata, etc).
 
 Taijutsu (Strike) [Armed]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8
-
-(DC 21); Time: Attack action; Components: F, Mob;
-
-Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Cost: 5
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: F, Mob;
+Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 5
 
 You make a single attack against the target, which deals double damage if it hits.
 
@@ -1187,11 +1194,7 @@ Material Focus - A held polearm (spear, naginata, etc).
 
 Taijutsu (Strike) [Armed]
 
-Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2
-
-(DC 13); Time: Attack action; Components: F, Mob;
-
-Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 2
+Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Attack action; Components: F, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 2
 
 Make an attack against the target that deals normal damage. If hit, the target is knoecked back 1d4 x 5 ft (Fortitude halves). Can be used on adjacent creatures even if you use a reach weapon.
 
@@ -1200,14 +1203,7 @@ Material Focus - A held polearm (spear, naginata, etc).
 ## SOUJUTSU: KAENZAKURA (SPEAR ART: BLAZING BLOSSOMS)
 
 Taijutsu (Strike) [Armed]
-
-Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7
-
-(DC 20); Time: Full-round action; Components: C, F,
-
-Mas, Mob; Range: Personal; Area: 5ft wide, 10 ft high
-
-Cylinder; Duration: Instant; Save: Fortitude partial, Reflex halves; Cost: 10
+Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Full-round action; Components: C, F, Mas, Mob; Range: Personal; Area: 5ft wide, 10 ft high Cylinder; Duration: Instant; Save: Fortitude partial, Reflex halves; Cost: 10
 
 You rapidly spin your weapon, igniting the air around you through extreme friction. Make a melee attack against each creature in the area, dealing normal damage. In addition, creatures in the area take 5d6 fire damage (Reflex halves), and are knocked back 5 ft (Fortitude negates).
 
@@ -1219,9 +1215,7 @@ Material Focus - A held polearm (spear, naginata, etc).
 
 Taijutsu (Strike; Requires Supreme Path (Soujutsu) (a)) [Armed]
 
-Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: F, Mas Mob;
-
-Range: Melee attack; Target: One creature; Duration: Instant; Cost: 10
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: F, Mas Mob Range: Melee attack; Target: One creature; Duration: Instant; Cost: 10
 
 Make one attack per 4 levels (maximum 5), each at your highest attack bonus. Each attack deals half your normal weapon damage on hit, but they cannot score critical hits, nor can you apply sneak attack damage to them. For the next three rounds, you deal 1 damage to the target at the start of your turn for each of these attacks that hit.
 
@@ -1237,19 +1231,17 @@ Material Focus - A polearm or quarterstaff.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 11 (S); Learn DC: 27, 5 successes; Perform: 15 (DC 31); Time: Full-round action; Components: F, Mob;
-
-Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 10
+Rank: 11 (S); Learn DC: 27, 5 successes; Perform: 15 (DC 31); Time: Full-round action; Components: F, Mob Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 10
 
 You make a single attack against the target. On hit, the attack deals double damage, and the target must save or fall to -1 HP and start dying. This technique cannot be used more than once per day.
 
 Material Focus - A held polearm (spear, naginata, etc).
 
-## SOUJUTSU: RETSUGEKI (SPEAR ART: RELENTLESS ASSAULT) Taijutsu (Strike) [Armed]
+## SOUJUTSU: RETSUGEKI (SPEAR ART: RELENTLESS ASSAULT)
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: E, F, Mob; Range: Melee Attack; Target: One creature; Duration:
+Taijutsu (Strike) [Armed]
 
-Instant; Cost: 2
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: E, F, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 2
 
 Make a single attack with your held projectile weapon. If the attack hits, it deals normal damage and pushes the target back 5 ft. If the target is pushed back, you may immediately make a 5 ft step towards the target for free. A Samurai with at least 2 class levels may substi- tute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Soujutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
 
@@ -1261,9 +1253,7 @@ Material Focus - A polearm or quarterstaff.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: E, F, Mob;
-
-Range: Projectile weapon; Target: One creature; Duration: Instant; Cost: 3
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: E, F, Mob Range: Projectile weapon; Target: One creature; Duration: Instant; Cost: 3
 
 Make a single attack with your held projectile weapon. If the attack hits, it deals 1d6 bonus damage. A Samurai with at least 6 class levels may substitute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Soujutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
 
@@ -1287,9 +1277,7 @@ Mastery - The third step has the stance grant a +1 bonus to attack rolls.
 
 Taijutsu (Strike; Requires Taijutsu: Ougi Rendan Kidouki (t)) [Punch]
 
-Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Full-round action; Components: Mob; Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Save: Fortitude partial; Cost: 4
+Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Full-round action; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 4
 
 This technique has you make a series of quick, consecutive attacks that can leave a foe reeling. Make three unarmed attacks at a -5 penalty. Each attack deals 2d6 damage, plus your Strength modifier, on hit. If at least one attack hits, the target is stunned for 1d4 rounds (Fortitude negates).
 
@@ -1305,18 +1293,19 @@ You channel a small measure of divine-like wrath to unleash a deadly combo attac
 
 ## TAIJUTSU: RETSUGEKI RENDAN (HAND-TO-HAND: FURIOUS COMBO)
 
-Taijutsu (Strike; Requires Taijutsu: Ougi Rendan Kidouki (t)) [Kick or Punch] Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10 (DC 23); Time: Full-round action; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude Partial; Cost: 7 Kidouki, against the same target. Make an unarmed Full Attack against the target, gaining two additional attacks
+Taijutsu (Strike; Requires Taijutsu: Ougi Rendan Kidouki (t)) [Kick or Punch] 
 
-You strike with light but quick blows. This attack must be used as a follow-up to Taijutsu: Ougi - Rendan at a -5 penalty.These additional attacks cannot score critical hits, and you suffer a -6 penalty to confirming any critical hits with the other attacks.
+Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10 (DC 23); Time: Full-round action; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude Partial; Cost: 7 
+
+You strike with light but quick blows. This attack must be used as a follow-up to Taijutsu: Ougi - Rendan Kidouki, against the same target, gaining two additional attacks at a -5 penalty. These additional attacks cannot score critical hits, and you suffer a -6 penalty to confirming any critical hits with the other attacks.
 
 If both additional attacks hit, the subject is knocked back 10 ft (Fortitude negates).
 
-## TAIJUTSU: SHOTEI UCHI (HAND-TO-HAND: PALM HEEL STRIKE) Taijutsu (Strike) [Punch]
+## TAIJUTSU: SHOTEI UCHI (HAND-TO-HAND: PALM HEEL STRIKE)
 
-Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3
+Taijutsu (Strike) [Punch]
 
-(DC 15); Time: Attack action; Components: Mob;
-
+Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: Mob;
 Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 5
 
 Make an unarmed attack against the target that deals normal damage. If it hits, the target is stunned for 1 round (Fortitude negates). Creatures immune to sneak attacks or critical hits are unaffected by the stun.
@@ -1326,8 +1315,9 @@ Make an unarmed attack against the target that deals normal damage. If it hits, 
 Taijutsu (Strike) [Punch]
 
 Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9
+(DC 22); Time: Attack action; Components: C, E, P; Range: Melee Attack; Target: One creature; Duration: Instant *; Save: Fortitude partial; Cost: 6 
 
-(DC 22); Time: Attack action; Components: C, E, P; Range: Melee Attack; Target: One creature; Duration: Instant *; Save: Fortitude partial; Cost: 6 Make an unarmed melee attack against the target, which deals 4d4 additional fire damage on hit. In addition, the target will catch on fire for 1d4 rounds if hit.
+Make an unarmed melee attack against the target, which deals 4d4 additional fire damage on hit. In addition, the target will catch on fire for 1d4 rounds if hit.
 
 Empower - Spend 1 Chakra to increase the additional damage by 1d4, up to 10d4 total additional damage.
 
@@ -1343,21 +1333,17 @@ While in this stance, when making an unarmed attack (including those made for Ki
 
 Taijutsu (Strike; Requires Combat Martial Arts (f)) [Grapple, Punch]
 
-Rank: 6 (A); Learn DC: 21, 4 successes; Perform: 9 (DC 23); Time: Attack action; Components: Mob;
-
-Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Save: Fortitude partial; Cost: 4
+Rank: 6 (A); Learn DC: 21, 4 successes; Perform: 9 (DC 23); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 4
 
 Make an unarmed attack against the target. If the attack hits, the target must make a Fortitude save. If the save succeeds, the attack deals normal damage, but you may apply your Strength modifier 1.5 times to the damage (instead of the usual 1 times). If the save fails, the attack deals double damage, and you may make a free grapple attempt against the target, which does not provoke an attack of opportunity.
 
 Creatures immune to critical hits or sneak attacks will always take damage as though they had succeeded at their save, though you may still get the grapple attempt if the save was failed.
 
-## TAIJUTSU: YAMA-UCHI (HAND-TO-HAND: MOUNTAIN BLOW) Taijutsu (Strike) [Kick or Punch]
+## TAIJUTSU: YAMA-UCHI (HAND-TO-HAND: MOUNTAIN BLOW)
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: Mob;
+Taijutsu (Strike) [Kick or Punch]
 
-Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 2
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 2
 
 You strike with a powerful blow to the head. The target must be your size category or smaller. Make an unarmed attack against the target that deals normal dam- age. If hit, the target falls prone and is stunned for 1 round (Fortitude negates both).
 
@@ -1365,17 +1351,15 @@ You strike with a powerful blow to the head. The target must be your size catego
 
 Taijutsu (Strike; Requires Base Attack Bonus +6, Todome (2) and Taijutsu: Yama-uchi (1)) [Combination, Kick]
 
-Rank: 4 (C); Learn DC: 22, 1 successes; Perform: 5 (DC 17); Time: Full-round action; Components: Mob;
-
-Range: Melee Attack; Target: One creature *; Duration:
-
-Instant; Save: Fortitude partial; Cost: 3
+Rank: 4 (C); Learn DC: 22, 1 successes; Perform: 5 (DC 17); Time: Full-round action; Components: Mob Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 3
 
 You strike with a powerful blow to the head, following it up with a potent finisher. Make an unarmed attack that functions as Taijutsu: Yama-uchi. If the attack hits and the target fails its save, you may make a second attack at a -5 penalty, which functions as Todome.
 
 ## TAIJUTSU: YUUMAI GARYUU (HAND-TO-HAND: COURAGEOUS DRAGON FANG)
 
-Taijutsu (Strike) [Fire, Kick or Punch, Sonic] Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Full-round action; Components: C, P; Target: One adjacent 10 ft square; Duration: Instant; Save: Fortitude Partial; CR: Yes; Cost: 10
+Taijutsu (Strike) [Fire, Kick or Punch, Sonic] 
+
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Full-round action; Components: C, P; Target: One adjacent 10 ft square; Duration: Instant; Save: Fortitude Partial; CR: Yes; Cost: 10
 
 Make an unarmed melee touch attack against all creatures within the area. On hit, the attack deals your normal unarmed attack damage, plus 2d6 damage of piercing, sonic and fire damage (each, 6d6 total). A successful save halves the bonus damage. Chakra Resistance only resists the bonus damage, not the normal unarmed attack damage.
 
@@ -1383,17 +1367,15 @@ Make an unarmed melee touch attack against all creatures within the area. On hit
 
 Taijutsu (Stance) [Kick or Punch]
 
-Rank: 10 (A); Learn DC: 25, 4 successes; Perform: 13 (DC 27); Time: Swift action; Components: Mob; Cost: 8 You may apply one and a half times your Strength modifier to unarmed damage rolls. (This bonus replaces the normal amount of Strength applied)
+Rank: 10 (A); Learn DC: 25, 4 successes; Perform: 13 (DC 27); Time: Swift action; Components: Mob; Cost: 8 
+
+You may apply one and a half times your Strength modifier to unarmed damage rolls. (This bonus replaces the normal amount of Strength applied)
 
 ## TAIJUTSU OUGI: RENDAN KIDOUKI (TAIJUTSU SECRET SKILL: COMBO STARTER)
 
 Taijutsu (Strike)
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: Mob;
-
-Range: Melee Touch; Target: One creature; Duration:
-
-Instant; Cost: 3
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: Mob; Range: Melee Touch; Target: One creature; Duration: Instant; Cost: 3
 
 If hit, the target loses its next turn. In addition, it loses its Dexterity bonus to Defense for the next attack made against it. Your next attack or technique must have the target as its (primary) target. If that technique is a
 
@@ -1405,9 +1387,7 @@ A target cannot be affected by this technique more than once every 3 rounds.
 
 Taijutsu (Strike)
 
-Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: Mas, Mob; Range: Melee Attack; Target: One creature *; Duration:
-
-Instant; Cost: 1
+Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: Mas, Mob; Range: Melee Attack; Target: One creature *; Duration: Instant; Cost: 1
 
 The target must be prone for this technique to work. Make a melee attack against the target, which deals damage as though you were one size category larger. You gain a +2 bonus to rolls to confirm a critical hit for this attack. This technique can be used once per encounter.
 
@@ -1417,11 +1397,17 @@ Mastery - The second and fourth step each allow you to use this technique an add
 
 Taijutsu (Stance; Requires Tourouken (t))
 
-Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Swift action; Components: Mob; Cost: 4 You gain the benefits from the Tourouken stance. Your unarmed attacks deal lethal slashing damage, and their attack rolls are modified by Dexterity.
+Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Swift action; Components: Mob; Cost: 4 
+
+You gain the benefits from the Tourouken stance. Your unarmed attacks deal lethal slashing damage, and their attack rolls are modified by Dexterity.
 
 ## TOUROUKEN (PRAYING MANTIS STYLE)
 
-Taijutsu (Stance; Requires Defensive Martial Arts (f)) Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Swift action; Components: Mob; Cost: 3 You gain a +2 bonus to Balance and Tumble checks, and can make 1 additional attack of opportunity per round.
+Taijutsu (Stance; Requires Defensive Martial Arts (f))
+
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Swift action; Components: Mob; Cost: 3 
+
+You gain a +2 bonus to Balance and Tumble checks, and can make 1 additional attack of opportunity per round.
 
 ## TSUIJUTSU: KESSEN OUGI - METSUGEKI (HAMMER ART: ABSOLUTE FIGHTING SKILL - DOOMHAMMER)
 
@@ -1445,9 +1431,7 @@ Material Focus - An axe, mace, hammer or club of your size category or larger.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: E, F, Mob;
-
-Range: Melee attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 2
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: E, F, Mob Range: Melee attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 2
 
 Make a single attack with your held weapon. If the attack hits, it deals normal damage, and the target is stunned for 1 round (Fortitude negates). A Samurai with at least 2 class levels may substitute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Soujutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
 
@@ -1473,7 +1457,9 @@ Material Focus - An axe, mace, hammer or club of your size category or larger.
 
 Taijutsu (Strike)
 
-Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Full-round action; Components: C, Mob, P; Range: Personal; Duration: Instant; Cost: 4 You turn on the spot, revolving to create a whirling, dangerous dance. You may move up to your full movement speed, gaining a +4 deflection bonus to Defense against any attacks of opportunity made against you. As you move, you can make a single attack at each creature you pass, up to one creature per two levels (maximum 5), though you must move at least 5 ft between attacks. Creatures affected must make a Spot check (DC 10) to avoid losing their Dexterity bonus to Defense against the attack, though you cannot apply sneak attack damage to the attacks.
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Full-round action; Components: C, Mob, P; Range: Personal; Duration: Instant; Cost: 4 
+
+You turn on the spot, revolving to create a whirling, dangerous dance. You may move up to your full movement speed, gaining a +4 deflection bonus to Defense against any attacks of opportunity made against you. As you move, you can make a single attack at each creature you pass, up to one creature per two levels (maximum 5), though you must move at least 5 ft between attacks. Creatures affected must make a Spot check (DC 10) to avoid losing their Dexterity bonus to Defense against the attack, though you cannot apply sneak attack damage to the attacks.
 
 You become nauseated for 1 round after completing this technique (Fortitude, DC 11 + 2 per attack made negates).
 
@@ -1481,6 +1467,8 @@ You become nauseated for 1 round after completing this technique (Fortitude, DC 
 
 Taijutsu (Stance)
 
-Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Move action; Components: Mob; Cost: 1 You are in total defense (D20 Modern, p137) while in this stance. If you move, attack or perform any other action, the stance will immediately end. This stance will overlap with any bonuses granted by other stances, and can be used at the same time. This stance can be used only once per encounter, and automatically ends if you leave total defense for any reason.
+Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Move action; Components: Mob; Cost: 1
+
+You are in total defense (D20 Modern, p137) while in this stance. If you move, attack or perform any other action, the stance will immediately end. This stance will overlap with any bonuses granted by other stances, and can be used at the same time. This stance can be used only once per encounter, and automatically ends if you leave total defense for any reason.
 
 Mastery - The second and fourth steps each allow this technique to be used an additional time per encounter.
