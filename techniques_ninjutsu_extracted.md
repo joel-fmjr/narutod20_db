@@ -1,8 +1,8 @@
-## BAKURETSU JUNJIRUNO NO JUTSU (EXPLOSIVE SACRIFICE TECHNIQUE) 
+## BAKURETSU JUNJIRU NO JUTSU (EXPLOSIVE SACRIFICE TECHNIQUE) 
 
 Ninjutsu (Katon) [Fire]
 
-Rank 4 (B); Learn DC: 18, 3 seccesses, Perform: 6 (DC 19); Time: attack actionn; Components C, H; Range: Pesonal; Area 30ft. Burst, centered on you; Duration: Instant; Save: Reflex halves; Cost: 6
+Rank 4 (B); Learn DC: 18, 3 successes, Perform: 6 (DC 19); Time: attack actionn; Components C, H; Range: Pesonal; Area 30ft. Burst, centered on you; Duration: Instant; Save: Reflex halves; Cost: 6
 
 You use your Chakra and your body as fuel, causing an explosion dealing 6d8 fire damage, after which you die and leave nothing but a burned corpse.
 
@@ -3751,7 +3751,9 @@ Concentrating on this technique provokes attacks of opportunity.
 
 Creatures that can See (Through) Chakra will see tendrils of Chakra emanating from you towards the scrolls, allowing them to get a general sense of which direction the scrolls are.
 
-##  (EEL TALON TECHNIQUE) Ninjutsu (Suiton; Requires Tadayou (t) and Issui Suberi no Jutsu (t)) [Water]
+## UNAGITSUME NO JUTSU (EEL TALON TECHNIQUE) 
+
+Ninjutsu (Suiton; Requires Tadayou (t) and Issui Suberi no Jutsu (t)) [Water]
 
 Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: H, Mob; Range: Personal; Duration: 1r/level; Cost: 8
 
