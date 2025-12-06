@@ -26,9 +26,13 @@ You create a clone of yourself, which appears by your side and cannot move furth
 
 The Cost increases by 1 Chakra for each clone you create beyond the first (up to 2 + 2 per level total).
 
-## CHAKRA JIRAI NO JUTSU (CHAKRA LANDMINE TECHNIQUE) Ninjutsu [Fire, Force]
+## CHAKRA JIRAI NO JUTSU (CHAKRA LANDMINE TECHNIQUE)
 
-Rank: 4 (B); Learn DC: 18, 3 successes; Perform: 6 (DC 19); Time: Attack action; Components: C, H; Range: Close; Target: One 5 ft. square *; Duration: 1m/level (D); Save: Reflex halves *; CR: Yes; Cost: 4 You create a charge of Chakra in a specific square, which detonates when a creature with a Chakra Pool of 5 or more steps on it. The blast deals 3d6 fire damage and 1d6 force damage within a 15 ft radius of the mine, and will set fire to flammable materials caught in the blast.
+Ninjutsu [Fire, Force]
+
+Rank: 4 (B); Learn DC: 18, 3 successes; Perform: 6 (DC 19); Time: Attack action; Components: C, H; Range: Close; Target: One 5 ft. square *; Duration: 1m/level (D); Save: Reflex halves *; CR: Yes; Cost: 4
+
+You create a charge of Chakra in a specific square, which detonates when a creature with a Chakra Pool of 5 or more steps on it. The blast deals 3d6 fire damage and 1d6 force damage within a 15 ft radius of the mine, and will set fire to flammable materials caught in the blast.
 
 ## CHAKRA NO BAKUDAN (CHAKRA BOMB)
 
@@ -42,7 +46,9 @@ Empower - Spend 1 Chakra to increase the damage by 1d6, up to 5d6 total.
 
 Material Focus - The touched object.
 
-## CHAKRA SHORI NO WAZA (METHOD OF CHAKRA READING) Ninjutsu
+## CHAKRA SHORI NO WAZA (METHOD OF CHAKRA READING)
+
+Ninjutsu
 
 Rank: 3 (B); Learn DC: 17, 3 successes; Perform: 5 (DC 18); Time: 5 Minutes; Components: C, S; Range: Touch; Target: One or more seals or sealed items; Duration: 12 Rounds (D); Cost: 0
 
@@ -80,13 +86,17 @@ Your Chakra moves into the earth, hardening one cubic foot of earth or sand per 
 
 Ninjutsu (Doton) [Earth]
 
-Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: C, H; Range: Personal; Duration: Instant; Cost: 3 You lay your bare hand on the ground and instantly know which way is north.
+Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: C, H; Range: Personal; Duration: Instant; Cost: 3
+
+You lay your bare hand on the ground and instantly know which way is north.
 
 ## CHIJIMU NO JUTSU (SHRINKING TECHNIQUE)
 
 Ninjutsu
 
-Rank: 6 (A); Learn DC: 21, 4 successes; Perform: 9 (DC 23); Time: One round; Components: H; Range: Close; Target: One creature; Duration: 1m/level (D) *; Save: Fortitude negates; CR: Yes; Cost: 10 You shrink a target one size category. Having it gain the appropriate bonuses and penalties (-2 Strength, +2 Dexterity, -2 Constitution, +1 size penalty to Defense and attack rolls, -4 to Grapple checks, +4 to Hide checks and unarmed damage decreases by one step). Any worn and equipped items shrink with the target.
+Rank: 6 (A); Learn DC: 21, 4 successes; Perform: 9 (DC 23); Time: One round; Components: H; Range: Close; Target: One creature; Duration: 1m/level (D) *; Save: Fortitude negates; CR: Yes; Cost: 10 
+
+You shrink a target one size category. Having it gain the appropriate bonuses and penalties (-2 Strength, +2 Dexterity, -2 Constitution, +1 size penalty to Defense and attack rolls, -4 to Grapple checks, +4 to Hide checks and unarmed damage decreases by one step). Any worn and equipped items shrink with the target.
 
 This technique can be used to counter and dispel the effects of Baika no Jutsu and Chou Baika no Jutsu.
 
@@ -98,7 +108,9 @@ Ninjutsu (Doton) [Earth] See Godai Ransatsu: Sandan Jutsu (p159).
 
 ## CHIROU NO JUTSU (EARTH PRISON TECHNIQUE)
 
-Ninjutsu (Doton; Requires Ninjutsu 12 ranks) [Earth] Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H, F; Range: Close; Target: One creature of Medium size or smaller; Duration: 1r/level; Save: Reflex negates; CR: Yes; Cost: 6
+Ninjutsu (Doton; Requires Ninjutsu 12 ranks) [Earth] 
+
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H, F; Range: Close; Target: One creature of Medium size or smaller; Duration: 1r/level; Save: Reflex negates; CR: Yes; Cost: 6
 
 You slowly encase a subject in earth, rock and/or mud. If the target fails its save, it will be subject to the first step as described below. Each round, you can concentrate on the subject as an attack action to advance the effect by one step. Doing so provokes attacks of opportunity. Once this technique is performed, the earthen prison will remain until it is destroyed or the technique ends.
 
@@ -125,14 +137,15 @@ Mastery - The second and fourth step increase the width of the construction by 1
 Ninjutsu (Raiton) [Electric]
 
 Rank: 10 (S); Learn DC: 26, 5 successes; Perform: 14 (DC 30); Time: One round; Components: C, H, E; Range: Long; Area: 80 ft. high, 40 ft. wide Cylinder;
-
 Duration: Instant; CR: Yes; Cost: 16
 
 You rain spear-shaped bolts of lightning down on the battlefield, targeting 2d6 creatures and/or structures within the area. Each target is hit by 1d4+1 spears, each dealing 1d8+1 electricity damage. The technique can affect each target only once, and structures take double damage. In a crowded area with many structures (like a town), targets are chosen at random.
 
 Empower - Spend 2 Chakra to increase the number of targets by 1d6, up to 5d6 total.
 
-## CHOUMETSU NO JUTSU (PITCH DESTRUCTION TECHNIQUE) Ninjutsu [Sonic]
+## CHOUMETSU NO JUTSU (PITCH DESTRUCTION TECHNIQUE)
+
+Ninjutsu [Sonic]
 
 Rank: 6 (C); Learn DC: 18, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: S; Range: flex halves or Fortitude negates *; Cost: 6
 
@@ -154,9 +167,13 @@ This technique is an improved version of Kamaitachi no Jutsu, and functions like
 
 Empower - Spend 1 Chaka to increase the damage by 1 die, up to 1 die per level or 12d6 (whichever is lower). Every 2 Chakra you spend this way increases the Perform Requirements by 1.
 
-## DAI TATSUMAKI NO JUTSU (GREAT TORNADO TECHNIQUE) Ninjutsu (Fuuton) [Wind]
+## DAI TATSUMAKI NO JUTSU (GREAT TORNADO TECHNIQUE)
 
-Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: C, H; Range: Long; Area: 80 ft. high, 20 ft. radius Cylinder; Duration: Instant; Save: Fortitude partial; Cost: 8 You create a powerful gust of wind resembling a tornado, dealing 3d6+3d4 wind damage. Small-size or smaller creatures caught are knocked upwards 1d6x5 ft (Fortitude negates), and will suffer falling damage as normal. Flying creatures take double damage, and Mediumsized flying creatures are must also save against the knock up. Despite having a flight speed, flying creatures knocked up by the technique will fall to the ground afterwards.
+Ninjutsu (Fuuton) [Wind]
+
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: C, H; Range: Long; Area: 80 ft. high, 20 ft. radius Cylinder; Duration: Instant; Save: Fortitude partial; Cost: 8 
+
+You create a powerful gust of wind resembling a tornado, dealing 3d6+3d4 wind damage. Small-size or smaller creatures caught are knocked upwards 1d6x5 ft (Fortitude negates), and will suffer falling damage as normal. Flying creatures take double damage, and Mediumsized flying creatures are must also save against the knock up. Despite having a flight speed, flying creatures knocked up by the technique will fall to the ground afterwards.
 
 ## DAI TSUCHIRYUU NO JUTSU (GREAT EARTH DRAGON TECHNIQUE)
 
@@ -172,11 +189,11 @@ You create an earthen dragon that dives towards a primary target within the area
 
 Material Focus - 100 (Small), 200 (Medium) or 300 (Large) lbs of earth, sand, mud and/or rock nearby.
 
-## DAIBAKUFU NO JUTSU (GREAT WATERFALL TECHNIQUE) Ninjutsu (Suiton) [Water]
+## DAIBAKUFU NO JUTSU (GREAT WATERFALL TECHNIQUE)
 
-Rank: 10 (A); Learn DC: 25, 4 successes; Perform: 13 (DC 27); Time: Attack action; Components: H, F; Range: 25 ft./level *; Effect: 20 ft. wide sphere traveling forward *; Duration: Concentration (up to 1r/level); Save:
+Ninjutsu (Suiton) [Water]
 
-Reflex partial *; Cost: 12
+Rank: 10 (A); Learn DC: 25, 4 successes; Perform: 13 (DC 27); Time: Attack action; Components: H, F; Range: 25 ft./level *; Effect: 20 ft. wide sphere traveling forward *; Duration: Concentration (up to 1r/level); Save: Reflex partial *; Cost: 12
 
 Your Chakra forms a swirling sphere of water that moves 75 ft. per round in a straight line until it reaches the technique's maximum range. Any Medium-size or smaller creature struck by the orb must succeed at a Reflex save or get dragged along, suffering 3d6 Water damage each round, though it is allowed a Reflex save or swim check every round to escape from the sphere of liquid. Large or larger creatures are merely pushed back 1d6x5 ft. on a failed Reflex save. Structures hit by the sphere take double damage.
 
@@ -190,10 +207,7 @@ Material Focus - At least 1,000 liters of water nearby.
 
 Ninjutsu (Hyouton; Requires Ninjutsu 13 ranks and Chakra Control 13 ranks) [Cold]
 
-Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: Full-round action; Components: C, H, F;
-
-Range: Medium; Area: 15 ft. Burst *; Duration: Instant;
-
+Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: Full-round action; Components: C, H, F; Range: Medium; Area: 15 ft. Burst *; Duration: Instant;
 Save: Reflex halves *; CR: Yes; Cost: 12
 
 You create a ferocious tiger of ice and snow that lunges towards a primary target within the area, dealing 8d6 damage (half cold, half slashing) to it. Afterward, it dives toward up to one secondary target per 2 levels within the area, maximum 12 secondary targets total, dealing half the primary damage to each of them. The damage can be halved with a Reflex save. Creatures taking damage must make a second Reflex save to avoid suffering a -1 penalty to attack rolls and skill checks for 1 minute due to the freezing cold, which is removed if a target is healed for at least one HP by a medical technique.
@@ -266,11 +280,7 @@ See Godai Taigeki: Sandan Jutsu technique (p160).
 
 Ninjutsu (Doton) [Earth]
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4
-
-(DC 16); Time: Attack action; Components: C, H, Mas;
-
-Range: Personal; Duration: 1r/level; Cost: 1
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: C, H, Mas; Range: Personal; Duration: 1r/level; Cost: 1
 
 You soften the earth around you and become able to move through it, gaining a burrow speed equal to your normal speed. If you are within 5 ft. of the surface, you automatically sense if there is a creature standing above you. You cannot run or move through hard ground or stone, but sand, dirt and firm earth are susceptible to this technique. You leave tunnels while moving underground.
 
@@ -282,13 +292,8 @@ The fifth step allows you to burrow through hard ground (and rock) as well.
 
 Ninjutsu [Poison]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8
-
-(DC 21); Time: Attack action; Components: C, H;
-
-Range: 10 ft.; Effect: Poisonous cloud; Duration: Instant
-
-*; Save: Fortitude negates *; CR: Yes; Cost: 6
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H; Range: 10 ft.; Effect: Poisonous cloud; 
+Duration: Instant *; Save: Fortitude negates *; CR: Yes; Cost: 6
 
 You transform the air in your lungs, increasing its volume and turning it poisonous before breathing it out as a 15ft wide, 10 ft. high Spread of poison gas. The following round, the gas spreads to a 20 x 20 ft. Spread, and the third round it becomes a 30 x 30 ft. Spread. After 5 rounds, the gas disperses. A moderate wind (11+ mph) will disperse it in 3 rounds, and a strong wind (21+ mph) disperses it in a single round.
 
@@ -298,15 +303,8 @@ The cloud functions as an inhaled poison with 1d6 Constitution damage as both it
 
 Ninjutsu (Requires Ninjutsu 12 ranks) [Poison]
 
-Rank: 6 (A); Learn DC: 21, 4 successes;
-
-Perform: 9 (DC 23); Time: Attack action;
-
-Components: H; Range: Melee touch;
-
-Target: One creature; Duration: Instant *;
-
-Save: Fortitude negates *; CR: Yes; Cost: 12
+Rank: 6 (A); Learn DC: 21, 4 successes; Perform: 9 (DC 23); Time: Attack action; Components: H; Range: Melee touch; Target: One creature; 
+Duration: Instant *; Save: Fortitude negates *; CR: Yes; Cost: 12
 
 You focus a toxic configuration of Chakra into your hand, which the touched creature's body reacts to as if it were poison. This technique delivers a contact poison with primary and secondary damage of 2d4 Constitution, and a save DC equal to this technique's.
 
@@ -332,11 +330,7 @@ See Godai Taigeki: Shodan Jutsu technique (p160).
 
 Ninjutsu (Doton) [Earth]
 
-Rank: 7 (B); Learn DC: 21, 3 successes;
-
-Perform: 9 (DC 22); Time: Full-round action;
-
-Components: C, F; Range: 5 ft.; Effect: An earthen wall; Duration: 1r/level (D); Cost: 8
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Full-round action; Components: C, F; Range: 5 ft.; Effect: An earthen wall; Duration: 1r/level (D); Cost: 8
 
 You touch your hands to the earth and cause a 10 ft high, 10 ft wide and 6' thick block of earth to rise up, creating useful cover.
 
@@ -360,7 +354,9 @@ Huge: 20 ft wide Line, 18 Chakra. 9d10 earth damage.
 
 Ninjutsu (Doton) [Earth]
 
-Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: H, F; Range: 10 ft./level (up to 150 ft.); Area: 10 ft. wide Line *; Du- ration: 1r/level (D) *; Save: Reflex negates *; Cost: 6 You create a river of mud that starts in front of you and travels forward 40 ft. per round. A creature hit by the river must make a save each round to avoid being caught and getting pushed back 1d4 x 5 ft., and after the first round it can make a second Reflex save to
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: H, F; Range: 10 ft./level (up to 150 ft.); Area: 10 ft. wide Line *; Du- ration: 1r/level (D) *; Save: Reflex negates *; Cost: 6
+
+You create a river of mud that starts in front of you and travels forward 40 ft. per round. A creature hit by the river must make a save each round to avoid being caught and getting pushed back 1d4 x 5 ft., and after the first round it can make a second Reflex save to
 
 break free of the wave if it saves against being pushed back.
 
@@ -410,9 +406,7 @@ The stalagmite is a stone pillar that remains for 10 minutes per level, and can 
 
 Ninjutsu (Spacetime; Requires Blood Pact (Dog) (f)) [Summoning]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Full-round action; Components: H, X; Range: Medium; Target: One creature; Duration:
-
-1m/level (D) *; Save: *; Cost: 10
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Full-round action; Components: H, X; Range: Medium; Target: One creature; Duration: 1m/level (D) *; Save: *; Cost: 10
 
 You summon a pack of hounds that bursts from the ground, ready to track down and immobilize your foe. The pack has 41 HP, a Defense of 13, a +7 Fortitude save bonus and a movement speed of 50 ft. It has the Scent ability, can track by scent at its full speed, and is immune to mind-affecting effects. Once the pack comes within range of the target, it can make 8 melee touch attacks (at a +11 bonus each). If at least three of these attacks his in a single round, the target becomes immobilized by the pack. It can break free by succeeding at four opposed Strength checks (the pack has a +4 Strength bonus), each taking a full-round action. If the pack is killed, the target is released. If the target tries to take an action requiring Concentration , it must make a Concentration check (DC 15) or fail to complete the technique.
 
@@ -432,7 +426,10 @@ You press your hand to the earth and make the ground below the target area explo
 
 Ninjutsu (Doton) [Earth]
 
-Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: C, H; Range: Close; Area: 20ft Spread (S); Duration: Concentration (up to 1r/level); CR: Yes *; Cost: 12 You make a dome of earth rise up from the ground, trapping targets within. Creatures take 1d3 Chakra damage per round while inside the dome, while you recover 1 Chakra each round you keep the technique active. The dome has a hardness of 8, 45 HP and is one foot thick. A Craft (Structural) (DC 15) or Spot (DC 20) check allows creatures to hit a weak point and deal double damage with their attacks. A Craft (Structural) (DC 20) or Spot (DC 25) check allows triple damage. This bonus can be shared with allies if it can be communicated to them. At the end of each round, the dome regenerates completely.
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: C, H; Range: Close; Area: 20ft Spread (S); 
+Duration: Concentration (up to 1r/level); CR: Yes *; Cost: 12 
+
+You make a dome of earth rise up from the ground, trapping targets within. Creatures take 1d3 Chakra damage per round while inside the dome, while you recover 1 Chakra each round you keep the technique active. The dome has a hardness of 8, 45 HP and is one foot thick. A Craft (Structural) (DC 15) or Spot (DC 20) check allows creatures to hit a weak point and deal double damage with their attacks. A Craft (Structural) (DC 20) or Spot (DC 25) check allows triple damage. This bonus can be shared with allies if it can be communicated to them. At the end of each round, the dome regenerates completely.
 
 Chakra Resistance does not prevent a creature from being trapped in the dome, but can prevent the Chakra damage.
 
@@ -440,7 +437,9 @@ Chakra Resistance does not prevent a creature from being trapped in the dome, bu
 
 Ninjutsu (Katon; Requires Ninjutsu 19 ranks)
 
-Rank: 14 (SS); Learn DC: 31, 6 successes; Perform: 19 (DC 39); Time: Attack action; Components: H, E; Range: Long; Area: Two 5 ft. squares/level; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 18 You conjure a storm of firebolts that rains down on an area, dealing 16d6 fire damage.
+Rank: 14 (SS); Learn DC: 31, 6 successes; Perform: 19 (DC 39); Time: Attack action; Components: H, E; Range: Long; Area: Two 5 ft. squares/level; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 18 
+
+You conjure a storm of firebolts that rains down on an area, dealing 16d6 fire damage.
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 24d6, whichever is lower.
 
@@ -452,13 +451,17 @@ Ninjutsu (Katon) [Fire] See Godai Taigeki: Nidan Jutsu technique (p160).
 
 Ninjutsu (Katon) [Armor, Fire]
 
-Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Attack action; Components: C, H; Range: Personal; Duration: 1r/level; CR: Yes; Cost: 5 You shroud yourself with a thick layer of hot air and flames, gaining a +2 deflection bonus to Defense, DR 2/- and +4 to all saves against fire effects, and if such effects allow for a save to take half damage, you take no damage on a successful save instead. If a creature attacks you with a natural or unarmed melee attack, it suffers 1d4 fire damage (CR applies).
+Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Attack action; Components: C, H; Range: Personal; Duration: 1r/level; CR: Yes; Cost: 5
+
+You shroud yourself with a thick layer of hot air and flames, gaining a +2 deflection bonus to Defense, DR 2/- and +4 to all saves against fire effects, and if such effects allow for a save to take half damage, you take no damage on a successful save instead. If a creature attacks you with a natural or unarmed melee attack, it suffers 1d4 fire damage (CR applies).
 
 ## ENKOUNEBAI NO JUTSU (STICKY FIRE TECHNIQUE)
 
 Ninjutsu (Katon) [Fire]
 
-Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Attack action; Components: H; Range: Close; Target: One creature caught on fire; Duration: 1r/level; Save: Fortitude negates; CR: Yes; Cost: 4 You send Chakra into the flames surrounding the target, increasing their potency. The Reflex save required for the target to put out the flames is increased by 3, and the damage dealt by the flames each round increases by 1 per damage die.
+Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Attack action; Components: H; Range: Close; Target: One creature caught on fire; Duration: 1r/level; Save: Fortitude negates; CR: Yes; Cost: 4 
+
+You send Chakra into the flames surrounding the target, increasing their potency. The Reflex save required for the target to put out the flames is increased by 3, and the damage dealt by the flames each round increases by 1 per damage die.
 
 ## ENKOUU NO JUTSU (FIERY RAIN TECHNIQUE)
 
@@ -496,9 +499,9 @@ You unleash a fierce storm of frozen winds. Other creatures take 4d6 cold damage
 
 Ninjutsu
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: 1 Minute; Components: C, H; Range:
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: 1 Minute; Components: C, H; Range: Personal; Duration: Permanent (D) *; Cost: 8 
 
-Personal; Duration: Permanent (D) *; Cost: 8 You physically age your body by 1 or 2 age categories, changing your appearance and incurring the associated penalties with the new age category.
+You physically age your body by 1 or 2 age categories, changing your appearance and incurring the associated penalties with the new age category.
 
 This technique lasts until 1d4+1 rounds after your Chakra Pool falls below 10%, or it can be dismissed as any dismissible technique can.
 
@@ -506,7 +509,9 @@ This technique lasts until 1d4+1 rounds after your Chakra Pool falls below 10%, 
 
 Ninjutsu
 
-Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: One round *; Components: H, M; Range: Personal; Duration: 1h/level; Cost: 1 per needle You focus Chakra in your throat, allowing you to store needles in it. Up to one needle can be fired per round, as though throwing it. If the needles as poisoned, you suffer no chance of accidentally poisoning yourself.
+Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: One round *; Components: H, M; Range: Personal; Duration: 1h/level; Cost: 1 per needle 
+
+You focus Chakra in your throat, allowing you to store needles in it. Up to one needle can be fired per round, as though throwing it. If the needles as poisoned, you suffer no chance of accidentally poisoning yourself.
 
 Small creatures can hold one needle, Medium creatures can hold three needles, and a Large or larger creature can hold 9 needles. The needles do not interfere with other activities, and once the duration expires, the needles are disintegrated.
 
@@ -520,7 +525,9 @@ Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 sonal; Duration: 1m/level; Cost
 
 (DC 12); Time: One round; Components: H; Range: PerYou gather Chakra into your eyes and gain low-light vision.
 
-## FUROUFUSHI NO JUTSU (PERPETUAL YOUTH TECHNIQUE) Ninjutsu
+## FUROUFUSHI NO JUTSU (PERPETUAL YOUTH TECHNIQUE)
+
+Ninjutsu
 
 Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: 1 Minute; Components: C, H; Range: Personal; Duration: Instant *; Cost: 10
 
@@ -570,7 +577,9 @@ See Godai Taigeki: Nidan Jutsu (p160).
 
 ## GAMAYU ENDAN (TOAD OIL BLAST)
 
-Ninjutsu (Katon; Requires Blood Pact (Toad) (f)) [Fire] Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: Attack action; Components: H; Range: *; Area: Cone; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 8
+Ninjutsu (Katon; Requires Blood Pact (Toad) (f)) [Fire] 
+
+Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: Attack action; Components: H; Range: *; Area: Cone; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 8
 
 To use this collaborative technique, you must have summoned a Toad with the Spit Oil ability, and said summon must be within 5 ft. of you, both of you ready to act on the same initiative. The toad spits out a long cone of oil, which you ignite with your Chakra to create a blazing cone of destruction. Any creature in the area suffers 8d8 fire damage. If the Toad is Gargantuan, this technique deals 8d10 damage instead, and a Colossal one increases it further to 8d12.
 
@@ -584,7 +593,9 @@ Ninjutsu (Katon) [Fire] See Godai Taigeki: Sandan Jutsu (p160).
 
 Ninjutsu (Suiton) [Water]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: H, E; Range: 0 ft.; Area: 25 ft. Emanation; Duration: Concentration (up to 1r/level) plus 3 rounds; Save: None *; Cost: 8 You agitate the waters around you, creating a whirlpool that has effects based on the state of the water when this technique was performed (See the Swim skill, D20 Modern p74, for information on water conditions):
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: H, E; Range: 0 ft.; Area: 25 ft. Emanation; Duration: Concentration (up to 1r/level) plus 3 rounds; Save: None *; Cost: 8 
+
+You agitate the waters around you, creating a whirlpool that has effects based on the state of the water when this technique was performed (See the Swim skill, D20 Modern p74, for information on water conditions):
 
 Calm: The water worsens and becomes rough. If you spend a full-round action concentrating on the technique, the water becomes stormy instead that round.
 
@@ -602,7 +613,9 @@ Empower - Spend 1 Chakra to increase the radius by 5 ft., up to 100 ft. total.
 
 Ninjutsu (Doton) [Earth]
 
-Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Attack action; Components: F, S; Range: Close; Target: One Large or smaller creature; Duration: Instant; Save: Reflex negates; CR: Yes; Cost: 2 You fling a patch of mud at the target's eyes, blinding it for 1d6 rounds. The target can remove the mud as a move action that requires one hand free and provokes attacks of opportunities. The target suffers a -1 penalty to Spot checks and attack rolls for 1 round after the blindness ends.
+Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Attack action; Components: F, S; Range: Close; Target: One Large or smaller creature; Duration: Instant; Save: Reflex negates; CR: Yes; Cost: 2 
+
+You fling a patch of mud at the target's eyes, blinding it for 1d6 rounds. The target can remove the mud as a move action that requires one hand free and provokes attacks of opportunities. The target suffers a -1 penalty to Spot checks and attack rolls for 1 round after the blindness ends.
 
 Material Focus - 1 lb of earth, sand or mud nearby.
 
@@ -611,7 +624,6 @@ Material Focus - 1 lb of earth, sand or mud nearby.
 Ninjutsu ( * ) [ * ]
 
 Rank: 12 (A); Learn DC: 26, 4 successes; Perform: 15 (DC 29); Time: Attack action; Components: H, E, Mas *; Range: Medium; Area: 15 ft. Burst *; Duration: Instant;
-
 Save: Reflex halves; CR: Yes; Cost: 11
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you launch a series of powerful missiles against up to 5 separate creatures or objects within the area, dealing 8d6 damage. This technique has the following variants, each of which requires you have learned at least 4 techniques of its subtype.
@@ -648,12 +660,11 @@ Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 2
 
 Material Focus - Varies (see above).
 
-GODAI RANSATSU: SHODAN JUTSU (ELEMENTAL DESTRUCTION: RANK ONE TECHNIQUE)
+## GODAI RANSATSU: SHODAN JUTSU (ELEMENTAL DESTRUCTION: RANK ONE TECHNIQUE)
 
 Ninjutsu ( * ) [ * ]
 
 Rank: 10 (B); Learn DC: 23, 3 successes; Perform: 12 (DC 25); Time: Attack action; Components: H, E *;
-
 Range: 60 ft.; Area: Cone; Duration: Instant; Save: Re- flex halves; CR: Yes; Cost: 8
 
 This technique works like Godai Taigeki: Shodan Jutsu, but has you fire a cone of elemental energies, dealing 6d6 damage of the appropriate type. This technique has the following variants.
@@ -673,7 +684,8 @@ Material Focus - Varies (see above).
 
 Ninjutsu ( * ) [ * ]
 
-Rank: 14 (S); Learn DC: 30, 5 successes; Perform: 18 (DC 34); Time: Attack action; Components: C, H, E *; Range: Long; Effect: Ray; Duration: Instant; Save: Fortitude or Reflex partial *; CR: Yes; Cost: 15
+Rank: 14 (S); Learn DC: 30, 5 successes; Perform: 18 (DC 34); Time: Attack action; Components: C, H, E *; Range: Long; Effect: Ray; Duration: Instant; 
+Save: Fortitude or Reflex partial *; CR: Yes; Cost: 15
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you fire a ray of concentrated elemental power, dealing 12d6 damage of the appropriate type if it hits. This technique has the following variants, each of which requires you have learned at least 6 techniques of its subtype.
 
@@ -690,7 +702,8 @@ Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 2
 
 Ninjutsu ( * ) [ * ]
 
-Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: H, E, Mas *; Range: Medium; Targets: Two creatures within 15 ft. of each other; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 3
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: H, E, Mas *; Range: Medium; 
+Targets: Two creatures within 15 ft. of each other; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 3
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you launch elemental projectiles, dealing 3d6 damage to the targets. The following variants exist:
 
@@ -749,7 +762,9 @@ Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or t
 
 Material Focus - Varies (see above).
 
-## GOKAN RANCHOU NO JUTSU (SENSES CONFUSION TECHNIQUE) Ninjutsu
+## GOKAN RANCHOU NO JUTSU (SENSES CONFUSION TECHNIQUE)
+
+Ninjutsu
 
 Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10 (DC 23); Time: Attack action; Components: H; Range: Close; Area: 20 ft. Emanation (S); Duration: Concentration, plus 1 round; Cost: 4
 
@@ -759,7 +774,7 @@ Original author's note: Taken directly from the fanfiction Foxhound, though its 
 
 ## GOSHOKUZAME (FIVE HUNGRY SHARKS)
 
-Ninjutsu (Suiton; Requires Blood Pact Shark)(f))[Water]
+Ninjutsu (Suiton; Requires Blood Pact Shark)(f) [Water]
 
 Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action; Components: H; Range: 80 ft.; Target: One creature; Duration: Instant; CR: Yes; Cost: 15
 
@@ -845,13 +860,14 @@ You infuse yourself with the essence of luck, or so it seems. You gain a +1 luck
 
 Ninjutsu (Katon) [Fire]
 
-Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: H; Range: 5 ft.; Effect: 15 ft. wide cloud *; Duration: Instant *; Save: Fortitude partial; CR: Yes; Cost: 8
+Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: H; Range: 5 ft.; Effect: 15 ft. wide cloud *; 
+Duration: Instant *; Save: Fortitude partial; CR: Yes; Cost: 8
 
 You inhale deeply before breathing out a cloud of thick ashes and embers which grants 20% concealment and spreads to 20 ft. width next round. Each round a creature is inside the cloud (standing in it, moving through it, etc.), it must save to avoid being blinded for 1d4 rounds and must make a Constitution check (DC 10, +1 per consecutive check) to avoid spending the round coughing uncontrollably, unable to take any actions. Each consecutive round spent coughing after the first inflicts 1d6 damage. A gas mask or similar device grants a +2 bonus to the check.
 
 In addition, the cloud deals 2d6 fire damage to creatures inside it the first round it exists, reduced to 1d6 the second round and no damage the third round. After three rounds, the cloud disperses. A moderate wind (11+ mph) causes the smoke to disperse in 2 rounds, while a strong wind (21+ mph) causes it to disperse in 1 round.
 
-HAKISUITOGE NO JUTSU (SPITTING WATER SPINES TECHNIQUE) Ninjutsu (Suiton) [Water]
+## HAKISUITOGE NO JUTSU (SPITTING WATER SPINES TECHNIQUE) Ninjutsu (Suiton) [Water]
 
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: E, F, S; Range: Close; Target: One creature; Duration: Instant; CR: Yes; Cost: 2
 
@@ -881,7 +897,9 @@ Rank: 1 (E); Learn DC: 12, 1 success; Perform: 11 (DC 11); Time: Attack action; 
 
 Ninjutsu
 
-Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11) *; Time: Attack action; Components: E, Mas, S; Range: Personal *; Duration: 10 Minutes; Cost: 1 This basic technique is taught at the academy to anyone capable of using Ninjutsu, and is one of the three most basic techniques. You assume the form of a Tiny or larger creature whose size category does not exceed yours, and can freely designate its specific appearance (hair, weight, skin tone, etc.). The form does not grant any benefits other than size modifiers (if any) and natural weapons, and you cannot use any actions or special abilities that rely on a body part that your new form does not possess. You retain the ability speak even if the new form does not have vocal chords, but cannot change your voice. You retain your own type and subtype(s).
+Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11) *; Time: Attack action; Components: E, Mas, S; Range: Personal *; Duration: 10 Minutes; Cost: 1 
+
+This basic technique is taught at the academy to anyone capable of using Ninjutsu, and is one of the three most basic techniques. You assume the form of a Tiny or larger creature whose size category does not exceed yours, and can freely designate its specific appearance (hair, weight, skin tone, etc.). The form does not grant any benefits other than size modifiers (if any) and natural weapons, and you cannot use any actions or special abilities that rely on a body part that your new form does not possess. You retain the ability speak even if the new form does not have vocal chords, but cannot change your voice. You retain your own type and subtype(s).
 
 You can include equipment as part of the transformation, which functions as it normally would, but the transformation on them is undone as soon as they leave your grasp, and you cannot create complex objects or Chakra-based items.
 
@@ -899,11 +917,8 @@ Mastery - Each step grants a +1 bonus to Concentration checks made to avoid losi
 
 Ninjutsu (Katon) [Fire]
 
-Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9
-
-(DC 22); Time: Attack action; Components: E, H; Range: Medium; Area: 30 ft. Burst; Duration: Instant;
-
-Save: Reflex halves; CR: Yes; Cost: 10
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: E, H;
+Range: Medium; Area: 30 ft. Burst; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 10
 
 You fire a large ball of blazing flames, which detonates with a loud explosion, dealing 6d6 fire and 1d6 sonic damage which damages unattended objects and sets fire to combustibles.
 
@@ -913,9 +928,8 @@ Empower - Spend 2 Chakra to increase the damage by 1d6 fire or sonic damage, up 
 
 Ninjutsu
 
-Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack or instant action *; Components: H, Mob; Range: Melee touch *; Target: One creature *;
-
-Duration: Instant; Save: *; Cost: 6
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack or instant action *; Components: H, Mob; 
+Range: Melee touch *; Target: One creature *; Duration: Instant; Save: *; Cost: 6
 
 This technique is identical to Kawarimi no Jutsu, except as above, and instead of changing place with a lifeless object, you attempt to swap places with a creature.
 
@@ -931,7 +945,9 @@ The third step: Cost 10, CR 15 The fifth step: Cost 12, CR 20.
 
 Ninjutsu
 
-Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: C, Mob; Range: Close; Duration: Instant; CR: Yes; Cost: 2 You treat an object up to one size category larger than you as a thrown weapon, and can make a thrown attack against a creature within range at your highest attack bonus. At the start of your next turn, if you moved less than 30 ft. away from the location you used this technique from, the object safely returns to your hand.
+Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: C, Mob; Range: Close; Duration: Instant; CR: Yes; Cost: 2 
+
+You treat an object up to one size category larger than you as a thrown weapon, and can make a thrown attack against a creature within range at your highest attack bonus. At the start of your next turn, if you moved less than 30 ft. away from the location you used this technique from, the object safely returns to your hand.
 
 Mastery - The third step allows you to ignore the size limit when throwing a Fullblade or oversized weapon.
 
@@ -947,7 +963,9 @@ Empower - Spend 7 Chakra to create an additional dragon (maximum 1 dragon per 6 
 
 ## HISAJI NO MAI (DANCE OF THE FLYING SPOONS)
 
-Ninjutsu (Requires Ninpou: Chakra no Ito (3)) Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: C; Range: Close; Target: *; Duration: Concentration (up to 1r/level); CR: Yes (objects); Cost: 4
+Ninjutsu (Requires Ninpou: Chakra no Ito (3))
+
+Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: C; Range: Close; Target: *; Duration: Concentration (up to 1r/level); CR: Yes (objects); Cost: 4
 
 In order to use this technique, you must have Chakra threads active. You create up to one Chakra thread per two levels (up to 10), each of which can be used to move an inanimate object weighing up to 10 lbs. by up to 40 ft. per round. Doing so requires you have one hand free, or two if you created more than five Chakra threads.
 
@@ -977,7 +995,9 @@ On the subject's turn, if it would normally be able to move, it can make an Esca
 
 This technique shares the cost, duration and restrictions of your Puppetry ability.
 
-## HOUDEN NO JUTSU (ELECTRICAL DISCHARGE TECHNIQUE) Ninjutsu (Raiton) [Electric]
+## HOUDEN NO JUTSU (ELECTRICAL DISCHARGE TECHNIQUE)
+
+Ninjutsu (Raiton) [Electric]
 
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: C, E, H; Range: 0 ft.; Area: 25 ft. Burst; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 5
 
@@ -1188,21 +1208,27 @@ Empower - Spend 2 Chakra to increase the damage by 1d6, up to 1d6 per level or 8
 
 ## I RYOU  N INJUTSU :   C HIYU  -   N IDAN  J UTSU  (M EDICAL  N INJUTSU : HEALING - SECOND RANK)
 
-Ninjutsu (Medical; Requires Chakra Control 9 ranks) Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7
+Ninjutsu (Medical; Requires Chakra Control 9 ranks) 
 
-(DC 20); Cost: 5
+Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Cost: 5
 
 As Iryou Ninjutsu: Chiyu - Shodan Jutsu. The healing is increased to 1d6+2 HP per minute. Discharging the technique can be done only by a character with Medical Specialist level 4 or higher, and heals 3d6 HP, +1 per level (maximum +10).
 
 ## I RYOU  N INJUTSU :   C HIYU  -   S ANDAN  J UTSU  (M EDICAL  N INJUTSU : HEALING - THIRD RANK)
 
-Ninjutsu (Medical; Requires Chakra Control 12 ranks) Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Cost: 7
+Ninjutsu (Medical; Requires Chakra Control 12 ranks)
+
+Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Cost: 7
 
 As Iryou Ninjutsu: Chiyu - Shodan Jutsu. The healing is increased to 1d8+3 HP per minute. Discharging the technique can be done only by a character with Medical Specialist level 4 or higher, and heals 4d8 HP, +1 per level (maximum +15).
 
 ## I RYOU  N INJUTSU :   C HIYU  -   S HODAN  J UTSU  (M EDICAL  N INJUTSU : HEALING - FIRST RANK)
 
-Ninjutsu (Medical; Requires Chakra Control 7 ranks) Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: C, H, Mas; Range: Melee touch; Target: One living creature *; Duration: Concentration (up to 1m/level); Save: Fortitude halves (harmless); CR: Yes (harmless); Cost: 2 This basic healing technique slowly heals yourself or the target as long as you remain concentrated and in contact with them, but cannot be used on a target below 0 HP. If you concentrate on using this technique on a target other than yourself in a given round, you cannot move that round.
+Ninjutsu (Medical; Requires Chakra Control 7 ranks)
+
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: C, H, Mas; Range: Melee touch; Target: One living creature *; Duration: Concentration (up to 1m/level); Save: Fortitude halves (harmless); CR: Yes (harmless); Cost: 2 
+
+This basic healing technique slowly heals yourself or the target as long as you remain concentrated and in contact with them, but cannot be used on a target below 0 HP. If you concentrate on using this technique on a target other than yourself in a given round, you cannot move that round.
 
 The target is healed for 1d4+1 HP per minute. If the target is healed more than three times per use of this technique, it suffers from Chakra Overload for 20 minutes, causing the next Iryou Ninjutsu: Chiyu technique used on them to cause the same amount of negative energy damage instead of healing their HP.
 
@@ -1214,25 +1240,35 @@ Mastery - The fifth step allows you to use this technique at a distance of 5 ft 
 
 ## I RYOU  N INJUTSU :   C HIYU  -   Y ONDAN  J UTSU  (M EDICAL  N INJUTSU:  H EALING  -   F OURTH  R ANK )
 
-Ninjutsu (Medical; Requires Chakra Control 17 ranks) Rank: 12 (S); Learn DC: 28, 5 successes; Perform: 16 (DC 32); Cost: 10
+Ninjutsu (Medical; Requires Chakra Control 17 ranks)
+
+Rank: 12 (S); Learn DC: 28, 5 successes; Perform: 16 (DC 32); Cost: 10
 
 As Iryou Ninjutsu: Chiyu - Shodan Jutsu. The healing is increased to 1d10+4 HP per minute. Discharging the technique can be done only by a character with Medical Specialist level 8 or higher, and heals 5d10 HP, +1 per level (maximum +20).
 
 ## I RYOU  N INJUTSU :   H IKEN  -   F UJIMI  (M EDICAL  N INJUTSU :   S ECRETS - PAIN NUMBING)
 
-Ninjutsu (Medical; Requires Chakra Control 9 ranks) Rank: 6 (A); Learn DC: 21, 4 successes; Perform: 9 (DC 23); Time: One round; Components: C; Range: Melee touch; Target: One creature; Duration: 1m/level; Save: Fortitude negates (unwilling); CR: Yes (unwilling); Cost: 7
+Ninjutsu (Medical; Requires Chakra Control 9 ranks)
+
+Rank: 6 (A); Learn DC: 21, 4 successes; Perform: 9 (DC 23); Time: One round; Components: C; Range: Melee touch; Target: One creature; Duration: 1m/level; Save: Fortitude negates (unwilling); CR: Yes (unwilling); Cost: 7
 
 You numb the target's sensations of pain, allowing it to make one move or attack action per round when reduced below 0 HP and dying. In addition, the target becomes incapable of judging how much damage it has taken, and suffers a -2 penalty to its Dexterity scores and to initiative checks.
 
-## I RYOU  N INJUTSU :   H IKEN  -   I DENSHI  T AISHA NO  J UTSU  (M EDICAL NINJUTSU: SECRET - GENETIC RECONSTRUCTION)
+## I RYOU  N INJUTSU :   H IKEN  -   I DENSHI  T AISHA NO  J UTSU  (M EDICAL
 
-Ninjutsu (Medical; Requires Chakra Control 18 ranks) Rank: 13 (SS); Learn DC: 30, 6 successes; Perform: 18 (DC 38); Time: 1 Hour; Components: C, M; Range: Melee touch; Target: One creature; Duration: Concentration (up to 5m/5 levels); Save: Fortitude negates (harmless); CR: Yes (harmless); Cost: 18
+NINJUTSU: SECRET - GENETIC RECONSTRUCTION)
+
+Ninjutsu (Medical; Requires Chakra Control 18 ranks)
+
+Rank: 13 (SS); Learn DC: 30, 6 successes; Perform: 18 (DC 38); Time: 1 Hour; Components: C, M; Range: Melee touch; Target: One creature; Duration: Concentration (up to 5m/5 levels); Save: Fortitude negates (harmless); CR: Yes (harmless); Cost: 18
 
 This advanced healing technique regenerates cells at an incredible rate. The technique removes one negative level from the target per 5 minutes. You must keep physical contact with the target while you concentrate on maintaining the technique.
 
 Expendable Components - Some of the target's hair.
 
-## I RYOU  N INJUTSU :   H IKEN  -   K ATAWA  J UUSHOU  (M EDICAL NINJUTSU: SECRETS - CRIPPLING INJURY)
+## I RYOU  N INJUTSU :   H IKEN  -   K ATAWA  J UUSHOU  (M EDICAL
+
+NINJUTSU: SECRETS - CRIPPLING INJURY)
 
 Ninjutsu (Medical;
 
@@ -1251,7 +1287,11 @@ The arm and leg debuffs can be healed as though they were 1 point of ability dam
 
 ## I RYOU  N INJUTSU :   H IKEN  -   K ATOU  S AISEI  (M EDICAL  N INJUTSU : SECRETS - MINOR REBIRTH)
 
-Ninjutsu (Medical; Requires Chakra Control 15 ranks) Rank: 8 (S); Learn DC: 24, 5 successes; Perform: 12 (DC 28); Time: One round; Components: C, H; Range: Melee touch; Target: One living creature; Duration: Concentration (up to 1m/level); Save: Fortitude negates (harmless); CR: Yes (harmless); Cost: 12 This technique functions as Iryou Ninjutsu: Chiyu Shodan Jutsu, and can be used on targets below 0 HP, as long as they are stable. The target is healed for 2 HP when this technique is performed, and another 2 HP per minute. This technique cannot be discharged.
+Ninjutsu (Medical; Requires Chakra Control 15 ranks)
+
+Rank: 8 (S); Learn DC: 24, 5 successes; Perform: 12 (DC 28); Time: One round; Components: C, H; Range: Melee touch; Target: One living creature; Duration: Concentration (up to 1m/level); Save: Fortitude negates (harmless); CR: Yes (harmless); Cost: 12
+
+This technique functions as Iryou Ninjutsu: Chiyu Shodan Jutsu, and can be used on targets below 0 HP, as long as they are stable. The target is healed for 2 HP when this technique is performed, and another 2 HP per minute. This technique cannot be discharged.
 
 ## I RYOU  N INJUTSU :   H IKEN  -   K YOUI  S AISEI  (M EDICAL  N INJUTSU : SECRETS - MIRACLE REBIRTH)
 
@@ -1267,7 +1307,9 @@ This technique can be used on a living creature, or a creature that has died no 
 
 XP Cost - 1,000 XP, paid only by you.
 
-## I RYOU  N INJUTSU :   H IKEN  -   N IKUTEKI  T AISHA  (M EDICAL NINJUTSU: SECRETS - PHYSICAL RECONSTRUCTION)
+## I RYOU  N INJUTSU :   H IKEN  -   N IKUTEKI  T AISHA  (M EDICAL
+
+NINJUTSU: SECRETS - PHYSICAL RECONSTRUCTION)
 
 Ninjutsu (Medical; Requires Chakra Control 20 ranks) Rank: 12 (S); Learn DC: 28, 5 successes; Perform: 16 (DC 32); Time: 30 Minutes; Components: C, F, H; Range: Melee touch; Target: One creature; Duration: Instant; Save: Fortitude negates (harmless); CR: Yes (harmless); Cost: 12
 
@@ -1383,7 +1425,9 @@ Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: 1 Minute; Comp
 
 This technique is the opposite of Chi Katame no Jutsu, and will turn 1 cubic ft of stone to sand each round. You choose precisely what area is softened. If the target area contains rock belonging to a manufactured object or structure, it can make a Fortitude save at a +4 bonus to resist the transformation. Structures so transformed take 1d10 damage per round this technique remains active on its area. You can only have one instance of this technique active at a time (including usage by clones).
 
-## I SHI  S HURIKEN NO  J UTSU  (S TONE  S HURIKEN  T ECHNIQUE ) Ninjutsu (Doton) [Earth]
+## I SHI  S HURIKEN NO  J UTSU  (S TONE  S HURIKEN  T ECHNIQUE )
+
+Ninjutsu (Doton) [Earth]
 
 Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: C, E, F, H; Range: Close; Target: One creature; Duration: Instant; CR: Yes; Cost: 2
 
@@ -1405,7 +1449,9 @@ Personal; Duration: 1 round; Cost: 1
 
 This technique can only be used while under the effects of Tadayou. You can skate and slide over the water, allowing you to move twice your normal speed over water. You can still stop and turn as you wish, and are still capable of performing any normal movement actions (running, charging, tumbling, etc).
 
-## I WA  B AKUHA NO JUTSU (ROCK EXPLOSION TECHNIQUE) Ninjutsu (Doton) [Earth]
+## I WA  B AKUHA NO JUTSU (ROCK EXPLOSION TECHNIQUE)
+
+Ninjutsu (Doton) [Earth]
 
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: H; Range: Medium; Target: One or more rocks *; Duration: Instant; Save: *; Cost: *
 
@@ -1813,7 +1859,9 @@ You expel a wave of Chakra that causes flames within the area to flare up. The t
 -  Large (burning tree): 15 ft radius, 5d6 fire damage.
 -  Huge (burning house): 20 ft radius, 8d6 fire damage.
 
-## KATAWA HAIJIN NO JUTSU (CRIPPLING FROSTBITE TECHNIQUE) Ninjutsu (Hyouton) [Cold]
+## KATAWA HAIJIN NO JUTSU (CRIPPLING FROSTBITE TECHNIQUE)
+
+Ninjutsu (Hyouton) [Cold]
 
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: H; Range: Close;
 
@@ -1949,7 +1997,9 @@ You freeze water, covering its surface with a thick sheet of ice. Each 5 ft squa
 
 Ninjutsu (Raiton) [Electric] See Godai Ransatsu: Sandan Jutsu (p159).
 
-## KOUDENISHOKU NO JUTSU (HIGH VOLTAGE TOUCH TECHNIQUE) Ninjutsu (Raiton) [Electric]
+## KOUDENISHOKU NO JUTSU (HIGH VOLTAGE TOUCH TECHNIQUE)
+
+Ninjutsu (Raiton) [Electric]
 
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H;
 
@@ -2027,7 +2077,9 @@ You may choose to make this technique dormant when you perform it. If you do, th
 
 Mastery - The second and fourth step reduce the penalties you suffer while controlling a puppet by -2. The fifth step increases the penalties suffered by the target by 1 (to -5, or -7 and -3).
 
-## KUUDEN MYAKU NO JUTSU (STATIC PULSE TECHNIQUE) Ninjutsu (Raiton) [Electric]
+## KUUDEN MYAKU NO JUTSU (STATIC PULSE TECHNIQUE)
+
+Ninjutsu (Raiton) [Electric]
 
 Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Attack action *; Components: H *;Range: Close *; Target: *; Duration: *; Save: *; CR: *; Cost: * This highly versatile technique creates a short but powerful magnetic field, which can have various effects.
 
@@ -2153,7 +2205,9 @@ If you perform an offensive action of any kind, the technique is dispelled. If y
 
 A creature that can See Chakra gains a +4 bonus to Spot checks against you, and creatures that can See Through Chakra gain a +8 bonus to do the same.
 
-## MIKAN SEIHA NO JUTSU (LESSER DOMINATION TECHNIQUE) Ninjutsu
+## MIKAN SEIHA NO JUTSU (LESSER DOMINATION TECHNIQUE)
+
+Ninjutsu
 
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: C, Mas, S; Range: 10 ft; Target: One Medium-sized or smaller an- imal or vermin *; Duration: Concentration (up to 1r/level); Save: Will negates; CR: Yes; Cost: 4 The target must have no more than 4 HD and an Intelligence score of 2 or lower for this technique to work. You take control of the creature's mind, and can make one very simple mental command each round, which the subject follows to its best ability. Suicidal or selfdestructive commands are not followed.
 
@@ -2245,7 +2299,9 @@ Rank: 12 (S); Learn DC: 28, 5 successes; Perform: 16 (DC 32); Time: Attack actio
 
 This technique is identical to Jigen Ugoku no Jutsu. You can shift through up to 15 ft of concrete per level.
 
-## MUKIDOU SANPO NO JUTSU (TRACKLESS STEP TECHNIQUE) Ninjutsu
+## MUKIDOU SANPO NO JUTSU (TRACKLESS STEP TECHNIQUE)
+
+Ninjutsu
 
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: One round; Components: C, H; Range: Personal; Duration: 1m/level (D); Cost: 4
 
@@ -2273,7 +2329,9 @@ Range: Touch; Target: One living creature; Duration: 1
 
 Minute; Save: Fortitude negates; CR: Yes; Cost: 1 The subject takes 1 cold damage and takes a -1 penalty to Strength and Dexterity-based skill checks for 1 minute. If the target recovers HP due to any Medical technique, the penalty is removed.
 
-## NAWANUKE NO JUTSU (ESCAPING TECHNIQUE) Ninjutsu
+## NAWANUKE NO JUTSU (ESCAPING TECHNIQUE)
+
+Ninjutsu
 
 Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1
 
@@ -2299,7 +2357,9 @@ You shape your Chakra, sending it to a creature you have been bonded to by the F
 
 A creature cannot be affected by this technique more than once at the same time.
 
-## NINJUTSU HIKEN: JIKUUKAN INGOKU (NINJUTSU SECRET: SPACETIME SECLUSION)
+##
+
+NINJUTSU HIKEN: JIKUUKAN INGOKU (NINJUTSU SECRET: SPACETIME SECLUSION)
 
 Ninjutsu (Spacetime; Requires Ninjutsu 18 ranks and Technique Focus (Spacetime) (f)) [Teleportation] Rank: 14 (SS); Learn DC: 31, 8 successes;  Perform: 19 (DC 39); Time: Attack action; Components: C, E, H; Range: Melee touch *; Target: One creature *; Duration: 1r/level (D); Save: Will negates; CR: Yes; Cost: 15 * The touched creature becomes trapped in a separate dimension shaped like a 15 ft cube. While trapped, it is as though it were completely removed from the world, becoming entirely unaware of anything happening around it, and completely unable to affect or be affected by any object, creature or effect in 'the real world'.
 
@@ -2309,7 +2369,9 @@ You may use this technique on yourself, but doing so increases the Cost to 25 Ch
 
 Empower - Spend 5 Chakra to allow the subject to be able to see everything it would normally see from its original posision, though it still cannot detect anything with its other senses or affect/be affected by anything.
 
-## NINPOU: CHAKRA NAGASHI (NINJA ART: CHAKRA FLOW) Ninjutsu [Varies]
+## NINPOU: CHAKRA NAGASHI (NINJA ART: CHAKRA FLOW)
+
+Ninjutsu [Varies]
 
 Rank: 3 (D); Learn DC: 15, 1 success; Perform: 3 (DC 14); Time: Attack action; Components: C, F, S; Range: Touch; Target: Held weapon; Duration: 1m/level (D) *; Cost: 2
 
@@ -2463,7 +2525,9 @@ Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4
 
 The target square(s) must be composed of rock or dirt, which immediately shapes into small but sharp spikes and counts as though it had caltrops scattered over it (see p64). A square of makibishi has Defense 11, 3 HP and 8 hardness. When you dismiss this technique, you may choose to either dismiss all makibishi, or only a select number, leaving the rest (which could be dismissed at a later time).
 
-## NINPOU: NOUSEI KOUYOU (NINJA ART: MEMORY ENHANCER) Ninjutsu
+## NINPOU: NOUSEI KOUYOU (NINJA ART: MEMORY ENHANCER)
+
+Ninjutsu
 
 Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: One round; Components: C, S; Range:
 
@@ -2660,7 +2724,9 @@ You gather and multiply air inside your lungs, expelling it as a nearly solid sp
 
 Empower - Spend 2 Chakra to increase the damage by 1d8, up to 1d8 per character level or 14d8 total. Each die also increases the burst radius by 5 ft (up to 50 ft).
 
-## REPPUUTSUKI NO JUTSU (VIOLENT WIND THRUST TECHNIQUE) Ninjutsu (Fuuton) [Wind]
+## REPPUUTSUKI NO JUTSU (VIOLENT WIND THRUST TECHNIQUE)
+
+Ninjutsu (Fuuton) [Wind]
 
 Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: E, H; Range: Medium; Target: One creature or object; Duration: Instant; Save: Fortitude partial *; Cost: 4 You concentrate Chakra in the air, creating a potent gust of wind that can do one of two things:
 
@@ -2748,7 +2814,9 @@ A character caught in quicksand must make a Swim check (DC 10) every round to pr
 
 A character outside the quicksand may use a pole of some sort (a spear shaft, a sturdy branch) or a length of rope to pull a creature out, as long as that item can reach the target. The rescuer makes a Strength check (DC 15) as a full-round action. The trapped creature must make a Strength check (DC 10) to hold on to the pole or rope. If they fail, they must make a Swim check (DC 15) to avoid sinking (as above). If both Strength checks succeeded, the trapped creature is pulled 5 ft towards the rescuer.
 
-## SAN IBUKI NO JUTSU (ACIDIC BREATH TECHNIQUE) Ninjutsu
+## SAN IBUKI NO JUTSU (ACIDIC BREATH TECHNIQUE)
+
+Ninjutsu
 
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H;
 
@@ -2788,7 +2856,9 @@ Save: Reflex halves; CR: Yes; Cost: 4
 
 This basic technique forms an aura of static electricity around you, delivering static discharges that deal 1d3 damage each round to creatures caught inside it.
 
-## SEIHYOUROU NO JUTSU (ETERNAL ICE PRISON TECHNIQUE) Ninjutsu (Hyouton) [Cold]
+## SEIHYOUROU NO JUTSU (ETERNAL ICE PRISON TECHNIQUE)
+
+Ninjutsu (Hyouton) [Cold]
 
 Rank: 13 (S); Learn DC: 29, 5 successes; Perform: 17 (DC 33); Time: Attack action; Components: H, M;
 
@@ -2808,7 +2878,9 @@ Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action;
 
 You send forth a surge of bright white electrical energy, dealing 6d6 electric damage (Reflex halves), and stunning any creature damaged for 1d3 rounds (Fortitude negates).
 
-## SEKIJUN HAYASHI NO JUTSU (STALAGMITE FOREST TECHNIQUE) Ninjutsu (Doton) [Earth]
+## SEKIJUN HAYASHI NO JUTSU (STALAGMITE FOREST TECHNIQUE)
+
+Ninjutsu (Doton) [Earth]
 
 Rank: 14 (S); Learn DC: 30, 5 successes; Perform: 18 (DC 34); Time: One round; Components: C, H; Range: Close; Area: 60 ft Burst (S); Duration: Instant (D) *;
 
@@ -2868,7 +2940,9 @@ Ninjutsu (Hyouton) [Cold]
 
 See the Godai Ransatsu: Nidan Jutsu technique (p158)
 
-## SHINJUU ZANSHU NO JUTSU (INNER DECAPITATION TECHNIQUE) Ninjutsu (Doton) [Earth]
+## SHINJUU ZANSHU NO JUTSU (INNER DECAPITATION TECHNIQUE)
+
+Ninjutsu (Doton) [Earth]
 
 Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: C, H; Range: Melee; Target: One creature; Duration: Instant;
 
@@ -2940,7 +3014,9 @@ Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Swift action; Co
 
 This technique allows for a clever use of Chakra and positioning to absorb the energy of a fall. You reduce your effective falling height (for the purpose of calculating how much fall damage you take, if any) by 10 ft. This stacks with the effects of the Tumble and Jump skills, does not apply to any fall caused by a technique (such as being knocked up by one), and the technique cannot be used if you are denied your Dexterity bonus to Defense.
 
-## SHOUCHIHOU NO JUTSU (FLYING EARTH SPIKES TECHNIQUE) Ninjutsu (Doton) [Earth]
+## SHOUCHIHOU NO JUTSU (FLYING EARTH SPIKES TECHNIQUE)
+
+Ninjutsu (Doton) [Earth]
 
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: E, H; Range: Long; Area: One 5 ft square; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 3
 
@@ -2948,7 +3024,9 @@ You must be touching the ground with your hands, and the target area must be an 
 
 Empower - Spend one Chakra to create an additional spike, up to one per level. Each spike must target a different 5 ft square.
 
-## SHOUCHITE NO JUTSU (RISING EARTH HAND TECHNIQUE) Ninjutsu (Doton) [Earth]
+## SHOUCHITE NO JUTSU (RISING EARTH HAND TECHNIQUE)
+
+Ninjutsu (Doton) [Earth]
 
 Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: F, H, Mas; Range: Close; Effect: Earthen hand; Duration: 1r/level (D); Cost: 7
 
@@ -2968,7 +3046,9 @@ Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Attack action; C
 
 Empower - Spend 1 Chakra to increase the damage by 1d4, up to 1d4 per level or 5d4.
 
-## SHOUNADARE NO JUTSU (AVALANCHE WAVE TECHNIQUE) Ninjutsu (Hyouton) [Cold]
+## SHOUNADARE NO JUTSU (AVALANCHE WAVE TECHNIQUE)
+
+Ninjutsu (Hyouton) [Cold]
 
 Rank: 12 (A); Learn DC: 27, 4 successes; Perform: 15 (DC 29); Time: 1 attack action; Components: F, H; Range: Long; Area: 30 ft wide, 80 ft long Line; Duration: Instant *; Save: Reflex negates *; Cost: 12 You unleash an avalanche that pushes back creatures by 1d4 x 5 ft and knocks them prone. The wave leaves a thick layer of snow, effectively burying any creature still within the area under a 1d6 x 5 ft layer of snow. Structures caught in the area take 2d4 x 10 damage. Any creature buried in the snow will start suffocating, and will suffer 3d6 cold damage per minute while buried. A successful Strength check (DC 20) allows a buried creature to move 5 ft in any direction.
 
@@ -3162,7 +3242,9 @@ Mastery - The third step increases the maximum number of thrown weapons to 6. Th
 
 Material Focus - The weapons to be thrown.
 
-## SUIBAKU NO JUTSU (WATER EXPLOSION TECHNIQUE) Ninjutsu (Suiton) [Water]
+## SUIBAKU NO JUTSU (WATER EXPLOSION TECHNIQUE)
+
+Ninjutsu (Suiton) [Water]
 
 Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: H; Range: Medium; Area: 50 ft long, 5 ft wide Line (S); Duration: Instant; Save: Reflex negates; Cost: 10 The area must be on the surface of a body of water.
 
@@ -3224,7 +3306,9 @@ If you lose contact with the sphere, the technique ends. The sphere is immune to
 
 Material Focus - At least 100 L of water nearby.
 
-## SUIRYUUDAN NO JUTSU (WATER DRAGON BLAST TECHNIQUE) Ninjutsu (Suiton) [Water]
+## SUIRYUUDAN NO JUTSU (WATER DRAGON BLAST TECHNIQUE)
+
+Ninjutsu (Suiton) [Water]
 
 Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: F, H; Range: Close; Area: 10 ft Square; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 10
 
@@ -3254,7 +3338,9 @@ Ninjutsu (Suiton) [Water]
 
 See the Godai Ransatsu: Shodan Jutsu technique (p159).
 
-## SUISENDAN NO JUTSU (DRILLING WATER BULLET TECHNIQUE) Ninjutsu (Suiton) [Water]
+## SUISENDAN NO JUTSU (DRILLING WATER BULLET TECHNIQUE)
+
+Ninjutsu (Suiton) [Water]
 
 Rank: 2 (D); Learn DC: 14, 1 successes; Perform: 2 (DC 13); Time: Attack action; Components: F, H; Range: 5 ft/2 levels; Area: 5 ft wide Line; Duration: Instant; Save: Reflex halves, Fortitude partial; CR: Yes; Cost: 3 You create a ball of water that bursts outward in a spiraling wave, dealing 2d6 water damage to creatures caught in the area. Creatures damaged are knocked back 5 ft (Fortitude negates). If a creature is knocked back into another creature, both creatures fall prone (Balance or Dexterity check DC 10 negates). The range of this technique cannot exceed 30 ft.
 
@@ -3352,7 +3438,9 @@ Ninjutsu (Fuuton) [Wind]
 
 Rank: 3 (D); Learn DC: 15, 1 success; Perform: 3 (DC 14); Time: Attack action; Components: H; Range: Close; Area: 10 ft radius, 10 ft high Cylinder; Duration: Instant; Save: Fortitude partial; CR: Yes; Cost: 2 You create a sudden but potent updraft, dealing 1d6 wind damage to creatures in the area. In addition, creatures in the area are blown upward 1d4 x 5 ft (Fortitude negated), and may take falling damage on landing if they were blown upward enough.
 
-## TENKOU BUNSHIN NO JUTSU (CLONE SHIFT TECHNIQUE) Ninjutsu
+## TENKOU BUNSHIN NO JUTSU (CLONE SHIFT TECHNIQUE)
+
+Ninjutsu
 
 Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Move action; Components: H; Range: Close; Target: You *; Duration: Instant; Cost: 2 You must have at least one clone of any kind active to use this technique. Choose a clone within range and immediately trade places with it. Onlookers must succeed at a Spot check (DC 20) to notice the exchange.
 
@@ -3450,7 +3538,9 @@ Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Attack action; C
 
 You temporarily freeze the surface of the target square, causing all creatures to lose their Dexterity bonus to Defense. If an affected creature leaves the area, it immediately recovers from this penalty. Creatures not standing on the surface are unaffected.
 
-## TOUKETSU KOUSHOU NO JUTSU (FROZEN ARSENAL TECHNIQUE) Ninjutsu (Hyouton) [Cold]
+## TOUKETSU KOUSHOU NO JUTSU (FROZEN ARSENAL TECHNIQUE)
+
+Ninjutsu (Hyouton) [Cold]
 
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: H, M; Range: Personal; Effect: A weapon of ice; Duration: 1r/level (D); Cost: 2
 
@@ -3602,7 +3692,9 @@ Heated metal will cool within one round. Especially well-crafted or reinforced m
 
 Mastery - Each step increases the maximum duration by 1 round.
 
-## TSUUSHIN NO JUTSU  (INFORMATION RELAY TECHNIQUE) Ninjutsu
+## TSUUSHIN NO JUTSU  (INFORMATION RELAY TECHNIQUE)
+
+Ninjutsu
 
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: One round; Components: C, H; Range: 200 ft; Target: One scroll *; Duration: Concentration, plus 10m/level *; Cost: 2 *
 
