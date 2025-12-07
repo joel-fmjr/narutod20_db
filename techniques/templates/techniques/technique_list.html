@@ -453,11 +453,11 @@
 
             html += '</div></div>';
 
-            // Tags
-            if (tech.tags && tech.tags.length > 0) {
-                html += '<div class="detail-section"><h3>Tags</h3>';
-                tech.tags.forEach(tag => {
-                    html += `<span class="tag">${tag}</span>`;
+            // Descriptors
+            if (tech.descriptors && tech.descriptors.length > 0) {
+                html += '<div class="detail-section"><h3>Descriptors</h3>';
+                tech.descriptors.forEach(descriptor => {
+                    html += `<span class="tag">${descriptor}</span>`;
                 });
                 html += '</div>';
             }
