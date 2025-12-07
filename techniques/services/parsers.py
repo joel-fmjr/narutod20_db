@@ -1,0 +1,335 @@
+"""
+Base parser classes and shared parsing utilities for technique data processing.
+"""
+
+import re
+from abc import ABC, abstractmethod
+from typing import Dict, List, Optional
+
+
+class BaseTechniqueParser(ABC):
+    """Abstract base class for technique parsers."""
+
+    def __init__(self, technique_type: str):
+        """
+        Initialize parser with technique type.
+
+        Args:
+            technique_type: The type of technique (e.g., 'Fuinjutsu', 'Taijutsu')
+        """
+        self.technique_type = technique_type
+
+    @abstractmethod
+    def parse_from_markdown(self, md_file_path: str) -> Dict[str, Dict]:
+        """
+        Parse techniques from markdown file.
+
+        Args:
+            md_file_path: Path to markdown file
+
+        Returns:
+            Dictionary with technique names (uppercase) as keys
+        """
+        pass
+
+    def convert_to_json(self, techniques: Dict[str, Dict]) -> List[Dict]:
+        """
+        Convert parsed techniques to JSON format.
+
+        Args:
+            techniques: Dictionary of parsed techniques
+
+        Returns:
+            List of technique dictionaries ready for JSON export
+        """
+        json_techniques = []
+
+        for md_data in techniques.values():
+            technique = self._create_technique_dict(md_data)
+            json_techniques.append(technique)
+
+        return json_techniques
+
+    def _create_technique_dict(self, md_data: Dict) -> Dict:
+        """
+        Create technique dictionary from parsed markdown data.
+
+        Args:
+            md_data: Parsed technique data
+
+        Returns:
+            Technique dictionary with all fields
+        """
+        return {
+            'name': md_data['name'],
+            'type': self.technique_type,
+            'subtype': md_data.get('subtype', ''),
+            'tags': md_data.get('tags', []),
+            'requires': md_data.get('requires', ''),
+            'rank': md_data.get('rank', ''),
+            'complexity': md_data.get('complexity', ''),
+            'learn_dc': md_data.get('learn_dc', ''),
+            'learn_successes': md_data.get('learn_successes', ''),
+            'perform': md_data.get('perform', ''),
+            'perform_dc': md_data.get('perform_dc', ''),
+            'time': md_data.get('time', ''),
+            'components': md_data.get('components', ''),
+            'range': md_data.get('range', ''),
+            'target': md_data.get('target', ''),
+            'effect': md_data.get('effect', ''),
+            'area': md_data.get('area', ''),
+            'duration': md_data.get('duration', ''),
+            'save': md_data.get('save', ''),
+            'cr': md_data.get('cr', ''),
+            'cost': md_data.get('cost', ''),
+            'description': md_data.get('description', ''),
+            'mastery': md_data.get('mastery', ''),
+            'material_focus': md_data.get('material_focus', ''),
+            'expendable_component': md_data.get('expendable_component', ''),
+            'empower': md_data.get('empower', ''),
+            'defensive_maneuver': md_data.get('defensive_maneuver', ''),
+            'scribe': md_data.get('scribe', ''),
+            'xp_cost': md_data.get('xp_cost', ''),
+            'seal_slots': md_data.get('seal_slots', ''),
+        }
+
+    def extract_stats(self, lines: List[str]) -> tuple[str, int]:
+        """
+        Extract stats block from technique lines.
+
+        Args:
+            lines: Lines of technique text
+
+        Returns:
+            Tuple of (stats_text, stats_start_idx)
+        """
+        stats_text = ""
+        stats_start_idx = -1
+
+        for i, line in enumerate(lines):
+            if line.strip().startswith('Rank:') or line.strip().startswith('Rank '):
+                stats_start_idx = i
+                stats_text = line.strip()
+
+                # Continue collecting stats from next lines
+                j = i + 1
+                while j < len(lines):
+                    next_line = lines[j].strip()
+                    if not next_line or next_line.startswith('##'):
+                        break
+
+                    stat_keywords = [
+                        'Range:', 'Target:', 'Duration:', 'Save:', 'Cost:',
+                        'Time:', 'Components:', 'Perform:', 'Learn DC:',
+                        'Area:', 'Effect:', 'CR:'
+                    ]
+                    if any(keyword in next_line for keyword in stat_keywords):
+                        stats_text += ' ' + next_line
+                        j += 1
+                    else:
+                        break
+                break
+
+        return stats_text, stats_start_idx
+
+    def parse_stats(self, stats_text: str) -> Dict:
+        """
+        Parse stats from stats text.
+
+        Args:
+            stats_text: Combined stats text
+
+        Returns:
+            Dictionary of parsed stats
+        """
+        stats = {}
+
+        # Rank and complexity
+        rank_match = re.search(r'Rank:?\s*(\d+)\s*\(([A-E]|S+)\)', stats_text)
+        if rank_match:
+            stats['rank'] = int(rank_match.group(1))
+            stats['complexity'] = rank_match.group(2)
+
+        # Learn DC and successes
+        learn_dc_match = re.search(r'Learn DC:?\s*(\d+)', stats_text)
+        if learn_dc_match:
+            stats['learn_dc'] = int(learn_dc_match.group(1))
+
+        learn_succ_match = re.search(r'Learn DC:.*?(\d+)\s+s[eu]cc?ess(?:es)?', stats_text)
+        if learn_succ_match:
+            stats['learn_successes'] = int(learn_succ_match.group(1))
+
+        # Perform
+        perform_match = re.search(r'Perform:?\s*(\d+)', stats_text)
+        if perform_match:
+            stats['perform'] = int(perform_match.group(1))
+
+        perform_dc_match = re.search(r'Perform:.*?\(DC\s*(\d+)\)', stats_text)
+        if perform_dc_match:
+            stats['perform_dc'] = int(perform_dc_match.group(1))
+
+        # Other stats
+        stat_patterns = {
+            'time': r'Time:\s*([^;]+?)(?:;|$)',
+            'components': r'Components:\s*([^;]+?)(?:;|$)',
+            'range': r'Range:\s*([^;]+?)(?:;|$)',
+            'target': r'Target:\s*([^;]+?)(?:;|$)',
+            'effect': r'Effect:\s*([^;]+?)(?:;|$)',
+            'duration': r'Duration:\s*([^;]+?)(?:;|$)',
+            'save': r'Save:\s*([^;]+?)(?:;|$)',
+            'area': r'Area:\s*([^;]+?)(?:;|$)',
+            'cr': r'CR:\s*([^;]+?)(?:;|$)',
+            'cost': r'Cost:\s*(\d+|\*)',
+        }
+
+        for key, pattern in stat_patterns.items():
+            match = re.search(pattern, stats_text)
+            if match:
+                value = match.group(1).strip()
+                if key == 'cost':
+                    if value == '*':
+                        stats[key] = value
+                    else:
+                        stats[key] = int(value)
+                else:
+                    stats[key] = value
+
+        return stats
+
+    def extract_description(self, lines: List[str], type_line_idx: int, stats_start_idx: int) -> Optional[str]:
+        """
+        Extract description from technique lines.
+
+        Args:
+            lines: Lines of technique text
+            type_line_idx: Index of type line
+            stats_start_idx: Index of stats line
+
+        Returns:
+            Description text or None
+        """
+        description_lines = []
+        description_start_idx = stats_start_idx + 1 if stats_start_idx >= 0 else type_line_idx + 1
+
+        if description_start_idx > 0:
+            # Skip blank lines after stats
+            while description_start_idx < len(lines) and not lines[description_start_idx].strip():
+                description_start_idx += 1
+
+            for i in range(description_start_idx, len(lines)):
+                line = lines[i].strip()
+
+                # Stop at special sections
+                special_sections = [
+                    'Mastery -', 'Material Focus -', 'Empower -',
+                    'Defensive Maneuver', 'Expendable Component',
+                    'Scribe -', 'XP Cost -', 'Seal Slots:'
+                ]
+                if any(line.startswith(sec) for sec in special_sections):
+                    break
+
+                if line and not line.startswith('##'):
+                    description_lines.append(line)
+
+        if description_lines:
+            return ' '.join(description_lines)
+        return None
+
+    def extract_special_section(self, lines: List[str], section_prefix: str, stop_sections: List[str]) -> Optional[str]:
+        """
+        Extract a special section (Mastery, Empower, etc.) from technique lines.
+
+        Args:
+            lines: Lines of technique text
+            section_prefix: Section prefix (e.g., 'Mastery -')
+            stop_sections: List of section prefixes that stop collection
+
+        Returns:
+            Section text or None
+        """
+        section_lines = []
+
+        for i, line in enumerate(lines):
+            if line.strip().startswith(section_prefix):
+                section_lines.append(line.strip()[len(section_prefix):].strip())
+
+                # Continue collecting section lines
+                j = i + 1
+                while j < len(lines):
+                    next_line = lines[j].strip()
+                    if any(next_line.startswith(sec) for sec in stop_sections):
+                        break
+                    if next_line:
+                        section_lines.append(next_line)
+                    j += 1
+                break
+
+        if section_lines:
+            return ' '.join(section_lines)
+        return None
+
+    def extract_tags(self, type_line: str) -> List[str]:
+        """
+        Extract tags from type line.
+
+        Args:
+            type_line: Line containing technique type
+
+        Returns:
+            List of tags
+        """
+        tags = re.findall(r'\[([^\]]+)\]', type_line)
+        if tags:
+            all_tags = []
+            for tag_group in tags:
+                all_tags.extend([t.strip() for t in tag_group.split(',')])
+            return all_tags
+        return []
+
+    def print_statistics(self, techniques: List[Dict]):
+        """
+        Print statistics about parsed techniques.
+
+        Args:
+            techniques: List of parsed techniques
+        """
+        if not techniques:
+            print("No techniques to analyze.")
+            return
+
+        print("\n" + "="*70)
+        print("STATISTICS")
+        print("="*70)
+
+        # Count field coverage
+        field_counts = {}
+        for tech in techniques:
+            for key, value in tech.items():
+                if value and value != '' and value != []:
+                    field_counts[key] = field_counts.get(key, 0) + 1
+
+        print("\nField coverage (non-empty values):")
+        important_fields = [
+            'subtype', 'tags', 'learn_successes', 'perform',
+            'mastery', 'material_focus', 'empower', 'description',
+            'effect', 'cr', 'defensive_maneuver', 'requires',
+            'expendable_component', 'scribe', 'xp_cost', 'seal_slots'
+        ]
+        for field in important_fields:
+            count = field_counts.get(field, 0)
+            percentage = (count / len(techniques)) * 100
+            print(f"  {field:25s}: {count:3d}/{len(techniques)} ({percentage:5.1f}%)")
+
+        # Sample technique
+        print("\n" + "="*70)
+        print("Sample technique: " + techniques[0]['name'])
+        print("="*70)
+        sample = techniques[0]
+        display_fields = [
+            'name', 'type', 'subtype', 'rank', 'complexity',
+            'learn_dc', 'learn_successes', 'perform', 'perform_dc',
+            'time', 'components', 'cost', 'tags', 'effect', 'cr'
+        ]
+        for key in display_fields:
+            if key in sample and sample[key]:
+                print(f"  {key:18s}: {sample[key]}")

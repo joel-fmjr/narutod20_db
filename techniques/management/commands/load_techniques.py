@@ -13,12 +13,12 @@ class Command(BaseCommand):
             type=str,
             default='training_updated.json',
             nargs='?',
-            help='Filename of the JSON file (in data/json/ directory)'
+            help='Filename of the JSON file (in data_sources/json/ directory)'
         )
         parser.add_argument(
             '--all',
             action='store_true',
-            help='Load all *_updated.json files from the data/json directory'
+            help='Load all *_updated.json files from the data_sources/json directory'
         )
 
     def get_int_or_none(self, value, default=None):
@@ -129,8 +129,8 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         if options['all']:
-            # Load all *_updated.json files from data/json directory
-            json_dir = Path('data/json')
+            # Load all *_updated.json files from data_sources/json directory
+            json_dir = Path('data_sources/json')
             if not json_dir.exists():
                 self.stdout.write(
                     self.style.ERROR(f'Directory not found: {json_dir}. Please create it and move your JSON files there.')
@@ -162,7 +162,7 @@ class Command(BaseCommand):
         else:
             # Load single file
             json_file = options['json_file']
-            # If it's just a filename, prepend data/json/ directory
+            # If it's just a filename, prepend data_sources/json/ directory
             if '/' not in json_file:
-                json_file = f'data/json/{json_file}'
+                json_file = f'data_sources/json/{json_file}'
             self.load_file(json_file)
