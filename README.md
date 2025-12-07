@@ -33,7 +33,7 @@ source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 
 3. Install dependencies:
 ```bash
-uv pip install django docling
+uv sync
 ```
 
 4. Run migrations:
