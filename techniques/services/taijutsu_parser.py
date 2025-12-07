@@ -49,7 +49,7 @@ class TaijutsuParser(BaseTechniqueParser):
             type_line = ""
             type_line_idx = -1
             for i, line in enumerate(lines[1:], 1):
-                if 'Taijutsu' in line:
+                if self.technique_type in line:
                     type_line = line.strip()
                     type_line_idx = i
                     break
@@ -109,7 +109,7 @@ class TaijutsuParser(BaseTechniqueParser):
             # Use uppercase name as key
             techniques[technique_name.upper()] = technique_data
 
-        print(f"Parsed {len(techniques)} Taijutsu techniques from markdown")
+        print(f"Parsed {len(techniques)} {self.technique_type} techniques from markdown")
         return techniques
 
     def _parse_type_line(self, type_line: str, technique_data: Dict):
@@ -123,10 +123,9 @@ class TaijutsuParser(BaseTechniqueParser):
         # Remove trailing [...] tags
         type_line_cleaned = re.sub(r'\s*\[.*?\]\s*$', '', type_line)
 
-        # Match from "Taijutsu (" to the end
-        subtype_match = re.search(
-            r'Taijutsu\s*\((.*)\)\s*$', type_line_cleaned
-        )
+        # Match from technique type with parentheses to the end
+        subtype_pattern = rf'{re.escape(self.technique_type)}\s*\((.*)\)\s*$'
+        subtype_match = re.search(subtype_pattern, type_line_cleaned)
         if subtype_match:
             subtype_full = subtype_match.group(1).strip()
 
