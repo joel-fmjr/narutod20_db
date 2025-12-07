@@ -262,11 +262,13 @@ Expendable Components: Nutritional supplements (purchase DC 18).
 
 ## SHODAN JOURYOKU (RANK ONE STRENGTH)
 
-Training (Taijutsu; Requires Taijutsu 5 ranks) Rank: 2 (C); Learn DC: 15, 2 successes;
+Training (Taijutsu; Requires Taijutsu 5 ranks)
 
-Components: Mas, M
+Rank: 2 (C); Learn DC: 15, 2 successes; Components: Mas, M
 
-You gain the Strength Rank 1 extraordinary ability. Mastery - The fifth step of mastery allows you to have Strength Rank 1 active for up to 5 rounds per day without paying the Chakra cost.
+You gain the Strength Rank 1 extraordinary ability.
+
+Mastery - The fifth step of mastery allows you to have Strength Rank 1 active for up to 5 rounds per day without paying the Chakra cost.
 
 Expendable Components - Nutritional supplements (Purchase DC 14).
 
