@@ -3,7 +3,7 @@
 
 Fuinjutsu (Advanced Seal) [Fire]
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: attack action; Components: C, X; Range: Close; Area: 10ft Burst (S); Duration: Instant; Save: Reflex half CR: Yes; Cost: 4
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: attack action; Components: C, X; Range: Close; Area: 10ft Burst (S); Duration: Instant; Save: Reflex half; CR: Yes; Cost: 4
 
 You send yout chakra to an advanced seal and throw it at the targeted area, where it explodes for 3d8 fire damage. You can also use this technique on an advanced seal within range to make it explode, though doing so require the use of hand seals.
 

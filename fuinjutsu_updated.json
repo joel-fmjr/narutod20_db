@@ -20,7 +20,7 @@
     "effect": "",
     "area": "10ft Burst (S)",
     "duration": "Instant",
-    "save": "Reflex half CR: Yes",
+    "save": "Reflex half",
     "cr": "Yes",
     "cost": 4,
     "description": "You send yout chakra to an advanced seal and throw it at the targeted area, where it explodes for 3d8 fire damage. You can also use this technique on an advanced seal within range to make it explode, though doing so require the use of hand seals.",
