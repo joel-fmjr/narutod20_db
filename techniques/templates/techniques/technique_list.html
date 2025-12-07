@@ -538,6 +538,31 @@
                 html += `<div class="detail-section"><h3>Material Focus</h3><div class="description-text">${tech.material_focus}</div></div>`;
             }
 
+            // Defensive Maneuver
+            if (tech.defensive_maneuver) {
+                html += `<div class="detail-section"><h3>Defensive Maneuver</h3><div class="description-text">${tech.defensive_maneuver}</div></div>`;
+            }
+
+            // Expendable Component
+            if (tech.expendable_component) {
+                html += `<div class="detail-section"><h3>Expendable Component</h3><div class="description-text">${tech.expendable_component}</div></div>`;
+            }
+
+            // Scribe
+            if (tech.scribe) {
+                html += `<div class="detail-section"><h3>Scribe</h3><div class="description-text">${tech.scribe}</div></div>`;
+            }
+
+            // XP Cost
+            if (tech.xp_cost) {
+                html += `<div class="detail-section"><h3>XP Cost</h3><div class="description-text">${tech.xp_cost}</div></div>`;
+            }
+
+            // Seal Slots
+            if (tech.seal_slots) {
+                html += `<div class="detail-section"><h3>Seal Slots</h3><div class="description-text">${tech.seal_slots}</div></div>`;
+            }
+
             html += '</div>';
             document.getElementById('detailPanel').innerHTML = html;
         }

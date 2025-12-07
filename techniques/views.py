@@ -100,6 +100,11 @@ class TechniqueDetailView(View):
             'mastery': technique.mastery,
             'empower': technique.empower,
             'material_focus': technique.material_focus,
+            'defensive_maneuver': technique.defensive_maneuver,
+            'expendable_component': technique.expendable_component,
+            'scribe': technique.scribe,
+            'xp_cost': technique.xp_cost,
+            'seal_slots': technique.seal_slots,
         }
 
         return JsonResponse(data)
