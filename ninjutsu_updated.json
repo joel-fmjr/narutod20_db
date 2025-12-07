@@ -914,7 +914,7 @@
     "save": "Fortitude negates *",
     "cr": "Yes",
     "cost": 12,
-    "description": "Duration: Instant *; Save: Fortitude negates *; CR: Yes; Cost: 12 You focus a toxic configuration of Chakra into your hand, which the touched creature's body reacts to as if it were poison. This technique delivers a contact poison with primary and secondary damage of 2d4 Constitution, and a save DC equal to this technique's.",
+    "description": "You focus a toxic configuration of Chakra into your hand, which the touched creature's body reacts to as if it were poison. This technique delivers a contact poison with primary and secondary damage of 2d4 Constitution, and a save DC equal to this technique's.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -1291,7 +1291,7 @@
     "save": "",
     "cr": "Yes *",
     "cost": 12,
-    "description": "Duration: Concentration (up to 1r/level); CR: Yes *; Cost: 12 You make a dome of earth rise up from the ground, trapping targets within. Creatures take 1d3 Chakra damage per round while inside the dome, while you recover 1 Chakra each round you keep the technique active. The dome has a hardness of 8, 45 HP and is one foot thick. A Craft (Structural) (DC 15) or Spot (DC 20) check allows creatures to hit a weak point and deal double damage with their attacks. A Craft (Structural) (DC 20) or Spot (DC 25) check allows triple damage. This bonus can be shared with allies if it can be communicated to them. At the end of each round, the dome regenerates completely. Chakra Resistance does not prevent a creature from being trapped in the dome, but can prevent the Chakra damage.",
+    "description": "You make a dome of earth rise up from the ground, trapping targets within. Creatures take 1d3 Chakra damage per round while inside the dome, while you recover 1 Chakra each round you keep the technique active. The dome has a hardness of 8, 45 HP and is one foot thick. A Craft (Structural) (DC 15) or Spot (DC 20) check allows creatures to hit a weak point and deal double damage with their attacks. A Craft (Structural) (DC 20) or Spot (DC 25) check allows triple damage. This bonus can be shared with allies if it can be communicated to them. At the end of each round, the dome regenerates completely. Chakra Resistance does not prevent a creature from being trapped in the dome, but can prevent the Chakra damage.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -1919,7 +1919,7 @@
     "save": "Reflex halves",
     "cr": "Yes",
     "cost": 11,
-    "description": "Save: Reflex halves; CR: Yes; Cost: 11 This technique works like Godai Taigeki: Shodan Jutsu, except you launch a series of powerful missiles against up to 5 separate creatures or objects within the area, dealing 8d6 damage. This technique has the following variants, each of which requires you have learned at least 4 techniques of its subtype. -  Doryuuga Sougakari (Doton) [Earth]: Material Focus - At least 50 lbs of earth, stone or mud nearby. -  Fuurensetsu no Jutsu (Fuuton) [Wind] -  Karyuuga no Jutsu (Katon) [Fire] -  Raitsume no Jutsu (Raiton) [Electric] -  Shinhyoukodan no Jutsu (Hyouton) [Cold]: Material Focus - At least 50 cubic ft of snow or ice nearby. -  Suiryuuga Sougakari (Suiton) [Water]: Material Focus - At least 50 liters of water nearby.",
+    "description": "This technique works like Godai Taigeki: Shodan Jutsu, except you launch a series of powerful missiles against up to 5 separate creatures or objects within the area, dealing 8d6 damage. This technique has the following variants, each of which requires you have learned at least 4 techniques of its subtype. -  Doryuuga Sougakari (Doton) [Earth]: Material Focus - At least 50 lbs of earth, stone or mud nearby. -  Fuurensetsu no Jutsu (Fuuton) [Wind] -  Karyuuga no Jutsu (Katon) [Fire] -  Raitsume no Jutsu (Raiton) [Electric] -  Shinhyoukodan no Jutsu (Hyouton) [Cold]: Material Focus - At least 50 cubic ft of snow or ice nearby. -  Suiryuuga Sougakari (Suiton) [Water]: Material Focus - At least 50 liters of water nearby.",
     "mastery": "Each step increases the number of possible targets by 1. The first, third and fifth step increase the radius by 5 ft each.",
     "material_focus": "Varies (see above).",
     "empower": "Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 20d6 (whichever is lower)."
@@ -1977,7 +1977,7 @@
     "save": "Reflex halves",
     "cr": "Yes",
     "cost": 8,
-    "description": "Range: 60 ft.; Area: Cone; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 8 This technique works like Godai Taigeki: Shodan Jutsu, but has you fire a cone of elemental energies, dealing 6d6 damage of the appropriate type. This technique has the following variants. -  Hyouseidan no Jutsu (Hyouton) [Cold]: Material Focus - At least 15 cubic ft of snow or ice nearby. -  Kaenhoudan no Jutsu (Katon) [Fire] -  Raiseidan no Jutsu (Raiton) [Electric] -  Shinkuudan no Jutsu (Fuuton) [Wind] -  Suiseidan no Jutsu (Suiton) [Water]: Material Focus - At least 250 liters of water nearby. -  Tsuchihoudan (Doton) [Earth]: Material Focus - At least 250 lbs of earth, stone or mud nearby.",
+    "description": "This technique works like Godai Taigeki: Shodan Jutsu, but has you fire a cone of elemental energies, dealing 6d6 damage of the appropriate type. This technique has the following variants. -  Hyouseidan no Jutsu (Hyouton) [Cold]: Material Focus - At least 15 cubic ft of snow or ice nearby. -  Kaenhoudan no Jutsu (Katon) [Fire] -  Raiseidan no Jutsu (Raiton) [Electric] -  Shinkuudan no Jutsu (Fuuton) [Wind] -  Suiseidan no Jutsu (Suiton) [Water]: Material Focus - At least 250 liters of water nearby. -  Tsuchihoudan (Doton) [Earth]: Material Focus - At least 250 lbs of earth, stone or mud nearby.",
     "mastery": "",
     "material_focus": "Varies (see above).",
     "empower": "Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 16d6 (whichever is lower)."
@@ -2006,7 +2006,7 @@
     "save": "Fortitude or Reflex partial *",
     "cr": "Yes",
     "cost": 15,
-    "description": "Save: Fortitude or Reflex partial *; CR: Yes; Cost: 15 This technique works like Godai Taigeki: Shodan Jutsu, except you fire a ray of concentrated elemental power, dealing 12d6 damage of the appropriate type if it hits. This technique has the following variants, each of which requires you have learned at least 6 techniques of its subtype. -  Dendousoku no Jutsu (Raiton) [Electric]: You gain a +2 circumstance bonus to the ray's attack roll. -  Karyuu Entou no Jutsu (Katon) [Fire]: The target catches on fire (Reflex negates). -  Shingen no Jutsu (Doton) [Earth]: Stuns the target for 1 round (Fortitude negates). -  Shippuken (Fuuton) [Wind]: Deafens the target for 1 round (Fortitude negates). -  Shiroiyari no Jutsu (Hyouton) [Cold]: Staggers the target for 1 round (Fortitude negates). -  Suitoudai no Jutsu (Suiton) [Water]: Dazzles the target for 1 round (Reflex negates).",
+    "description": "This technique works like Godai Taigeki: Shodan Jutsu, except you fire a ray of concentrated elemental power, dealing 12d6 damage of the appropriate type if it hits. This technique has the following variants, each of which requires you have learned at least 6 techniques of its subtype. -  Dendousoku no Jutsu (Raiton) [Electric]: You gain a +2 circumstance bonus to the ray's attack roll. -  Karyuu Entou no Jutsu (Katon) [Fire]: The target catches on fire (Reflex negates). -  Shingen no Jutsu (Doton) [Earth]: Stuns the target for 1 round (Fortitude negates). -  Shippuken (Fuuton) [Wind]: Deafens the target for 1 round (Fortitude negates). -  Shiroiyari no Jutsu (Hyouton) [Cold]: Staggers the target for 1 round (Fortitude negates). -  Suitoudai no Jutsu (Suiton) [Water]: Dazzles the target for 1 round (Reflex negates).",
     "mastery": "",
     "material_focus": "",
     "empower": "Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 24d6 (whichever is lower)."
@@ -2035,7 +2035,7 @@
     "save": "Reflex halves",
     "cr": "Yes",
     "cost": 3,
-    "description": "Targets: Two creatures within 15 ft. of each other; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 3 This technique works like Godai Taigeki: Shodan Jutsu, except you launch elemental projectiles, dealing 3d6 damage to the targets. The following variants exist: -  Denpo no Jutsu (Raiton) [Electric]: Can be empowered up to 11d6. -  Doroga no Jutsu (Doton) [Earth]: Can be empowered up to 9d6. Material Focus - At least 25 lbs of earth, stone or mud nearby. -  Enga no Jutsu (Katon) [Fire]: Can be empowered up to 11d6. -  Gufuuken no Jutsu (Fuuton) [Wind]: Can be empowered up to 11d6. -  Hyourento (Hyouton) [Cold]: Can be empowered up to 9d6. Material Focus - 5 ft 3 of snow or ice nearby. -  Mizuteppo no Jutsu (Suiton) [Water]: Can be empowered up to 9d6. Material Focus - At least 25 litres of water nearby.",
+    "description": "This technique works like Godai Taigeki: Shodan Jutsu, except you launch elemental projectiles, dealing 3d6 damage to the targets. The following variants exist: -  Denpo no Jutsu (Raiton) [Electric]: Can be empowered up to 11d6. -  Doroga no Jutsu (Doton) [Earth]: Can be empowered up to 9d6. Material Focus - At least 25 lbs of earth, stone or mud nearby. -  Enga no Jutsu (Katon) [Fire]: Can be empowered up to 11d6. -  Gufuuken no Jutsu (Fuuton) [Wind]: Can be empowered up to 11d6. -  Hyourento (Hyouton) [Cold]: Can be empowered up to 9d6. Material Focus - 5 ft 3 of snow or ice nearby. -  Mizuteppo no Jutsu (Suiton) [Water]: Can be empowered up to 9d6. Material Focus - At least 25 litres of water nearby.",
     "mastery": "",
     "material_focus": "Varies (see above).",
     "empower": "Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or the maximum indicated per variant (whichever is lower)."
@@ -2406,7 +2406,7 @@
     "save": "Fortitude partial",
     "cr": "Yes",
     "cost": 8,
-    "description": "Duration: Instant *; Save: Fortitude partial; CR: Yes; Cost: 8 You inhale deeply before breathing out a cloud of thick ashes and embers which grants 20% concealment and spreads to 20 ft. width next round. Each round a creature is inside the cloud (standing in it, moving through it, etc.), it must save to avoid being blinded for 1d4 rounds and must make a Constitution check (DC 10, +1 per consecutive check) to avoid spending the round coughing uncontrollably, unable to take any actions. Each consecutive round spent coughing after the first inflicts 1d6 damage. A gas mask or similar device grants a +2 bonus to the check. In addition, the cloud deals 2d6 fire damage to creatures inside it the first round it exists, reduced to 1d6 the second round and no damage the third round. After three rounds, the cloud disperses. A moderate wind (11+ mph) causes the smoke to disperse in 2 rounds, while a strong wind (21+ mph) causes it to disperse in 1 round.",
+    "description": "You inhale deeply before breathing out a cloud of thick ashes and embers which grants 20% concealment and spreads to 20 ft. width next round. Each round a creature is inside the cloud (standing in it, moving through it, etc.), it must save to avoid being blinded for 1d4 rounds and must make a Constitution check (DC 10, +1 per consecutive check) to avoid spending the round coughing uncontrollably, unable to take any actions. Each consecutive round spent coughing after the first inflicts 1d6 damage. A gas mask or similar device grants a +2 bonus to the check. In addition, the cloud deals 2d6 fire damage to creatures inside it the first round it exists, reduced to 1d6 the second round and no damage the third round. After three rounds, the cloud disperses. A moderate wind (11+ mph) causes the smoke to disperse in 2 rounds, while a strong wind (21+ mph) causes it to disperse in 1 round.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -2547,7 +2547,7 @@
     "save": "Reflex halves",
     "cr": "Yes",
     "cost": 10,
-    "description": "Range: Medium; Area: 30 ft. Burst; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 10 You fire a large ball of blazing flames, which detonates with a loud explosion, dealing 6d6 fire and 1d6 sonic damage which damages unattended objects and sets fire to combustibles.",
+    "description": "You fire a large ball of blazing flames, which detonates with a loud explosion, dealing 6d6 fire and 1d6 sonic damage which damages unattended objects and sets fire to combustibles.",
     "mastery": "",
     "material_focus": "",
     "empower": "Spend 2 Chakra to increase the damage by 1d6 fire or sonic damage, up to 12d6 fire and 7d6 sonic or 1d6 per level total."
@@ -2574,7 +2574,7 @@
     "save": "*",
     "cr": "",
     "cost": 6,
-    "description": "Range: Melee touch *; Target: One creature *; Duration: Instant; Save: *; Cost: 6 This technique is identical to Kawarimi no Jutsu, except as above, and instead of changing place with a lifeless object, you attempt to swap places with a creature. To succeed, you must start a grapple as normal. If you succeed in both the touch attack and the grapple check, you move up to your movement speed or 30 feet (whichever is shorter, as per Kawarimi no Jutsu), and the target is now in your previous square. When used to avoid an attack, you must succeed at this substitution in addition to the normal Perform check to properly avoid the attack. If successful, the substituted creature is now targeted by the attack (the attack roll must still beat the creature's Defense in order to hit).",
+    "description": "This technique is identical to Kawarimi no Jutsu, except as above, and instead of changing place with a lifeless object, you attempt to swap places with a creature. To succeed, you must start a grapple as normal. If you succeed in both the touch attack and the grapple check, you move up to your movement speed or 30 feet (whichever is shorter, as per Kawarimi no Jutsu), and the target is now in your previous square. When used to avoid an attack, you must succeed at this substitution in addition to the normal Perform check to properly avoid the attack. If successful, the substituted creature is now targeted by the attack (the attack roll must still beat the creature's Defense in order to hit).",
     "mastery": "Each step allows for an additional use per day (up to 5/day). Some steps allow you to increase the Cost when avoiding an attack to defend against a CR up to your level or a certain number (whichever is lower). The first step: Cost 8, CR 10. The third step: Cost 10, CR 15 The fifth step: Cost 12, CR 20.",
     "material_focus": "",
     "empower": ""
@@ -4540,7 +4540,7 @@
     "save": "",
     "cr": "Yes",
     "cost": 5,
-    "description": "Range: Personal; Duration: 1r/level; CR: Yes; Cost: 5 Protective winds swirl around you, granting a +2 deflection bonus to Defense, wind resistance 5, and a +4 bonus to saves against Wind effects or attacks. If such an effect or attack allows for a Reflex save for half damage, you take no damage on a successful save instead. A creature making an attack against you with an unarmed strike or natural weapon suffers 1d4 wind damage, regardless of whether it hits (CR applies).",
+    "description": "Protective winds swirl around you, granting a +2 deflection bonus to Defense, wind resistance 5, and a +4 bonus to saves against Wind effects or attacks. If such an effect or attack allows for a Reflex save for half damage, you take no damage on a successful save instead. A creature making an attack against you with an unarmed strike or natural weapon suffers 1d4 wind damage, regardless of whether it hits (CR applies).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -5713,7 +5713,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "Range: *; Effect: Summons a creature; Duration: Instant; Cost: * This technique is a sister to Fuinjutsu: Keiyaku Houjin, and allows you to summon a creature marked by it if it is within range (determined by the Fuinjutsu: Keiyaku Houjin seal when it was made), which appears in a square adjacent to you. The technique costs 2 Chakra, plus half the level or HD of the summoned creature (minimum 6 Chakra). A creature cannot be summoned by this technique more than once per week.",
+    "description": "This technique is a sister to Fuinjutsu: Keiyaku Houjin, and allows you to summon a creature marked by it if it is within range (determined by the Fuinjutsu: Keiyaku Houjin seal when it was made), which appears in a square adjacent to you. The technique costs 2 Chakra, plus half the level or HD of the summoned creature (minimum 6 Chakra). A creature cannot be summoned by this technique more than once per week.",
     "mastery": "",
     "material_focus": "",
     "empower": "You can summon up to one additional creature per 6 levels by spending the appropriate cost. Expendable Component - Some of the target's blood."
@@ -5914,7 +5914,7 @@
     "save": "*",
     "cr": "",
     "cost": 6,
-    "description": "(DC 17); Time: One round; Components: C, H; Range: 1r/level (D); Save: *; Cost: 6 You create a curtain of powerfully gusting winds, which reaches up to 1 ft per level high and is 2 ft thick. The roaring gale tears paper and similar light materials out of people's hands (Reflex negates). Any Small or smaller creatures cannot pass through the barrier. Loose items may be sent flying upward when caught in the wall, and arrows and bolts passing through are deflected upwards, missing entirely. Other ranged weapons passing through the wall have a 30% miss chance, though exceptionally large or heavy weapons (such as siege weapons) are immune, as are ballistic weapons. Gases and gas-based attacks cannot pass through the wall, nor can any creature in a gas-like form. The wall is vertical, but can be shaped in any continuous path along the ground. It cannot be made to completely enclose a location on its own.",
+    "description": "You create a curtain of powerfully gusting winds, which reaches up to 1 ft per level high and is 2 ft thick. The roaring gale tears paper and similar light materials out of people's hands (Reflex negates). Any Small or smaller creatures cannot pass through the barrier. Loose items may be sent flying upward when caught in the wall, and arrows and bolts passing through are deflected upwards, missing entirely. Other ranged weapons passing through the wall have a 30% miss chance, though exceptionally large or heavy weapons (such as siege weapons) are immune, as are ballistic weapons. Gases and gas-based attacks cannot pass through the wall, nor can any creature in a gas-like form. The wall is vertical, but can be shaped in any continuous path along the ground. It cannot be made to completely enclose a location on its own.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -6430,7 +6430,7 @@
     "save": "Reflex halves",
     "cr": "Yes",
     "cost": 6,
-    "description": "Range: 30 ft; Area: Cone; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 6 You exhale a blast of wind that whips up dirt and sand, dealing 5d8 wind damage. Creatures who fail their save are also knocked back 1d4x5 ft.",
+    "description": "You exhale a blast of wind that whips up dirt and sand, dealing 5d8 wind damage. Creatures who fail their save are also knocked back 1d4x5 ft.",
     "mastery": "",
     "material_focus": "At least 9 ft 3 of dirt or sand nearby.",
     "empower": ""
@@ -6544,7 +6544,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "Range: Touch; Target: One living creature; Duration: 1 Minute; Save: Fortitude negates; CR: Yes; Cost: 1 The subject takes 1 cold damage and takes a -1 penalty to Strength and Dexterity-based skill checks for 1 minute. If the target recovers HP due to any Medical technique, the penalty is removed.",
+    "description": "Minute; Save: Fortitude negates; CR: Yes; Cost: 1 The subject takes 1 cold damage and takes a -1 penalty to Strength and Dexterity-based skill checks for 1 minute. If the target recovers HP due to any Medical technique, the penalty is removed.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -6905,7 +6905,7 @@
     "save": "",
     "cr": "",
     "cost": 1,
-    "description": "Range: Long; Target: One 5ft square/level; Duration: 1r/level (D); Cost: 1 per 2 squares The target square(s) must be composed of rock or dirt, which immediately shapes into small but sharp spikes and counts as though it had caltrops scattered over it (see p64). A square of makibishi has Defense 11, 3 HP and 8 hardness. When you dismiss this technique, you may choose to either dismiss all makibishi, or only a select number, leaving the rest (which could be dismissed at a later time).",
+    "description": "The target square(s) must be composed of rock or dirt, which immediately shapes into small but sharp spikes and counts as though it had caltrops scattered over it (see p64). A square of makibishi has Defense 11, 3 HP and 8 hardness. When you dismiss this technique, you may choose to either dismiss all makibishi, or only a select number, leaving the rest (which could be dismissed at a later time).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -7251,7 +7251,7 @@
     "save": "Reflex halves",
     "cr": "Yes",
     "cost": 12,
-    "description": "Range: Close; Area: 10 ft square; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 12 You launch a dragon of yellow lightning, which charges to the area to deal 7d6+5 electric damage.",
+    "description": "You launch a dragon of yellow lightning, which charges to the area to deal 7d6+5 electric damage.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -7599,7 +7599,7 @@
     "save": "*",
     "cr": "",
     "cost": 12,
-    "description": "Range: Medium; Area: 30 ft Spread (S); Duration: 1 Round; Save: *; Cost: 12 You must be in contact with the surface you wish to affect, or a surface directly connected to it. You can only affect open ground and structures within the area. The ground in the area trembles and cracks. Each creature within has a 25% chance to fall into a fissure (Reflex negates). Creatures traveling underground have only a 20% chance to be caught in a fissure. When the technique ends, the fissures close, killing any creatures inside. Structures standing on open ground in the target area suffer 100 damage (enough to collapse a typical wooden or non-reinforced masonry building), which ignores hardness. Creatures within a collapsing structure take 8d6 earth damage (Reflex halves) and are pinned beneath the rubble, suffering 1d6 nonlethal damage each minute, increasing by 1d6 each minute. If it falls unconscious, it must make a Constitution check (DC 15) each round or take 1d4 points of damage.",
+    "description": "You must be in contact with the surface you wish to affect, or a surface directly connected to it. You can only affect open ground and structures within the area. The ground in the area trembles and cracks. Each creature within has a 25% chance to fall into a fissure (Reflex negates). Creatures traveling underground have only a 20% chance to be caught in a fissure. When the technique ends, the fissures close, killing any creatures inside. Structures standing on open ground in the target area suffer 100 damage (enough to collapse a typical wooden or non-reinforced masonry building), which ignores hardness. Creatures within a collapsing structure take 8d6 earth damage (Reflex halves) and are pinned beneath the rubble, suffering 1d6 nonlethal damage each minute, increasing by 1d6 each minute. If it falls unconscious, it must make a Constitution check (DC 15) each round or take 1d4 points of damage.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -7769,7 +7769,7 @@
     "save": "Fortitude halves",
     "cr": "Yes",
     "cost": 6,
-    "description": "Range: Personal; Effect: 10ft square cloud (Spread); Duration: Instant *; Save: Fortitude halves; CR: Yes; Cost: 6 You expel a cloud of acid from your lungs, filling and adjacent 10 ft square. The cloud grows to a 15 ft square the second round, and a 20 ft square the third, and will disperse four rounds after that. A moderate wind (11+ mph) disperses it in three rounds, and a strong wind (21+ mph) disperses it in a single round. Creatures within the cloud take 3d8 acid damage each round they remain within.",
+    "description": "You expel a cloud of acid from your lungs, filling and adjacent 10 ft square. The cloud grows to a 15 ft square the second round, and a 20 ft square the third, and will disperse four rounds after that. A moderate wind (11+ mph) disperses it in three rounds, and a strong wind (21+ mph) disperses it in a single round. Creatures within the cloud take 3d8 acid damage each round they remain within.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -7856,7 +7856,7 @@
     "save": "Reflex halves",
     "cr": "Yes",
     "cost": 4,
-    "description": "Area: 10ft Emanation centered on you; Duration: 1r/level (D); Save: Reflex halves; CR: Yes; Cost: 4 This basic technique forms an aura of static electricity around you, delivering static discharges that deal 1d3 damage each round to creatures caught inside it.",
+    "description": "This basic technique forms an aura of static electricity around you, delivering static discharges that deal 1d3 damage each round to creatures caught inside it.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -7885,7 +7885,7 @@
     "save": "Reflex negates",
     "cr": "Yes",
     "cost": 18,
-    "description": "Range: Close; Target: One creature *; Duration: 1d/level (D); Save: Reflex negates; CR: Yes; Cost: 18 This technique is identical to Hyourou no Jutsu (p166). The Strength check DC to break the prison is 35, and instead of suffocating the target will fall unconscious after being trapped for 1d4+1 rounds, remaining so until freed. Expendable Components - At least 250 3  ft of snow or ice nearby.",
+    "description": "This technique is identical to Hyourou no Jutsu (p166). The Strength check DC to break the prison is 35, and instead of suffocating the target will fall unconscious after being trapped for 1d4+1 rounds, remaining so until freed. Expendable Components - At least 250 3  ft of snow or ice nearby.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -7943,7 +7943,7 @@
     "save": "Reflex halves",
     "cr": "Yes",
     "cost": 16,
-    "description": "Range: Close; Area: 60 ft Burst (S); Duration: Instant (D) *; Save: Reflex halves; CR: Yes; Cost: 16 This difficult and powerful technique has you focus a large amount of Chakra into your hands and touch the ground, sending forth a seemingly subtle shockwave. Immediately after, 15 ft tall stalagmites erupt throughout the area, dealing 8d12 earth damage and leaving a forest of stony trees that resemble a thick forest, not providing enough space for Small-sized or larger creatures to fight in. The stalagmites remain for one day, or until dismissed. This technique cannot be performed on water.",
+    "description": "This difficult and powerful technique has you focus a large amount of Chakra into your hands and touch the ground, sending forth a seemingly subtle shockwave. Immediately after, 15 ft tall stalagmites erupt throughout the area, dealing 8d12 earth damage and leaving a forest of stony trees that resemble a thick forest, not providing enough space for Small-sized or larger creatures to fight in. The stalagmites remain for one day, or until dismissed. This technique cannot be performed on water.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -7972,7 +7972,7 @@
     "save": "Reflex halves",
     "cr": "Yes",
     "cost": 2,
-    "description": "Range: Close; Area: 5 ft Square *; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 2 You create needles of ice that surround the target square and fly towards it, dealing 2d4 damage to creatures within the area (half cold, half piercing). Alternatively, you may target a 10 ft square, but the damage will be halved.",
+    "description": "You create needles of ice that surround the target square and fly towards it, dealing 2d4 damage to creatures within the area (half cold, half piercing). Alternatively, you may target a 10 ft square, but the damage will be halved.",
     "mastery": "",
     "material_focus": "At least 10 mL of water nearby per die of damage.",
     "empower": "Spend 1 Chakra to increase the damage by 1d4, up to 1d4 per level of 10d4."
@@ -8030,7 +8030,7 @@
     "save": "Reflex negates",
     "cr": "",
     "cost": 4,
-    "description": "Range: Close; Area: One 10ft square (S); Duration: Instant; Save: Reflex negates; Cost: 4 You press your hand into the ground and cause tremors to shake the area, making creatures within fall prone.",
+    "description": "You press your hand into the ground and cause tremors to shake the area, making creatures within fall prone.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -8258,7 +8258,7 @@
     "save": "Fortitude halves and partial *",
     "cr": "Yes",
     "cost": 8,
-    "description": "Range: 60 ft; Area: Cone; Duration: Instant; Save: Fortitude halves and partial *; CR: Yes; Cost: 8 You release a blast of sound, dealing 1d6 sonic damage per 2 levels (maximum 6d6, Fortitude halves). Creatures in the area are also thrown back 1d8 x 5 ft (Fortitude negates). If you wear a sound amplifier or a similar device that can amplify your voice, you can increase the Chakra cost to 12 to improve the damage dice to d8.",
+    "description": "You release a blast of sound, dealing 1d6 sonic damage per 2 levels (maximum 6d6, Fortitude halves). Creatures in the area are also thrown back 1d8 x 5 ft (Fortitude negates). If you wear a sound amplifier or a similar device that can amplify your voice, you can increase the Chakra cost to 12 to improve the damage dice to d8.",
     "mastery": "",
     "material_focus": "",
     "empower": "Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 14d6."
@@ -8687,7 +8687,7 @@
     "save": "",
     "cr": "",
     "cost": 2,
-    "description": "Range: Close; Duration: Instant; Cost: 2 This basic teleportation-like technique allows you to move to a location within range, as though moving with a flight speed with perfect maneuverability. The technique comes with audiovisual cues, like a pop and a puff of smoke, which does not allow you to hide while moving, and you cannot use it while heavily encumbered.",
+    "description": "This basic teleportation-like technique allows you to move to a location within range, as though moving with a flight speed with perfect maneuverability. The technique comes with audiovisual cues, like a pop and a puff of smoke, which does not allow you to hide while moving, and you cannot use it while heavily encumbered.",
     "mastery": "The fifth step requires ECL 9 or higher, and allows you to perform this technique without the halfseal component by increasing the Perform Requirements by 5.",
     "material_focus": "",
     "empower": ""
@@ -9947,7 +9947,7 @@
     "save": "Forti- tude partial",
     "cr": "Yes",
     "cost": 4,
-    "description": "Range: 10 ft; Area: Cone; Duration: Instant; Save: Forti- tude partial; CR: Yes; Cost: 4 You breathe out a gust of freezing air that deals 3d6 cold damage. Each creature in the area also suffers 1d4 temporary Strength damage (Fortitude negates). If used in very cold environments, the damage is reduced to 2d6 cold. A strong wind may, at your GM's discretion, nullify this technique. Creatures immune to cold are also immune to the Strength damage.",
+    "description": "You breathe out a gust of freezing air that deals 3d6 cold damage. Each creature in the area also suffers 1d4 temporary Strength damage (Fortitude negates). If used in very cold environments, the damage is reduced to 2d6 cold. A strong wind may, at your GM's discretion, nullify this technique. Creatures immune to cold are also immune to the Strength damage.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -10517,7 +10517,7 @@
     "save": "Reflex halves",
     "cr": "Yes",
     "cost": 6,
-    "description": "Target: One creature *; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 6 You fire a drilling blade of air that deals 4d6+4 wind damage to the target, and continues onward to affect all other creatures in the target's square and the square behind it (relative to you), dealing half damage to all other creatures hit.",
+    "description": "You fire a drilling blade of air that deals 4d6+4 wind damage to the target, and continues onward to affect all other creatures in the target's square and the square behind it (relative to you), dealing half damage to all other creatures hit.",
     "mastery": "",
     "material_focus": "",
     "empower": ""

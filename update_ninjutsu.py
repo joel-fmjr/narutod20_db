@@ -74,6 +74,7 @@ def parse_ninjutsu_from_markdown(md_file_path: str) -> Dict[str, Dict]:
         # Stats can be on one line or span multiple lines
         stats_text = ""
         stats_start_idx = -1
+        stats_end_idx = -1
 
         for i, line in enumerate(lines):
             if line.strip().startswith('Rank:') or line.strip().startswith('Rank '):
@@ -92,6 +93,7 @@ def parse_ninjutsu_from_markdown(md_file_path: str) -> Dict[str, Dict]:
                         j += 1
                     else:
                         break
+                stats_end_idx = j - 1
                 break
 
         # Parse stats if found
@@ -145,7 +147,7 @@ def parse_ninjutsu_from_markdown(md_file_path: str) -> Dict[str, Dict]:
 
         # Extract description (everything after stats until Mastery/Material Focus/Empower or next technique)
         description_lines = []
-        description_start_idx = stats_start_idx + 1 if stats_start_idx >= 0 else type_line_idx + 1
+        description_start_idx = stats_end_idx + 1 if stats_end_idx >= 0 else type_line_idx + 1
 
         if description_start_idx > 0:
             # Skip blank lines after stats
