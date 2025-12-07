@@ -886,7 +886,9 @@ Material Focus - At least 50 mL of water or non-hazardous, non-poisonous liquid 
 
 Ninjutsu (Hyouton) [Cold]
 
-Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: M, H; Range: Long; Area: 15 ft. square; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 12 When used, this Snow Country technique creates a massive tiger of ice and snow, which dives upon the area and deals 4d10 cold and 3d8 slashing damage.
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: M, H; Range: Long; Area: 15 ft. square; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 12
+
+When used, this Snow Country technique creates a massive tiger of ice and snow, which dives upon the area and deals 4d10 cold and 3d8 slashing damage.
 
 Expendable Components - At least 100 3  ft of ice or snow nearby.
 

@@ -113,10 +113,25 @@ class BaseTechniqueParser(ABC):
 
                 # Continue collecting stats from next lines
                 j = i + 1
+                blank_line_count = 0
                 while j < len(lines):
                     next_line = lines[j].strip()
-                    if not next_line or next_line.startswith('##'):
+
+                    # Stop at next technique header
+                    if next_line.startswith('##'):
                         break
+
+                    # Track blank lines but don't stop immediately
+                    if not next_line:
+                        blank_line_count += 1
+                        # If we've seen more than 1 consecutive blank line, stop
+                        if blank_line_count > 1:
+                            break
+                        j += 1
+                        continue
+
+                    # Reset blank line count when we see content
+                    blank_line_count = 0
 
                     stat_keywords = [
                         'Range:', 'Target:', 'Duration:', 'Save:', 'Cost:',
@@ -127,6 +142,7 @@ class BaseTechniqueParser(ABC):
                         stats_text += ' ' + next_line
                         j += 1
                     else:
+                        # Not a stat line and not blank - we've reached the description
                         break
                 break
 
@@ -212,9 +228,20 @@ class BaseTechniqueParser(ABC):
         description_start_idx = stats_start_idx + 1 if stats_start_idx >= 0 else type_line_idx + 1
 
         if description_start_idx > 0:
-            # Skip blank lines after stats
-            while description_start_idx < len(lines) and not lines[description_start_idx].strip():
-                description_start_idx += 1
+            # Skip blank lines AND any remaining stat lines after stats_start_idx
+            stat_keywords = [
+                'Range:', 'Target:', 'Duration:', 'Save:', 'Cost:',
+                'Time:', 'Components:', 'Perform:', 'Learn DC:',
+                'Area:', 'Effect:', 'CR:'
+            ]
+
+            while description_start_idx < len(lines):
+                line = lines[description_start_idx].strip()
+                # Skip blank lines or stat continuation lines
+                if not line or any(keyword in line for keyword in stat_keywords):
+                    description_start_idx += 1
+                else:
+                    break
 
             for i in range(description_start_idx, len(lines)):
                 line = lines[i].strip()

@@ -1071,9 +1071,9 @@ You can initiate a strangulation attempt (D20 Modern, p214) against the target, 
 
 Taijutsu (Enhancement)
 
-Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: One round; Components: Mob, P;
+Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: One round; Components: Mob, P; Range: Personal; Duration: 1m/level (D); Cost: 8
 
-Range: Personal; Duration: 1m/level (D); Cost: 8 Your run speed multiplier is increased by three (if you could previously run at four times your speed, you can now run at seven times your speed). In addition, you gain a +10 bonus to Constitution checks to continue running for extended periods of time.
+Your run speed multiplier is increased by three (if you could previously run at four times your speed, you can now run at seven times your speed). In addition, you gain a +10 bonus to Constitution checks to continue running for extended periods of time.
 
 ## SHISUI DACHI (STILL WATER STANCE)
 
@@ -1175,11 +1175,9 @@ This technique functions as Shurikenjutsu: Renken, except as above, and you thro
 
 Taijutsu (Strike; Requires Soujutsu: Juugeki (3)) [Armed]
 
-Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: F, Mas, Mob;
+Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: F, Mas, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 6
 
-Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Save: Fortitude partial; Cost: 6 This technique functions as Soujutsu: Juugeki, except as above, and the knockback distance increases to 1d10 x 5 ft. If the target collides with a solid object, it takes 2d6 fall damage, as though it had fallen 20 ft.
+This technique functions as Soujutsu: Juugeki, except as above, and the knockback distance increases to 1d10 x 5 ft. If the target collides with a solid object, it takes 2d6 fall damage, as though it had fallen 20 ft.
 
 Mastery - The third step increases the knockback to 2d6 x 5 ft.
 
