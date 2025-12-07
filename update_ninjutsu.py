@@ -73,25 +73,35 @@ def parse_ninjutsu_from_markdown(md_file_path: str) -> Dict[str, Dict]:
         # Find the Rank line and extract all stats
         # Stats can be on one line or span multiple lines
         stats_text = ""
-        stats_start_idx = -1
         stats_end_idx = -1
 
         for i, line in enumerate(lines):
             if line.strip().startswith('Rank:') or line.strip().startswith('Rank '):
-                stats_start_idx = i
                 stats_text = line.strip()
 
                 # Continue collecting stats from next lines if they don't start a new section
                 j = i + 1
                 while j < len(lines):
                     next_line = lines[j].strip()
-                    if not next_line or next_line.startswith('##'):
+                    if next_line.startswith('##'):
                         break
                     # Check if this is a continuation of stats (contains stat keywords)
                     if any(keyword in next_line for keyword in ['Range:', 'Target:', 'Duration:', 'Save:', 'Cost:', 'Time:', 'Components:', 'Perform:', 'Learn DC:', 'Area:', 'Effect:', 'CR:']):
                         stats_text += ' ' + next_line
                         j += 1
+                    elif not next_line:
+                        # Blank line - peek ahead to see if there are more stats
+                        k = j + 1
+                        if k < len(lines):
+                            peek_line = lines[k].strip()
+                            if any(keyword in peek_line for keyword in ['Range:', 'Target:', 'Duration:', 'Save:', 'Cost:', 'Time:', 'Components:', 'Perform:', 'Learn DC:', 'Area:', 'Effect:', 'CR:']):
+                                # More stats ahead, skip the blank line
+                                j += 1
+                                continue
+                        # No more stats, stop here
+                        break
                     else:
+                        # Not a stat line and not blank, stop
                         break
                 stats_end_idx = j - 1
                 break
