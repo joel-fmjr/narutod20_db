@@ -872,7 +872,9 @@ You inhale deeply before breathing out a cloud of thick ashes and embers which g
 
 In addition, the cloud deals 2d6 fire damage to creatures inside it the first round it exists, reduced to 1d6 the second round and no damage the third round. After three rounds, the cloud disperses. A moderate wind (11+ mph) causes the smoke to disperse in 2 rounds, while a strong wind (21+ mph) causes it to disperse in 1 round.
 
-## HAKISUITOGE NO JUTSU (SPITTING WATER SPINES TECHNIQUE) Ninjutsu (Suiton) [Water]
+## HAKISUITOGE NO JUTSU (SPITTING WATER SPINES TECHNIQUE)
+
+Ninjutsu (Suiton) [Water]
 
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: E, F, S; Range: Close; Target: One creature; Duration: Instant; CR: Yes; Cost: 2
 
@@ -1075,7 +1077,7 @@ Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action;
 
 You send forth a tiger of ice and snow to rend your targets apart, dealing 4d10 damage (half cold, half slashing).
 
-Material Focus - At least 200 lbs of snow or ice nearby.
+Material Focus - At least 200 lbs of snow or ice nearby. 
 
 ## HYOUKORETSU NO JUTSU (VIOLENT ICE TIGER TECHNIQUE)
 
