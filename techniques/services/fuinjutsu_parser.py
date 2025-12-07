@@ -62,8 +62,8 @@ class FuinjutsuParser(BaseTechniqueParser):
             if type_line:
                 # Parse subtype and requires
                 self._parse_type_line(type_line, technique_data)
-                # Extract tags
-                technique_data['tags'] = self.extract_tags(type_line)
+                # Extract descriptors
+                technique_data['descriptors'] = self.extract_descriptors(type_line)
 
             # Extract stats
             stats_text, stats_start_idx = self.extract_stats(lines)

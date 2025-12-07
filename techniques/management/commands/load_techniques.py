@@ -43,12 +43,16 @@ class Command(BaseCommand):
 
             for tech_data in techniques_data:
                 try:
-                    # Convert tags from string to list if needed
-                    if isinstance(tech_data.get('tags'), str):
+                    # Convert descriptors from string to list if needed
+                    # Also handle old 'tags' field for backward compatibility
+                    descriptors_key = 'descriptors' if 'descriptors' in tech_data else 'tags'
+                    if isinstance(tech_data.get(descriptors_key), str):
                         try:
-                            tech_data['tags'] = json.loads(tech_data['tags'])
+                            tech_data['descriptors'] = json.loads(tech_data[descriptors_key])
                         except (json.JSONDecodeError, ValueError):
-                            tech_data['tags'] = []
+                            tech_data['descriptors'] = []
+                    else:
+                        tech_data['descriptors'] = tech_data.get(descriptors_key, [])
 
                     # Create or update technique
                     technique, created = Technique.objects.update_or_create(
@@ -58,7 +62,7 @@ class Command(BaseCommand):
                         'english_name': tech_data.get('english_name', ''),
                         'technique_type': tech_data.get('type', ''),
                         'subtype': tech_data.get('subtype', ''),
-                        'tags': tech_data.get('tags', []),
+                        'descriptors': tech_data.get('descriptors', []),
                         'requirements': tech_data.get('requires', ''),
                         'rank': self.get_int_or_none(tech_data.get('rank'), 0),
                         'complexity': tech_data.get('complexity', ''),
