@@ -1,5 +1,7 @@
 {% load static technique_tags %}
-<html lang="en" class="dark"><head>
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Naruto d20 - Jutsu Database</title>
@@ -30,7 +32,6 @@
         }
     </script>
     <style>
-        /* Custom scrollbar for webkit */
         ::-webkit-scrollbar {
             width: 6px;
             height: 6px;
@@ -45,7 +46,6 @@
         ::-webkit-scrollbar-thumb:hover {
             background: #444;
         }
-        /* Custom checkbox */
         .custom-checkbox {
             appearance: none;
             background-color: transparent;
@@ -76,7 +76,6 @@
             background-color: #262626;
             border-color: #525252;
         }
-        /* Side panel transition */
         .drawer {
             transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
@@ -85,6 +84,13 @@
         }
         .drawer-open {
             transform: translateX(0);
+        }
+        .filter-modal {
+            transition: opacity 0.2s ease-in-out;
+        }
+        .filter-modal.hidden {
+            opacity: 0;
+            pointer-events: none;
         }
     </style>
 </head>
@@ -158,37 +164,36 @@
                             <span class="iconify" data-icon="lucide:search" data-width="16" data-stroke-width="1.5"></span>
                         </span>
                         <input type="text" id="searchInput" placeholder="Filter by name..." value="{{ current_search }}" class="w-full h-8 pl-9 pr-3 bg-surface border border-border rounded-md text-sm placeholder:text-neutral-600 text-primary focus:outline-none focus:border-neutral-600 focus:ring-1 focus:ring-neutral-600 transition-all">
-                        <div class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-1">
-                            <kbd class="hidden sm:inline-block border border-border rounded px-1.5 text-[10px] text-neutral-500 bg-neutral-900 font-mono">⌘K</kbd>
-                        </div>
                     </div>
 
                     <div class="h-4 w-px bg-border mx-1"></div>
 
                     <!-- Filter Chips -->
                     <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
-                        <button onclick="toggleFilter('rank')" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
+                        <button onclick="toggleFilterModal('rank')" id="rankFilterBtn" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
                             <span class="iconify" data-icon="lucide:plus-circle" data-width="14" data-stroke-width="1.5"></span>
-                            Rank
+                            <span id="rankFilterLabel">Rank</span>
                         </button>
-                        <button onclick="toggleFilter('type')" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
+                        <button onclick="toggleFilterModal('complexity')" id="complexityFilterBtn" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
                             <span class="iconify" data-icon="lucide:plus-circle" data-width="14" data-stroke-width="1.5"></span>
-                            Type
+                            <span id="complexityFilterLabel">Complexity</span>
                         </button>
-                        <button onclick="toggleFilter('subtype')" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
+                        <button onclick="toggleFilterModal('type')" id="typeFilterBtn" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
                             <span class="iconify" data-icon="lucide:plus-circle" data-width="14" data-stroke-width="1.5"></span>
-                            Subtype
+                            <span id="typeFilterLabel">Type</span>
                         </button>
+                        {% if current_search or current_type or current_subtype or current_rank or current_rank_min or current_rank_max or current_complexity or current_complexity_min or current_complexity_max %}
+                        <button onclick="clearAllFilters()" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-neutral-600 bg-white/5 text-xs text-neutral-300 hover:text-white hover:bg-white/10 transition-all whitespace-nowrap">
+                            <span class="iconify" data-icon="lucide:x" data-width="14" data-stroke-width="1.5"></span>
+                            Clear
+                        </button>
+                        {% endif %}
                     </div>
                 </div>
 
                 <div class="flex items-center gap-2">
-                    <button class="h-7 w-7 flex items-center justify-center rounded hover:bg-white/10 text-secondary transition-colors">
-                        <span class="iconify" data-icon="lucide:layout-list" data-width="16" data-stroke-width="1.5"></span>
-                    </button>
-                    <button class="h-7 px-3 bg-white text-black text-xs font-medium rounded hover:bg-neutral-200 transition-colors flex items-center gap-1.5">
-                        <span class="iconify" data-icon="lucide:plus" data-width="14" data-stroke-width="1.5"></span>
-                        New Jutsu
+                    <button onclick="toggleFilterModal('sort')" class="h-7 w-7 flex items-center justify-center rounded hover:bg-white/10 text-secondary transition-colors">
+                        <span class="iconify" data-icon="lucide:arrow-up-down" data-width="16" data-stroke-width="1.5"></span>
                     </button>
                 </div>
             </div>
@@ -198,12 +203,42 @@
                 <div class="w-8 shrink-0 flex justify-center">
                     <input type="checkbox" class="custom-checkbox">
                 </div>
-                <div class="w-12 shrink-0">Rank</div>
-                <div class="flex-1 min-w-[200px]">Name</div>
-                <div class="w-32 hidden md:block">Type</div>
-                <div class="w-32 hidden lg:block">Subtype</div>
-                <div class="w-24 text-right hidden sm:block">Cost</div>
-                <div class="w-24 text-right pr-4 hidden xl:block">DC</div>
+                <div class="w-12 shrink-0 cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('rank')">
+                    Rank
+                    {% if current_order == 'rank' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+                <div class="flex-1 min-w-[200px] cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('name')">
+                    Name
+                    {% if current_order == 'name' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+                <div class="w-32 hidden md:block cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('type')">
+                    Type
+                    {% if current_order == 'type' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+                <div class="w-32 hidden lg:block cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('subtype')">
+                    Subtype
+                    {% if current_order == 'subtype' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+                <div class="w-24 text-right hidden sm:block cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('cost')">
+                    Cost
+                    {% if current_order == 'cost' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+                <div class="w-24 text-right pr-4 hidden xl:block cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('learn_dc')">
+                    DC
+                    {% if current_order == 'learn_dc' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
             </div>
 
             <!-- Scrollable List -->
@@ -254,7 +289,6 @@
 
         <!-- Slide-over Detail Panel -->
         <aside id="drawer" class="drawer drawer-closed absolute top-0 right-0 h-full w-full md:w-[480px] bg-surface border-l border-border shadow-2xl z-30 flex flex-col">
-            <!-- Drawer Header -->
             <div class="h-14 border-b border-border flex items-center justify-between px-6 shrink-0 bg-surface">
                 <div class="flex items-center gap-2 text-neutral-400 text-xs">
                     <span class="iconify" data-icon="lucide:hash" data-width="14"></span>
@@ -270,14 +304,12 @@
                 </div>
             </div>
 
-            <!-- Drawer Content -->
             <div class="flex-1 overflow-y-auto p-8" id="drawer-content">
                 <div class="flex items-center justify-center h-full text-neutral-500">
                     Click on a technique to view details
                 </div>
             </div>
 
-            <!-- Drawer Footer -->
             <div class="p-4 border-t border-border bg-surface shrink-0 flex gap-3">
                 <button class="flex-1 h-9 bg-white text-black rounded text-sm font-medium hover:bg-neutral-200 transition-colors shadow-lg shadow-white/5">
                     Prepare
@@ -287,6 +319,216 @@
                 </button>
             </div>
         </aside>
+    </div>
+
+    <!-- Filter Modals -->
+    <!-- Rank Filter Modal -->
+    <div id="rankFilterModal" class="filter-modal hidden absolute top-32 left-1/2 -translate-x-1/2 bg-surface border border-border rounded-lg shadow-2xl p-4 w-96 z-40">
+        <div class="flex items-center justify-between mb-4">
+            <h3 class="text-sm font-semibold text-white">Filter by Rank</h3>
+            <button onclick="closeFilterModal('rank')" class="text-neutral-500 hover:text-white">
+                <span class="iconify" data-icon="lucide:x" data-width="16"></span>
+            </button>
+        </div>
+
+        <div class="space-y-3">
+            <div>
+                <label class="text-xs text-neutral-400 mb-1 block">Filter Mode</label>
+                <select id="rankMode" onchange="updateRankFilter()" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="exact">Exact Rank</option>
+                    <option value="range">Range</option>
+                    <option value="min">Greater than or equal</option>
+                    <option value="max">Less than or equal</option>
+                </select>
+            </div>
+
+            <div id="rankExact" class="rank-filter-section">
+                <label class="text-xs text-neutral-400 mb-1 block">Rank</label>
+                <select id="rankExactValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for r in all_ranks %}
+                    <option value="{{ r }}">{{ r }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div id="rankRange" class="rank-filter-section hidden">
+                <div class="grid grid-cols-2 gap-2">
+                    <div>
+                        <label class="text-xs text-neutral-400 mb-1 block">From</label>
+                        <select id="rankMin" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                            <option value="">Any</option>
+                            {% for r in all_ranks %}
+                            <option value="{{ r }}">{{ r }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div>
+                        <label class="text-xs text-neutral-400 mb-1 block">To</label>
+                        <select id="rankMax" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                            <option value="">Any</option>
+                            {% for r in all_ranks %}
+                            <option value="{{ r }}">{{ r }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div id="rankMinOnly" class="rank-filter-section hidden">
+                <label class="text-xs text-neutral-400 mb-1 block">Minimum Rank</label>
+                <select id="rankMinOnlyValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for r in all_ranks %}
+                    <option value="{{ r }}">{{ r }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div id="rankMaxOnly" class="rank-filter-section hidden">
+                <label class="text-xs text-neutral-400 mb-1 block">Maximum Rank</label>
+                <select id="rankMaxOnlyValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for r in all_ranks %}
+                    <option value="{{ r }}">{{ r }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="flex gap-2 pt-2">
+                <button onclick="applyRankFilter()" class="flex-1 bg-white text-black px-4 py-2 rounded text-sm font-medium hover:bg-neutral-200 transition-colors">
+                    Apply
+                </button>
+                <button onclick="clearRankFilter()" class="px-4 py-2 rounded text-sm border border-border text-neutral-400 hover:text-white hover:bg-white/5 transition-colors">
+                    Clear
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Complexity Filter Modal -->
+    <div id="complexityFilterModal" class="filter-modal hidden absolute top-32 left-1/2 -translate-x-1/2 bg-surface border border-border rounded-lg shadow-2xl p-4 w-96 z-40">
+        <div class="flex items-center justify-between mb-4">
+            <h3 class="text-sm font-semibold text-white">Filter by Complexity</h3>
+            <button onclick="closeFilterModal('complexity')" class="text-neutral-500 hover:text-white">
+                <span class="iconify" data-icon="lucide:x" data-width="16"></span>
+            </button>
+        </div>
+
+        <div class="space-y-3">
+            <div>
+                <label class="text-xs text-neutral-400 mb-1 block">Filter Mode</label>
+                <select id="complexityMode" onchange="updateComplexityFilter()" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="exact">Exact Complexity</option>
+                    <option value="range">Range</option>
+                    <option value="min">Greater than or equal</option>
+                    <option value="max">Less than or equal</option>
+                </select>
+            </div>
+
+            <div id="complexityExact" class="complexity-filter-section">
+                <label class="text-xs text-neutral-400 mb-1 block">Complexity</label>
+                <select id="complexityExactValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for c in all_complexities %}
+                    <option value="{{ c }}">{{ c }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div id="complexityRange" class="complexity-filter-section hidden">
+                <div class="grid grid-cols-2 gap-2">
+                    <div>
+                        <label class="text-xs text-neutral-400 mb-1 block">From</label>
+                        <select id="complexityMin" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                            <option value="">Any</option>
+                            {% for c in all_complexities %}
+                            <option value="{{ c }}">{{ c }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div>
+                        <label class="text-xs text-neutral-400 mb-1 block">To</label>
+                        <select id="complexityMax" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                            <option value="">Any</option>
+                            {% for c in all_complexities %}
+                            <option value="{{ c }}">{{ c }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div id="complexityMinOnly" class="complexity-filter-section hidden">
+                <label class="text-xs text-neutral-400 mb-1 block">Minimum Complexity</label>
+                <select id="complexityMinOnlyValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for c in all_complexities %}
+                    <option value="{{ c }}">{{ c }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div id="complexityMaxOnly" class="complexity-filter-section hidden">
+                <label class="text-xs text-neutral-400 mb-1 block">Maximum Complexity</label>
+                <select id="complexityMaxOnlyValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for c in all_complexities %}
+                    <option value="{{ c }}">{{ c }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="flex gap-2 pt-2">
+                <button onclick="applyComplexityFilter()" class="flex-1 bg-white text-black px-4 py-2 rounded text-sm font-medium hover:bg-neutral-200 transition-colors">
+                    Apply
+                </button>
+                <button onclick="clearComplexityFilter()" class="px-4 py-2 rounded text-sm border border-border text-neutral-400 hover:text-white hover:bg-white/5 transition-colors">
+                    Clear
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Type Filter Modal -->
+    <div id="typeFilterModal" class="filter-modal hidden absolute top-32 left-1/2 -translate-x-1/2 bg-surface border border-border rounded-lg shadow-2xl p-4 w-96 z-40">
+        <div class="flex items-center justify-between mb-4">
+            <h3 class="text-sm font-semibold text-white">Filter by Type</h3>
+            <button onclick="closeFilterModal('type')" class="text-neutral-500 hover:text-white">
+                <span class="iconify" data-icon="lucide:x" data-width="16"></span>
+            </button>
+        </div>
+
+        <div class="space-y-3">
+            <div>
+                <label class="text-xs text-neutral-400 mb-1 block">Type</label>
+                <select id="typeValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for t in all_types %}
+                    <option value="{{ t }}">{{ t }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div>
+                <label class="text-xs text-neutral-400 mb-1 block">Subtype (optional)</label>
+                <select id="subtypeValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for st in all_subtypes %}
+                    <option value="{{ st }}">{{ st }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="flex gap-2 pt-2">
+                <button onclick="applyTypeFilter()" class="flex-1 bg-white text-black px-4 py-2 rounded text-sm font-medium hover:bg-neutral-200 transition-colors">
+                    Apply
+                </button>
+                <button onclick="clearTypeFilter()" class="px-4 py-2 rounded text-sm border border-border text-neutral-400 hover:text-white hover:bg-white/5 transition-colors">
+                    Clear
+                </button>
+            </div>
+        </div>
     </div>
 
     <script>
@@ -300,11 +542,264 @@
             'E': 'bg-neutral-800/50 text-neutral-500 border-neutral-700/50',
         };
 
+        // Get current URL parameters
+        function getUrlParams() {
+            return new URLSearchParams(window.location.search);
+        }
+
+        function updateUrl(params) {
+            const url = new URL(window.location);
+            url.search = params.toString();
+            window.location.href = url.toString();
+        }
+
+        // Filter Modal Management
+        function toggleFilterModal(type) {
+            const modal = document.getElementById(`${type}FilterModal`);
+            if (modal) {
+                const isHidden = modal.classList.contains('hidden');
+                // Close all modals first
+                document.querySelectorAll('.filter-modal').forEach(m => m.classList.add('hidden'));
+                if (isHidden) {
+                    modal.classList.remove('hidden');
+                    // Load current values
+                    loadFilterValues(type);
+                }
+            }
+        }
+
+        function closeFilterModal(type) {
+            const modal = document.getElementById(`${type}FilterModal`);
+            if (modal) {
+                modal.classList.add('hidden');
+            }
+        }
+
+        // Close modals when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!e.target.closest('.filter-modal') && !e.target.closest('[onclick*="toggleFilterModal"]')) {
+                document.querySelectorAll('.filter-modal').forEach(m => m.classList.add('hidden'));
+            }
+        });
+
+        // Load current filter values from URL
+        function loadFilterValues(type) {
+            const params = getUrlParams();
+
+            if (type === 'rank') {
+                const rank = params.get('rank');
+                const rankMin = params.get('rank_min');
+                const rankMax = params.get('rank_max');
+
+                if (rank) {
+                    document.getElementById('rankMode').value = 'exact';
+                    document.getElementById('rankExactValue').value = rank;
+                } else if (rankMin && rankMax) {
+                    document.getElementById('rankMode').value = 'range';
+                    document.getElementById('rankMin').value = rankMin;
+                    document.getElementById('rankMax').value = rankMax;
+                } else if (rankMin) {
+                    document.getElementById('rankMode').value = 'min';
+                    document.getElementById('rankMinOnlyValue').value = rankMin;
+                } else if (rankMax) {
+                    document.getElementById('rankMode').value = 'max';
+                    document.getElementById('rankMaxOnlyValue').value = rankMax;
+                }
+                updateRankFilter();
+            } else if (type === 'complexity') {
+                const complexity = params.get('complexity');
+                const complexityMin = params.get('complexity_min');
+                const complexityMax = params.get('complexity_max');
+
+                if (complexity) {
+                    document.getElementById('complexityMode').value = 'exact';
+                    document.getElementById('complexityExactValue').value = complexity;
+                } else if (complexityMin && complexityMax) {
+                    document.getElementById('complexityMode').value = 'range';
+                    document.getElementById('complexityMin').value = complexityMin;
+                    document.getElementById('complexityMax').value = complexityMax;
+                } else if (complexityMin) {
+                    document.getElementById('complexityMode').value = 'min';
+                    document.getElementById('complexityMinOnlyValue').value = complexityMin;
+                } else if (complexityMax) {
+                    document.getElementById('complexityMode').value = 'max';
+                    document.getElementById('complexityMaxOnlyValue').value = complexityMax;
+                }
+                updateComplexityFilter();
+            } else if (type === 'type') {
+                document.getElementById('typeValue').value = params.get('type') || '';
+                document.getElementById('subtypeValue').value = params.get('subtype') || '';
+            }
+        }
+
+        // Update Rank Filter UI
+        function updateRankFilter() {
+            const mode = document.getElementById('rankMode').value;
+            document.querySelectorAll('.rank-filter-section').forEach(s => s.classList.add('hidden'));
+
+            if (mode === 'exact') {
+                document.getElementById('rankExact').classList.remove('hidden');
+            } else if (mode === 'range') {
+                document.getElementById('rankRange').classList.remove('hidden');
+            } else if (mode === 'min') {
+                document.getElementById('rankMinOnly').classList.remove('hidden');
+            } else if (mode === 'max') {
+                document.getElementById('rankMaxOnly').classList.remove('hidden');
+            }
+        }
+
+        // Update Complexity Filter UI
+        function updateComplexityFilter() {
+            const mode = document.getElementById('complexityMode').value;
+            document.querySelectorAll('.complexity-filter-section').forEach(s => s.classList.add('hidden'));
+
+            if (mode === 'exact') {
+                document.getElementById('complexityExact').classList.remove('hidden');
+            } else if (mode === 'range') {
+                document.getElementById('complexityRange').classList.remove('hidden');
+            } else if (mode === 'min') {
+                document.getElementById('complexityMinOnly').classList.remove('hidden');
+            } else if (mode === 'max') {
+                document.getElementById('complexityMaxOnly').classList.remove('hidden');
+            }
+        }
+
+        // Apply Filters
+        function applyRankFilter() {
+            const params = getUrlParams();
+            const mode = document.getElementById('rankMode').value;
+
+            // Clear existing rank params
+            params.delete('rank');
+            params.delete('rank_min');
+            params.delete('rank_max');
+
+            if (mode === 'exact') {
+                const value = document.getElementById('rankExactValue').value;
+                if (value) params.set('rank', value);
+            } else if (mode === 'range') {
+                const min = document.getElementById('rankMin').value;
+                const max = document.getElementById('rankMax').value;
+                if (min) params.set('rank_min', min);
+                if (max) params.set('rank_max', max);
+            } else if (mode === 'min') {
+                const min = document.getElementById('rankMinOnlyValue').value;
+                if (min) params.set('rank_min', min);
+            } else if (mode === 'max') {
+                const max = document.getElementById('rankMaxOnlyValue').value;
+                if (max) params.set('rank_max', max);
+            }
+
+            updateUrl(params);
+        }
+
+        function applyComplexityFilter() {
+            const params = getUrlParams();
+            const mode = document.getElementById('complexityMode').value;
+
+            // Clear existing complexity params
+            params.delete('complexity');
+            params.delete('complexity_min');
+            params.delete('complexity_max');
+
+            if (mode === 'exact') {
+                const value = document.getElementById('complexityExactValue').value;
+                if (value) params.set('complexity', value);
+            } else if (mode === 'range') {
+                const min = document.getElementById('complexityMin').value;
+                const max = document.getElementById('complexityMax').value;
+                if (min) params.set('complexity_min', min);
+                if (max) params.set('complexity_max', max);
+            } else if (mode === 'min') {
+                const min = document.getElementById('complexityMinOnlyValue').value;
+                if (min) params.set('complexity_min', min);
+            } else if (mode === 'max') {
+                const max = document.getElementById('complexityMaxOnlyValue').value;
+                if (max) params.set('complexity_max', max);
+            }
+
+            updateUrl(params);
+        }
+
+        function applyTypeFilter() {
+            const params = getUrlParams();
+            const type = document.getElementById('typeValue').value;
+            const subtype = document.getElementById('subtypeValue').value;
+
+            params.delete('type');
+            params.delete('subtype');
+
+            if (type) params.set('type', type);
+            if (subtype) params.set('subtype', subtype);
+
+            updateUrl(params);
+        }
+
+        // Clear Filters
+        function clearRankFilter() {
+            const params = getUrlParams();
+            params.delete('rank');
+            params.delete('rank_min');
+            params.delete('rank_max');
+            updateUrl(params);
+        }
+
+        function clearComplexityFilter() {
+            const params = getUrlParams();
+            params.delete('complexity');
+            params.delete('complexity_min');
+            params.delete('complexity_max');
+            updateUrl(params);
+        }
+
+        function clearTypeFilter() {
+            const params = getUrlParams();
+            params.delete('type');
+            params.delete('subtype');
+            updateUrl(params);
+        }
+
+        function clearAllFilters() {
+            window.location.href = '/';
+        }
+
+        // Sorting
+        function sortBy(field) {
+            const params = getUrlParams();
+            const currentOrder = params.get('order_by');
+            const currentDirection = params.get('direction') || 'asc';
+
+            if (currentOrder === field) {
+                // Toggle direction
+                params.set('direction', currentDirection === 'asc' ? 'desc' : 'asc');
+            } else {
+                // New field, default to ascending
+                params.set('order_by', field);
+                params.set('direction', 'asc');
+            }
+
+            updateUrl(params);
+        }
+
+        // Search with debounce
+        let searchTimeout;
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            clearTimeout(searchTimeout);
+            searchTimeout = setTimeout(() => {
+                const params = getUrlParams();
+                if (e.target.value) {
+                    params.set('search', e.target.value);
+                } else {
+                    params.delete('search');
+                }
+                updateUrl(params);
+            }, 500);
+        });
+
         // Drawer Logic
         const drawer = document.getElementById('drawer');
 
         function openDrawer(techId) {
-            // Fetch technique details
             fetch(`/api/technique/${techId}/`)
                 .then(response => response.json())
                 .then(tech => {
@@ -323,10 +818,8 @@
         }
 
         function populateDrawer(tech) {
-            // Update ID
             document.getElementById('detail-id').innerText = `ID-${tech.id}`;
 
-            // Build content HTML
             let html = `
                 <div class="flex items-start justify-between mb-6">
                     <div>
@@ -339,7 +832,6 @@
                     </div>
                 </div>
 
-                <!-- Stats Grid -->
                 <div class="grid grid-cols-2 gap-4 mb-8">
                     <div class="p-3 rounded border border-border bg-background/50">
                         <div class="text-[10px] text-neutral-500 uppercase tracking-wider mb-1">Cast Time</div>
@@ -419,26 +911,48 @@
             document.getElementById('drawer-content').innerHTML = html;
         }
 
-        // Search functionality with debounce
-        let searchTimeout;
-        document.getElementById('searchInput').addEventListener('input', function(e) {
-            clearTimeout(searchTimeout);
-            searchTimeout = setTimeout(() => {
-                const params = new URLSearchParams(window.location.search);
-                if (e.target.value) {
-                    params.set('search', e.target.value);
-                } else {
-                    params.delete('search');
-                }
-                window.location.search = params.toString();
-            }, 500);
-        });
+        // Update filter button labels based on active filters
+        function updateFilterLabels() {
+            const params = getUrlParams();
 
-        // Filter toggle functionality (placeholder)
-        function toggleFilter(filterType) {
-            console.log('Toggle filter:', filterType);
-            // TODO: Implement filter UI
+            // Rank label
+            const rank = params.get('rank');
+            const rankMin = params.get('rank_min');
+            const rankMax = params.get('rank_max');
+            if (rank) {
+                document.getElementById('rankFilterLabel').textContent = `Rank: ${rank}`;
+                document.getElementById('rankFilterBtn').classList.add('border-solid', 'border-accent', 'text-accent');
+            } else if (rankMin || rankMax) {
+                const label = rankMin && rankMax ? `Rank: ${rankMin}-${rankMax}` : rankMin ? `Rank: ≥${rankMin}` : `Rank: ≤${rankMax}`;
+                document.getElementById('rankFilterLabel').textContent = label;
+                document.getElementById('rankFilterBtn').classList.add('border-solid', 'border-accent', 'text-accent');
+            }
+
+            // Complexity label
+            const complexity = params.get('complexity');
+            const complexityMin = params.get('complexity_min');
+            const complexityMax = params.get('complexity_max');
+            if (complexity) {
+                document.getElementById('complexityFilterLabel').textContent = `Complexity: ${complexity}`;
+                document.getElementById('complexityFilterBtn').classList.add('border-solid', 'border-accent', 'text-accent');
+            } else if (complexityMin || complexityMax) {
+                const label = complexityMin && complexityMax ? `Complexity: ${complexityMin}-${complexityMax}` : complexityMin ? `Complexity: ≥${complexityMin}` : `Complexity: ≤${complexityMax}`;
+                document.getElementById('complexityFilterLabel').textContent = label;
+                document.getElementById('complexityFilterBtn').classList.add('border-solid', 'border-accent', 'text-accent');
+            }
+
+            // Type label
+            const type = params.get('type');
+            const subtype = params.get('subtype');
+            if (type) {
+                const label = subtype ? `${type} / ${subtype}` : type;
+                document.getElementById('typeFilterLabel').textContent = label;
+                document.getElementById('typeFilterBtn').classList.add('border-solid', 'border-accent', 'text-accent');
+            }
         }
+
+        // Initialize on page load
+        updateFilterLabels();
     </script>
 
 </body></html>

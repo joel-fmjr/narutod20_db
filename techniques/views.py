@@ -20,14 +20,39 @@ class TechniqueListView(ListView):
         technique_type = self.request.GET.get('type')
         subtype = self.request.GET.get('subtype')
         rank = self.request.GET.get('rank')
+        rank_min = self.request.GET.get('rank_min')
+        rank_max = self.request.GET.get('rank_max')
+        complexity = self.request.GET.get('complexity')
+        complexity_min = self.request.GET.get('complexity_min')
+        complexity_max = self.request.GET.get('complexity_max')
         search = self.request.GET.get('search')
 
         if technique_type:
             queryset = queryset.by_type(technique_type)
         if subtype:
             queryset = queryset.by_subtype(subtype)
+
+        # Rank filtering (exact, range, or min/max)
         if rank:
             queryset = queryset.by_rank(rank)
+        elif rank_min and rank_max:
+            queryset = queryset.filter(rank__gte=rank_min, rank__lte=rank_max)
+        elif rank_min:
+            queryset = queryset.filter(rank__gte=rank_min)
+        elif rank_max:
+            queryset = queryset.filter(rank__lte=rank_max)
+
+        # Complexity filtering (exact, range, or min/max)
+        if complexity:
+            queryset = queryset.by_complexity(complexity)
+        elif complexity_min and complexity_max:
+            # For letter grades, we need to handle ordering properly
+            queryset = queryset.filter(complexity__gte=complexity_max, complexity__lte=complexity_min)
+        elif complexity_min:
+            queryset = queryset.filter(complexity__lte=complexity_min)
+        elif complexity_max:
+            queryset = queryset.filter(complexity__gte=complexity_max)
+
         if search:
             queryset = queryset.search_name(search)
 
@@ -37,7 +62,7 @@ class TechniqueListView(ListView):
         order_by = self.request.GET.get('order_by', 'name')
         direction = self.request.GET.get('direction', 'asc')
 
-        valid_order_fields = ['name', 'type', 'subtype', 'rank', 'complexity']
+        valid_order_fields = ['name', 'type', 'subtype', 'rank', 'complexity', 'cost', 'learn_dc']
 
         if order_by not in valid_order_fields:
             return self.ordering
@@ -60,9 +85,16 @@ class TechniqueListView(ListView):
         context['current_type'] = self.request.GET.get('type', '')
         context['current_subtype'] = self.request.GET.get('subtype', '')
 
-        # Convert rank to int for proper comparison in template
+        # Rank filters
         rank_param = self.request.GET.get('rank', '')
         context['current_rank'] = int(rank_param) if rank_param else ''
+        context['current_rank_min'] = self.request.GET.get('rank_min', '')
+        context['current_rank_max'] = self.request.GET.get('rank_max', '')
+
+        # Complexity filters
+        context['current_complexity'] = self.request.GET.get('complexity', '')
+        context['current_complexity_min'] = self.request.GET.get('complexity_min', '')
+        context['current_complexity_max'] = self.request.GET.get('complexity_max', '')
 
         context['current_search'] = self.request.GET.get('search', '')
         context['current_order'] = self.request.GET.get('order_by', 'name')
