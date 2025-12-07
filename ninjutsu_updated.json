@@ -307,7 +307,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See Godai Ransatsu: Sandan Jutsu (p159).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -394,7 +394,7 @@
     "save": "",
     "cr": "Yes",
     "cost": 16,
-    "description": "Duration: Instant; CR: Yes; Cost: 16 You rain spear-shaped bolts of lightning down on the battlefield, targeting 2d6 creatures and/or structures within the area. Each target is hit by 1d4+1 spears, each dealing 1d8+1 electricity damage. The technique can affect each target only once, and structures take double damage. In a crowded area with many structures (like a town), targets are chosen at random.",
+    "description": "You rain spear-shaped bolts of lightning down on the battlefield, targeting 2d6 creatures and/or structures within the area. Each target is hit by 1d4+1 spears, each dealing 1d8+1 electricity damage. The technique can affect each target only once, and structures take double damage. In a crowded area with many structures (like a town), targets are chosen at random.",
     "mastery": "",
     "material_focus": "",
     "empower": "Spend 2 Chakra to increase the number of targets by 1d6, up to 5d6 total."
@@ -568,7 +568,7 @@
     "save": "Reflex halves *",
     "cr": "Yes",
     "cost": 12,
-    "description": "Save: Reflex halves *; CR: Yes; Cost: 12 You create a ferocious tiger of ice and snow that lunges towards a primary target within the area, dealing 8d6 damage (half cold, half slashing) to it. Afterward, it dives toward up to one secondary target per 2 levels within the area, maximum 12 secondary targets total, dealing half the primary damage to each of them. The damage can be halved with a Reflex save. Creatures taking damage must make a second Reflex save to avoid suffering a -1 penalty to attack rolls and skill checks for 1 minute due to the freezing cold, which is removed if a target is healed for at least one HP by a medical technique.",
+    "description": "You create a ferocious tiger of ice and snow that lunges towards a primary target within the area, dealing 8d6 damage (half cold, half slashing) to it. Afterward, it dives toward up to one secondary target per 2 levels within the area, maximum 12 secondary targets total, dealing half the primary damage to each of them. The damage can be halved with a Reflex save. Creatures taking damage must make a second Reflex save to avoid suffering a -1 penalty to attack rolls and skill checks for 1 minute due to the freezing cold, which is removed if a target is healed for at least one HP by a medical technique.",
     "mastery": "",
     "material_focus": "400 lbs. of ice and/or snow nearby.",
     "empower": ""
@@ -624,7 +624,7 @@
     "save": "",
     "cr": "",
     "cost": 4,
-    "description": "",
+    "description": "You gain Sneak Attack (+1d6), or increase your existing sneak attack value by 1d6 (See p14 for more information on sneak attacks).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -740,7 +740,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See Godai Taigeki: Shodan Jutsu technique (p160).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -885,7 +885,7 @@
     "save": "Fortitude negates *",
     "cr": "Yes",
     "cost": 6,
-    "description": "Duration: Instant *; Save: Fortitude negates *; CR: Yes; Cost: 6 You transform the air in your lungs, increasing its volume and turning it poisonous before breathing it out as a 15ft wide, 10 ft. high Spread of poison gas. The following round, the gas spreads to a 20 x 20 ft. Spread, and the third round it becomes a 30 x 30 ft. Spread. After 5 rounds, the gas disperses. A moderate wind (11+ mph) will disperse it in 3 rounds, and a strong wind (21+ mph) disperses it in a single round. The cloud functions as an inhaled poison with 1d6 Constitution damage as both its primary and secondary damage, and a save DC equal to this technique's.",
+    "description": "You transform the air in your lungs, increasing its volume and turning it poisonous before breathing it out as a 15ft wide, 10 ft. high Spread of poison gas. The following round, the gas spreads to a 20 x 20 ft. Spread, and the third round it becomes a 30 x 30 ft. Spread. After 5 rounds, the gas disperses. A moderate wind (11+ mph) will disperse it in 3 rounds, and a strong wind (21+ mph) disperses it in a single round. The cloud functions as an inhaled poison with 1d6 Constitution damage as both its primary and secondary damage, and a save DC equal to this technique's.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -1347,7 +1347,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See Godai Taigeki: Nidan Jutsu technique (p160).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -1832,7 +1832,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See Godai Taigeki: Sandan Jutsu (p160).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -1974,10 +1974,10 @@
     "effect": "",
     "area": "Cone",
     "duration": "Instant",
-    "save": "Re- flex halves",
+    "save": "Reflex halves",
     "cr": "Yes",
     "cost": 8,
-    "description": "Range: 60 ft.; Area: Cone; Duration: Instant; Save: Re- flex halves; CR: Yes; Cost: 8 This technique works like Godai Taigeki: Shodan Jutsu, but has you fire a cone of elemental energies, dealing 6d6 damage of the appropriate type. This technique has the following variants. -  Hyouseidan no Jutsu (Hyouton) [Cold]: Material Focus - At least 15 cubic ft of snow or ice nearby. -  Kaenhoudan no Jutsu (Katon) [Fire] -  Raiseidan no Jutsu (Raiton) [Electric] -  Shinkuudan no Jutsu (Fuuton) [Wind] -  Suiseidan no Jutsu (Suiton) [Water]: Material Focus - At least 250 liters of water nearby. -  Tsuchihoudan (Doton) [Earth]: Material Focus - At least 250 lbs of earth, stone or mud nearby.",
+    "description": "Range: 60 ft.; Area: Cone; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 8 This technique works like Godai Taigeki: Shodan Jutsu, but has you fire a cone of elemental energies, dealing 6d6 damage of the appropriate type. This technique has the following variants. -  Hyouseidan no Jutsu (Hyouton) [Cold]: Material Focus - At least 15 cubic ft of snow or ice nearby. -  Kaenhoudan no Jutsu (Katon) [Fire] -  Raiseidan no Jutsu (Raiton) [Electric] -  Shinkuudan no Jutsu (Fuuton) [Wind] -  Suiseidan no Jutsu (Suiton) [Water]: Material Focus - At least 250 liters of water nearby. -  Tsuchihoudan (Doton) [Earth]: Material Focus - At least 250 lbs of earth, stone or mud nearby.",
     "mastery": "",
     "material_focus": "Varies (see above).",
     "empower": "Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 16d6 (whichever is lower)."
@@ -2090,7 +2090,7 @@
     "effect": "",
     "area": "Cone",
     "duration": "Instant",
-    "save": "Re- flex halves",
+    "save": "Reflex halves",
     "cr": "Yes",
     "cost": 2,
     "description": "This technique is actually a collection of techniques, elemental variants on the same core idea, which vary only slightly. The six techniques covered by Godai Taigeki: Shodan Jutsu are listed below. Each is a separate technique using the statistics above, and has a subtype and descriptor as indicated. Each of these techniques deal their damage as the type listed as their descriptor (the Denha no Jutsu technique is a Ninjutsu (Raiton) [Electric] technique that deals electric damage, for example). This technique cannot be learned or mastered, and feats or special abilities cannot be applied to it. Instead, such things apply only to the individual techniques presented below, meaning you must learn each of the six variants separately in order to use them all (if your elemental affinities allow for it). Below is given the general effect and the variants available. If you learn any of these techniques, list it on your character sheet as the name of the variant, not as a Godai Taigeki technique. Some variants may require a material focus. If they do, the material focus is listed with the variant. You breathe out a cone of energy, dealing 2d6 damage. The cone's length cannot exceed 30 ft. This technique has the following variants: -  Denha no Jutsu (Raiton) [Electric]: Can be empowered up to 10d6. -  Doronami no Jutsu (Doton) [Earth]: Can be empowered up to 8d6. Material Focus - At least 25 lbs of earth, stone or mud nearby. -  Goukakyuu no Jutsu (Katon) [Fire]: Can be empowered up to 10d6. -  Gufuuran no Jutsu (Fuuton) [Wind]: Can be empowered up to 10d6. -  Hyoukaimen no Jutsu (Hyouton) [Cold]: Can be empowered up to 8d6. Material Focus - At least 5 cubic ft of snow or ice nearby. -  Mizurappa (Suiton) [Water]: Can be empowered up to 8d6. Material Focus - At least 25 liters of water nearby.",
@@ -2974,7 +2974,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See Godai Ransatsu: Shodan Jutsu (p159).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -5570,7 +5570,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See Godai Ransatsu: Sandan Jutsu (p159).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -7425,7 +7425,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See the Godai Ransatsu: Nidan Jutsu technique (p158).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -8316,7 +8316,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See the Godai Ransatsu: Yondan Jutsu technique (p159)",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -9064,7 +9064,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See Godai Ransatsu: Yondan Jutsu technique (p159).",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -10260,7 +10260,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See Godai Ransatsu: Sandan Jutsu technique (p159).",
     "mastery": "",
     "material_focus": "",
     "empower": ""

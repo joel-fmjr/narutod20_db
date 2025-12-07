@@ -138,8 +138,7 @@ Mastery - The second and fourth step increase the width of the construction by 1
 
 Ninjutsu (Raiton) [Electric]
 
-Rank: 10 (S); Learn DC: 26, 5 successes; Perform: 14 (DC 30); Time: One round; Components: C, H, E; Range: Long; Area: 80 ft. high, 40 ft. wide Cylinder;
-Duration: Instant; CR: Yes; Cost: 16
+Rank: 10 (S); Learn DC: 26, 5 successes; Perform: 14 (DC 30); Time: One round; Components: C, H, E; Range: Long; Area: 80 ft. high, 40 ft. wide Cylinder; Duration: Instant; CR: Yes; Cost: 16
 
 You rain spear-shaped bolts of lightning down on the battlefield, targeting 2d6 creatures and/or structures within the area. Each target is hit by 1d4+1 spears, each dealing 1d8+1 electricity damage. The technique can affect each target only once, and structures take double damage. In a crowded area with many structures (like a town), targets are chosen at random.
 
@@ -209,8 +208,7 @@ Material Focus - At least 1,000 liters of water nearby.
 
 Ninjutsu (Hyouton; Requires Ninjutsu 13 ranks and Chakra Control 13 ranks) [Cold]
 
-Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: Full-round action; Components: C, H, F; Range: Medium; Area: 15 ft. Burst *; Duration: Instant;
-Save: Reflex halves *; CR: Yes; Cost: 12
+Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: Full-round action; Components: C, H, F; Range: Medium; Area: 15 ft. Burst *; Duration: Instant; Save: Reflex halves *; CR: Yes; Cost: 12
 
 You create a ferocious tiger of ice and snow that lunges towards a primary target within the area, dealing 8d6 damage (half cold, half slashing) to it. Afterward, it dives toward up to one secondary target per 2 levels within the area, maximum 12 secondary targets total, dealing half the primary damage to each of them. The damage can be halved with a Reflex save. Creatures taking damage must make a second Reflex save to avoid suffering a -1 penalty to attack rolls and skill checks for 1 minute due to the freezing cold, which is removed if a target is healed for at least one HP by a medical technique.
 
@@ -298,8 +296,7 @@ The fifth step allows you to burrow through hard ground (and rock) as well.
 
 Ninjutsu [Poison]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H; Range: 10 ft.; Effect: Poisonous cloud; 
-Duration: Instant *; Save: Fortitude negates *; CR: Yes; Cost: 6
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H; Range: 10 ft.; Effect: Poisonous cloud; Duration: Instant *; Save: Fortitude negates *; CR: Yes; Cost: 6
 
 You transform the air in your lungs, increasing its volume and turning it poisonous before breathing it out as a 15ft wide, 10 ft. high Spread of poison gas. The following round, the gas spreads to a 20 x 20 ft. Spread, and the third round it becomes a 30 x 30 ft. Spread. After 5 rounds, the gas disperses. A moderate wind (11+ mph) will disperse it in 3 rounds, and a strong wind (21+ mph) disperses it in a single round.
 
