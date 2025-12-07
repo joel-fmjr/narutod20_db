@@ -1141,9 +1141,7 @@ Material Focus - Two throwing weapons of the same type and size.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Attack action; Components: C, F, Mas, Mob; Range: Thrown weapon; Target: One creature;
-
-Duration: Instant; Cost: 1
+Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Attack action; Components: C, F, Mas, Mob; Range: Thrown weapon; Target: One creature; Duration: Instant; Cost: 1
 
 Make a single attack with a thrown weapon and gain a +1 bonus to damage rolls with it.
 
@@ -1313,8 +1311,7 @@ If both additional attacks hit, the subject is knocked back 10 ft (Fortitude neg
 
 Taijutsu (Strike) [Punch]
 
-Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: Mob;
-Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 5
+Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 5
 
 Make an unarmed attack against the target that deals normal damage. If it hits, the target is stunned for 1 round (Fortitude negates). Creatures immune to sneak attacks or critical hits are unaffected by the stun.
 
