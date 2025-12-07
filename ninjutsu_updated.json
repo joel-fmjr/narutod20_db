@@ -435,7 +435,7 @@
     "tags": [
       "Wind"
     ],
-    "requires": "Kamaitachi no Jutsu (t",
+    "requires": "Kamaitachi no Jutsu (t)",
     "rank": 9,
     "complexity": "A",
     "learn_dc": 24,
@@ -694,7 +694,7 @@
     "tags": [
       "Electric"
     ],
-    "requires": "primary affinity (Lightning",
+    "requires": "primary affinity (Lightning) and Raishuriken no Jutsu (2)",
     "rank": 2,
     "complexity": "D",
     "learn_dc": 14,
@@ -1100,7 +1100,7 @@
     "tags": [
       "Earth"
     ],
-    "requires": "Doryuu Taiga no Jutsu (t",
+    "requires": "Doryuu Taiga no Jutsu (t)",
     "rank": 6,
     "complexity": "C",
     "learn_dc": 19,
@@ -1216,7 +1216,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "Blood Pact (Dog",
+    "requires": "Blood Pact (Dog) (f)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
@@ -1786,7 +1786,7 @@
     "tags": [
       "Fire"
     ],
-    "requires": "Blood Pact (Toad",
+    "requires": "Blood Pact (Toad) (f)",
     "rank": 7,
     "complexity": "A",
     "learn_dc": 22,
@@ -2132,7 +2132,7 @@
     "tags": [
       "Water"
     ],
-    "requires": "Blood Pact Shark",
+    "requires": "Blood Pact Shark)(f",
     "rank": 8,
     "complexity": "A",
     "learn_dc": 23,
@@ -2333,7 +2333,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Henge no Jutsu (5",
+    "requires": "Henge no Jutsu (5) and Chakra Control 5 ranks",
     "rank": 10,
     "complexity": "S",
     "learn_dc": 26,
@@ -2642,7 +2642,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Ninpou: Chakra no Ito (3",
+    "requires": "Ninpou: Chakra no Ito (3)",
     "rank": 6,
     "complexity": "C",
     "learn_dc": 19,
@@ -2698,7 +2698,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Ninpou: Chakra no Ito (5",
+    "requires": "Ninpou: Chakra no Ito (5) and Puppetry (a)",
     "rank": 13,
     "complexity": "S",
     "learn_dc": 29,
@@ -3519,7 +3519,7 @@
     "type": "Ninjutsu",
     "subtype": "Medical",
     "tags": [],
-    "requires": "Treat Injury 18 ranks, Iryou Ninjutsu: Hiken - Nikuteki Taisha (t",
+    "requires": "Treat Injury 18 ranks, Iryou Ninjutsu: Hiken - Nikuteki Taisha (t), and at least 4 other Iryou Ninjutsu techniques",
     "rank": "",
     "complexity": "",
     "learn_dc": 31,
@@ -3573,7 +3573,7 @@
     "type": "Ninjutsu",
     "subtype": "Medical",
     "tags": [],
-    "requires": "Chakra Control 6 ranks and Chakra Scalpel (a",
+    "requires": "Chakra Control 6 ranks and Chakra Scalpel (a)",
     "rank": 2,
     "complexity": "D",
     "learn_dc": 14,
@@ -3789,7 +3789,7 @@
     "type": "Ninjutsu",
     "subtype": "Medical",
     "tags": [],
-    "requires": "Chakra Control 6 ranks and Iryou Ninjutsu: Ryoji - Kekki (t",
+    "requires": "Chakra Control 6 ranks and Iryou Ninjutsu: Ryoji - Kekki (t)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -3957,7 +3957,7 @@
     "tags": [
       "Water"
     ],
-    "requires": "Tadayou (t",
+    "requires": "Tadayou (t)",
     "rank": 3,
     "complexity": "D",
     "learn_dc": 15,
@@ -4073,7 +4073,7 @@
     "tags": [
       "Earth"
     ],
-    "requires": "Kakureimino no Jutsu (t",
+    "requires": "Kakureimino no Jutsu (t)",
     "rank": 5,
     "complexity": "C",
     "learn_dc": 18,
@@ -4160,7 +4160,7 @@
     "tags": [
       "Teleportation"
     ],
-    "requires": "Chakra Control and Ninjutsu 10 ranks, Retrieval Expert (f",
+    "requires": "Chakra Control and Ninjutsu 10 ranks, Retrieval Expert (f)",
     "rank": 7,
     "complexity": "B",
     "learn_dc": 21,
@@ -4189,7 +4189,7 @@
     "tags": [
       "Teleportation"
     ],
-    "requires": "Chakra Control 12 ranks, Ninjutsu 12 ranks, Retrieval Expert (f",
+    "requires": "Chakra Control 12 ranks, Ninjutsu 12 ranks, Retrieval Expert (f), Jigen Ugoku no Jutsu (t) and 3 other Spacetime techniques",
     "rank": 8,
     "complexity": "A",
     "learn_dc": 23,
@@ -4216,7 +4216,7 @@
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "tags": [],
-    "requires": "Sense Chakra (a",
+    "requires": "Sense Chakra (a)",
     "rank": 8,
     "complexity": "B",
     "learn_dc": 22,
@@ -4299,7 +4299,7 @@
     "tags": [
       "Teleportation"
     ],
-    "requires": "Chakra Control 21 ranks, Ninjutsu 21 ranks, Retrieval Expert (f",
+    "requires": "Chakra Control 21 ranks, Ninjutsu 21 ranks, Retrieval Expert (f), Mugen Ugoku no Jutsu (t) and 8 other Spacetime techniques",
     "rank": "",
     "complexity": "",
     "learn_dc": 31,
@@ -4438,7 +4438,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Shou Rakumugai no Jutsu (t",
+    "requires": "Shou Rakumugai no Jutsu (t)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -4612,7 +4612,7 @@
     "tags": [
       "Earth"
     ],
-    "requires": "Kinobori (t",
+    "requires": "Kinobori (t) and Yukigutsu (t)",
     "rank": 7,
     "complexity": "B",
     "learn_dc": 21,
@@ -4728,7 +4728,7 @@
     "tags": [
       "Fire"
     ],
-    "requires": "Homura Dama (t",
+    "requires": "Homura Dama (t)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -4755,7 +4755,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Kage Bunshin no Jutsu (t",
+    "requires": "Kage Bunshin no Jutsu (t)",
     "rank": 6,
     "complexity": "C",
     "learn_dc": 19,
@@ -4784,7 +4784,7 @@
     "tags": [
       "Earth"
     ],
-    "requires": "Shouchite no Jutsu (t",
+    "requires": "Shouchite no Jutsu (t)",
     "rank": 13,
     "complexity": "A",
     "learn_dc": 28,
@@ -4842,7 +4842,7 @@
     "tags": [
       "Water"
     ],
-    "requires": "Ninpou: Chakra no Ito (4",
+    "requires": "Ninpou: Chakra no Ito (4) and Puppetry (a)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -4869,7 +4869,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Ninpou: Chakra no Ito (4",
+    "requires": "Ninpou: Chakra no Ito (4) and Puppetry (a)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -4896,7 +4896,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Henge no Jutsu (1",
+    "requires": "Henge no Jutsu (1), Ninpou: Chakra no Ito (t) and Puppetry (a)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -5006,7 +5006,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Jou Rakumugai no Jutsu (t",
+    "requires": "Jou Rakumugai no Jutsu (t)",
     "rank": 5,
     "complexity": "C",
     "learn_dc": 18,
@@ -5410,7 +5410,7 @@
     "tags": [
       "Earth"
     ],
-    "requires": "Craft (Mechanical",
+    "requires": "Craft (Mechanical) 8 ranks",
     "rank": 5,
     "complexity": "D",
     "learn_dc": 17,
@@ -5613,7 +5613,7 @@
     "tags": [
       "Electric"
     ],
-    "requires": "Kousen Shibari no Jutsu (t",
+    "requires": "Kousen Shibari no Jutsu (t)",
     "rank": 9,
     "complexity": "B",
     "learn_dc": 23,
@@ -5669,7 +5669,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "Kamaitachi no Jutsu (t",
+    "requires": "Kamaitachi no Jutsu (t)",
     "rank": 9,
     "complexity": "A",
     "learn_dc": 24,
@@ -5698,7 +5698,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "Ninjutsu 12 ranks and Retrieval Expert (f",
+    "requires": "Ninjutsu 12 ranks and Retrieval Expert (f)",
     "rank": 8,
     "complexity": "B",
     "learn_dc": 22,
@@ -5723,11 +5723,11 @@
   {
     "name": "KUCHIYOSE NO JUTSU (SUMMONING TECHNIQUE)",
     "type": "Ninjutsu",
-    "subtype": "Spacetime",
+    "subtype": "Spacetime; Required Blood Pact (any) (f)",
     "tags": [
       "Summoning"
     ],
-    "requires": "Blood Pact (any) (f)",
+    "requires": "",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
@@ -5754,7 +5754,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Ninpou: Chakra no Ito (5",
+    "requires": "Ninpou: Chakra no Ito (5), Puppetry (a) and Advanced Puppetry IV (a)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
@@ -5841,7 +5841,7 @@
     "tags": [
       "Wind"
     ],
-    "requires": "Ninjutsu 12 ranks and Kazegama no Jutsu (t",
+    "requires": "Ninjutsu 12 ranks and Kazegama no Jutsu (t)",
     "rank": 6,
     "complexity": "A",
     "learn_dc": 21,
@@ -6015,7 +6015,7 @@
     "tags": [
       "Electric"
     ],
-    "requires": "Raishuriken no Jutsu (t",
+    "requires": "Raishuriken no Jutsu (t)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
@@ -6241,7 +6241,7 @@
     "tags": [
       "Water"
     ],
-    "requires": "Yutsuba no Jutsu (t",
+    "requires": "Yutsuba no Jutsu (t)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -6386,7 +6386,7 @@
     "tags": [
       "Wind"
     ],
-    "requires": "Kuuhazan (t",
+    "requires": "Kuuhazan (t)",
     "rank": 12,
     "complexity": "A",
     "learn_dc": 27,
@@ -6444,7 +6444,7 @@
     "tags": [
       "Teleportation"
     ],
-    "requires": "Chakra Control 15 ranks, Ninjutsu 15 ranks, Retrieval Expert (f",
+    "requires": "Chakra Control 15 ranks, Ninjutsu 15 ranks, Retrieval Expert (f) and Jigen Ugoku no Jutsu (t)",
     "rank": 12,
     "complexity": "S",
     "learn_dc": 28,
@@ -6639,7 +6639,7 @@
     "tags": [
       "Teleportation"
     ],
-    "requires": "Ninjutsu 18 ranks and Technique Focus (Spacetime",
+    "requires": "Ninjutsu 18 ranks and Technique Focus (Spacetime) (f)",
     "rank": "",
     "complexity": "",
     "learn_dc": 31,
@@ -6724,7 +6724,7 @@
     "tags": [
       "Earth"
     ],
-    "requires": "Primary Affinity (Earth",
+    "requires": "Primary Affinity (Earth)",
     "rank": 8,
     "complexity": "C",
     "learn_dc": 21,
@@ -6753,7 +6753,7 @@
     "tags": [
       "Fire"
     ],
-    "requires": "Kakureimino no Jutsu (3",
+    "requires": "Kakureimino no Jutsu (3)",
     "rank": 8,
     "complexity": "B",
     "learn_dc": 22,
@@ -6780,7 +6780,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Knowledge (Ninja Lore",
+    "requires": "",
     "rank": "",
     "complexity": "",
     "learn_dc": "",
@@ -6807,7 +6807,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Knowledge (Ninja Lore",
+    "requires": "Knowledge (Ninja Lore) or Craft (Mechanical) 12 Ranks and Ninpou: Kunai Jouwana (t)",
     "rank": 9,
     "complexity": "A",
     "learn_dc": 24,
@@ -6834,7 +6834,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Knowledge (Ninja Lore",
+    "requires": "Knowledge (Ninja Lore) or Craft (Mechanical) 4 Ranks",
     "rank": 1,
     "complexity": "D",
     "learn_dc": 13,
@@ -6861,7 +6861,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Knowledge (Ninja Lore",
+    "requires": "Knowledge (Ninja Lore) or Craft (Mechanical) 6 Ranks and Ninpou: Kunai Shouwana (t)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -6946,7 +6946,7 @@
     "tags": [
       "Summoning, Teleportation"
     ],
-    "requires": "Chakra Control and Ninjutsu 12 ranks and Kuchiyose no Jutsu (t",
+    "requires": "Chakra Control and Ninjutsu 12 ranks and Kuchiyose no Jutsu (t)",
     "rank": 6,
     "complexity": "S",
     "learn_dc": 22,
@@ -6975,7 +6975,7 @@
     "tags": [
       "Cold, Fire, *"
     ],
-    "requires": "Amatsu no Karada (5",
+    "requires": "Amatsu no Karada (5)",
     "rank": 5,
     "complexity": "C",
     "learn_dc": 18,
@@ -7207,7 +7207,7 @@
     "tags": [
       "Electric"
     ],
-    "requires": "Seidenki Reiki no Jutsu (t",
+    "requires": "Seidenki Reiki no Jutsu (t)",
     "rank": 8,
     "complexity": "A",
     "learn_dc": 23,
@@ -7439,7 +7439,7 @@
     "tags": [
       "Earth"
     ],
-    "requires": "Chakra Control 14 ranks and Yomi Numa (t",
+    "requires": "Chakra Control 14 ranks and Yomi Numa (t)",
     "rank": 8,
     "complexity": "S",
     "learn_dc": 24,
@@ -7671,7 +7671,7 @@
     "tags": [
       "Water"
     ],
-    "requires": "Suiryuudan no Jutsu (2",
+    "requires": "Suiryuudan no Jutsu (2)",
     "rank": 13,
     "complexity": "A",
     "learn_dc": 28,
@@ -7783,7 +7783,7 @@
     "tags": [
       "Wind"
     ],
-    "requires": "Primary Affinity (Wind",
+    "requires": "Primary Affinity (Wind), Sarutobi no Jutsu (5), Torihane no Jutsu (2)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -7986,7 +7986,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "Blood Pact (Raven",
+    "requires": "Blood Pact (Raven) (a)",
     "rank": 10,
     "complexity": "A",
     "learn_dc": 25,
@@ -8500,7 +8500,7 @@
     "tags": [
       "Teleportation"
     ],
-    "requires": "Retrieval Expert (f",
+    "requires": "Retrieval Expert (f), Chakra Control and Ninjutsu 10 ranks",
     "rank": 7,
     "complexity": "S",
     "learn_dc": 23,
@@ -8529,7 +8529,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "Kuchiyose no Jutsu (t",
+    "requires": "Kuchiyose no Jutsu (t)",
     "rank": 2,
     "complexity": "D",
     "learn_dc": 14,
@@ -8558,7 +8558,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "Kuchiyose no Jutsu (2",
+    "requires": "Kuchiyose no Jutsu (2) and Shunkoku Meihoujin: Bushi (t)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -8587,7 +8587,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "Kuchiyose no Jutsu (4",
+    "requires": "Kuchiyose no Jutsu (4) and Shunkoku Meihoujin: Shugorei (t)",
     "rank": 8,
     "complexity": "A",
     "learn_dc": 23,
@@ -8616,7 +8616,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "Kuchiyose no Jutsu (5",
+    "requires": "Kuchiyose no Jutsu (5) and Shunkoku Meihoujin: Seihei (t)",
     "rank": 10,
     "complexity": "S",
     "learn_dc": 26,
@@ -8645,7 +8645,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "Kuchiyose no Jutsu (3",
+    "requires": "Kuchiyose no Jutsu (3) and Shunkoku Meihoujin: Hogosha (t)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
@@ -8730,7 +8730,7 @@
     "tags": [
       "Teleportation"
     ],
-    "requires": "Retrieval Expert (f",
+    "requires": "Retrieval Expert (f)",
     "rank": 7,
     "complexity": "A",
     "learn_dc": 22,
@@ -8759,7 +8759,7 @@
     "tags": [
       "Teleportation"
     ],
-    "requires": "Chakra Control and Ninjutsu 14 ranks, Retrieval Expert (f",
+    "requires": "Chakra Control and Ninjutsu 14 ranks, Retrieval Expert (f) and at least 4 other Spacetime techniques",
     "rank": 10,
     "complexity": "S",
     "learn_dc": 26,
@@ -8788,7 +8788,7 @@
     "tags": [
       "Armor, Wind, Combination"
     ],
-    "requires": "BaB +3, Reppushou (2",
+    "requires": "BaB +3, Reppushou (2) and Shurikenjutsu - Nageriki (1)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 22,
@@ -8817,7 +8817,7 @@
     "tags": [
       "Wind, Combination"
     ],
-    "requires": "BaB +6, Reppushou (5",
+    "requires": "BaB +6, Reppushou (5) and Shurikenjutsu: Reppurenshou (5)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 25,
@@ -8933,7 +8933,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "Blood Pact (f",
+    "requires": "Blood Pact (f) and Kuchiyose no Jutsu (t)",
     "rank": 11,
     "complexity": "A",
     "learn_dc": 26,
@@ -9420,7 +9420,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Disguise or Hide 11 ranks and Meisaigakure no Jutsu (3",
+    "requires": "Disguise or Hide 11 ranks and Meisaigakure no Jutsu (3)",
     "rank": 8,
     "complexity": "A",
     "learn_dc": 23,
@@ -9613,11 +9613,11 @@
   {
     "name": "TEPPOUDAMA NO JUTSU (WATER BULLET TECHNIQUE)",
     "type": "Ninjutsu",
-    "subtype": "Suiton",
+    "subtype": "",
     "tags": [
       "Water"
     ],
-    "requires": "Mizudama no Jutsu (t",
+    "requires": "",
     "rank": 7,
     "complexity": "A",
     "learn_dc": 22,
@@ -9704,7 +9704,7 @@
     "tags": [
       "Wind"
     ],
-    "requires": "Chakra Control 6 ranks and Tobi Kunai (t",
+    "requires": "Chakra Control 6 ranks and Tobi Kunai (t)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -9787,7 +9787,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Henge no Jutsu (3",
+    "requires": "Henge no Jutsu (3)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -9816,7 +9816,7 @@
     "tags": [
       "Wind"
     ],
-    "requires": "Primary Affinity (Wind",
+    "requires": "Primary Affinity (Wind) and Sarutobi no Jutsu (2)",
     "rank": 2,
     "complexity": "D",
     "learn_dc": 14,
@@ -10274,7 +10274,7 @@
     "tags": [
       "Fire"
     ],
-    "requires": "Takitsuke (t",
+    "requires": "Takitsuke (t)",
     "rank": 1,
     "complexity": "D",
     "learn_dc": 13,
@@ -10330,7 +10330,7 @@
     "tags": [
       "Water"
     ],
-    "requires": "Tadayou (t",
+    "requires": "Tadayou (t) and Issui Suberi no Jutsu (t)",
     "rank": 7,
     "complexity": "B",
     "learn_dc": 21,
@@ -10529,7 +10529,7 @@
     "type": "Ninjutsu",
     "subtype": "",
     "tags": [],
-    "requires": "Unki Tate no Jutsu (2",
+    "requires": "Unki Tate no Jutsu (2)",
     "rank": 5,
     "complexity": "B",
     "learn_dc": 19,

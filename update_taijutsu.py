@@ -56,7 +56,12 @@ def parse_taijutsu_from_markdown(md_file_path: str) -> Dict[str, Dict]:
 
         if type_line:
             # Extract subtype from type_line (e.g., "(Strike)", "(Stance)", etc.)
-            subtype_match = re.search(r'Taijutsu\s*\(([^)]+)\)', type_line)
+            # Need to handle nested parentheses like "Requires Foo (a) and Bar (5)"
+            # Find the content between "Taijutsu (" and the last ")" before "[" or end
+            # First, remove any trailing [...] tags
+            type_line_cleaned = re.sub(r'\s*\[.*?\]\s*$', '', type_line)
+            # Now match from "Taijutsu (" to the end
+            subtype_match = re.search(r'Taijutsu\s*\((.*)\)\s*$', type_line_cleaned)
             if subtype_match:
                 subtype_full = subtype_match.group(1).strip()
 

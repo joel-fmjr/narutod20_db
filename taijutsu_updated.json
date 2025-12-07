@@ -31,7 +31,7 @@
     "type": "Taijutsu",
     "subtype": "Mobility",
     "tags": [],
-    "requires": "Shunpo (t",
+    "requires": "Shunpo (t)",
     "rank": 9,
     "complexity": "A",
     "learn_dc": 24,
@@ -160,7 +160,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Gatotsu: Isshiki (t",
+    "requires": "Gatotsu: Isshiki (t)",
     "rank": 5,
     "complexity": "B",
     "learn_dc": 19,
@@ -187,7 +187,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Gatotsu: Isshiki (3",
+    "requires": "Gatotsu: Isshiki (3) and Gatotsu: Nishiki (t)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
@@ -214,7 +214,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Gatotsu: Isshiki (2",
+    "requires": "Gatotsu: Isshiki (2) and Gatotsu: Nishiki (2)",
     "rank": 5,
     "complexity": "B",
     "learn_dc": 19,
@@ -322,7 +322,7 @@
     "tags": [
       "Punch"
     ],
-    "requires": "Power Attack (f",
+    "requires": "Power Attack (f)",
     "rank": 9,
     "complexity": "B",
     "learn_dc": 23,
@@ -430,7 +430,7 @@
     "tags": [
       "Punch"
     ],
-    "requires": "Iwakuzu Taigeki (3",
+    "requires": "Iwakuzu Taigeki (3) and Gouken: Taihouken (3)",
     "rank": 7,
     "complexity": "B",
     "learn_dc": 21,
@@ -457,7 +457,7 @@
     "tags": [
       "Kick or Punch"
     ],
-    "requires": "Iwakuzu Taigeki (t",
+    "requires": "Iwakuzu Taigeki (t)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -507,7 +507,7 @@
     "type": "Taijutsu",
     "subtype": "Stance",
     "tags": [],
-    "requires": "Dodge (f",
+    "requires": "Dodge (f) and any two Hiken: Dachi techniques",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -717,7 +717,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Hokojutsu: Daibutsu (4",
+    "requires": "Hokojutsu: Daibutsu (4)",
     "rank": 7,
     "complexity": "B",
     "learn_dc": 21,
@@ -823,7 +823,7 @@
     "type": "Taijutsu",
     "subtype": "Strike",
     "tags": [],
-    "requires": "Speed Rank 4 (a",
+    "requires": "Speed Rank 4 (a) and Shiden (t)",
     "rank": 11,
     "complexity": "S",
     "learn_dc": 27,
@@ -900,7 +900,7 @@
     "tags": [
       "Punch"
     ],
-    "requires": "Combat Martial Arts (f",
+    "requires": "Combat Martial Arts (f) and Juuryu: Risai Butsu (2)",
     "rank": 12,
     "complexity": "A",
     "learn_dc": 27,
@@ -927,7 +927,7 @@
     "tags": [
       "Punch"
     ],
-    "requires": "Combat Martial Arts (f",
+    "requires": "Combat Martial Arts (f)",
     "rank": 5,
     "complexity": "C",
     "learn_dc": 18,
@@ -954,7 +954,7 @@
     "tags": [
       "Grapple"
     ],
-    "requires": "Combat Throw (f",
+    "requires": "Combat Throw (f)",
     "rank": 6,
     "complexity": "C",
     "learn_dc": 19,
@@ -981,7 +981,7 @@
     "tags": [
       "Grapple"
     ],
-    "requires": "Combat Throw (f",
+    "requires": "Combat Throw (f) and Juuryu Nage: Tsuriotoshi (1)",
     "rank": 11,
     "complexity": "A",
     "learn_dc": 26,
@@ -1008,7 +1008,7 @@
     "tags": [
       "Grapple"
     ],
-    "requires": "Combat Throw (f",
+    "requires": "Combat Throw (f) and Juuryu Nage: Nodowa Otoshi (2)",
     "rank": 11,
     "complexity": "A",
     "learn_dc": 26,
@@ -1035,7 +1035,7 @@
     "tags": [
       "Grapple"
     ],
-    "requires": "Combat Throw (f",
+    "requires": "Combat Throw (f)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -1062,7 +1062,7 @@
     "tags": [
       "Grapple"
     ],
-    "requires": "Combat Throw (f",
+    "requires": "Combat Throw (f) and Juuryu Nage: Ganso Bakudan (2)",
     "rank": 14,
     "complexity": "A",
     "learn_dc": 29,
@@ -1089,7 +1089,7 @@
     "tags": [
       "Combination, Punch"
     ],
-    "requires": "Combat Martial Arts (f",
+    "requires": "Combat Martial Arts (f), Shundou (3) and Juryu: Rairi Nettou (3)",
     "rank": 14,
     "complexity": "S",
     "learn_dc": 35,
@@ -1116,7 +1116,7 @@
     "tags": [
       "Grapple"
     ],
-    "requires": "Combat Throw (f",
+    "requires": "Combat Throw (f)",
     "rank": 7,
     "complexity": "B",
     "learn_dc": 21,
@@ -1249,7 +1249,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Kenjutsu: Ougi - Iaido (5",
+    "requires": "Kenjutsu: Ougi - Iaido (5) and BaB +6",
     "rank": 9,
     "complexity": "B",
     "learn_dc": 23,
@@ -1276,7 +1276,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Taijutsu 12 ranks, and Power Attack (f",
+    "requires": "Taijutsu 12 ranks, and Power Attack (f) or BaB +6",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -1438,7 +1438,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Supreme Path (Kenjutsu",
+    "requires": "Supreme Path (Kenjutsu) (a)",
     "rank": 9,
     "complexity": "A",
     "learn_dc": 24,
@@ -1465,7 +1465,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Kenjutsu: Iaido (5",
+    "requires": "Kenjutsu: Iaido (5) and Speed Rank 2 (a)",
     "rank": 8,
     "complexity": "A",
     "learn_dc": 23,
@@ -1519,7 +1519,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Two-Weapon Fighting (f",
+    "requires": "Two-Weapon Fighting (f) and BaB +3",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -1573,7 +1573,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Kenjutsu: Kiritsuki (t",
+    "requires": "Kenjutsu: Kiritsuki (t)",
     "rank": 6,
     "complexity": "C",
     "learn_dc": 19,
@@ -1600,7 +1600,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "allegiance (evil",
+    "requires": "allegiance (evil)",
     "rank": 8,
     "complexity": "A",
     "learn_dc": 23,
@@ -1681,7 +1681,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Kenjutsu: Iaido (3",
+    "requires": "Kenjutsu: Iaido (3)",
     "rank": 5,
     "complexity": "C",
     "learn_dc": 18,
@@ -1841,7 +1841,7 @@
     "tags": [
       "Punch"
     ],
-    "requires": "Speed Rank 1 (a",
+    "requires": "Speed Rank 1 (a)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -1868,7 +1868,7 @@
     "tags": [
       "Punch"
     ],
-    "requires": "Speed Rank 3 (a",
+    "requires": "Speed Rank 3 (a) and Kensoku: Iaiken (3)",
     "rank": 7,
     "complexity": "B",
     "learn_dc": 21,
@@ -1895,7 +1895,7 @@
     "tags": [
       "Armed, Punch"
     ],
-    "requires": "Speed Rank 3 (a",
+    "requires": "Speed Rank 3 (a), BaB +11, Taijutsu 15 ranks and Hirameku (t)",
     "rank": 9,
     "complexity": "S",
     "learn_dc": 25,
@@ -1920,7 +1920,7 @@
     "type": "Taijutsu",
     "subtype": "Stance",
     "tags": [],
-    "requires": "Jiki-Uchi (t",
+    "requires": "Jiki-Uchi (t)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
@@ -1947,7 +1947,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Nin Weapons Proficiency (f",
+    "requires": "Nin Weapons Proficiency (f)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -1974,7 +1974,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Kousen Ryu (t",
+    "requires": "Kousen Ryu (t)",
     "rank": 9,
     "complexity": "B",
     "learn_dc": 23,
@@ -2001,7 +2001,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "proficiency with Daikyuu and Power Attack (f",
+    "requires": "proficiency with Daikyuu and Power Attack (f)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -2028,7 +2028,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Supreme Path (Kyujutsu",
+    "requires": "Supreme Path (Kyujutsu) (a)",
     "rank": 9,
     "complexity": "A",
     "learn_dc": 24,
@@ -2136,7 +2136,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Dead Aim (f",
+    "requires": "Dead Aim (f) and Spot 6 ranks",
     "rank": 6,
     "complexity": "C",
     "learn_dc": 19,
@@ -2163,7 +2163,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Dead Aim (f",
+    "requires": "Dead Aim (f), Spot 9 ranks and Kyujutsu: Tsukeme (3)",
     "rank": 9,
     "complexity": "A",
     "learn_dc": 24,
@@ -2217,7 +2217,7 @@
     "tags": [
       "Grapple"
     ],
-    "requires": "Combat Throw (f",
+    "requires": "Combat Throw (f)",
     "rank": 3,
     "complexity": "D",
     "learn_dc": 15,
@@ -2244,7 +2244,7 @@
     "tags": [
       "Grapple"
     ],
-    "requires": "Base Attack Bonus +6 and Combat Throw (f",
+    "requires": "Base Attack Bonus +6 and Combat Throw (f)",
     "rank": 5,
     "complexity": "C",
     "learn_dc": 18,
@@ -2271,7 +2271,7 @@
     "tags": [
       "Grapple"
     ],
-    "requires": "Combat Throw (f",
+    "requires": "Combat Throw (f)",
     "rank": 3,
     "complexity": "D",
     "learn_dc": 15,
@@ -2298,7 +2298,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Two-Weapon Fighting (f",
+    "requires": "Two-Weapon Fighting (f)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
@@ -2325,7 +2325,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Two-Weapon Fighting (f",
+    "requires": "Two-Weapon Fighting (f)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -2510,7 +2510,7 @@
     "tags": [
       "Armed, Kick or Punch"
     ],
-    "requires": "BaB +6 and Sangeki Hissatsu Waza: Igeki (3",
+    "requires": "BaB +6 and Sangeki Hissatsu Waza: Igeki (3)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
@@ -2537,7 +2537,7 @@
     "tags": [
       "Armed, Kick or Punch"
     ],
-    "requires": "BaB +11, Sangeki Hissatsu Waza: Igeki (5",
+    "requires": "BaB +11, Sangeki Hissatsu Waza: Igeki (5) and Sangeki Hissatsu Waza: Nigeki (3)",
     "rank": 9,
     "complexity": "S",
     "learn_dc": 25,
@@ -2564,7 +2564,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Speed Rank 3 (a",
+    "requires": "Speed Rank 3 (a)",
     "rank": 7,
     "complexity": "B",
     "learn_dc": 21,
@@ -2666,7 +2666,7 @@
     "type": "Taijutsu",
     "subtype": "Mobility",
     "tags": [],
-    "requires": "Speed Rank 1 (a",
+    "requires": "Speed Rank 1 (a)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 17,
@@ -2691,7 +2691,7 @@
     "type": "Taijutsu",
     "subtype": "Stance",
     "tags": [],
-    "requires": "Speed Rank 2 (a",
+    "requires": "Speed Rank 2 (a) and Shundou (2)",
     "rank": 9,
     "complexity": "B",
     "learn_dc": 23,
@@ -2799,7 +2799,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Shurikenjutsu: Renken (2",
+    "requires": "Shurikenjutsu: Renken (2)",
     "rank": 8,
     "complexity": "C",
     "learn_dc": 21,
@@ -2826,7 +2826,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Soujutsu: Juugeki (3",
+    "requires": "Soujutsu: Juugeki (3)",
     "rank": 6,
     "complexity": "C",
     "learn_dc": 19,
@@ -2934,7 +2934,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Supreme Path (Soujutsu",
+    "requires": "Supreme Path (Soujutsu) (a)",
     "rank": 9,
     "complexity": "A",
     "learn_dc": 24,
@@ -3069,7 +3069,7 @@
     "tags": [
       "Punch"
     ],
-    "requires": "Taijutsu: Ougi Rendan Kidouki (t",
+    "requires": "Taijutsu: Ougi Rendan Kidouki (t)",
     "rank": 5,
     "complexity": "B",
     "learn_dc": 19,
@@ -3123,7 +3123,7 @@
     "tags": [
       "Kick or Punch"
     ],
-    "requires": "Taijutsu: Ougi Rendan Kidouki (t",
+    "requires": "Taijutsu: Ougi Rendan Kidouki (t)",
     "rank": 8,
     "complexity": "B",
     "learn_dc": 22,
@@ -3231,7 +3231,7 @@
     "tags": [
       "Grapple, Punch"
     ],
-    "requires": "Combat Martial Arts (f",
+    "requires": "Combat Martial Arts (f)",
     "rank": 6,
     "complexity": "A",
     "learn_dc": 21,
@@ -3285,7 +3285,7 @@
     "tags": [
       "Combination, Kick"
     ],
-    "requires": "Base Attack Bonus +6, Todome (2",
+    "requires": "Base Attack Bonus +6, Todome (2) and Taijutsu: Yama-uchi (1)",
     "rank": 4,
     "complexity": "C",
     "learn_dc": 22,
@@ -3414,7 +3414,7 @@
     "type": "Taijutsu",
     "subtype": "Stance",
     "tags": [],
-    "requires": "Tourouken (t",
+    "requires": "Tourouken (t)",
     "rank": 5,
     "complexity": "C",
     "learn_dc": 18,
@@ -3439,7 +3439,7 @@
     "type": "Taijutsu",
     "subtype": "Stance",
     "tags": [],
-    "requires": "Defensive Martial Arts (f",
+    "requires": "Defensive Martial Arts (f)",
     "rank": 3,
     "complexity": "C",
     "learn_dc": 16,
@@ -3466,7 +3466,7 @@
     "tags": [
       "Armed"
     ],
-    "requires": "Supreme Path (Tsuijutsu",
+    "requires": "Supreme Path (Tsuijutsu) (a)",
     "rank": 9,
     "complexity": "A",
     "learn_dc": 24,
