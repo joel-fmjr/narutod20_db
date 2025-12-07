@@ -2,8 +2,7 @@
 
 Genjutsu (Phantasm; Requires Genjutsu 12 ranks) [Mind-Affecting Fear]
 
-Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: One round; Components: H; Range: Medium;
-Target: One living, sleeping creature; Duration Instant; Save: Will negates *; CR: Yes; Cost: 8
+Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: One round; Components: H; Range: Medium; Target: One living, sleeping creature; Duration Instant; Save: Will negates *; CR: Yes; Cost: 8
 
 You send powerful and disturbing visions to disturb the target's rest. The subject suffers 1d10 damage and does not benefit from a night's rest as they normally would. The subject will become fatigued and be unable to naturally recover hit points or Chakra for one day.
 
@@ -94,9 +93,7 @@ Creatures with an Intelligence score of 3 or lower and Ordinaries of level 10 or
 
 Genjutsu
 
-Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7
-
-(DC 19); Time: 1 Minute; Components: H; Range: Medium; Area: 30 ft. Emanation (S); Duration: 1m/level; Save: Will disbelief; CR: Yes; Cost: 6
+Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: 1 Minute; Components: H; Range: Medium; Area: 30 ft. Emanation (S); Duration: 1m/level; Save: Will disbelief; CR: Yes; Cost: 6
 
 You confuse one of three senses of all creatures in the area. This technique can affect the same target multiple times, once for each sense, and must be disbelieved separately for each of them. This technique can be dispelled.
 
@@ -274,8 +271,9 @@ The touched subject begins to worry that something is wrong, though they cannot 
 
 ## KYOUHAKU WARAI NO JUTSU (COMPELLED LAUGHTER TECHNIQUE)
 
-Genjutsu (Doujutsu) [Fear, Mind-Affecting] Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: C, S;
-Range: Close; Target: One creature; Duration: 1d4 rounds *; Save: Will negates; CR: Yes; Cost: 6
+Genjutsu (Doujutsu) [Fear, Mind-Affecting]
+
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: C, S; Range: Close; Target: One creature; Duration: 1d4 rounds *; Save: Will negates; CR: Yes; Cost: 6
 
 You look the target in the eye and attempt to send it such horrifying visions that it suffers a short mental breakdown. The subject falls prone and starts laughing in a manic, humorlous manner for 1d4 rounds, unable to take any action or think about anything. A creature incapable of laughter will simply make random sounds or speak gibberish.
 
@@ -311,8 +309,7 @@ This technique can be dispelled. Creatures with 8 or more levels/HD gain a +4 bo
 
 Genjutsu (Compulsion) [Mind-Affecting]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H;
-Range: Touch; Target: One creature; Duration: 1r/2 levels (D); Save: Will negates; CR: Yes; Cost: 6
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H; Range: Touch; Target: One creature; Duration: 1r/2 levels (D); Save: Will negates; CR: Yes; Cost: 6
 
 The subject feels as if its body is being torn apart by and feels excruciating pain. The subject suffers a -4 penalty to attack rolls, weapon damage rolls, skill numerous sword slashes. It sees its skin being torn open checks and ability checks.
 
@@ -339,8 +336,7 @@ are considered as an invisible attacker if you choose to attack the subject. Thi
 
 Genjutsu (Phantasm) [Mind-Affecting]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: F, H; 
-Range: Close; Area: 80 ft. wide, 50 ft. high Cylinder (S); Duration: 1r/level (D); Save: Will negates *; CR: Yes; Cost: 8
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: F, H; Range: Close; Area: 80 ft. wide, 50 ft. high Cylinder (S); Duration: 1r/level (D); Save: Will negates *; CR: Yes; Cost: 8
 
 Creatures within the area see a gigantic ball of fire descending from the sky, engulfing their surroundings in fire and brimstone. Creatures caught in the area who fail their save take 3d8 damage, and will take 1d6 damage each round they remain within the area as they see their surroundings set ablaze. This damage cannot reduce creatures below 0 HP, but those brought to 0 HP by the technique's damage will be unconscious for 1d4+2 hours or until healed.
 
@@ -352,8 +348,7 @@ This technique can be dispelled.
 
 Genjutsu (Requires Genjutsu 7 ranks) [Mind-Affecting]
 
-Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 Medium; Area: 20 ft. Spread; Duration: Instant; Save: (DC 15);
-Time: Attack action; Components: F, H; Range: Will negates; CR: Yes; Cost: 4
+Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 Medium; Area: 20 ft. Spread; Duration: Instant; Save: (DC 15); Time: Attack action; Components: F, H; Range: Will negates; CR: Yes; Cost: 4
 
 You create an illusion of yourself throwing a ball of elementally charged Chakra that explodes for 1d4 damage per two levels, up to 5d4, of an elemental type of your choice. This damage is not affected by energy resistances, but creatures immune to the element will be unaffected by the technique. The damage cannot bring creatures below 0 HP, but those reduced to 0 HP will remain unconscious for 1d4+2 minutes or until healed.
 
@@ -363,8 +358,7 @@ Creatures without use of their sense of sight, smell, touch and hearing are immu
 
 Genjutsu (Phantasm) [Mind-Affecting]
 
-Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: C, S; Range: Medium;
-Target: Two creatures within 30 ft. of each other; Duration: 1 round *; Save: Will negates; CR: Yes; Cost: 5
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: C, S; Range: Medium; Target: Two creatures within 30 ft. of each other; Duration: 1 round *; Save: Will negates; CR: Yes; Cost: 5
 
 The subjects see a murder of crows descend upon them and assault them. They suffer a -10 penalty to Spot and Listen checks, must make a Concentration check (DC 15) to use any action requiring concentration, and lose their Dexterity bonus to Defense against the first attack made against them. If attacked, the illusion immediately fades.
 
