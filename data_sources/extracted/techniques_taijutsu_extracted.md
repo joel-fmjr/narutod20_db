@@ -457,8 +457,7 @@ You make an efficient, graceful strike against the target, gaining a +1 bonus to
 
 Taijutsu (Strike) [Armed]
 
-Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: F, Mob;
-Range: Melee attack; Target: One creature; Duration: Instant; Cost: 1
+Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration: Instant; Cost: 1
 
 You perform a basic slashing strike, from the groin upwards, gaining a +1 bonus to your damage roll.
 
@@ -467,6 +466,7 @@ Material Focus - A held slashing weapon.
 ## KENJUTSU: DACHI - BATTOUJUTSU (SWORD ART: STANCE ART OF QUICKDRAW)
 
 Taijutsu (Stance; Requires Kenjutsu: Ougi - Iaido (5) and BaB +6) [Armed]
+
 Rank: 9 (B); Learn DC: 23, 3 successes; Perform: 11 (DC 24); Time: Swift action; Components: F, Mob; Cost: 4
 
 This stance is the culmination of quickdrawing technique, designed to allow you to to perform a series of quick and powerful strikes that break through an opponent's guard.
