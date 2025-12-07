@@ -780,7 +780,7 @@
     "save": "Fortitude negates",
     "cr": "Yes",
     "cost": 5,
-    "description": "Target: One living creature; Duration: 1r/level; Save: Fortitude negates; CR: Yes; Cost: 5 If hit, the subject becomes paralyzed for the duration of this technique. Each round, the subject can make an Intelligence check (DC 15) to take either a move or attack action normally, or take its full turn as normal if it beat the DC by 5 or more. Two consecutive successful checks will end the effect. Creatures without a discernible anatomy (such as oozes) and those immune to sneak attacks or critical hits are immune to this effect.",
+    "description": "If hit, the subject becomes paralyzed for the duration of this technique. Each round, the subject can make an Intelligence check (DC 15) to take either a move or attack action normally, or take its full turn as normal if it beat the DC by 5 or more. Two consecutive successful checks will end the effect. Creatures without a discernible anatomy (such as oozes) and those immune to sneak attacks or critical hits are immune to this effect.",
     "mastery": "",
     "material_focus": "",
     "empower": "",

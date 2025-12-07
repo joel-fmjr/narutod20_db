@@ -285,8 +285,7 @@ In the last round of the technique's duration, you can perform the technique aga
 
 Chakra Control (Body)
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C; Range: Melee touch;
-Target: One living creature; Duration: 1r/level; Save: Fortitude negates; CR: Yes; Cost: 5
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C; Range: Melee touch; Target: One living creature; Duration: 1r/level; Save: Fortitude negates; CR: Yes; Cost: 5
 
 If hit, the subject becomes paralyzed for the duration of this technique. Each round, the subject can make an Intelligence check (DC 15) to take either a move or attack action normally, or take its full turn as normal if it beat the DC by 5 or more. Two consecutive successful checks will end the effect. Creatures without a discernible anatomy (such as oozes) and those immune to sneak attacks or critical hits are immune to this effect.
 
