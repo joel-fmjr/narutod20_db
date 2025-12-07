@@ -104,7 +104,9 @@ If used on an unwilling target, the duration is reduced to 1 round per level (D)
 
 ## CHIMETSU DAIGEKI (EARTH-SHATTERING BLAST)
 
-Ninjutsu (Doton) [Earth] See Godai Ransatsu: Sandan Jutsu (p159).
+Ninjutsu (Doton) [Earth]
+
+See Godai Ransatsu: Sandan Jutsu (p159).
 
 ## CHIROU NO JUTSU (EARTH PRISON TECHNIQUE)
 
@@ -226,7 +228,9 @@ As Daikodan no Jutsu (p153), but you spit out a long, slithering dragon of flame
 
 Ninjutsu
 
-Rank: 4 (B); Learn DC: 18, 3 successes; Perform: 6 (DC 19); Time: Attack action; Components: C, H; Range: Personal; Duration: 1r/level; Cost: 4 You gain Sneak Attack (+1d6), or increase your existing sneak attack value by 1d6 (See p14 for more information on sneak attacks).
+Rank: 4 (B); Learn DC: 18, 3 successes; Perform: 6 (DC 19); Time: Attack action; Components: C, H; Range: Personal; Duration: 1r/level; Cost: 4
+
+You gain Sneak Attack (+1d6), or increase your existing sneak attack value by 1d6 (See p14 for more information on sneak attacks).
 
 ## DEISHOUHA NO JUTSU (CRUSHING MUD WAVE TECHNIQUE)
 
@@ -254,7 +258,9 @@ You release a ray of shocking currents. If it hits, the ray deals 1d2 electric d
 
 ## DENHA NO JUTSU (STATIC BURST TECHNIQUE)
 
-Ninjutsu (Raiton) [Electric] See Godai Taigeki: Shodan Jutsu technique (p160).
+Ninjutsu (Raiton) [Electric]
+
+See Godai Taigeki: Shodan Jutsu technique (p160).
 
 ## DENKAI NO JUTSU (ELECTROLYSIS TECHNIQUE)
 
@@ -445,7 +451,9 @@ Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 2
 
 ## ENGA NO JUTSU (FIRE FANGS TECHNIQUE)
 
-Ninjutsu (Katon) [Fire] See Godai Taigeki: Nidan Jutsu technique (p160).
+Ninjutsu (Katon) [Fire]
+
+See Godai Taigeki: Nidan Jutsu technique (p160).
 
 ## ENKOUDATE NO JUTSU (BLAZING SHIELD TECHNIQUE)
 
@@ -587,7 +595,9 @@ The cone's length is based on the Toad's size: Medium (30 ft.), Large (50 ft.), 
 
 ## GEHIDAMA NO JUTSU (MINOR FIREBALL TECHNIQUE)
 
-Ninjutsu (Katon) [Fire] See Godai Taigeki: Sandan Jutsu (p160).
+Ninjutsu (Katon) [Fire]
+
+See Godai Taigeki: Sandan Jutsu (p160).
 
 ## GEKIROU NO JUTSU (RAGING SEA TECHNIQUE)
 
@@ -665,7 +675,7 @@ Material Focus - Varies (see above).
 Ninjutsu ( * ) [ * ]
 
 Rank: 10 (B); Learn DC: 23, 3 successes; Perform: 12 (DC 25); Time: Attack action; Components: H, E *;
-Range: 60 ft.; Area: Cone; Duration: Instant; Save: Re- flex halves; CR: Yes; Cost: 8
+Range: 60 ft.; Area: Cone; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 8
 
 This technique works like Godai Taigeki: Shodan Jutsu, but has you fire a cone of elemental energies, dealing 6d6 damage of the appropriate type. This technique has the following variants.
 
@@ -743,7 +753,7 @@ Material Focus - Varies (see above).
 
 Ninjutsu ( * ) [ * ]
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: H, E *; Range: Close *; Area: Cone; Duration: Instant; Save: Re- flex halves; CR: Yes; Cost: 2
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: H, E *; Range: Close *; Area: Cone; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 2
 
 This technique is actually a collection of techniques, elemental variants on the same core idea, which vary only slightly. The six techniques covered by Godai Taigeki: Shodan Jutsu are listed below. Each is a separate technique using the statistics above, and has a subtype and descriptor as indicated. Each of these techniques deal their damage as the type listed as their descriptor (the Denha no Jutsu technique is a Ninjutsu (Raiton) [Electric] technique that deals electric damage, for example).
 
@@ -1082,7 +1092,9 @@ Material Focus - At least 300 lbs of snow or ice nearby.
 
 ## HYOUMETSUDAN (ICE RUIN BURST)
 
-Ninjutsu (Hyouton) [Cold] See Godai Ransatsu: Shodan Jutsu (p159).
+Ninjutsu (Hyouton) [Cold]
+
+See Godai Ransatsu: Shodan Jutsu (p159).
 
 ## HYOUNOMI NO JUTSU (SWALLOWING ICE TECHNIQUE)
 
@@ -1987,7 +1999,9 @@ You freeze water, covering its surface with a thick sheet of ice. Each 5 ft squa
 
 ## KOUHEKI NO JUTSU (ROARING THUNDER TECHNIQUE)
 
-Ninjutsu (Raiton) [Electric] See Godai Ransatsu: Sandan Jutsu (p159).
+Ninjutsu (Raiton) [Electric]
+
+See Godai Ransatsu: Sandan Jutsu (p159).
 
 ## KOUDENISHOKU NO JUTSU (HIGH VOLTAGE TOUCH TECHNIQUE)
 
@@ -2705,7 +2719,9 @@ You charge your hands with crackling electricity, dealing 2d6 electric damage, +
 
 ## RAITSUME NO JUTSU (LIGHTNING CLAW TECHNIQUE)
 
-Ninjutsu (Raiton) [Electric] See the Godai Ransatsu: Nidan Jutsu technique (p158).
+Ninjutsu (Raiton) [Electric]
+
+See the Godai Ransatsu: Nidan Jutsu technique (p158).
 
 ## RAKUNUMA NO JUTSU (DECAYING SWAMP TECHNIQUE)
 
@@ -3017,7 +3033,9 @@ See the Godai Ransatsu: Yondan Jutsu technique (p159)
 
 ## SHIROIYARI NO JUTSU (WHITE ICE SPEAR TECHNIQUE)
 
-Ninjutsu (Hyouton) [Cold] See the Godai Ransatsu: Yondan Jutsu technique (p159)
+Ninjutsu (Hyouton) [Cold]
+
+See the Godai Ransatsu: Yondan Jutsu technique (p159)
 
 ## SHOU RAKUMUGAI NO JUTSU (MINOR HARMLESS FALL TECHNIQUE)
 
@@ -3282,7 +3300,9 @@ In addition, you receive a +4 bonus to saves against water-based attacks. If suc
 
 ## SUIDOUTAI NO JUTSU (WATER JET TECHNIQUE)
 
-Ninjutsu (Suiton) [Water] See Godai Ransatsu: Yondan Jutsu technique (p159).
+Ninjutsu (Suiton) [Water]
+
+See Godai Ransatsu: Yondan Jutsu technique (p159).
 
 ## SUIGADAN NO JUTSU (WATER FANG BLAST TECHNIQUE) Ninjutsu (Suiton) [Water]
 
@@ -3717,7 +3737,9 @@ Mastery - The fifth step reduces the duration of the nausea by 2 rounds (minimum
 
 ## TSUNAMI NO JUTSU (TIDAL WAVE TECHNIQUE)
 
-Ninjutsu (Suiton) [Water] See Godai Ransatsu: Sandan Jutsu technique (p159).
+Ninjutsu (Suiton) [Water]
+
+See Godai Ransatsu: Sandan Jutsu technique (p159).
 
 ## TSUUFUUKA NO JUTSU (GOUT OF FIRE TECHNIQUE)
 
