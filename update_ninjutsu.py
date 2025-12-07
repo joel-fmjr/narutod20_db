@@ -56,8 +56,12 @@ def parse_ninjutsu_from_markdown(md_file_path: str) -> Dict[str, Dict]:
             subtype_match = re.search(r'Ninjutsu\s*\(([^)]+)\)', type_line)
             if subtype_match:
                 subtype_full = subtype_match.group(1).strip()
-                # Split by semicolon to separate subtype from requires
-                parts = [p.strip() for p in subtype_full.split(';')]
+
+                # Check if there's a "Requires" keyword anywhere in the string
+                # Split by semicolon or colon followed by "Requires"
+                # Use regex to split on either ; or : when followed by Requires
+                parts = re.split(r'[;:](?=\s*Requires)', subtype_full)
+                parts = [p.strip() for p in parts]
 
                 # Check if the first part is "Requires" - if so, no subtype, only requirements
                 if parts[0].startswith('Requires'):

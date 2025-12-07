@@ -5727,7 +5727,7 @@
     "tags": [
       "Summoning"
     ],
-    "requires": "",
+    "requires": "Blood Pact (any) (f)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
@@ -9812,11 +9812,11 @@
   {
     "name": "TORIHANE NO JUTSU (BIRD'S WINGS TECHNIQUE)",
     "type": "Ninjutsu",
-    "subtype": "Fuuton: Requires Primary Affinity (Wind",
+    "subtype": "Fuuton",
     "tags": [
       "Wind"
     ],
-    "requires": "",
+    "requires": "Primary Affinity (Wind",
     "rank": 2,
     "complexity": "D",
     "learn_dc": 14,

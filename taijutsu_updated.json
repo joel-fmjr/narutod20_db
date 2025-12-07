@@ -1864,11 +1864,11 @@
   {
     "name": "KENSOKU: IAISOUKEN (SWIFT FISTS: TWIN UNDODGEABLE FISTS)",
     "type": "Taijutsu",
-    "subtype": "Stance: Requires Speed Rank 3 (a",
+    "subtype": "Stance",
     "tags": [
       "Punch"
     ],
-    "requires": "",
+    "requires": "Speed Rank 3 (a",
     "rank": 7,
     "complexity": "B",
     "learn_dc": 21,
@@ -1891,11 +1891,11 @@
   {
     "name": "KENSOKU: OUGI - SHUNSHIN RENDAN (SWIFT FISTS: SECRET SKILL - BODY FLICKER COMBO)",
     "type": "Taijutsu",
-    "subtype": "Strike: Requires Speed Rank 3 (a",
+    "subtype": "Strike",
     "tags": [
       "Armed, Punch"
     ],
-    "requires": "",
+    "requires": "Speed Rank 3 (a",
     "rank": 9,
     "complexity": "S",
     "learn_dc": 25,
