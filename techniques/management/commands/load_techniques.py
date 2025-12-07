@@ -10,7 +10,7 @@ class Command(BaseCommand):
         parser.add_argument(
             'json_file',
             type=str,
-            default='taijutsu_updated.json',
+            default='chakra_control_updated.json',
             nargs='?',
             help='Path to the JSON file containing techniques'
         )
@@ -69,12 +69,17 @@ class Command(BaseCommand):
                         'effect': tech_data.get('effect', ''),
                         'duration': tech_data.get('duration', ''),
                         'save_value': tech_data.get('save', ''),
-                        'chakra_resistance': tech_data.get('chakra_resistance', ''),
+                        'chakra_resistance': tech_data.get('cr', ''),
                         'cost': tech_data.get('cost', ''),
                         'description': tech_data.get('description', ''),
                         'mastery': tech_data.get('mastery', ''),
                         'empower': tech_data.get('empower', ''),
                         'material_focus': tech_data.get('material_focus', ''),
+                        'defensive_maneuver': tech_data.get('defensive_maneuver', ''),
+                        'expendable_component': tech_data.get('expendable_component', ''),
+                        'scribe': tech_data.get('scribe', ''),
+                        'xp_cost': tech_data.get('xp_cost', ''),
+                        'seal_slots': tech_data.get('seal_slots', ''),
                         'raw_text': tech_data.get('raw_text', ''),
                     }
                 )

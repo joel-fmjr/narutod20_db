@@ -112,6 +112,11 @@ class Technique(models.Model):
     mastery = models.TextField(blank=True)
     empower = models.TextField(blank=True)
     material_focus = models.TextField(blank=True)
+    defensive_maneuver = models.TextField(blank=True)
+    expendable_component = models.TextField(blank=True)
+    scribe = models.TextField(blank=True)
+    xp_cost = models.TextField(blank=True)
+    seal_slots = models.TextField(blank=True)
     raw_text = models.TextField(blank=True)
 
     objects = TechniqueManager()
