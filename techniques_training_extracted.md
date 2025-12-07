@@ -316,4 +316,6 @@ drug.
 
 Training (Chakra Control)
 
-Rank: 9 (B); Learn DC: 23, 3 successes You gain a +1 bonus to Chakra Control checks to tap your reserves, and a +2 bonus to your maximum Chakra Pool and Chakra Reserves. If you did not know the Yukigutsu technique (p119), you learn it immediately.
+Rank: 9 (B); Learn DC: 23, 3 successes
+
+You gain a +1 bonus to Chakra Control checks to tap your reserves, and a +2 bonus to your maximum Chakra Pool and Chakra Reserves. If you did not know the Yukigutsu technique (p119), you learn it immediately.
