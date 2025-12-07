@@ -119,7 +119,7 @@ def parse_chakra_control_from_markdown(md_file_path: str) -> Dict[str, Dict]:
         # Parse stats if found
         if stats_text:
             # Rank
-            rank_match = re.search(r'Rank:?\s*(\d+)\s*\(([A-E]|S)\)', stats_text)
+            rank_match = re.search(r'Rank:?\s*(\d+)\s*\(([A-E]|S+)\)', stats_text)
             if rank_match:
                 technique_data['rank'] = int(rank_match.group(1))
                 technique_data['complexity'] = rank_match.group(2)

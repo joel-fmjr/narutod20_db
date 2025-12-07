@@ -10,7 +10,7 @@ class Command(BaseCommand):
         parser.add_argument(
             'json_file',
             type=str,
-            default='chakra_control_updated.json',
+            default='ninjutsu_updated.json',
             nargs='?',
             help='Path to the JSON file containing techniques'
         )
