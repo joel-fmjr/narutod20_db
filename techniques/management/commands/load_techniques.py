@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 from django.core.management.base import BaseCommand
 from techniques.models import Technique
 
@@ -14,6 +15,11 @@ class Command(BaseCommand):
             nargs='?',
             help='Path to the JSON file containing techniques'
         )
+        parser.add_argument(
+            '--all',
+            action='store_true',
+            help='Load all *_updated.json files from the data/json directory'
+        )
 
     def get_int_or_none(self, value, default=None):
         """Convert value to int, returning None for empty strings"""
@@ -24,9 +30,8 @@ class Command(BaseCommand):
         except (ValueError, TypeError):
             return default
 
-    def handle(self, *args, **options):
-        json_file = options['json_file']
-
+    def load_file(self, json_file):
+        """Load techniques from a single JSON file"""
         self.stdout.write(f'Loading techniques from {json_file}...')
 
         try:
@@ -101,19 +106,60 @@ class Command(BaseCommand):
 
             self.stdout.write(
                 self.style.SUCCESS(
-                    f'\nSuccessfully loaded {created_count} new techniques and updated {updated_count} existing techniques.'
+                    f'Successfully loaded {created_count} new techniques and updated {updated_count} existing techniques from {json_file}.'
                 )
             )
+            return created_count, updated_count
 
         except FileNotFoundError:
             self.stdout.write(
                 self.style.ERROR(f'File not found: {json_file}')
             )
+            return 0, 0
         except json.JSONDecodeError as e:
             self.stdout.write(
                 self.style.ERROR(f'Error parsing JSON: {e}')
             )
+            return 0, 0
         except Exception as e:
             self.stdout.write(
                 self.style.ERROR(f'Error loading techniques: {e}')
             )
+            return 0, 0
+
+    def handle(self, *args, **options):
+        if options['all']:
+            # Load all *_updated.json files from data/json directory
+            json_dir = Path('data/json')
+            if not json_dir.exists():
+                self.stdout.write(
+                    self.style.ERROR(f'Directory not found: {json_dir}. Please create it and move your JSON files there.')
+                )
+                return
+
+            json_files = sorted(json_dir.glob('*_updated.json'))
+            if not json_files:
+                self.stdout.write(
+                    self.style.WARNING(f'No *_updated.json files found in {json_dir}')
+                )
+                return
+
+            total_created = 0
+            total_updated = 0
+
+            self.stdout.write(f'Found {len(json_files)} files to load...\n')
+
+            for json_file in json_files:
+                created, updated = self.load_file(str(json_file))
+                total_created += created
+                total_updated += updated
+
+            self.stdout.write(
+                self.style.SUCCESS(
+                    f'\n=== TOTAL: Successfully loaded {total_created} new techniques and updated {total_updated} existing techniques from {len(json_files)} files. ==='
+                )
+            )
+        else:
+            # Load single file
+            json_file = options['json_file']
+            self.load_file(json_file)

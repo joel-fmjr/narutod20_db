@@ -5723,11 +5723,11 @@
   {
     "name": "KUCHIYOSE NO JUTSU (SUMMONING TECHNIQUE)",
     "type": "Ninjutsu",
-    "subtype": "Spacetime; Required Blood Pact (any) (f)",
+    "subtype": "Spacetime",
     "tags": [
       "Summoning"
     ],
-    "requires": "",
+    "requires": "Blood Pact (any) (f)",
     "rank": 6,
     "complexity": "B",
     "learn_dc": 20,
