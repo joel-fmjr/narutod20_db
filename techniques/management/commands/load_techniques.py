@@ -54,7 +54,7 @@ class Command(BaseCommand):
                         'technique_type': tech_data.get('type', ''),
                         'subtype': tech_data.get('subtype', ''),
                         'tags': tech_data.get('tags', []),
-                        'requirements': tech_data.get('requirements', ''),
+                        'requirements': tech_data.get('requires', ''),
                         'rank': self.get_int_or_none(tech_data.get('rank'), 0),
                         'complexity': tech_data.get('complexity', ''),
                         'learn_dc': self.get_int_or_none(tech_data.get('learn_dc'), 0),

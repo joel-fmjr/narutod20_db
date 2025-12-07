@@ -77,15 +77,23 @@ def parse_genjutsu_from_markdown(md_file_path: str) -> Dict[str, Dict]:
 
                     if end_idx > 0:
                         content = remainder[1:end_idx].strip()
-                        # Split by semicolon to separate subtype from requires
-                        parts = [p.strip() for p in content.split(';')]
-                        technique_data['subtype'] = parts[0]
+                        # Split by semicolon or colon followed by "Requires"
+                        parts = re.split(r'[;:](?=\s*Requires)', content)
+                        parts = [p.strip() for p in parts]
 
-                        # Extract requires clause if present
-                        for part in parts[1:]:
-                            if part.startswith('Requires'):
-                                req = part.replace('Requires', '').strip()
-                                technique_data['requires'] = req
+                        # Check if the first part is "Requires" - if so, no subtype, only requirements
+                        if parts[0].startswith('Requires'):
+                            technique_data['subtype'] = ''
+                            technique_data['requires'] = parts[0].replace('Requires', '').strip()
+                        else:
+                            # First part is the subtype
+                            technique_data['subtype'] = parts[0]
+
+                            # Extract requires clause if present in remaining parts
+                            for part in parts[1:]:
+                                if part.startswith('Requires'):
+                                    req = part.replace('Requires', '').strip()
+                                    technique_data['requires'] = req
 
             # Extract tags from type_line (e.g., [Mind-Affecting], [Fear, Mind-Affecting], etc.)
             tags = re.findall(r'\[([^\]]+)\]', type_line)

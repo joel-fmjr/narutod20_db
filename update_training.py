@@ -54,39 +54,32 @@ def parse_training_from_markdown(md_file_path: str) -> Dict[str, Dict]:
         if type_line:
             # Extract the subtype from Training (subtype)
             # Handle nested parentheses in requires clauses
-            training_match = re.search(
-                r'Training\s*\(([^)]+)\)\s*(.*)$',
-                type_line
-            )
+            # Format: Training (Subtype; Requires X (y) and Z (z)) [Tags]
+
+            # First remove tags
+            type_line_cleaned = re.sub(r'\s*\[.*?\]\s*$', '', type_line)
+
+            # Now extract content between Training ( and final )
+            training_match = re.search(r'Training\s*\((.*)\)\s*$', type_line_cleaned)
             if training_match:
-                # The subtype is what's in the first parentheses
-                subtype_content = training_match.group(1).strip()
-                remainder = training_match.group(2).strip()
+                content = training_match.group(1).strip()
 
-                # The subtype might have "or" for multiple options
-                # e.g., "Ninjutsu or Fuinjutsu"
-                technique_data['subtype'] = subtype_content
+                # Split by semicolon or colon followed by "Requires"
+                parts = re.split(r'[;:](?=\s*Requires)', content)
+                parts = [p.strip() for p in parts]
 
-                # Check for requires clause in the remainder
-                if remainder.startswith('('):
-                    # Find the matching closing parenthesis
-                    paren_count = 0
-                    end_idx = 0
-                    for i, char in enumerate(remainder):
-                        if char == '(':
-                            paren_count += 1
-                        elif char == ')':
-                            paren_count -= 1
-                            if paren_count == 0:
-                                end_idx = i
-                                break
+                # Check if the first part is "Requires" - if so, no subtype, only requirements
+                if parts[0].startswith('Requires'):
+                    technique_data['subtype'] = ''
+                    technique_data['requires'] = parts[0].replace('Requires', '').strip()
+                else:
+                    # First part is the subtype
+                    technique_data['subtype'] = parts[0]
 
-                    if end_idx > 0:
-                        content = remainder[1:end_idx].strip()
-                        # Look for Requires clause
-                        if content.startswith('Requires'):
-                            req = content.replace('Requires', '').strip()
-                            technique_data['requires'] = req
+                    # Extract requires clause if present in remaining parts
+                    for part in parts[1:]:
+                        if part.startswith('Requires'):
+                            technique_data['requires'] = part.replace('Requires', '').strip()
 
             # Extract tags from type_line (e.g., [Lost Hijutsu], [Combination])
             tags = re.findall(r'\[([^\]]+)\]', type_line)

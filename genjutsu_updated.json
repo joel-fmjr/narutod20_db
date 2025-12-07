@@ -134,9 +134,9 @@
   {
     "name": "CHOUFUNRAN NO JUTSU (GREAT CONFUSION TECHNIQUE)",
     "type": "Genjutsu",
-    "subtype": "Requires Genjutsu 13 ranks",
+    "subtype": "",
     "tags": [],
-    "requires": "",
+    "requires": "Genjutsu 13 ranks",
     "rank": 8,
     "complexity": "B",
     "learn_dc": 22,
@@ -594,9 +594,9 @@
   {
     "name": "JUUKI NO JUTSU (ANIMAL MIND TECHNIQUE)",
     "type": "Genjutsu",
-    "subtype": "Requires Genjutsu and Chakra Control 8 ranks",
+    "subtype": "",
     "tags": [],
-    "requires": "",
+    "requires": "Genjutsu and Chakra Control 8 ranks",
     "rank": 2,
     "complexity": "C",
     "learn_dc": 15,
@@ -1153,11 +1153,11 @@
   {
     "name": "MAGEN: JIGOKU TENSHI NO JUTSU (DEMONIC MIRAGE: HELL'S ELEMENT TECHNIQUE)",
     "type": "Genjutsu",
-    "subtype": "Requires Genjutsu 7 ranks",
+    "subtype": "",
     "tags": [
       "Mind-Affecting"
     ],
-    "requires": "",
+    "requires": "Genjutsu 7 ranks",
     "rank": 2,
     "complexity": "C",
     "learn_dc": 15,
@@ -1550,12 +1550,12 @@
   {
     "name": "NEHAN SHOUJA NO JUTSU (TEMPLE OF NIRVANA TECHNIQUE)",
     "type": "Genjutsu",
-    "subtype": "Requires Jukusui no Jutsu (t)",
+    "subtype": "",
     "tags": [
       "Mind-Affecting",
       "Sleep"
     ],
-    "requires": "",
+    "requires": "Jukusui no Jutsu (t)",
     "rank": 6,
     "complexity": "A",
     "learn_dc": 21,

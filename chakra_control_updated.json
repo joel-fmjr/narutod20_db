@@ -1074,9 +1074,9 @@
   {
     "name": "UNKI TATE NO JUTSU (WARMTH SHIELD TECHNIQUE)",
     "type": "Chakra Control",
-    "subtype": "Requires Ryokujun no Jutsu (t)",
+    "subtype": "",
     "tags": [],
-    "requires": "",
+    "requires": "Ryokujun no Jutsu (t)",
     "rank": 2,
     "complexity": "D",
     "learn_dc": 14,
