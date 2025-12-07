@@ -244,7 +244,9 @@ Material Focus - A held weapon.
 
 Taijutsu (Stance) [Armed]
 
-Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Swift action; Components: Mob; Cost: 4 While in this stance, any weapon attack made against a single creature (including Armed techniques) deals damage as though the weapon was one size larger. Applies only to attacks made with a melee weapon appropriately sized for you.
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Swift action; Components: Mob; Cost: 4
+
+While in this stance, any weapon attack made against a single creature (including Armed techniques) deals damage as though the weapon was one size larger. Applies only to attacks made with a melee weapon appropriately sized for you.
 
 ## HOKOJUTSU: KINMETSU (ARMED TECHNIQUE: MUSCLE DESTROYER)
 
