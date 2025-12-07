@@ -457,8 +457,7 @@ You make an efficient, graceful strike against the target, gaining a +1 bonus to
 
 Taijutsu (Strike) [Armed]
 
-Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: F, Mob;
-Range: Melee attack; Target: One creature; Duration: Instant; Cost: 1
+Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration: Instant; Cost: 1
 
 You perform a basic slashing strike, from the groin upwards, gaining a +1 bonus to your damage roll.
 
@@ -467,6 +466,7 @@ Material Focus - A held slashing weapon.
 ## KENJUTSU: DACHI - BATTOUJUTSU (SWORD ART: STANCE ART OF QUICKDRAW)
 
 Taijutsu (Stance; Requires Kenjutsu: Ougi - Iaido (5) and BaB +6) [Armed]
+
 Rank: 9 (B); Learn DC: 23, 3 successes; Perform: 11 (DC 24); Time: Swift action; Components: F, Mob; Cost: 4
 
 This stance is the culmination of quickdrawing technique, designed to allow you to to perform a series of quick and powerful strikes that break through an opponent's guard.
@@ -1071,9 +1071,9 @@ You can initiate a strangulation attempt (D20 Modern, p214) against the target, 
 
 Taijutsu (Enhancement)
 
-Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: One round; Components: Mob, P;
+Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: One round; Components: Mob, P; Range: Personal; Duration: 1m/level (D); Cost: 8
 
-Range: Personal; Duration: 1m/level (D); Cost: 8 Your run speed multiplier is increased by three (if you could previously run at four times your speed, you can now run at seven times your speed). In addition, you gain a +10 bonus to Constitution checks to continue running for extended periods of time.
+Your run speed multiplier is increased by three (if you could previously run at four times your speed, you can now run at seven times your speed). In addition, you gain a +10 bonus to Constitution checks to continue running for extended periods of time.
 
 ## SHISUI DACHI (STILL WATER STANCE)
 
@@ -1141,9 +1141,7 @@ Material Focus - Two throwing weapons of the same type and size.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Attack action; Components: C, F, Mas, Mob; Range: Thrown weapon; Target: One creature;
-
-Duration: Instant; Cost: 1
+Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Attack action; Components: C, F, Mas, Mob; Range: Thrown weapon; Target: One creature; Duration: Instant; Cost: 1
 
 Make a single attack with a thrown weapon and gain a +1 bonus to damage rolls with it.
 
@@ -1177,11 +1175,9 @@ This technique functions as Shurikenjutsu: Renken, except as above, and you thro
 
 Taijutsu (Strike; Requires Soujutsu: Juugeki (3)) [Armed]
 
-Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: F, Mas, Mob;
+Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: F, Mas, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 6
 
-Range: Melee Attack; Target: One creature; Duration:
-
-Instant; Save: Fortitude partial; Cost: 6 This technique functions as Soujutsu: Juugeki, except as above, and the knockback distance increases to 1d10 x 5 ft. If the target collides with a solid object, it takes 2d6 fall damage, as though it had fallen 20 ft.
+This technique functions as Soujutsu: Juugeki, except as above, and the knockback distance increases to 1d10 x 5 ft. If the target collides with a solid object, it takes 2d6 fall damage, as though it had fallen 20 ft.
 
 Mastery - The third step increases the knockback to 2d6 x 5 ft.
 
@@ -1313,8 +1309,7 @@ If both additional attacks hit, the subject is knocked back 10 ft (Fortitude neg
 
 Taijutsu (Strike) [Punch]
 
-Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: Mob;
-Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 5
+Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 5
 
 Make an unarmed attack against the target that deals normal damage. If it hits, the target is stunned for 1 round (Fortitude negates). Creatures immune to sneak attacks or critical hits are unaffected by the stun.
 

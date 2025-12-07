@@ -1,0 +1,155 @@
+"""
+Django management command to extract techniques from PDF using docling.
+"""
+
+import os
+from django.core.management.base import BaseCommand, CommandError
+from techniques.services.pdf_extractor import PDFExtractor
+
+
+# Page ranges for different technique types
+TECHNIQUE_PAGE_RANGES = {
+    'fuinjutsu': (211, 232),
+    'taijutsu': (233, 258),
+    'ninjutsu': (259, 304),
+    'genjutsu': (305, 320),
+    'chakra_control': (321, 332),
+    'training': (333, 342),
+    'types_and_subtypes': (104, 105),
+}
+
+
+class Command(BaseCommand):
+    """Extract technique data from PDF using docling."""
+
+    help = 'Extract technique data from NarutoD20 PDF to markdown'
+
+    def add_arguments(self, parser):
+        parser.add_argument(
+            'pdf_path',
+            type=str,
+            nargs='?',
+            default='data_sources/pdf/narutod20_redux.pdf',
+            help='Path to PDF file (default: data_sources/pdf/narutod20_redux.pdf)'
+        )
+        parser.add_argument(
+            '--type',
+            type=str,
+            help=f'Extract specific technique type: {", ".join(TECHNIQUE_PAGE_RANGES.keys())}'
+        )
+        parser.add_argument(
+            '--pages',
+            type=str,
+            help='Page range to extract (format: START-END, e.g., 104-105)'
+        )
+        parser.add_argument(
+            '--output',
+            type=str,
+            help='Output file path (default: data_sources/extracted/techniques_TYPE_extracted.md)'
+        )
+        parser.add_argument(
+            '--all',
+            action='store_true',
+            help='Extract all technique types'
+        )
+
+    def handle(self, *args, **options):
+        """Execute the command."""
+        pdf_path = options['pdf_path']
+        technique_type = options.get('type')
+        pages = options.get('pages')
+        output_path = options.get('output')
+        extract_all = options.get('all', False)
+
+        # Initialize extractor
+        extractor = PDFExtractor()
+
+        # Extract all types
+        if extract_all:
+            self.stdout.write(self.style.SUCCESS('Extracting all technique types...'))
+            for tech_type in TECHNIQUE_PAGE_RANGES.keys():
+                if tech_type == 'types_and_subtypes':
+                    continue
+                try:
+                    self._extract_type(extractor, pdf_path, tech_type)
+                except Exception as e:
+                    self.stdout.write(
+                        self.style.ERROR(f'Error extracting {tech_type}: {e}')
+                    )
+            return
+
+        # Extract specific type
+        if technique_type:
+            self._extract_type(extractor, pdf_path, technique_type, output_path)
+            return
+
+        # Extract custom page range
+        if pages:
+            if not output_path:
+                raise CommandError('--output is required when using --pages')
+
+            try:
+                start, end = map(int, pages.split('-'))
+            except ValueError:
+                raise CommandError('Invalid page range format. Use: START-END (e.g., 104-105)')
+
+            try:
+                extractor.extract_pages(pdf_path, output_path, start, end)
+                self.stdout.write(
+                    self.style.SUCCESS(f'Extracted pages {start}-{end} to {output_path}')
+                )
+            except FileNotFoundError as e:
+                raise CommandError(str(e))
+            return
+
+        # No options provided - show help
+        self.stdout.write(
+            self.style.WARNING('Please specify --type, --pages, or --all')
+        )
+        self.print_help('manage.py', 'extract_pdf')
+
+    def _extract_type(
+        self,
+        extractor: PDFExtractor,
+        pdf_path: str,
+        technique_type: str,
+        output_path: str = None
+    ):
+        """
+        Extract a specific technique type.
+
+        Args:
+            extractor: PDFExtractor instance
+            pdf_path: Path to PDF file
+            technique_type: Type of technique to extract
+            output_path: Optional custom output path
+        """
+        if technique_type.lower() not in TECHNIQUE_PAGE_RANGES:
+            raise CommandError(
+                f'Unknown technique type: {technique_type}. '
+                f'Available types: {", ".join(TECHNIQUE_PAGE_RANGES.keys())}'
+            )
+
+        # Use default output path if not provided
+        if not output_path:
+            output_dir = 'data_sources/extracted'
+            os.makedirs(output_dir, exist_ok=True)
+            output_path = os.path.join(
+                output_dir,
+                f'techniques_{technique_type.lower()}_extracted.md'
+            )
+
+        try:
+            extractor.extract_technique_type(
+                pdf_path,
+                technique_type,
+                os.path.dirname(output_path),
+                TECHNIQUE_PAGE_RANGES
+            )
+            self.stdout.write(
+                self.style.SUCCESS(
+                    f'Extracted {technique_type} to {output_path}'
+                )
+            )
+        except (FileNotFoundError, ValueError) as e:
+            raise CommandError(str(e))

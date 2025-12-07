@@ -604,9 +604,9 @@ You may decide to have the subject become unable to make sense of any speech in 
 
 Genjutsu (Compulsion) [Mind-Affecting]
 
-Rank: 3 (D); Learn DC: 15, 1 success; Perform: 3 (DC 14); Time: Attack action; Components: C, H; Save: Will negates; CR: Yes; Cost: 2
+Rank: 3 (D); Learn DC: 15, 1 success; Perform: 3 (DC 14); Time: Attack action; Components: C, H; Save: Will negates; CR: Yes; Cost: 2 Range: Long; Target: One creature; Duration: 1m/level;
 
-Range: Long; Target: One creature; Duration: 1m/level; You make the target feel a sudden drop in morale, making it suffer a penalty to its next attack roll, ability, skill or initiative check equal to half your level, rounded down.
+You make the target feel a sudden drop in morale, making it suffer a penalty to its next attack roll, ability, skill or initiative check equal to half your level, rounded down.
 
 ## SHIMENUCHI (ATTACK FROM ALL SIDES)
 

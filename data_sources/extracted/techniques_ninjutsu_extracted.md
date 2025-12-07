@@ -630,8 +630,7 @@ Material Focus - 1 lb of earth, sand or mud nearby.
 
 Ninjutsu ( * ) [ * ]
 
-Rank: 12 (A); Learn DC: 26, 4 successes; Perform: 15 (DC 29); Time: Attack action; Components: H, E, Mas *; Range: Medium; Area: 15 ft. Burst *; Duration: Instant;
-Save: Reflex halves; CR: Yes; Cost: 11
+Rank: 12 (A); Learn DC: 26, 4 successes; Perform: 15 (DC 29); Time: Attack action; Components: H, E, Mas *; Range: Medium; Area: 15 ft. Burst *; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 11
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you launch a series of powerful missiles against up to 5 separate creatures or objects within the area, dealing 8d6 damage. This technique has the following variants, each of which requires you have learned at least 4 techniques of its subtype.
 
@@ -671,8 +670,7 @@ Material Focus - Varies (see above).
 
 Ninjutsu ( * ) [ * ]
 
-Rank: 10 (B); Learn DC: 23, 3 successes; Perform: 12 (DC 25); Time: Attack action; Components: H, E *;
-Range: 60 ft.; Area: Cone; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 8
+Rank: 10 (B); Learn DC: 23, 3 successes; Perform: 12 (DC 25); Time: Attack action; Components: H, E *; Range: 60 ft.; Area: Cone; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 8
 
 This technique works like Godai Taigeki: Shodan Jutsu, but has you fire a cone of elemental energies, dealing 6d6 damage of the appropriate type. This technique has the following variants.
 
@@ -691,8 +689,7 @@ Material Focus - Varies (see above).
 
 Ninjutsu ( * ) [ * ]
 
-Rank: 14 (S); Learn DC: 30, 5 successes; Perform: 18 (DC 34); Time: Attack action; Components: C, H, E *; Range: Long; Effect: Ray; Duration: Instant; 
-Save: Fortitude or Reflex partial *; CR: Yes; Cost: 15
+Rank: 14 (S); Learn DC: 30, 5 successes; Perform: 18 (DC 34); Time: Attack action; Components: C, H, E *; Range: Long; Effect: Ray; Duration: Instant; Save: Fortitude or Reflex partial *; CR: Yes; Cost: 15
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you fire a ray of concentrated elemental power, dealing 12d6 damage of the appropriate type if it hits. This technique has the following variants, each of which requires you have learned at least 6 techniques of its subtype.
 
@@ -709,8 +706,7 @@ Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 2
 
 Ninjutsu ( * ) [ * ]
 
-Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: H, E, Mas *; Range: Medium; 
-Targets: Two creatures within 15 ft. of each other; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 3
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: H, E, Mas *; Range: Medium; Targets: Two creatures within 15 ft. of each other; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 3
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you launch elemental projectiles, dealing 3d6 damage to the targets. The following variants exist:
 
@@ -890,7 +886,9 @@ Material Focus - At least 50 mL of water or non-hazardous, non-poisonous liquid 
 
 Ninjutsu (Hyouton) [Cold]
 
-Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: M, H; Range: Long; Area: 15 ft. square; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 12 When used, this Snow Country technique creates a massive tiger of ice and snow, which dives upon the area and deals 4d10 cold and 3d8 slashing damage.
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: M, H; Range: Long; Area: 15 ft. square; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 12
+
+When used, this Snow Country technique creates a massive tiger of ice and snow, which dives upon the area and deals 4d10 cold and 3d8 slashing damage.
 
 Expendable Components - At least 100 3  ft of ice or snow nearby.
 
@@ -2059,7 +2057,7 @@ Expendable Component - Some of the target's blood.
 
 ## KUCHIYOSE NO JUTSU (SUMMONING TECHNIQUE)
 
-Ninjutsu (Spacetime; Required Blood Pact (any) (f)) [Summoning]
+Ninjutsu (Spacetime; Requires Blood Pact (any) (f)) [Summoning]
 
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: One round; Components: C, H, M; Range: Close; Effect: One summoned creature; Duration: Instant (D) *; Cost: *
 
@@ -2494,8 +2492,9 @@ Expendable Components - 12 exploding tags.
 
 ## NINPOU: KUNAI JOUWANA (NINJA ART: GREATER KUNAI TRAP)
 
-Ninjutsu (Requires Knowledge (Ninja Lore) or Craft (Mechanical) 9 Ranks and Ninpou: Kunai Wana (t)) Rank: 6 (B); 
-Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: 5 Minutes *;
+Ninjutsu (Requires Knowledge (Ninja Lore) or Craft (Mechanical) 9 Ranks and Ninpou: Kunai Wana (t))
+
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: 5 Minutes *;
 
 As Ninpou: Kunai Wana. You set a Greater Kunai Trap instead.
 

@@ -59,7 +59,11 @@ class TechniqueListView(ListView):
         # Add current filter/sort values
         context['current_type'] = self.request.GET.get('type', '')
         context['current_subtype'] = self.request.GET.get('subtype', '')
-        context['current_rank'] = self.request.GET.get('rank', '')
+
+        # Convert rank to int for proper comparison in template
+        rank_param = self.request.GET.get('rank', '')
+        context['current_rank'] = int(rank_param) if rank_param else ''
+
         context['current_search'] = self.request.GET.get('search', '')
         context['current_order'] = self.request.GET.get('order_by', 'name')
         context['current_direction'] = self.request.GET.get('direction', 'asc')
