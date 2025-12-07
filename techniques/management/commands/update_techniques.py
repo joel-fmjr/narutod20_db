@@ -17,6 +17,7 @@ PARSER_MAP = {
     'chakra_control': 'techniques.services.chakra_control_parser.ChakraControlParser',
     'training': 'techniques.services.training_parser.TrainingParser',
     'hijutsu_kinjutsu': 'techniques.services.hijutsu_kinjutsu_parser.HijutsuKinjutsuParser',
+    'lost_hijutsu_kinjutsu': 'techniques.services.lost_hijutsu_kinjutsu_parser.LostHijutsuKinjutsuParser',
 }
 
 
