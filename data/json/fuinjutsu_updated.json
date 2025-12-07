@@ -41,8 +41,8 @@
       "Cold"
     ],
     "requires": "",
-    "rank": "",
-    "complexity": "",
+    "rank": 4,
+    "complexity": "C",
     "learn_dc": "",
     "learn_successes": "",
     "perform": 5,

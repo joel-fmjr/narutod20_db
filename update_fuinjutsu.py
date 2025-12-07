@@ -414,8 +414,8 @@ def convert_markdown_to_json(md_techniques: Dict[str, Dict]) -> List[Dict]:
 
 def main():
     """Main function."""
-    md_file = 'techniques_fuinjutsu_extracted.md'
-    output_file = 'fuinjutsu_updated.json'
+    md_file = 'data/extracted/techniques_fuinjutsu_extracted.md'
+    output_file = 'data/json/fuinjutsu_updated.json'
 
     print("Step 1: Parsing Fuinjutsu from markdown...")
     md_techniques = parse_fuinjutsu_from_markdown(md_file)

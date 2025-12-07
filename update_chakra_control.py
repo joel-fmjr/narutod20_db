@@ -327,8 +327,8 @@ def convert_markdown_to_json(md_techniques: Dict[str, Dict]) -> List[Dict]:
 
 def main():
     """Main function."""
-    md_file = 'techniques_chakra_control_extracted.md'
-    output_file = 'chakra_control_updated.json'
+    md_file = 'data/extracted/techniques_chakra_control_extracted.md'
+    output_file = 'data/json/chakra_control_updated.json'
 
     print("Step 1: Parsing Chakra Control from markdown...")
     md_techniques = parse_chakra_control_from_markdown(md_file)

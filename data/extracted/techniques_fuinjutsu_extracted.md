@@ -13,7 +13,7 @@ Expendable Component – One advanced seal.
 
 Fuinjutsu (Advanced Seal) [Cold]
 
-Rank 4: DC: 17, 2 successes; Perform: 5 (DC 17); Time: attack action; Components: C, E, X; Target: One creature per dagger; Duration: Instant; Save: None; CR: Yes; Cost: 2
+Rank 4 (C); DC: 17, 2 successes; Perform: 5 (DC 17); Time: attack action; Components: C, E, X; Target: One creature per dagger; Duration: Instant; Save: None; CR: Yes; Cost: 2
 
 You throw an advanced seal at your target, which transforms into a shard of ice mid-throw. Make a ranged attack roll with a +1 bonus. The shard deals 1d4+2 cold damage on hit.
 

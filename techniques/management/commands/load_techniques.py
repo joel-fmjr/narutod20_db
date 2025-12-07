@@ -13,7 +13,7 @@ class Command(BaseCommand):
             type=str,
             default='training_updated.json',
             nargs='?',
-            help='Path to the JSON file containing techniques'
+            help='Filename of the JSON file (in data/json/ directory)'
         )
         parser.add_argument(
             '--all',
@@ -162,4 +162,7 @@ class Command(BaseCommand):
         else:
             # Load single file
             json_file = options['json_file']
+            # If it's just a filename, prepend data/json/ directory
+            if '/' not in json_file:
+                json_file = f'data/json/{json_file}'
             self.load_file(json_file)
