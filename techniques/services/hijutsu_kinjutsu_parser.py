@@ -123,7 +123,7 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
             # Use uppercase name as key
             techniques[technique_name.upper()] = technique_data
 
-        print(f"Parsed {len(techniques)} Hijutsu/Kinjutsu techniques from markdown")
+        print(f"Parsed {len(techniques)} {self.technique_type} techniques from markdown")
         return techniques
 
     def _parse_type_line(self, type_line: str, technique_data: Dict):
