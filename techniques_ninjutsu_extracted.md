@@ -526,9 +526,9 @@ Material Focus - One or more needles.
 
 Ninjutsu
 
-Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 sonal; Duration: 1m/level; Cost: 1
+Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: One round; Components: H; Range: Personal; Duration: 1m/level; Cost: 1
 
-(DC 12); Time: One round; Components: H; Range: PerYou gather Chakra into your eyes and gain low-light vision.
+You gather Chakra into your eyes and gain low-light vision.
 
 ## FUROUFUSHI NO JUTSU (PERPETUAL YOUTH TECHNIQUE)
 
@@ -729,9 +729,7 @@ Material Focus - Varies (see above).
 
 Ninjutsu ( * ) [ * ]
 
-Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: H, E *;
-
-Range: Medium; Area: 10 ft. Burst; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 4
+Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: H, E *; Range: Medium; Area: 10 ft. Burst; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 4
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you launch an orb of elemental force, dealing 4d6 damage. This technique has the following variants:
 
@@ -898,7 +896,9 @@ Expendable Components - At least 100 3  ft of ice or snow nearby.
 
 Ninjutsu (Raiton) [Electric]
 
-Rank: 1 (E); Learn DC: 12, 1 success; Perform: 11 (DC 11); Time: Attack action; Components: C, H; Range: Melee touch; Target: One living creature; Duration: Instant; Save: Fortitude negates; CR: Yes; Cost: 2 You touch the target and temporarily shortcircuit it's optic nerve, causing it to be blinded for 1 round.
+Rank: 1 (E); Learn DC: 12, 1 success; Perform: 11 (DC 11); Time: Attack action; Components: C, H; Range: Melee touch; Target: One living creature; Duration: Instant; Save: Fortitude negates; CR: Yes; Cost: 2
+
+You touch the target and temporarily shortcircuit it's optic nerve, causing it to be blinded for 1 round.
 
 ## HENGE NO JUTSU (TRANSFORMATION TECHNIQUE)
 
@@ -1524,9 +1524,9 @@ If the location is already occupied (by a creature, object or structure), you ap
 
 Ninjutsu (Spacetime; Requires Chakra Control 12 ranks, Ninjutsu 12 ranks, Retrieval Expert (f), Jigen Ugoku no Jutsu (t) and 3 other Spacetime techniques) [Teleportation]
 
-Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: One round; Components: C, H, Mob; Range: Touch *; Target: One creature; Duration: Instant;
+Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: One round; Components: C, H, Mob; Range: Touch *; Target: One creature; Duration: Instant; Save: Will negates (unwilling); CR: Yes; Cost: 10
 
-Save: Will negates (unwilling) CR: Yes; Cost: 10 The target is teleported anywhere within Medium range, following the same limitations as Jigen Ugoku no Jutsu regarding moving through obstacles and potentially taking damage (above). The subject cannot be teleported underground if there is no space for it to appear.
+The target is teleported anywhere within Medium range, following the same limitations as Jigen Ugoku no Jutsu regarding moving through obstacles and potentially taking damage (above). The subject cannot be teleported underground if there is no space for it to appear.
 
 ## JIKUUKAN ROKEN (SPACETIME DETECTION)
 
@@ -2344,9 +2344,9 @@ This technique gains a descriptor based on the damage type gained.
 Ninjutsu (Hyouton) [Cold]
 
 Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Attack action; Components: C, H;
-Range: Touch; Target: One living creature; Duration: 1
+Range: Touch; Target: One living creature; Duration: 1 Minute; Save: Fortitude negates; CR: Yes; Cost: 1
 
-Minute; Save: Fortitude negates; CR: Yes; Cost: 1 The subject takes 1 cold damage and takes a -1 penalty to Strength and Dexterity-based skill checks for 1 minute. If the target recovers HP due to any Medical technique, the penalty is removed.
+The subject takes 1 cold damage and takes a -1 penalty to Strength and Dexterity-based skill checks for 1 minute. If the target recovers HP due to any Medical technique, the penalty is removed.
 
 ## NAWANUKE NO JUTSU (ESCAPING TECHNIQUE)
 
@@ -3447,7 +3447,9 @@ Using a large amount of Chakra, you can intensify the power of an existing storm
 
 Ninjutsu (Katon) [Fire]
 
-Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Attack action; Components: H; Range: Melee Touch; Target: One creature or object; Duration: Instant *; Save: Reflex negates *; CR: Yes; Cost: 2 This is among the most basic of Katon techniques, often used to light fires when circumstances would otherwise make that difficult. The target takes 1 fire damage, and will catch fire for 1d4 rounds. A successful Reflex save negates both. Objects do not get a save, and will burn until they are completely consumed or until the fire is extinguished.
+Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: Attack action; Components: H; Range: Melee Touch; Target: One creature or object; Duration: Instant *; Save: Reflex negates *; CR: Yes; Cost: 2
+
+This is among the most basic of Katon techniques, often used to light fires when circumstances would otherwise make that difficult. The target takes 1 fire damage, and will catch fire for 1d4 rounds. A successful Reflex save negates both. Objects do not get a save, and will burn until they are completely consumed or until the fire is extinguished.
 
 ## TANCHI NO SHIKAI (DETECTION FIELD)
 

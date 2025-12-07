@@ -1594,7 +1594,7 @@
     "perform_dc": 12,
     "time": "One round",
     "components": "H",
-    "range": "PerYou gather Chakra into your eyes and gain low-light vision.",
+    "range": "Personal",
     "target": "",
     "effect": "",
     "area": "",
@@ -1602,7 +1602,7 @@
     "save": "",
     "cr": "",
     "cost": 1,
-    "description": "",
+    "description": "You gather Chakra into your eyes and gain low-light vision.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -2491,7 +2491,7 @@
     "save": "Fortitude negates",
     "cr": "Yes",
     "cost": 2,
-    "description": "",
+    "description": "You touch the target and temporarily shortcircuit it's optic nerve, causing it to be blinded for 1 round.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -4201,10 +4201,10 @@
     "effect": "",
     "area": "",
     "duration": "Instant",
-    "save": "Will negates (unwilling) CR: Yes",
+    "save": "Will negates (unwilling)",
     "cr": "Yes",
     "cost": 10,
-    "description": "",
+    "description": "The target is teleported anywhere within Medium range, following the same limitations as Jigen Ugoku no Jutsu regarding moving through obstacles and potentially taking damage (above). The subject cannot be teleported underground if there is no space for it to appear.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -6544,7 +6544,7 @@
     "save": "Fortitude negates",
     "cr": "Yes",
     "cost": 1,
-    "description": "",
+    "description": "The subject takes 1 cold damage and takes a -1 penalty to Strength and Dexterity-based skill checks for 1 minute. If the target recovers HP due to any Medical technique, the penalty is removed.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
@@ -9493,7 +9493,7 @@
     "save": "Reflex negates *",
     "cr": "Yes",
     "cost": 2,
-    "description": "",
+    "description": "This is among the most basic of Katon techniques, often used to light fires when circumstances would otherwise make that difficult. The target takes 1 fire damage, and will catch fire for 1d4 rounds. A successful Reflex save negates both. Objects do not get a save, and will burn until they are completely consumed or until the fire is extinguished.",
     "mastery": "",
     "material_focus": "",
     "empower": ""
