@@ -16,11 +16,12 @@ TECHNIQUE_PAGE_RANGES = {
     'ninjutsu': (149, 207),
     'taijutsu': (211, 232),
     'training': (234, 237),
-    'hijutsu/kinjutsu': (258, 265),
-    'lost_hijutsu/kinjutsu': (265, 277),
-    'clan_org_hijutsu/kinjutsu': (277, 307),
+    'special_styles_and_schools': (239, 250),
+    'hijutsu_kinjutsu': (258, 265),
+    'lost_hijutsu_kinjutsu': (265, 277),
+    'clan_org_hijutsu_kinjutsu': (277, 307),
+    'clone_techniques': (307, 310),
 }
-
 
 class Command(BaseCommand):
     """Extract technique data from PDF using docling."""

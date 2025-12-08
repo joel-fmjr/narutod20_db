@@ -68,10 +68,6 @@ Rank: 11 (S); Learn DC: 27, 7 successes; Perform: 15 (DC 31); Time: 1 minute; Co
 
 1d6 Minutes after this technique is used outside, clouds form over the area and pouring rain falls down.
 
-## KASUMI BUNSHIN NO JUTSU (MIST REPLICATION TECHNIQUE)
-
-See Clone Techniques, p307.
-
 ## KOURYUU NO JUTSU (RAIN DRAGON TECHNIQUE)
 
 Ninjutsu (Suiton) [Poison, Water, Amegakure Kinjutsu]
@@ -103,7 +99,6 @@ Ninjutsu (Suiton) [Water, Amegakure Hijutsu]
 Rank: 7 (B); Learn DC: 21, 4 successes; Perform: 9 (DC 22); Time: Full-round action; Components: C, H; Range: Medium; Area: 40 ft radius, 80 ft high Cylinder; Duration: Instant; Save: Fortitude halves *; Cost: 7
 
 Rainfall within the area turns to iron for a short time, dealing 6d8 damage to all creatures and structures in the area (if there is no rain, nothing happens). Structures cannot make a save for half damage, and they take double damage if their entire width is encompassed by the area.
-
 
 ## NINPOU: SHIGAI KAIJIN (NINJA ART: BODY DESTRUCTION)
 
@@ -217,7 +212,7 @@ Material Focus - At least 60 L of water nearby.
 
 Fuinjutsu [Hyuuga Clan Kinjutsu]
 
-Rank: 12 (S); Learn DC: 28, 7 successes; Perform: 16 (DC 32); Time: 1 Hour; Components: C, H, M; Range: 5 ft; Target: One willing creature; Duration: Permanent; Save: Will negates (unwilling) CR: Yes; Cost: 22
+Rank: 12 (S); Learn DC: 28, 7 successes; Perform: 16 (DC 32); Time: 1 Hour; Components: C, H, M; Range: 5 ft; Target: One willing creature; Duration: Permanent; Save: Will negates (unwilling) CR: Yes; Cost: 22 
 
 This powerful seal is used by the main house of the Hyuuga clan, to brand those of the branch house, serving to keep them in check by allowing a sufficiently skilled member of the main house to use Rakuinshou no Kizu to cause pain or even death. Upon completion, the target is fatigued for 2d6+2 hours.
 
@@ -270,10 +265,6 @@ Rank: 1 (D); Learn DC: 13, 2 successes; Perform: 1 (DC 12); Time: Swift action; 
 
 You enter a special fighting stance, and gain a +2 competence bonus to unarmed damage rolls.
 
-## ISHI BUNSHIN NO JUTSU (STONE REPLICATION TECHNIQUE)
-
-See Clone Techniques, p307.
-
 ## DAISUKEBEI NO KAZE (WIND OF THE GREAT LECHER)
 
 Ninjutsu (Fuuton) [Jiraiya Kinjutsu, Wind]
@@ -284,7 +275,7 @@ This supremely perverted technique has been forbidden by many a women's rights o
 
 ## ENKA RASENGAN (BLAZING FIRE SPIRAL BLAST)
 
-Ninjutsu (Katon; Requires Rasengan (t)) [Fire. Jiraiya Hijutsu]
+Ninjutsu (Katon; Requires Rasengan (t)) [Fire, Jiraiya Hijutsu]
 
 Rank: 6 (B); Learn DC: 20, 4 successes; Perform: 8 (DC 21); Time: Move action; Components: C, S; Range: Personal; Effect: Enhances a held Rasengan; Duration: Instant; Cost: 4
 
@@ -322,7 +313,7 @@ Empower - Spend 4 Chakra to increase the damage to 4d10 cold damage.
 
 Ninjutsu (Hyouton) [Cold, Kazahana Clan Hijutsu]
 
-Rank: 7 (B); Learn DC: 21, 4 successes; Perform: 9 (DC 22); Time: Attack action; Components: E, H; Range: Close; Area: 15 ft wide, 30 ft high Cylinder; Duration: Instant; Save: Fortitude halves; CR: Yes; Cost: 8
+Rank: 7 (B); Learn DC: 21, 4 successes; Perform: 9 (DC 22); Time: Attack action; Components: E, H; Range: Close; Area: 15 ft wide, 30 ft high Cylinder; Duration: Instant; Save: Fortitude halves; CR: Yes; Cost: 8 
 
 Two ice dragons circle the area, creating a small tornado of freezing cold that deals 6d6 cold damage to creatures within the area.
 
@@ -337,7 +328,6 @@ Rank: 6 (B); Learn DC: 20, 5 successes; Perform: 8 (DC 21); Time: One round; Com
 You touch a creature of the same size category as you, allowing your body to morph into an exact replica as you assume the target's appearance, voice and scent, and your Chakra signature seems identical to the target, though any item or ability requiring the target's Chakra Signature will not work for you. You may suffer penalties if they are missing a limb you would ordinarily have, but do not gain any ability scores or special benefits from their shape.
 
 While transformed, your body is less resistant to pain, incurring a -2 penalty to Fortitude saves and reducing your MAS by 15 (if it was 50) or 5. Creatures that can See (Through) Chakra can make a Spot check (DC 25) to see a pattern of Chakra around you, after which a Ninjutsu check (DC 21) identifies it as a transformation technique.
-
 
 ## KETSUYOUJUTSU: ANSHI (BLOOD SORCERY: NIGHT VISION)
 
@@ -529,7 +519,7 @@ Expendable Components - A special concoction, composed of your blood, mixed with
 
 Fuinjutsu (Requires Blood Mage (f)) [Lost Kinjutsu]
 
-Rank: 3 (C); Learn DC: 16, 4 successes; Perform: 4 (DC 16); Time: 10 Minutes;Components: C, H, F, XP; Effect: A dagger of power; Save: None (object); Cost: 10
+Rank: 3 (C); Learn DC: 16, 4 successes; Perform: 4 (DC 16); Time: 10 Minutes; Components: C, H, F, XP; Effect: A dagger of power; Save: None (object); Cost: 10
 
 This technique is the most basic among Blood Sorcery techniques, and creates a special dagger infused with your essence called a dagger of power, which is required for almost all other Blood Sorcery techniques. The dagger used becomes host to part of your vital essence, and anyone other than you holding it suffers a negative level until it releases the weapon (level 1 characters take 2 Constitution damage while holding it). The weapon will not be receptive to any further weapon seals, and only you can use it to perform Blood Sorcery techniques with.
 
@@ -553,15 +543,11 @@ Empower - Spend double the Chakra and double the damage dealt to you to double t
 
 Material Focus - A dagger of power to carve the seals.
 
-## MIZU BUNSHIN NO JUTSU (WATER REPLICATION TECHNIQUE)
-
-See Clone Techniques, p307.
-
 ## GOUKEN OUGI: OMOTE RENGE (IRON FIST SECRET SKILL: INITIAL LOTUS)
 
 Taijutsu (Strike; Requires Kage Buyou (t)) [Kick or Punch, Konoha Kinjutsu]
 
-Rank: 6 (A); Learn DC: 21, 6 successes; Perform: 9 (DC 23); Time: Full-round action; Components: Mob; Range: Melee Attack; Target: One creature; Duration:Instant; Save: Fortitude partial; Cost: 8
+Rank: 6 (A); Learn DC: 21, 6 successes; Perform: 9 (DC 23); Time: Full-round action; Components: Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 8
 
 This technique must be used after successfully knocking a target into the air with Kage Buyou. Make an unarmed attack against the target, which gains a critical threat range increase of +1 and deals triple damage on hit. If hit, the target is stunned for 1d6 rounds (Fortitude negates), is thrown down to the ground and knocked prone, and may not make a Tumble check to reduce or avoid fall damage.
 
@@ -715,10 +701,6 @@ This technique can only be used on a creature that you are currently in a grappl
 
 If the target fails, numerous snakes are summoned inside your body, which will burst out and bite the target. If the target fails it's save, it is reduced to -10 HP and will die. Otherwise, the target suffers 6d4 piercing damage and must make a Fortitude save against the snakes' poison (DC 18, primary and secondary damage 1d4 Constitution). Regardless of the outcome, you (the user) will die.
 
-## TAJUU KAGE BUNSHIN NO JUTSU (MULTIPLE SHADOW REPLICATION TECHNIQUE)
-
-See Clone Techniques, p307.
-
 ## KAIGAN (EYES OF DIVINATION)
 
 Ninjutsu (Requires Eyes of Divination (f)) [Kumogakure Kinjutsu]
@@ -762,10 +744,6 @@ Rank: 9 (S); Learn DC: 25, 7 successes; Perform: 13 (DC 29); Time: Attack action
 This secret technique was widely used during the civil war in Kumogakure and the Thunder Country. Creatures caught in the area are struck by a bolt of lightning that deals 8d8 electric damage and applies a brand to them in the form of the Seal of Heaven (Ten no In), placed on their forehead. A successful Reflex save halves the damage and avoids the brand.
 
 A branded creature suffers 1 damage per minute, and becomes immune to any Medical technique of Rank 9 or lower. The brand persists for 1 hour per level. If a branded creature dies, the brand becomes permanent and cannot be removed.
-
-## YUKI BUNSHIN NO JUTSU (SNOW REPLICATION TECHNIQUE)
-
-See Clone Techniques, p307.
 
 ## KUSA KASUI NO JUTSU (GRASS SPIKES TECHNIQUE)
 
@@ -829,7 +807,7 @@ Each round on your turn, creatures in the area that aren't entangled by this tec
 
 Ninjutsu [Kusagakure Hijutsu]
 
-Rank: 4 (B); Learn DC: 18, 4 successes; Perform: 6 (DC 19); Time: Attack action; Components: H; Range: Medium; Area: 30 ft Emanation (S) *; Duration: Concentration, plus 1 round; Save: Reflex halves; Cost: 7 
+Rank: 4 (B); Learn DC: 18, 4 successes; Perform: 6 (DC 19); Time: Attack action; Components: H; Range: Medium; Area: 30 ft Emanation (S) *; Duration: Concentration, plus 1 round; Save: Reflex halves; Cost: 7
 
 You center this technique on a living tree that still has plenty of leaves. You imbue the foliage with Chakra, turning the leaves hard and sharp and having them fall down, dealing 3d4+1 slashing damage each round. After the technique finishes, the tree is left completely devoid of foliage.
 
@@ -1131,7 +1109,7 @@ Material Focus - A worn sound amplifier.
 
 Taijutsu (Strike; Requires Gatotsu: Isshiki (5), Gatotsu: Nishiki (5) and Gatotsu: Sanshiki (3)) [Armed, Saitou Hajime Hijutsu]
 
-Rank: 9 (A); Learn DC: 24, 5 successes; Perform: 12 (DC 26); Time: Attack action; Components: E, F, Mob, Mas; Range: Melee Attack; Target: One creature; Dura- tion: Instant; Save: Fortitude partial; Cost: 6 
+Rank: 9 (A); Learn DC: 24, 5 successes; Perform: 12 (DC 26); Time: Attack action; Components: E, F, Mob, Mas; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 6
 
 You make a melee attack with your held weapon, which deals an additional 3d6 damage. If hit, the target must make a save to avoid being knocked back 15 ft. If the target impacts a solid object, both it and the object suffer 1d6 damage for every 15 ft of the knockback effect, and the target falls prone.
 
@@ -1277,7 +1255,7 @@ As an instant action at any time, you can shatter one or more squares of the pri
 
 Ninjutsu [Sunagakure Kinjutsu]
 
-Rank: 7 (B); Learn DC: 21, 5 successes; Perform: 9(DC 22); Time: One round; Components: C, H, X; Range: 100 ft/level; Effect: One artificial eye; Duration: 1m/level (D); Cost: 4
+Rank: 7 (B); Learn DC: 21, 5 successes; Perform: 9 (DC 22); Time: One round; Components: C, H, X; Range: 100 ft/level; Effect: One artificial eye; Duration: 1m/level (D); Cost: 4
 
 Infusing a small bit of sand or dirt with Chakra, it forms into an eye that can see up to 150 ft away using normal vision and your Spot check modifier, though you suffer a -4 penalty to Spot checks while it is active (penalty does not affect the eye's spot check modifier).
 
@@ -1591,9 +1569,7 @@ Expendable Component - One advanced seal.
 
 ## SAKURA KAIHOU NO JUTSU (CHERRY BLOSSOM ESCAPE TECHNIQUE)
 
-Genjutsu (Phantasm)
-
-[Mind-Affecting, Yuuhi Kurenai Hijutsu]
+Genjutsu (Phantasm) [Mind-Affecting, Yuuhi Kurenai Hijutsu]
 
 Rank: 6 (S); Learn DC: 22, 6 successes; Perform: 10 (DC 26); Time: Attack action; Components: S; Area: 15 ft Spread centered on you *; Duration: 1r/level (D); Save: Will disbelieves; Cost: 5
 
