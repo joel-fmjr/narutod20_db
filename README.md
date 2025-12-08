@@ -15,13 +15,13 @@ A Django web application for browsing and filtering Naruto D20 tabletop RPG tech
 ### Prerequisites
 
 - Python 3.13+
-- `uv` package manager (or pip)
+- `uv` package manager
 
 ### Installation
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/joel-fmjr/narutod20_db.git
 cd techniques_db
 ```
 
