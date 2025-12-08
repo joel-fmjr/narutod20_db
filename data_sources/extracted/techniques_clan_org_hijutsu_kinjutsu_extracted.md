@@ -62,7 +62,9 @@ Mastery - The first four steps increase the range by 5 ft each. The fifth step a
 
 ## AME NO KISEKI (MIRACLE OF RAIN)
 
-Ninjutsu (Suiton) [Water, Amegakure Kinjutsu] Rank: 11 (S); Learn DC: 27, 7 successes; Perform: 15 (DC 31); Time: 1 minute; Components: C, H; Range: Long; Area: 500 ft Spread; Duration: 30 min/level (D); Save: None; Cost: 16
+Ninjutsu (Suiton) [Water, Amegakure Kinjutsu]
+
+Rank: 11 (S); Learn DC: 27, 7 successes; Perform: 15 (DC 31); Time: 1 minute; Components: C, H; Range: Long; Area: 500 ft Spread; Duration: 30 min/level (D); Save: None; Cost: 16
 
 1d6 Minutes after this technique is used outside, clouds form over the area and pouring rain falls down.
 
