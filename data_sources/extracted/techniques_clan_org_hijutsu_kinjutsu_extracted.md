@@ -42,7 +42,7 @@ You temporarily increase the size of your arm or leg to deliver a powerful strik
 
 Ninjutsu (Requires Baika no Jutsu (t)) [Akimichi Clan Hijutsu]
 
-Rank: 9 (B); Learn DC: 23, 4 successes; Perform: 11 (DC 24); Time: One round; Components: C, H; Range: Personal; Duration: 1r/level (D); Cost: 18;
+Rank: 9 (B); Learn DC: 23, 4 successes; Perform: 11 (DC 24); Time: One round; Components: C, H; Range: Personal; Duration: 1r/level (D); Cost: 18
 
 This technique is simply a more extreme version of Baika no Jutsu and functions identically to it, with the following exceptions:
 
@@ -88,7 +88,7 @@ The target must be reasonably wet (such as standing in the rain) or immersed in 
 
 Ninjutsu (Suiton) [Acid, Amegakure Hijutsu, Water]
 
-Rank: 5 (B); Learn DC: 19, 4 successes; Perform: 7 (DC 20); Time: Attack action; Components: C, H; Range: Medium; Area: 20 ft radius, 40 ft high Cylinder; Duration: Instant; Save: *; CR: Yes; Cost: 6 
+Rank: 5 (B); Learn DC: 19, 4 successes; Perform: 7 (DC 20); Time: Attack action; Components: C, H; Range: Medium; Area: 20 ft radius, 40 ft high Cylinder; Duration: Instant; Save: *; CR: Yes; Cost: 6
 
 This technique can only be used if it is raining within the area of effect, and it turns the rain into acid for a short time, dealing 4d6 acid damage to creatures and structures in the area. Structures take double damage, and creatures can make a save for half damage.
 
@@ -285,9 +285,9 @@ You infuse a held Rasengan with fire Chakra, turning it into a fierce, blazing o
 
 Ninjutsu [Jiraiya Hijutsu]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H;
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H; Range: Personal; Duration: 1r/level (D); Cost: 6
 
-Range: Personal; Duration: 1r/level (D); Cost: 6 Your hair hardens and expands, encasing you in a protective shell granting you a +4 natural armor bonus to Defense. Any creature in your square takes 2d6 piercing damage. If a creature misses you with an unarmed attack, natural melee weapon, or a Small or smaller melee weapon, it suffers 2d6 piercing damage.
+Your hair hardens and expands, encasing you in a protective shell granting you a +4 natural armor bonus to Defense. Any creature in your square takes 2d6 piercing damage. If a creature misses you with an unarmed attack, natural melee weapon, or a Small or smaller melee weapon, it suffers 2d6 piercing damage.
 
 While encased, you cannot attack or perform techniques, but you can make a touch attack when you move through an occupied square to deal 2d6 piercing damage.
 
@@ -819,7 +819,7 @@ Rank: 6 (B); Learn DC: 20, 4 successes; Time: Attack action; Components: C; Rang
 
 You open and close the Heal Gate quickly, and are granted a burst of energy that allows you to ignore the fatigued and exhausted conditions, as well as granting you 2d6+2 temporary HP. This technique's effects are not cumulative. If used while the technique is still active, it does not refresh the duration.
 
-## TAIJUTSU: GOUKEN OUGI – ASA KUJAKU (TAIJUTSU: IRON FIST SECRET SKILL – MORNING PEACOCK)
+## TAIJUTSU: GOUKEN OUGI - ASA KUJAKU (TAIJUTSU: IRON FIST SECRET SKILL - MORNING PEACOCK)
 
 Taijutsu (Strike; Requires Hachimon Tonkou (f)) [Kick or Punch, Maito Gai Hijutsu]
 
@@ -891,7 +891,7 @@ Material Focus - A held weapon.
 
 Ninjutsu (Suiton) [Water, Mibu Clan Kinjutsu]
 
-Rank: 8 (A); Learn DC: 23, 6 successes; Perform: 11 (DC 25); Time: Full-round action; Components: E, F, Mas; Range: Close; Target: Up to seven creatures *; Duration: Instant; Save: Fortitude partial *; Cost: 16
+Rank: 8 (A); Learn DC: 23, 6 successes; Perform: 11 (DC 25); Time: Full-round action; Components: E, F, Mas; Range: Close; Target: Up to seven creatures *; Duration: Instant; Save: Fortitude partial *; Cost: 16 
 
 You send forth seven water dragons as you swing your weapon. Make seven melee attacks with your held weapon, taking a -5 penalty to hit. The attacks can be divided among up to seven creatures within range, deal half weapon damage as water damage and cannot score a critical hit. A creature hit by one or more dragons suffers 1d6 water damage for each dragon that hit it (Fortitude negates).
 
@@ -1121,7 +1121,7 @@ Mastery - Each step grants you a +2 bonus to Strength checks made to maintain yo
 
 Material Focus - A held piercing or slashing weapon.
 
-## HOKAGE IZOU HIJUTSU: KUBIKIRI SHURIKEN – NIHAN! (HOKAGE'S SECRET LEGACY TECHNIQUE: DECAPITATING SHURIKEN – MARK II!)
+## HOKAGE IZOU HIJUTSU: KUBIKIRI SHURIKEN - NIHAN! (HOKAGE'S SECRET LEGACY TECHNIQUE: DECAPITATING SHURIKEN - MARK II!)
 
 Ninjutsu (Requires Kubikiri Shuriken no Jutsu (3)) [Sandaime Hokage Hijutsu]
 
@@ -1141,9 +1141,7 @@ Material Focus: 1 Shuriken per attack.
 
 Fuinjutsu [Shodaime Hokage Hijutsu]
 
-Rank: 13 (SS); Learn DC: 30, 7 successes; Perform: 18 (DC 38); Time: One round; Components: C, H, M;
-
-Range: Close; Target: One Demonic creature; Duration: Instant or Concentration (up to 5r); Save: Will negates (unwilling); CR: Yes; Cost: 24
+Rank: 13 (SS); Learn DC: 30, 7 successes; Perform: 18 (DC 38); Time: One round; Components: C, H, M; Range: Close; Target: One Demonic creature; Duration: Instant or Concentration (up to 5r); Save: Will negates (unwilling); CR: Yes; Cost: 24
 
 You attempt to seal the qualities of demonic Chakra that make the target frenzied. You scribe a seal on your palm and thrust it towards the target, prematurely ending any rage or frenzy effect it may be affected by.
 
@@ -1297,9 +1295,7 @@ Material Focus - At least 10 Litres of water nearby.
 
 ## TENSHUNREIKEN (HEAVENLY SPIRITUAL FIST)
 
-Ninjutsu (Raiton)
-
-[Electric, Sonic, Tenshunreiken Clan Hijutsu]
+Ninjutsu (Raiton) [Electric, Sonic, Tenshunreiken Clan Hijutsu]
 
 Rank: 11 (A); Learn DC: 26, 5 successes; Perform: 14 (DC 28); Time: Attack action; Components: E, H; Range: Melee Touch; Target: One creature; Duration: Instant *; Save: Fortitude partial; CR: Yes; Cost: 10
 
@@ -1327,7 +1323,7 @@ The fifth step requires ECL 12 to achieve, and allows you to ignore any hardness
 
 ## SENNINRIKI (STRENGTH OF A THOUSAND)
 
-Taijutsu (Strike; Requires Chakra Control 18 ranks, Power Attack (f) and Kairiki (5)) [Tsunade Hijutsu]
+Taijutsu (Strike; Requires Chakra Control 18 ranks, Power Attack (f) and Kairiki (5)) [Tsunade Hijutsu] 
 
 Rank: 12 (A); Learn DC: 27, 5 successes; Perform: 15 (DC 29); Time: Attack or instant action *; Components: C, E, Mas; Range: *; Target: *; Duration: 2 Rounds *; Save: Fortitude partial *; Cost: 5
 
@@ -1391,7 +1387,7 @@ Material Focus - The weapon with a containment seal.
 
 ## CHIDORI SENBON (THOUSAND BIRDS NEEDLES)
 
-Ninjutsu (Raiton; Requires Chakra Control 15 ranks and Chidori (5)) [Electric, Uchiha Sasuke Hijutsu]
+Ninjutsu (Raiton; Requires Chakra Control 15 ranks and Chidori (5)) [Electric, Uchiha Sasuke Hijutsu] 
 
 Rank: 3 (S); Learn DC: 19, 6 successes; Perform: 7 (DC 23); Time: Attack action; Components: C, Mob, E; Range: Close; Target: One creature per needle; Duration: Instant; CR: Yes; Cost: 3
 
@@ -1421,7 +1417,7 @@ This technique creates the Kuroi Rasengan only, and it can then be used to attac
 
 Empower - Spend 1 Chakra to increase the damage by 1d8+1, up to 16d8+16 total. Every 2 additional dice, increase the Perform Requirements by 1.
 
-## NARUTO RYU: SENJUTSU – HIRYAKU (NARUTO STYLE: TACTICS – EVASIVE MANEUVER) 
+## NARUTO RYU: SENJUTSU - HIRYAKU (NARUTO STYLE: TACTICS - EVASIVE MANEUVER)
 
 Ninjutsu (Requires Kage Bunshin no Jutsu (t)) [Uzumaki Naruto Hijutsu]
 

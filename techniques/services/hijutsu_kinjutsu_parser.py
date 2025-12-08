@@ -48,13 +48,24 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
             # Find type line - first non-empty line after name
             type_line = ""
             type_line_idx = -1
+            is_reference_technique = False
+
             for i, line in enumerate(lines[1:], 1):
                 if line.strip():
                     type_line = line.strip()
                     type_line_idx = i
+
+                    # Check if this is a reference technique (e.g., "See Clone Techniques, p307.")
+                    if type_line.startswith('See '):
+                        is_reference_technique = True
+                        technique_data['description'] = type_line
+                        technique_data['type'] = ''
+                        technique_data['subtype'] = ''
+                        technique_data['descriptors'] = []
+
                     break
 
-            if type_line:
+            if type_line and not is_reference_technique:
                 self._parse_type_line(type_line, technique_data)
                 technique_data['descriptors'] = self.extract_descriptors(type_line)
 
@@ -64,12 +75,13 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
                 stats = self.parse_stats(stats_text)
                 technique_data.update(stats)
 
-            # Extract description
-            description = self.extract_description(
-                lines, type_line_idx, stats_start_idx
-            )
-            if description:
-                technique_data['description'] = description
+            # Extract description (skip if already set as a reference)
+            if not is_reference_technique:
+                description = self.extract_description(
+                    lines, type_line_idx, stats_start_idx
+                )
+                if description:
+                    technique_data['description'] = description
 
             # Extract special sections
             stop_sections = [

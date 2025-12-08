@@ -58,7 +58,9 @@ Removing a seal requires one person using this technique simultaneously per seal
 
 ## GISOU NO JUTSU (CAMOUFLAGE TECHNIQUE)
 
-Ninjutsu (Requires Hide and Survival 6 ranks) [Hijutsu] Rank: 5 (C); Learn DC: 18, 3 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, H; Range: Personal; Duration: 1m/level (D); Cost: 5
+Ninjutsu (Requires Hide and Survival 6 ranks) [Hijutsu]
+
+Rank: 5 (C); Learn DC: 18, 3 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, H; Range: Personal; Duration: 1m/level (D); Cost: 5
 
 You erect a layer of Chakra around you that blends into the environment, granting you a +8 bonus to Hide checks while you remain in the same type of environment, and allowing you to make a Hide check even while being observed if you stand still for at least one round. Creatures who can See (Through) Chakra gain a +8 bonus to Spot checks against you. If you take any hostile action, the technique ends.
 
@@ -128,7 +130,9 @@ You suffer 2 negative levels and must make a Fortitude save (DC 23) after 24 hou
 
 ## JUURAKUIN (BRAND OF THE BEAST)
 
-Fuinjutsu (Requires Kuchiyose no Jutsu (1), Blood Pact (f) and Craft Sealed Item (f)) [Kinjutsu] Rank: 8 (A); Learn DC: 23, 6 successes; Perform: 11 (DC 25); Time: 1 Minute; Components: C, H, M; Range: Touch; Target: One willing creature; Duration: Permanent; Save: Fortitude partial *; CR: Yes; Cost: 20
+Fuinjutsu (Requires Kuchiyose no Jutsu (1), Blood Pact (f) and Craft Sealed Item (f)) [Kinjutsu]
+
+Rank: 8 (A); Learn DC: 23, 6 successes; Perform: 11 (DC 25); Time: 1 Minute; Components: C, H, M; Range: Touch; Target: One willing creature; Duration: Permanent; Save: Fortitude partial *; CR: Yes; Cost: 20
 
 You bind a target to their blood pact, solidifying their connection to it permanently. The process is painful, and the target suffers 1d6 temporary Strength and Dexterity damage, as well as having to make a save (DC 20) to avoid falling unconscious for 1d6 hours. Once successfully completed, the target can summon creatures of their Blood Pact as though using a Greater Summoning Scroll (see p63). In addition, they can ignore the hand seals component when summoning a creature by increasing the Perform Requirements of the summoning technique by 5.
 

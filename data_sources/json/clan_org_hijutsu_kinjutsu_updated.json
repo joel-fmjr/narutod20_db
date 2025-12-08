@@ -923,7 +923,7 @@
     "save": "",
     "cr": "",
     "cost": 6,
-    "description": "While encased, you cannot attack or perform techniques, but you can make a touch attack when you move through an occupied square to deal 2d6 piercing damage.",
+    "description": "Your hair hardens and expands, encasing you in a protective shell granting you a +4 natural armor bonus to Defense. Any creature in your square takes 2d6 piercing damage. If a creature misses you with an unarmed attack, natural melee weapon, or a Small or smaller melee weapon, it suffers 2d6 piercing damage. While encased, you cannot attack or perform techniques, but you can make a touch attack when you move through an occupied square to deal 2d6 piercing damage.",
     "mastery": "",
     "material_focus": "",
     "expendable_component": "",
@@ -2413,7 +2413,7 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: GOUKEN OUGI – ASA KUJAKU (TAIJUTSU: IRON FIST SECRET SKILL – MORNING PEACOCK)",
+    "name": "TAIJUTSU: GOUKEN OUGI - ASA KUJAKU (TAIJUTSU: IRON FIST SECRET SKILL - MORNING PEACOCK)",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3176,7 +3176,7 @@
     "seal_slots": ""
   },
   {
-    "name": "HOKAGE IZOU HIJUTSU: KUBIKIRI SHURIKEN – NIHAN! (HOKAGE'S SECRET LEGACY TECHNIQUE: DECAPITATING SHURIKEN – MARK II!)",
+    "name": "HOKAGE IZOU HIJUTSU: KUBIKIRI SHURIKEN - NIHAN! (HOKAGE'S SECRET LEGACY TECHNIQUE: DECAPITATING SHURIKEN - MARK II!)",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3627,7 +3627,11 @@
     "name": "TENSHUNREIKEN (HEAVENLY SPIRITUAL FIST)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "descriptors": [],
+    "descriptors": [
+      "Electric",
+      "Sonic",
+      "Tenshunreiken Clan Hijutsu"
+    ],
     "requires": "",
     "rank": 11,
     "complexity": "A",
@@ -3967,7 +3971,7 @@
     "seal_slots": ""
   },
   {
-    "name": "NARUTO RYU: SENJUTSU – HIRYAKU (NARUTO STYLE: TACTICS – EVASIVE MANEUVER)",
+    "name": "NARUTO RYU: SENJUTSU - HIRYAKU (NARUTO STYLE: TACTICS - EVASIVE MANEUVER)",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
