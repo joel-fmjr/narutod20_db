@@ -1,10 +1,10 @@
 # Naruto D20 Techniques Database
 
-A Django web application for browsing and filtering Naruto D20 tabletop RPG techniques. The app displays 579 techniques extracted from the NarutoD20 Redux PDF with a single-page interface featuring real-time filtering, sorting, and AJAX-based detail views.
+A Django web application for browsing and filtering Naruto D20 tabletop RPG techniques. The app displays techniques extracted from the NarutoD20 Redux PDF with a single-page interface featuring real-time filtering, sorting, and AJAX-based detail views.
 
 ## Features
 
-- **579 Techniques** - Complete database of Fuinjutsu, Taijutsu, Ninjutsu, Genjutsu, Chakra Control, and Training techniques
+- **Comprehensive Database** - Complete database of Fuinjutsu, Taijutsu, Ninjutsu, Genjutsu, Chakra Control, Clone Techniques, and Training techniques, plus clan-specific Hijutsu and Kinjutsu
 - **Real-time Filtering** - Filter by type, subtype, rank, and search by name
 - **AJAX Detail Views** - Click any technique to view full details without page reload
 - **Sortable Columns** - Sort by name, type, subtype, rank, or complexity
@@ -25,28 +25,23 @@ git clone <repository-url>
 cd techniques_db
 ```
 
-2. Create and activate virtual environment:
-```bash
-python -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-```
-
-3. Install dependencies:
+2. Install dependencies and activate virtual environment:
 ```bash
 uv sync
+source .venv/bin/activate
 ```
 
-4. Run migrations:
+3. Run migrations:
 ```bash
 python manage.py migrate
 ```
 
-5. Load technique data:
+4. Load technique data:
 ```bash
 python manage.py load_techniques --all
 ```
 
-6. Start the development server:
+5. Start the development server:
 ```bash
 python manage.py runserver
 ```
@@ -72,7 +67,7 @@ python manage.py extract_pdf --all
 python manage.py extract_pdf --pages 104-105 --output custom.md
 ```
 
-**Available types**: `fuinjutsu`, `taijutsu`, `ninjutsu`, `genjutsu`, `chakra_control`, `training`
+**Available types**: `fuinjutsu`, `taijutsu`, `ninjutsu`, `genjutsu`, `chakra_control`, `training`, `clan_org_hijutsu_kinjutsu`, `special_styles_and_schools`, `hijutsu_kinjutsu`, `lost_hijutsu_kinjutsu`, `clan_org_hijutsu_kinjutsu`
 
 ### 2. Parse Markdown to JSON
 
@@ -131,6 +126,8 @@ techniques_db/
 │   │   ├── genjutsu_parser.py
 │   │   ├── chakra_control_parser.py
 │   │   ├── training_parser.py
+│   │   ├── hijutsu_kinjutsu_parser.py
+│   │   ├── lost_hijutsu_kinjutsu_parser.py
 │   │   └── pdf_extractor.py   # PDF extraction service
 │   │
 │   ├── management/
@@ -147,9 +144,6 @@ techniques_db/
 │   ├── pdf/                   # Source PDF files
 │   ├── extracted/             # Extracted markdown (intermediate)
 │   └── json/                  # Processed JSON (ready for import)
-│
-├── docs/                      # Documentation
-│   └── CLAUDE.md             # Development guide
 │
 ├── naruto_techniques/         # Django project settings
 │   ├── settings.py
@@ -241,7 +235,8 @@ Example session:
 from techniques.models import Technique
 
 # Count techniques by type
-for tech_type in ['Fuinjutsu', 'Taijutsu', 'Ninjutsu', 'Genjutsu', 'Chakra Control', 'Training']:
+for tech_type in ['Fuinjutsu', 'Taijutsu', 'Ninjutsu', 'Genjutsu',
+                   'Chakra Control', 'Training', 'Hachimon Tonkou']:
     count = Technique.objects.filter(technique_type=tech_type).count()
     print(f"{tech_type}: {count}")
 
