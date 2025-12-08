@@ -445,7 +445,7 @@
   },
   {
     "name": "KAGE BUNSHIN NO JUTSU (SHADOW REPLICATION TECHNIQUE)",
-    "type": "See Clone Techniques, p307.",
+    "type": "",
     "subtype": "",
     "descriptors": [],
     "requires": "",
@@ -465,7 +465,7 @@
     "save": "",
     "cr": "",
     "cost": "",
-    "description": "",
+    "description": "See Clone Techniques, p307.",
     "mastery": "",
     "material_focus": "",
     "expendable_component": "",
