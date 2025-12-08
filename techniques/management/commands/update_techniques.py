@@ -20,6 +20,7 @@ PARSER_MAP = {
     'lost_hijutsu_kinjutsu': 'techniques.services.lost_hijutsu_kinjutsu_parser.LostHijutsuKinjutsuParser',
     'clan_org_hijutsu_kinjutsu': 'techniques.services.hijutsu_kinjutsu_parser.HijutsuKinjutsuParser',
     'special_styles_and_schools': 'techniques.services.hijutsu_kinjutsu_parser.HijutsuKinjutsuParser',
+    'clone_techniques': 'techniques.services.ninjutsu_parser.NinjutsuParser',
 }
 
 

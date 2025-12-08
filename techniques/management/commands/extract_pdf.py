@@ -20,6 +20,7 @@ TECHNIQUE_PAGE_RANGES = {
     'hijutsu/kinjutsu': (258, 265),
     'lost_hijutsu/kinjutsu': (265, 277),
     'clan_org_hijutsu/kinjutsu': (277, 307),
+    'clone_techniques': (307, 310),
 }
 
 class Command(BaseCommand):
