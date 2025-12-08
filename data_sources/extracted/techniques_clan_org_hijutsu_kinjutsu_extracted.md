@@ -1423,10 +1423,6 @@ Make an unarmed Full Attack against the target. If at least one attack hits, you
 
 If used as a follow-up to Kage Buyou, the trip attempt automatically succeeds, and the target will be prone when it lands. If the target was knocked up high enough to take fall damage when landing, it cannot make a Tumble check to reduce or avoid that damage. You will land in a square adjacent to the target.
 
-## UZUMAKI NARUTO
-
-One of the most prolific ninja of his time, Uzumaki Naruto was the son of the Fourth Hokage, and although his early shinobi career did not indicate much potential, his willpower and dedication led him to become one of the most powerful shinobi known, though much of this is also due to the Nine Tailed Beast sealed inside of him.
-
 ## KUROI RASENGAN (DARK SPIRAL BLAST)
 
 Ninjutsu (Katon; Requires Overwhelming Chakra (a) and Rasengan (t)) [Fire, Uzumaki Naruto Hijutsu] Rank: 9 (A); Learn DC: 24, 5 successes; Perform: 12 (DC 26); Time: Attack action; Components: C, E; Range: Personal; Duration: 1r/level; CR: Yes; Cost: 12 *
