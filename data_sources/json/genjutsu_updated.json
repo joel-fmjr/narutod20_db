@@ -3,7 +3,7 @@
     "name": "AKUMU NO JUTSU (NIGHTMARE TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting Fear"
     ],
     "requires": "Genjutsu 12 ranks",
@@ -37,7 +37,7 @@
     "name": "BOUSHIYOU NO JUTSU (DREAM APPLICATION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -71,7 +71,7 @@
     "name": "BYOURETSU NO JUTSU (VIOLENT SICKNESS TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -105,7 +105,7 @@
     "name": "CHIYOKUBOU NO JUTSU (BLOODLUST TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -139,7 +139,7 @@
     "name": "CHOUFUNRAN NO JUTSU (GREAT CONFUSION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Genjutsu 13 ranks",
     "rank": 8,
     "complexity": "B",
@@ -171,7 +171,7 @@
     "name": "DOMORI NO JUTSU (SPEECH IMPEDIMENT TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -205,7 +205,7 @@
     "name": "DOUTA NO JUTSU (HAND MOTION CONFUSION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -239,7 +239,7 @@
     "name": "ESAGASHI NO JUTSU (HIDDEN VERSE TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -273,7 +273,7 @@
     "name": "ESEFUKASHI NO WAZA (METHOD OF FALSE INVISIBILITY)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -307,7 +307,7 @@
     "name": "FUNRAN NO JUTSU (CONFUSION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "C",
@@ -339,7 +339,7 @@
     "name": "GENZOU JISHIN NO JUTSU (ILLUSIONARY EARTHQUAKE TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -373,7 +373,7 @@
     "name": "HASAMIUCHI (FLANKING STRIKE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -407,7 +407,7 @@
     "name": "HICHISHI KYOUBU NO JUTSU (NONLETHAL BRUTALITY TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Fear",
       "Mind-Affecting"
     ],
@@ -442,7 +442,7 @@
     "name": "IKAKU NO JUTSU (INTIMIDATION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -476,7 +476,7 @@
     "name": "ISHIKIKA KASSEIKA NO JUTSU (SUBCONSCIOUS TRIGGER TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "Genjutsu 9 ranks",
@@ -510,7 +510,7 @@
     "name": "JISOKU NO JUTSU (PRETENSE OF SPEED TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "Genjutsu 8 ranks and Genjutsu Adept (f)",
@@ -544,7 +544,7 @@
     "name": "JOUGENZOU NO JUTSU (ADVANCED ILLUSION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -578,7 +578,7 @@
     "name": "JUKUSUI NO JUTSU (SLEEP TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting",
       "Sleep"
     ],
@@ -613,7 +613,7 @@
     "name": "JUUKI NO JUTSU (ANIMAL MIND TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Genjutsu and Chakra Control 8 ranks",
     "rank": 2,
     "complexity": "C",
@@ -645,7 +645,7 @@
     "name": "JUUSUJI (ANIMAL FURY)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "Mikan Seiha no Jutsu (t)",
@@ -679,7 +679,7 @@
     "name": "KAGEKOMU NO JUTSU (SHADOWMELD TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -713,7 +713,7 @@
     "name": "KAIGO NO JUTSU (REMORSE TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -747,7 +747,7 @@
     "name": "KANGENZOU NO JUTSU (PERFECT ILLUSION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -781,7 +781,7 @@
     "name": "KANKIWAMARU NO JUTSU (OVERWHELMING EMOTIONS TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -815,7 +815,7 @@
     "name": "KENSEI NO JUTSU (DIVERSION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -849,7 +849,7 @@
     "name": "KOURI SAIMIN NO JUTSU (AUTOHYPNOSIS TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 8,
     "complexity": "A",
@@ -881,7 +881,7 @@
     "name": "KUCHIJOUZU NO JUTSU (DIPLOMACY TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -915,7 +915,7 @@
     "name": "KYOUGAKU NO JUTSU (FRIGHT TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Fear",
       "Mind-Affecting"
     ],
@@ -950,7 +950,7 @@
     "name": "KYOUHAKU WARAI NO JUTSU (COMPELLED LAUGHTER TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Fear",
       "Mind-Affecting"
     ],
@@ -985,7 +985,7 @@
     "name": "MAGEN: ANRAKUSHI (DEMONIC MIRAGE: ENDGAME RELIEF)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1019,7 +1019,7 @@
     "name": "MAGEN: CHITAIBAKUSHI (DEMONIC MIRAGE: EARTHBOUND DEATH)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1053,7 +1053,7 @@
     "name": "MAGEN: GOUSENJIN (DEMONIC MIRAGE: TORTURE OF A THOUSAND SWORDS)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1087,7 +1087,7 @@
     "name": "MAGEN: JAGAN (DEMONIC MIRAGE: EVIL EYE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1121,7 +1121,7 @@
     "name": "MAGEN: JIBAKU SATSU (DEMONIC MIRAGE: TREE BINDING DEATH)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1155,7 +1155,7 @@
     "name": "MAGEN: JIGOKU KOUKA NO JUTSU (DEMONIC MIRAGE: HELL'S DESCENT TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1189,7 +1189,7 @@
     "name": "MAGEN: JIGOKU TENSHI NO JUTSU (DEMONIC MIRAGE: HELL'S ELEMENT TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "Genjutsu 7 ranks",
@@ -1223,7 +1223,7 @@
     "name": "MAGEN: KARASUGAN NO KYOUEN (DEMONIC MIRAGE: FEAST FOR CROWS)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1257,7 +1257,7 @@
     "name": "MAGEN: KUCHIRAKU NO JUTSU (DEMONIC MIRAGE: MOUTH OF HELL TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Fear",
       "Mind-Affecting"
     ],
@@ -1292,7 +1292,7 @@
     "name": "MAGEN: MUGEN DOUTEI (DEMONIC MIRAGE: ENDLESS JOURNEY)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1326,7 +1326,7 @@
     "name": "MAGEN: NARAKUMI NO JUTSU (DEMONIC MIRAGE: LIVING HELL TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Fear",
       "Mind-Affecting"
     ],
@@ -1361,7 +1361,7 @@
     "name": "MAGEN: SHINKEI NIGAI (DEMONIC MIRAGE: NERVOUS CONVULSIONS)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "Genjutsu 12 ranks",
@@ -1395,7 +1395,7 @@
     "name": "MAGEN: SHIROMANE NO JUTSU (DEMONIC MIRAGE: CASTLE I MITATION  T ECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "Jougenzou no Jutsu (1)",
@@ -1429,7 +1429,7 @@
     "name": "MAGEN: SHITSUENJOU NO JUTSU (DEMONIC MIRAGE: REALITY REVISION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1463,7 +1463,7 @@
     "name": "MEMAI NO JUTSU (VERTIGO TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Fear",
       "Mind-Affecting"
     ],
@@ -1498,7 +1498,7 @@
     "name": "MIKKAI NO JUTSU (PRIVACY FIELD TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 5,
     "complexity": "C",
@@ -1530,7 +1530,7 @@
     "name": "MORISHOUHEKI NO JUTSU (FOREST BARRIER TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1564,7 +1564,7 @@
     "name": "MUON JUNAN NO JUTSU (SOUNDLESS AGONY TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1598,7 +1598,7 @@
     "name": "NEHAN SHOUJA NO JUTSU (TEMPLE OF NIRVANA TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting",
       "Sleep"
     ],
@@ -1633,7 +1633,7 @@
     "name": "NINPOU: KAGEMUKU GENJUTSU NO WAZA (NINJA ART: DOUBLE-LAYERED METHOD OF GENJUTSU)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1667,7 +1667,7 @@
     "name": "NINSEI (SEMBLANCE OF PERSONALITY)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 5,
     "complexity": "B",
@@ -1699,7 +1699,7 @@
     "name": "NOUYA SHOURETSU NO JUTSU (MIND DISRUPTION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "B",
@@ -1731,7 +1731,7 @@
     "name": "ONPA BUNSHIN NO JUTSU (SOUND WAVE CLONE TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting",
       "Sonic"
     ],
@@ -1766,7 +1766,7 @@
     "name": "ONWAKU NO JUTSU (AURAL DELUSION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1800,7 +1800,7 @@
     "name": "SAIMIN JUTSU: KAGE KIAI  (HYPNOTISM TECHNIQUE: OTHERWORLDLY SCREAM)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1834,7 +1834,7 @@
     "name": "SAIMIN JUTSU: MUSOU NO JUTSU (HYPNOTISM TECHNIQUE: MIND BLANK TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1868,7 +1868,7 @@
     "name": "SAIMIN JUTSU: YOKEN NO JUTSU (HYPNOTISM TECHNIQUE: FORESIGHT TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1902,7 +1902,7 @@
     "name": "SAIMIN NO JUTSU (HYPNOTISM TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1936,7 +1936,7 @@
     "name": "SAKURA NO YUME (DREAMS OF CHERRY BLOSSOMS)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -1970,7 +1970,7 @@
     "name": "SAKURAGENZOU NO JUTSU (MIRAGE OF CHERRY BLOSSOMS TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "Genjutsu 12 ranks",
@@ -2004,7 +2004,7 @@
     "name": "SHIKISOSOU NO JUTSU (DEMOTIVATION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -2038,7 +2038,7 @@
     "name": "SHIMENUCHI (ATTACK FROM ALL SIDES)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "Genjutsu 15 ranks and Hasamiuchi (t)",
@@ -2072,7 +2072,7 @@
     "name": "SHINHEKI NO JUTSU (MIND REND TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 2,
     "complexity": "C",
@@ -2104,7 +2104,7 @@
     "name": "SHINKUJUU NO JUTSU (MENTAL AFFLICTION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Fear",
       "Mind-Affecting"
     ],
@@ -2139,7 +2139,7 @@
     "name": "SHINODOKU (POISON OF THE MIND)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "Genjutsu 10 ranks",
@@ -2173,7 +2173,7 @@
     "name": "SHINSHIN FUNKYUU NO JUTSU (MIND AND BODY DISORDER TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "C",
@@ -2205,7 +2205,7 @@
     "name": "SHITSUKENTOU NO JUTSU (DISORIENTATION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -2239,7 +2239,7 @@
     "name": "SHITSUNEN NO JUTSU (MIND LAPSE TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [],
+    "descriptors": [],
     "requires": "Genjutsu 6 ranks",
     "rank": 1,
     "complexity": "C",
@@ -2271,7 +2271,7 @@
     "name": "SHOUGENZOU NO JUTSU (MINOR ILLUSION TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Phantasm",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -2305,7 +2305,7 @@
     "name": "TAIBAKUDOU NO JUTSU (BODY BINDING STARE TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
-    "tags": [
+    "descriptors": [
       "Fear",
       "Mind-Affecting"
     ],
@@ -2340,7 +2340,7 @@
     "name": "TENKYOU NO JUTSU (INSANITY TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Mind-Affecting"
     ],
     "requires": "",
@@ -2374,7 +2374,7 @@
     "name": "TSUTAKAZURA GENZOU NO JUTSU (ILLUSORY VINES TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 5,
     "complexity": "C",
@@ -2406,7 +2406,7 @@
     "name": "ZOKUYUUIN NO JUTSU (CROWD ENTICEMENT TECHNIQUE)",
     "type": "Genjutsu",
     "subtype": "Compulsion",
-    "tags": [
+    "descriptors": [
       "Language-Dependent",
       "Mind-Affecting"
     ],
