@@ -114,7 +114,7 @@ class TechniqueDetailView(View):
             'english_name': technique.english_name,
             'type': technique.technique_type,
             'subtype': technique.subtype,
-            'tags': technique.tags,
+            'descriptors': technique.descriptors,
             'requirements': technique.requirements,
             'rank': technique.rank,
             'complexity': technique.complexity,

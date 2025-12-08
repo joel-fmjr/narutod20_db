@@ -3,7 +3,7 @@
     "name": "AMATSU NO KARADA (HEAVENLY BODY)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Varies"
     ],
     "requires": "Ninjutsu 8 ranks",
@@ -37,7 +37,7 @@
     "name": "BAKUHATSURYOKU (EXPLOSIVE SPEED)",
     "type": "Taijutsu",
     "subtype": "Mobility",
-    "tags": [],
+    "descriptors": [],
     "requires": "Shunpo (t)",
     "rank": 9,
     "complexity": "A",
@@ -69,7 +69,7 @@
     "name": "BOUGYOWARU (DEFENSE BREAKER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 5,
     "complexity": "C",
@@ -101,7 +101,7 @@
     "name": "BUNKAI SABAKI NO JUTSU (MOVEMENT ANALYSIS TECHNIQUE)",
     "type": "Taijutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 7,
     "complexity": "B",
@@ -133,7 +133,7 @@
     "name": "BUTSUKARI (CHARGE BREAKER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 3,
     "complexity": "C",
@@ -165,7 +165,7 @@
     "name": "GATOTSU: ISSHIKI (PIERCING FANG: FIRST FORM)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -199,7 +199,7 @@
     "name": "GATOTSU: NISHIKI (PIERCING FANG: SECOND FORM)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Gatotsu: Isshiki (t)",
@@ -233,7 +233,7 @@
     "name": "GATOTSU: SANSHIKI (PIERCING FANG: THIRD FORM)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Gatotsu: Isshiki (3) and Gatotsu: Nishiki (t)",
@@ -267,7 +267,7 @@
     "name": "GATOTSUGYAKU (PIERCING FANG REVERSAL)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Gatotsu: Isshiki (2) and Gatotsu: Nishiki (2)",
@@ -301,7 +301,7 @@
     "name": "GOUKEN (IRON FIST)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Kick or Punch"
     ],
     "requires": "",
@@ -335,7 +335,7 @@
     "name": "GOUKEN: KONOHA DAISENPUU (IRON FIST: LEAF'S GREAT SPINNING WIND)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Kick"
     ],
     "requires": "",
@@ -369,7 +369,7 @@
     "name": "GOUKEN: KONOHA GOURIKI SENPUU (IRON FIST: LEAF'S HERCULEAN SPINNING WIND)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Kick"
     ],
     "requires": "",
@@ -403,7 +403,7 @@
     "name": "GOUKEN: KONOHA KAIGANSHOU (IRON FIST: LEAF'S BOULDER BUSTER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Punch"
     ],
     "requires": "Power Attack (f)",
@@ -437,7 +437,7 @@
     "name": "GOUKEN: KONOHA REPPUU (IRON FIST: LEAF'S VIOLENT WIND)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Kick or Punch"
     ],
     "requires": "",
@@ -471,7 +471,7 @@
     "name": "GOUKEN: KONOHA SENPUU (IRON FIST: LEAF'S SPINNING WIND)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Kick"
     ],
     "requires": "",
@@ -505,7 +505,7 @@
     "name": "GOUKEN: KONOHA SHOUFUU (IRON FIST: LEAF'S RISING GUST)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Kick or Punch"
     ],
     "requires": "",
@@ -539,7 +539,7 @@
     "name": "GOUKEN: SHIN TAIHOUKEN (IRON FIST: TRUE FIST ROCKET)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Punch"
     ],
     "requires": "Iwakuzu Taigeki (3) and Gouken: Taihouken (3)",
@@ -573,7 +573,7 @@
     "name": "GOUKEN: TAIHOUKEN (IRON FIST: FIST ROCKET)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Kick or Punch"
     ],
     "requires": "Iwakuzu Taigeki (t)",
@@ -607,7 +607,7 @@
     "name": "HIKEN DACHI: BANKYOU HEBI (SECRET STANCE: COILED SERPENT)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 2,
     "complexity": "D",
@@ -639,7 +639,7 @@
     "name": "HIKEN DACHI: HACHIDORI NO YARI (SECRET STANCE: LANCE OF THE HUMMINGBIRD)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "Dodge (f) and any two Hiken: Dachi techniques",
     "rank": 4,
     "complexity": "C",
@@ -671,7 +671,7 @@
     "name": "HIKEN DACHI: SHOUJA (SECRET STANCE: SMALL SERPENT)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "E",
@@ -703,7 +703,7 @@
     "name": "HIKEN DACHI: TORAGEKI (SECRET STANCE: STRIKING TIGER)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 4,
     "complexity": "C",
@@ -735,7 +735,7 @@
     "name": "HIKEN DACHI: YASEI KUMA (SECRET STANCE: WILD BEAR)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "E",
@@ -767,7 +767,7 @@
     "name": "HOKOJUTSU: DAIBUTSU (ARMED TECHNIQUE: POWERFUL BLOW)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -801,7 +801,7 @@
     "name": "HOKOJUTSU: HOROKUTSU (ARMED TECHNIQUE: BONE SHATTER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "BaB +6",
@@ -835,7 +835,7 @@
     "name": "HOKOJUTSU: KABUTO-KAKUSHI DACHI (ARMED TECHNIQUE: HELM SPLITTER STANCE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -869,7 +869,7 @@
     "name": "HOKOJUTSU: KINMETSU (ARMED TECHNIQUE: MUSCLE DESTROYER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "BaB +9",
@@ -903,7 +903,7 @@
     "name": "HOKOJUTSU: SHIN DAIBUTSU (ARMED TECHNIQUE: AWESOME BLOW)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Hokojutsu: Daibutsu (4)",
@@ -937,7 +937,7 @@
     "name": "HOKOJUTSU: SHINSATSU OUGI - OWARI BUTSU (ARMED TECHNIQUE: GODSLAYER SECRET SKILL - ULTIMATE STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "BaB +15",
@@ -971,7 +971,7 @@
     "name": "HOKOJUTSU HIKEN: YABUKI DACHI (ARMED SECRET TECHNIQUE: SPIRITUAL DESTROYER STANCE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -1005,7 +1005,7 @@
     "name": "IAIJUTSU: TSUKIZUKI (QUICK DRAW TECHNIQUE: MOON CLEAVER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -1039,7 +1039,7 @@
     "name": "ISSEN NO SHIDEN (THOUSAND SWORD FLICKERINGS)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "Speed Rank 4 (a) and Shiden (t)",
     "rank": 11,
     "complexity": "S",
@@ -1071,7 +1071,7 @@
     "name": "IWAKUZU TAIGEKI (ROCK-SHATTERING STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 2,
     "complexity": "C",
@@ -1103,7 +1103,7 @@
     "name": "JIKI-UCHI (OPPORTUNITY STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "D",
@@ -1135,7 +1135,7 @@
     "name": "JUURYU: RAIRI NETTOU (TEN-TON STYLE: LIGHTNING PLOW CLEAVER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Punch"
     ],
     "requires": "Combat Martial Arts (f) and Juuryu: Risai Butsu (2)",
@@ -1169,7 +1169,7 @@
     "name": "JUURYU: RISAI BUTSU (TEN-TON STYLE: LARIAT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Punch"
     ],
     "requires": "Combat Martial Arts (f)",
@@ -1203,7 +1203,7 @@
     "name": "JUURYU NAGE: GANSO BAKUDAN (TEN-TON STYLE THROW: POWERBOMB)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "Combat Throw (f)",
@@ -1237,7 +1237,7 @@
     "name": "JUURYU NAGE: GOKUSHOU TSURIOTOSHI (TEN-TON STYLE THROW: SUPREME BODY SLAM)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "Combat Throw (f) and Juuryu Nage: Tsuriotoshi (1)",
@@ -1271,7 +1271,7 @@
     "name": "JUURYU NAGE: KUBIWARI OTOSHI (TEN-TON STYLE THROW: SUPER CHOKE SLAM)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "Combat Throw (f) and Juuryu Nage: Nodowa Otoshi (2)",
@@ -1305,7 +1305,7 @@
     "name": "JUURYU NAGE: NODOWA OTOSHI (TEN-TON STYLE THROW: CHOKE SLAM)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "Combat Throw (f)",
@@ -1339,7 +1339,7 @@
     "name": "JUURYU NAGE: RAIGA BAKUDAN (TEN-TON STYLE THROW: LIGHTNING CRASH SUPER BOMB)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "Combat Throw (f) and Juuryu Nage: Ganso Bakudan (2)",
@@ -1373,7 +1373,7 @@
     "name": "JUURYUGYAKU: RAIGA HANGEKI (TEN-TON STYLE COUNTER: THUNDER PLOW COUNTER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Combination",
       "Punch"
     ],
@@ -1408,7 +1408,7 @@
     "name": "JUURYU NAGE: TSURIOTOSHI (TEN-TON STYLE THROW: BODY SLAM)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "Combat Throw (f)",
@@ -1442,7 +1442,7 @@
     "name": "KAGE BUYOU (SHADOW DANCE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Punch or Kick"
     ],
     "requires": "",
@@ -1476,7 +1476,7 @@
     "name": "KAKUTOU WAZA (GRAPPLING STYLE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "",
@@ -1510,7 +1510,7 @@
     "name": "KEIKAI-UCHI (NIMBLE STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "D",
@@ -1542,7 +1542,7 @@
     "name": "KENJUTSU: AGARI-UCHI (SWORD ART: UPWARD CUT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -1576,7 +1576,7 @@
     "name": "KENJUTSU: DACHI - BATTOUJUTSU (SWORD ART: STANCE ART OF QUICKDRAW)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Kenjutsu: Ougi - Iaido (5) and BaB +6",
@@ -1610,7 +1610,7 @@
     "name": "KENJUTSU: DACHI - JIGEN RYU (SWORD ART: STANCE - JIGEN RYU)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Taijutsu 12 ranks, and Power Attack (f) or BaB +6",
@@ -1644,7 +1644,7 @@
     "name": "KENJUTSU: DACHI - TENKEN (SWORD ART: STANCE - HEAVENLY BLADE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -1678,7 +1678,7 @@
     "name": "KENJUTSU: GEKISAI (SWORD ART: BLADE RUSH)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -1712,7 +1712,7 @@
     "name": "KENJUTSU: GETSUSAI (SWORD ART: MOON SLASH)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -1746,7 +1746,7 @@
     "name": "KENJUTSU: IAIDO (SWORD ART: IAIDO)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -1780,7 +1780,7 @@
     "name": "KENJUTSU: IAINUKI (SWORD ART: IAINUKI)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -1814,7 +1814,7 @@
     "name": "KENJUTSU: KESSEN OUGI - HIRYUUSAI (SWORD ART: ABSOLUTE FIGHTING SKILL - FLYING DRAGON SLASH)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Supreme Path (Kenjutsu) (a)",
@@ -1848,7 +1848,7 @@
     "name": "KENJUTSU: KESSEN OUGI - SENMEIKEN (SWORD ART: ABSOLUTE FIGHTING SKILL - BLURRED SWORD)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Kenjutsu: Iaido (5) and Speed Rank 2 (a)",
@@ -1882,7 +1882,7 @@
     "name": "KENJUTSU: KIRITSUKI (SWORD ART: CUT AND THRUST)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -1916,7 +1916,7 @@
     "name": "KENJUTSU: KODACHI NITTOURYU - GOUKU JUUJI (SWORD ART: DUAL KODACHI STYLE - BLAZING CROSS)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Two-Weapon Fighting (f) and BaB +3",
@@ -1950,7 +1950,7 @@
     "name": "KENJUTSU: KUDARI-UCHI (SWORD ART: DOWNWARD CUT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -1984,7 +1984,7 @@
     "name": "KENJUTSU: NAGETSUKI (SWORD ART: THRUST AND THROW)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Kenjutsu: Kiritsuki (t)",
@@ -2018,7 +2018,7 @@
     "name": "KENJUTSU: OUGI - MAKEN (SWORD ART: SECRET SKILL - DEMONIC SWORD)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "allegiance (evil)",
@@ -2052,7 +2052,7 @@
     "name": "KENJUTSU: OUGI - SHINKEN (SWORD ART: SECRET SKILL DIVINE SWORD)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "3 or more Kenjutsu techniques of Rank 4 or higher",
@@ -2086,7 +2086,7 @@
     "name": "KENJUTSU: OUGI - SHIRYUUGA (SWORD ART: SECRET SKILL PIERCING DRAGON FANG)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed",
       "Kick",
       "Punch"
@@ -2122,7 +2122,7 @@
     "name": "KENJUTSU: OUGI - ZANKENTEKI (SWORD ART: SECRET SKILL HAND CUTTER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Kenjutsu: Iaido (3)",
@@ -2156,7 +2156,7 @@
     "name": "KENJUTSU: SHAMEN-UCHI (SWORD ART: DIAGONAL CUT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -2190,7 +2190,7 @@
     "name": "KENJUTSU: SOUHAZAN (SWORD ART: DOUBLE SLASH)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -2224,7 +2224,7 @@
     "name": "KENJUTSU: TSUKI (SWORD ART: THRUST)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -2258,7 +2258,7 @@
     "name": "KENJUTSU: URASHAMEN-UCHI (SWORD ART: REVERSED DIAGONAL CUT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -2292,7 +2292,7 @@
     "name": "KENSEI NO WAZA (METHOD OF DIVERSION)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "1 Stance technique",
     "rank": 4,
     "complexity": "C",
@@ -2324,7 +2324,7 @@
     "name": "KENSOKU: IAIKEN (SWIFT FISTS: UNDODGEABLE FIST)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Punch"
     ],
     "requires": "Speed Rank 1 (a)",
@@ -2358,7 +2358,7 @@
     "name": "KENSOKU: IAISOUKEN (SWIFT FISTS: TWIN UNDODGEABLE FISTS)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Punch"
     ],
     "requires": "Speed Rank 3 (a) and Kensoku: Iaiken (3)",
@@ -2392,7 +2392,7 @@
     "name": "KENSOKU: OUGI - SHUNSHIN RENDAN (SWIFT FISTS: SECRET SKILL - BODY FLICKER COMBO)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed",
       "Punch"
     ],
@@ -2427,7 +2427,7 @@
     "name": "KIRIKAESU NO WAZA (METHOD OF COUNTER ATTACK)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "Jiki-Uchi (t)",
     "rank": 6,
     "complexity": "B",
@@ -2459,7 +2459,7 @@
     "name": "KOUSEN RYU (IRON WIRE STYLE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Nin Weapons Proficiency (f)",
@@ -2493,7 +2493,7 @@
     "name": "KOUSEN RYU: TETSURYUUHA (IRON WIRE STYLE: STEEL DRAGON BLAST)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Kousen Ryu (t)",
@@ -2527,7 +2527,7 @@
     "name": "KYUJUTSU: GOUSEN (BOW ART: POWER SHOT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "proficiency with Daikyuu and Power Attack (f)",
@@ -2561,7 +2561,7 @@
     "name": "KYUJUTSU: KESSEN OUGI - SOUGEKI (BOW ART: ABSOLUTE FIGHTING SKILL - SNIPING SHOT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Supreme Path (Kyujutsu) (a)",
@@ -2595,7 +2595,7 @@
     "name": "KYUJUTSU: KISSHI (BOW ART: BASIC SHOT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -2629,7 +2629,7 @@
     "name": "KYUJUTSU: RASENSHA (BOW ART: SPIRAL SHOT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -2663,7 +2663,7 @@
     "name": "KYUJUTSU: SASSHI (BOW ART: PIERCING SHOT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -2697,7 +2697,7 @@
     "name": "KYUJUTSU: TSUKEME (BOW ART: AIMED SHOT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Dead Aim (f) and Spot 6 ranks",
@@ -2731,7 +2731,7 @@
     "name": "KYUJUTSU: TSUKEME HAKAI (BOW ART: OBLITERATING SHOT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Dead Aim (f), Spot 9 ranks and Kyujutsu: Tsukeme (3)",
@@ -2765,7 +2765,7 @@
     "name": "MIKAZUKI NO MAI (DANCE OF THE CRESCENT MOON)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed or Punch"
     ],
     "requires": "",
@@ -2799,7 +2799,7 @@
     "name": "NAGEWAZA: DORINAGE (THROW TECHNIQUE: DISARMING THROW)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "Combat Throw (f)",
@@ -2833,7 +2833,7 @@
     "name": "NAGEWAZA: OSAENAGE (THROW TECHNIQUE : PINNING THROW)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "Base Attack Bonus +6 and Combat Throw (f)",
@@ -2867,7 +2867,7 @@
     "name": "NAGEWAZA: TOBINAGE (THROW TECHNIQUE: FLYING THROW)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "Combat Throw (f)",
@@ -2901,7 +2901,7 @@
     "name": "NITEN ICHIRYU: SHINMAI DACHI (TWO HEAVENS STYLE: BEGINNER STANCE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Two-Weapon Fighting (f)",
@@ -2935,7 +2935,7 @@
     "name": "NITEN ICHIRYU: SUIHAZAN (TWO HEAVENS STYLE: FLOWING WATER STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Two-Weapon Fighting (f)",
@@ -2969,7 +2969,7 @@
     "name": "REIKATSU (SOUL BREAKER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 8,
     "complexity": "B",
@@ -3001,7 +3001,7 @@
     "name": "RENSATSU ZANSHIN (REAPING STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "BaB +10",
@@ -3035,7 +3035,7 @@
     "name": "RENZUKI (FLURRY OF BLOWS)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed",
       "Kick or Punch"
     ],
@@ -3070,7 +3070,7 @@
     "name": "RYUUSEI MASAI (METEOR DEMON SLASH)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed",
       "Kick or Punch"
     ],
@@ -3105,7 +3105,7 @@
     "name": "RYUUTSUKI (DRAGON THRUST)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 2,
     "complexity": "C",
@@ -3137,7 +3137,7 @@
     "name": "SANGEKI HISSATSU WAZA: IGEKI (THREE-HIT KILL TECHNIQUE: FIRST STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed",
       "Kick or Punch"
     ],
@@ -3172,7 +3172,7 @@
     "name": "SANGEKI HISSATSU WAZA: NIGEKI (THREE-HIT KILL TECHNIQUE: SECOND STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed",
       "Kick or Punch"
     ],
@@ -3207,7 +3207,7 @@
     "name": "SANGEKI HISSATSU WAZA: SANGEKI (THREE-HIT KILL TECHNIQUE: THIRD STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed",
       "Kick or Punch"
     ],
@@ -3242,7 +3242,7 @@
     "name": "SHIDEN (SWORD FLICKER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Speed Rank 3 (a)",
@@ -3276,7 +3276,7 @@
     "name": "SHIME (CHOKE HOLD)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple"
     ],
     "requires": "",
@@ -3310,7 +3310,7 @@
     "name": "SHISSOU (DASH)",
     "type": "Taijutsu",
     "subtype": "Enhancement",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 5,
     "complexity": "B",
@@ -3342,7 +3342,7 @@
     "name": "SHISUI DACHI (STILL WATER STANCE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 8,
     "complexity": "B",
@@ -3374,7 +3374,7 @@
     "name": "SHUNDOU (INSTANT DISPLACEMENT)",
     "type": "Taijutsu",
     "subtype": "Mobility",
-    "tags": [],
+    "descriptors": [],
     "requires": "Speed Rank 1 (a)",
     "rank": 4,
     "complexity": "C",
@@ -3406,7 +3406,7 @@
     "name": "SHUNPO (FLASH STEP)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "Speed Rank 2 (a) and Shundou (2)",
     "rank": 9,
     "complexity": "B",
@@ -3438,7 +3438,7 @@
     "name": "SHURIKENJUTSU: KAGE SHURIKEN (SHURIKEN SKILL: SHADOW SHURIKEN)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -3472,7 +3472,7 @@
     "name": "SHURIKENJUTSU: NAGERIKI (SHURIKEN SKILL: POWER THROW)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -3506,7 +3506,7 @@
     "name": "SHURIKENJUTSU: RENKEN (SHURIKEN SKILL: BARRAGE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -3540,7 +3540,7 @@
     "name": "SHURIKENJUTSU: TARENKEN (SHURIKEN SKILL: GREATER BARRAGE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Shurikenjutsu: Renken (2)",
@@ -3574,7 +3574,7 @@
     "name": "SOUJUTSU: DAIJUUGEKI (SPEAR ART: SUPER HEAVY STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Soujutsu: Juugeki (3)",
@@ -3608,7 +3608,7 @@
     "name": "SOUJUTSU: HASSUN (SPEAR ART: HASSUN)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -3642,7 +3642,7 @@
     "name": "SOUJUTSU: JUUGEKI (SPEAR ART: HEAVY STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -3676,7 +3676,7 @@
     "name": "SOUJUTSU: KAENZAKURA (SPEAR ART: BLAZING BLOSSOMS)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -3710,7 +3710,7 @@
     "name": "SOUJUTSU: KESSEN OUGI - TENSHOU RANKA (SPEAR ART: ABSOLUTE FIGHTING SKILL - DIVINE STORM)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Supreme Path (Soujutsu) (a)",
@@ -3744,7 +3744,7 @@
     "name": "SOUJUTSU: OUGI - URA HASSUN (SPEAR ART: SECRET SKILL REVERSE HASSUN)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -3778,7 +3778,7 @@
     "name": "SOUJUTSU: RETSUGEKI (SPEAR ART: RELENTLESS ASSAULT)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -3812,7 +3812,7 @@
     "name": "SOUJUTSU: SHUNSOU (SPEAR ART: BLURRING SPEAR)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -3846,7 +3846,7 @@
     "name": "SUIKEN DACHI (DRUNKEN FIST STANCE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Kick or Punch"
     ],
     "requires": "",
@@ -3880,7 +3880,7 @@
     "name": "TAIJUTSU: JUUROKU RENDAN (HAND-TO-HAND: SIXTEEN HIT COMBO)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Punch"
     ],
     "requires": "Taijutsu: Ougi Rendan Kidouki (t)",
@@ -3914,7 +3914,7 @@
     "name": "TAIJUTSU: KIJIN RENDAN (HAND-TO-HAND: FIERCE GOD COMBO)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Kick or Punch"
     ],
     "requires": "",
@@ -3948,7 +3948,7 @@
     "name": "TAIJUTSU: RETSUGEKI RENDAN (HAND-TO-HAND: FURIOUS COMBO)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Kick or Punch"
     ],
     "requires": "Taijutsu: Ougi Rendan Kidouki (t)",
@@ -3982,7 +3982,7 @@
     "name": "TAIJUTSU: SHOTEI UCHI (HAND-TO-HAND: PALM HEEL STRIKE)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Punch"
     ],
     "requires": "",
@@ -4016,7 +4016,7 @@
     "name": "TAIJUTSU: SHOU RYU KEN (HAND-TO-HAND: DRAGON WAVE FIST)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Punch"
     ],
     "requires": "",
@@ -4050,7 +4050,7 @@
     "name": "TAIJUTSU: SOUKETSU DACHI (HAND-TO-HAND: SERENE FIST STANCE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Kick or Punch"
     ],
     "requires": "",
@@ -4084,7 +4084,7 @@
     "name": "TAIJUTSU: TETSUHAJI (HAND-TO-HAND: IRON GRASP)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Grapple",
       "Punch"
     ],
@@ -4119,7 +4119,7 @@
     "name": "TAIJUTSU: YAMA-UCHI (HAND-TO-HAND: MOUNTAIN BLOW)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Kick or Punch"
     ],
     "requires": "",
@@ -4153,7 +4153,7 @@
     "name": "TAIJUTSU: YAMAGERI RENDAN (HAND-TO-HAND: MOUNTAIN KICK COMBO)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Combination",
       "Kick"
     ],
@@ -4188,7 +4188,7 @@
     "name": "TAIJUTSU: YUUMAI GARYUU (HAND-TO-HAND: COURAGEOUS DRAGON FANG)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Fire",
       "Kick or Punch",
       "Sonic"
@@ -4224,7 +4224,7 @@
     "name": "TAIJUTSU HIKEN: TAIMETSU DACHI (HAND-TO-HAND SECRET: VISCERAL DESTROYER STANCE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [
+    "descriptors": [
       "Kick or Punch"
     ],
     "requires": "",
@@ -4258,7 +4258,7 @@
     "name": "TAIJUTSU OUGI: RENDAN KIDOUKI (TAIJUTSU SECRET SKILL: COMBO STARTER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 3,
     "complexity": "C",
@@ -4290,7 +4290,7 @@
     "name": "TODOME (FINISHING BLOW)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "D",
@@ -4322,7 +4322,7 @@
     "name": "TOUROU MANE NO JUTSU (PRAYING MANTIS IMITATION TECHNIQUE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "Tourouken (t)",
     "rank": 5,
     "complexity": "C",
@@ -4354,7 +4354,7 @@
     "name": "TOUROUKEN (PRAYING MANTIS STYLE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "Defensive Martial Arts (f)",
     "rank": 3,
     "complexity": "C",
@@ -4386,7 +4386,7 @@
     "name": "TSUIJUTSU: KESSEN OUGI - METSUGEKI (HAMMER ART: ABSOLUTE FIGHTING SKILL - DOOMHAMMER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "Supreme Path (Tsuijutsu) (a)",
@@ -4420,7 +4420,7 @@
     "name": "TSUIJUTSU: TOKURETSU (HAMMER ART: SKULLSPLITTER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -4454,7 +4454,7 @@
     "name": "TSUIJUTSU: YAMATOUKAI (HAMMER ART: MOUNTAIN CRUSHER)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [
+    "descriptors": [
       "Armed"
     ],
     "requires": "",
@@ -4488,7 +4488,7 @@
     "name": "UZUKAZE RENGEKI (SWIRLING WIND STRIKES)",
     "type": "Taijutsu",
     "subtype": "Strike",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 4,
     "complexity": "C",
@@ -4520,7 +4520,7 @@
     "name": "ZETTAI BOUGYO (TOTAL DEFENSE)",
     "type": "Taijutsu",
     "subtype": "Stance",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "D",

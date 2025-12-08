@@ -90,7 +90,7 @@ class Technique(models.Model):
         max_length=100, blank=True, db_index=True, db_column='type'
     )
     subtype = models.CharField(max_length=100, blank=True, db_index=True)
-    tags = models.JSONField(default=list, blank=True)
+    descriptors = models.JSONField(default=list, blank=True)
     requirements = models.TextField(blank=True)
     rank = models.IntegerField(default=0, db_index=True)
     complexity = models.CharField(max_length=1, blank=True, db_index=True)

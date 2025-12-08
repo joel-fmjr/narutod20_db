@@ -64,7 +64,7 @@ class BaseTechniqueParser(ABC):
             'name': md_data['name'],
             'type': self.technique_type,
             'subtype': md_data.get('subtype', ''),
-            'tags': md_data.get('tags', []),
+            'descriptors': md_data.get('descriptors', []),
             'requires': md_data.get('requires', ''),
             'rank': md_data.get('rank', ''),
             'complexity': md_data.get('complexity', ''),
@@ -295,22 +295,22 @@ class BaseTechniqueParser(ABC):
             return ' '.join(section_lines)
         return None
 
-    def extract_tags(self, type_line: str) -> List[str]:
+    def extract_descriptors(self, type_line: str) -> List[str]:
         """
-        Extract tags from type line.
+        Extract descriptors from type line.
 
         Args:
             type_line: Line containing technique type
 
         Returns:
-            List of tags
+            List of descriptors
         """
-        tags = re.findall(r'\[([^\]]+)\]', type_line)
-        if tags:
-            all_tags = []
-            for tag_group in tags:
-                all_tags.extend([t.strip() for t in tag_group.split(',')])
-            return all_tags
+        descriptors = re.findall(r'\[([^\]]+)\]', type_line)
+        if descriptors:
+            all_descriptors = []
+            for descriptor_group in descriptors:
+                all_descriptors.extend([d.strip() for d in descriptor_group.split(',')])
+            return all_descriptors
         return []
 
     def print_statistics(self, techniques: List[Dict]):
@@ -337,7 +337,7 @@ class BaseTechniqueParser(ABC):
 
         print("\nField coverage (non-empty values):")
         important_fields = [
-            'subtype', 'tags', 'learn_successes', 'perform',
+            'subtype', 'descriptors', 'learn_successes', 'perform',
             'mastery', 'material_focus', 'empower', 'description',
             'effect', 'cr', 'defensive_maneuver', 'requires',
             'expendable_component', 'scribe', 'xp_cost', 'seal_slots'
@@ -355,7 +355,7 @@ class BaseTechniqueParser(ABC):
         display_fields = [
             'name', 'type', 'subtype', 'rank', 'complexity',
             'learn_dc', 'learn_successes', 'perform', 'perform_dc',
-            'time', 'components', 'cost', 'tags', 'effect', 'cr'
+            'time', 'components', 'cost', 'descriptors', 'effect', 'cr'
         ]
         for key in display_fields:
             if key in sample and sample[key]:

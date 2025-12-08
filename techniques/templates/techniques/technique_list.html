@@ -566,6 +566,137 @@
                     loadFilterValues(type);
                 }
             }
+
+            // Basic Info Section
+            html += '<div class="detail-section"><h3>Basic Information</h3><div class="detail-grid">';
+
+            if (tech.type) {
+                html += `<div class="detail-field"><div class="field-label">Type</div><div class="field-value">${tech.type}</div></div>`;
+            }
+            if (tech.subtype) {
+                html += `<div class="detail-field"><div class="field-label">Subtype</div><div class="field-value">${tech.subtype}</div></div>`;
+            }
+            if (tech.complexity) {
+                html += `<div class="detail-field"><div class="field-label">Rank</div><div class="field-value">${tech.rank} (${tech.complexity})</div></div>`;
+            }
+            if (tech.cost) {
+                html += `<div class="detail-field"><div class="field-label">Cost</div><div class="field-value">${tech.cost}</div></div>`;
+            }
+
+            html += '</div></div>';
+
+            // Descriptors
+            if (tech.descriptors && tech.descriptors.length > 0) {
+                html += '<div class="detail-section"><h3>Descriptors</h3>';
+                tech.descriptors.forEach(descriptor => {
+                    html += `<span class="tag">${descriptor}</span>`;
+                });
+                html += '</div>';
+            }
+
+            // Requirements
+            if (tech.requirements) {
+                html += `<div class="detail-section"><h3>Requirements</h3><div class="description-text">${tech.requirements}</div></div>`;
+            }
+
+            // Learning & Performance
+            html += '<div class="detail-section"><h3>Learning & Performance</h3><div class="detail-grid">';
+
+            if (tech.learn_dc) {
+                html += `<div class="detail-field"><div class="field-label">Learn DC</div><div class="field-value">${tech.learn_dc}</div></div>`;
+            }
+            if (tech.learn_successes) {
+                html += `<div class="detail-field"><div class="field-label">Learn Successes</div><div class="field-value">${tech.learn_successes}</div></div>`;
+            }
+            if (tech.perform_requirement) {
+                html += `<div class="detail-field"><div class="field-label">Perform Requirement</div><div class="field-value">${tech.perform_requirement}</div></div>`;
+            }
+            if (tech.perform_dc) {
+                html += `<div class="detail-field"><div class="field-label">Perform DC</div><div class="field-value">${tech.perform_dc}</div></div>`;
+            }
+
+            html += '</div></div>';
+
+            // Technique Stats
+            html += '<div class="detail-section"><h3>Technique Stats</h3><div class="detail-grid">';
+
+            if (tech.time) {
+                html += `<div class="detail-field"><div class="field-label">Time</div><div class="field-value">${tech.time}</div></div>`;
+            }
+            if (tech.components) {
+                html += `<div class="detail-field"><div class="field-label">Components</div><div class="field-value">${tech.components}</div></div>`;
+            }
+            if (tech.range) {
+                html += `<div class="detail-field"><div class="field-label">Range</div><div class="field-value">${tech.range}</div></div>`;
+            }
+            if (tech.target) {
+                html += `<div class="detail-field"><div class="field-label">Target</div><div class="field-value">${tech.target}</div></div>`;
+            }
+            if (tech.area) {
+                html += `<div class="detail-field"><div class="field-label">Area</div><div class="field-value">${tech.area}</div></div>`;
+            }
+            if (tech.effect) {
+                html += `<div class="detail-field"><div class="field-label">Effect</div><div class="field-value">${tech.effect}</div></div>`;
+            }
+            if (tech.duration) {
+                html += `<div class="detail-field"><div class="field-label">Duration</div><div class="field-value">${tech.duration}</div></div>`;
+            }
+            if (tech.save) {
+                html += `<div class="detail-field"><div class="field-label">Save</div><div class="field-value">${tech.save}</div></div>`;
+            }
+            if (tech.chakra_resistance) {
+                html += `<div class="detail-field"><div class="field-label">Chakra Resistance</div><div class="field-value">${tech.chakra_resistance}</div></div>`;
+            }
+
+            html += '</div></div>';
+
+            // Description
+            if (tech.description) {
+                html += `<div class="detail-section"><h3>Description</h3><div class="description-text">${tech.description}</div></div>`;
+            }
+
+            // Mastery
+            if (tech.mastery) {
+                html += `<div class="detail-section"><h3>Mastery</h3><div class="description-text">${tech.mastery}</div></div>`;
+            }
+
+            // Empower
+            if (tech.empower) {
+                html += `<div class="detail-section"><h3>Empower</h3><div class="description-text">${tech.empower}</div></div>`;
+            }
+
+            // Material Focus
+            if (tech.material_focus) {
+                html += `<div class="detail-section"><h3>Material Focus</h3><div class="description-text">${tech.material_focus}</div></div>`;
+            }
+
+            // Defensive Maneuver
+            if (tech.defensive_maneuver) {
+                html += `<div class="detail-section"><h3>Defensive Maneuver</h3><div class="description-text">${tech.defensive_maneuver}</div></div>`;
+            }
+
+            // Expendable Component
+            if (tech.expendable_component) {
+                html += `<div class="detail-section"><h3>Expendable Component</h3><div class="description-text">${tech.expendable_component}</div></div>`;
+            }
+
+            // Scribe
+            if (tech.scribe) {
+                html += `<div class="detail-section"><h3>Scribe</h3><div class="description-text">${tech.scribe}</div></div>`;
+            }
+
+            // XP Cost
+            if (tech.xp_cost) {
+                html += `<div class="detail-section"><h3>XP Cost</h3><div class="description-text">${tech.xp_cost}</div></div>`;
+            }
+
+            // Seal Slots
+            if (tech.seal_slots) {
+                html += `<div class="detail-section"><h3>Seal Slots</h3><div class="description-text">${tech.seal_slots}</div></div>`;
+            }
+
+            html += '</div>';
+            document.getElementById('detailPanel').innerHTML = html;
         }
 
         function closeFilterModal(type) {

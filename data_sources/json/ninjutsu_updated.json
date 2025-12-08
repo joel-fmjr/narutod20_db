@@ -3,7 +3,7 @@
     "name": "BAKURETSU JUNJIRU NO JUTSU (EXPLOSIVE SACRIFICE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -37,7 +37,7 @@
     "name": "BIFUU NO JUTSU (ZEPHYR TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -71,7 +71,7 @@
     "name": "BUNSHIN NO JUTSU (DUPLICATION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "E",
@@ -103,7 +103,7 @@
     "name": "CHAKRA JIRAI NO JUTSU (CHAKRA LANDMINE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Fire",
       "Force"
     ],
@@ -138,7 +138,7 @@
     "name": "CHAKRA NO BAKUDAN (CHAKRA BOMB)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -172,7 +172,7 @@
     "name": "CHAKRA SHORI NO WAZA (METHOD OF CHAKRA READING)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 3,
     "complexity": "B",
@@ -204,7 +204,7 @@
     "name": "CHI HAKAIHA NO JUTSU (EARTH DESTRUCTION WAVE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -238,7 +238,7 @@
     "name": "CHI KATAME NO JUTSU (HARDEN EARTH TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -272,7 +272,7 @@
     "name": "CHIHOU NO JUTSU (EARTH COMPASS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -306,7 +306,7 @@
     "name": "CHIJIMU NO JUTSU (SHRINKING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "A",
@@ -338,7 +338,7 @@
     "name": "CHIMETSU DAIGEKI (EARTH-SHATTERING BLAST)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -372,7 +372,7 @@
     "name": "CHIROU NO JUTSU (EARTH PRISON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "Ninjutsu 12 ranks",
@@ -406,7 +406,7 @@
     "name": "CHITENKYOU NO JUTSU (BRIDGE OF HEAVEN AND EARTH TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -440,7 +440,7 @@
     "name": "CHITENRAISOU (THOUSAND HEAVENLY SPEARS)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -474,7 +474,7 @@
     "name": "CHOUMETSU NO JUTSU (PITCH DESTRUCTION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Sonic"
     ],
     "requires": "",
@@ -508,7 +508,7 @@
     "name": "DAI KAMAITACHI NO JUTSU (GREAT SICKLING WIND BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "Kamaitachi no Jutsu (t)",
@@ -542,7 +542,7 @@
     "name": "DAI TATSUMAKI NO JUTSU (GREAT TORNADO TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -576,7 +576,7 @@
     "name": "DAI TSUCHIRYUU NO JUTSU (GREAT EARTH DRAGON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "Ninjutsu 15 ranks and Chakra Control 15 ranks",
@@ -610,7 +610,7 @@
     "name": "DAIBAKUFU NO JUTSU (GREAT WATERFALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -644,7 +644,7 @@
     "name": "DAIKODAN NO JUTSU (GREAT TIGER PROJECTILE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "Ninjutsu 13 ranks and Chakra Control 13 ranks",
@@ -678,7 +678,7 @@
     "name": "DAIRYUUDAN NO JUTSU (GREAT DRAGON PROJECTILE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "Ninjutsu 13 ranks and Chakra Control 13 ranks",
@@ -712,7 +712,7 @@
     "name": "DAMASHIUCHI NO JUTSU (SNEAK ATTACK TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 4,
     "complexity": "B",
@@ -744,7 +744,7 @@
     "name": "DEISHOUHA NO JUTSU (CRUSHING MUD WAVE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -778,7 +778,7 @@
     "name": "DENDOUSOKU NO JUTSU (CONDUCTOR SHOCK TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -812,7 +812,7 @@
     "name": "DENGAN NO JUTSU (STUNGUN TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "primary affinity (Lightning) and Raishuriken no Jutsu (2)",
@@ -846,7 +846,7 @@
     "name": "DENHA NO JUTSU (STATIC BURST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -880,7 +880,7 @@
     "name": "DENKAI NO JUTSU (ELECTROLYSIS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -914,7 +914,7 @@
     "name": "DENPO NO JUTSU (STATIC BULLET TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -948,7 +948,7 @@
     "name": "DENSHINDOU NO JUTSU (STATIC SHOCK TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -982,7 +982,7 @@
     "name": "DOCHUU ENGYOU NO JUTSU (UNDERGROUND DISPLACEMENT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1016,7 +1016,7 @@
     "name": "DOKUKIRI NO JUTSU (POISON MIST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Poison"
     ],
     "requires": "",
@@ -1050,7 +1050,7 @@
     "name": "DOKUTSUME NO JUTSU (POISON CLAW TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Poison"
     ],
     "requires": "Ninjutsu 12 ranks",
@@ -1084,7 +1084,7 @@
     "name": "DORODAN NO JUTSU (MUD BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1118,7 +1118,7 @@
     "name": "DOROGA NO JUTSU (MUD FANG TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1152,7 +1152,7 @@
     "name": "DORONAMI NO JUTSU (MUD WAVE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1186,7 +1186,7 @@
     "name": "DOROKU GAESHI (LAND WALL FLIP)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1220,7 +1220,7 @@
     "name": "DORYOU DANGO (OVERSIZED ROCK DUMPLING)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1254,7 +1254,7 @@
     "name": "DORYUU TAIGA NO JUTSU (MUD RIVER TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1288,7 +1288,7 @@
     "name": "DORYUUDAN (MUD DRAGON CANNON)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "Doryuu Taiga no Jutsu (t)",
@@ -1322,7 +1322,7 @@
     "name": "DORYUUGA SOUGAKARI (FOCUSED EARTH DRAGON FANG)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1356,7 +1356,7 @@
     "name": "DORYUUHEKI (MUDSLIDE BARRIER)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1390,7 +1390,7 @@
     "name": "DOTON: TOURIKI (EARTH RELEASE: TOWER OF MIGHT)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "Chakra Pool 70 and Chakra Control 17 ranks",
@@ -1424,7 +1424,7 @@
     "name": "DOTON: TSUIGA NO JUTSU (EARTH RELEASE: TRACKING FANG TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Blood Pact (Dog) (f)",
@@ -1458,7 +1458,7 @@
     "name": "DOUHEKI NO JUTSU (EARTH SPLIT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1492,7 +1492,7 @@
     "name": "DOUKA DORODOMU NO JUTSU (VAMPIRE MUD DOME TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -1526,7 +1526,7 @@
     "name": "ENBUARASHI NO JUTSU (FIRESTORM TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [],
+    "descriptors": [],
     "requires": "Ninjutsu 19 ranks",
     "rank": 14,
     "complexity": "SS",
@@ -1558,7 +1558,7 @@
     "name": "ENGA NO JUTSU (FIRE FANGS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -1592,7 +1592,7 @@
     "name": "ENKOUDATE NO JUTSU (BLAZING SHIELD TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Armor",
       "Fire"
     ],
@@ -1627,7 +1627,7 @@
     "name": "ENKOUNEBAI NO JUTSU (STICKY FIRE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -1661,7 +1661,7 @@
     "name": "ENKOUU NO JUTSU (FIERY RAIN TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -1695,7 +1695,7 @@
     "name": "ENMA IBUKI NO JUTSU (HADES' BREATH TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Acid",
       "Fire"
     ],
@@ -1730,7 +1730,7 @@
     "name": "ENTOU NO JUTSU (FLAME SWORD TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -1764,7 +1764,7 @@
     "name": "FUBUKI NO JUTSU (BLIZZARD TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -1798,7 +1798,7 @@
     "name": "FUKE NO JUTSU (AGING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "B",
@@ -1830,7 +1830,7 @@
     "name": "FUKUMIHARI (HIDDEN NEEDLES)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 2,
     "complexity": "C",
@@ -1862,7 +1862,7 @@
     "name": "FUKUROUGAN (OWL'S EYES)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "D",
@@ -1894,7 +1894,7 @@
     "name": "FUROUFUSHI NO JUTSU (PERPETUAL YOUTH TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 9,
     "complexity": "A",
@@ -1926,7 +1926,7 @@
     "name": "FUUCHOUDAN NO JUTSU (WIND BIRD MISSILE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "Ninjutsu 14 ranks and Chakra Control 14 ranks",
@@ -1960,7 +1960,7 @@
     "name": "FUUDOU NO JUTSU (WIND TUNNEL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -1994,7 +1994,7 @@
     "name": "FUUKADAN NO JUTSU (WIND FLOWER MISSILE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -2028,7 +2028,7 @@
     "name": "FUUKAKOI NO JUTSU (WIND ENCLOSURE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -2062,7 +2062,7 @@
     "name": "FUURENSETSU NO JUTSU (REAPING WINDS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -2096,7 +2096,7 @@
     "name": "GAMAYU ENDAN (TOAD OIL BLAST)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "Blood Pact (Toad) (f)",
@@ -2130,7 +2130,7 @@
     "name": "GEHIDAMA NO JUTSU (MINOR FIREBALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -2164,7 +2164,7 @@
     "name": "GEKIROU NO JUTSU (RAGING SEA TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -2198,7 +2198,7 @@
     "name": "GENWAKUDORO NO JUTSU (BLINDING MUD TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -2232,7 +2232,7 @@
     "name": "GODAI RANSATSU: NIDAN JUTSU (ELEMENTAL DESTRUCTION: RANK TWO TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "*",
-    "tags": [
+    "descriptors": [
       "*"
     ],
     "requires": "",
@@ -2266,7 +2266,7 @@
     "name": "GODAI RANSATSU: SANDAN JUTSU (ELEMENTAL DESTRUCTION: RANK THREE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "*",
-    "tags": [
+    "descriptors": [
       "*"
     ],
     "requires": "",
@@ -2300,7 +2300,7 @@
     "name": "GODAI RANSATSU: SHODAN JUTSU (ELEMENTAL DESTRUCTION: RANK ONE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "*",
-    "tags": [
+    "descriptors": [
       "*"
     ],
     "requires": "",
@@ -2334,7 +2334,7 @@
     "name": "GODAI RANSATSU: YONDAN JUTSU (ELEMENTAL DESTRUCTION: RANK FOUR TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "*",
-    "tags": [
+    "descriptors": [
       "*"
     ],
     "requires": "",
@@ -2368,7 +2368,7 @@
     "name": "GODAI TAIGEKI: NIDAN JUTSU (ELEMENTAL BEATDOWN: RANK TWO TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "*",
-    "tags": [
+    "descriptors": [
       "*"
     ],
     "requires": "",
@@ -2402,7 +2402,7 @@
     "name": "GODAI TAIGEKI: SANDAN JUTSU (ELEMENTAL BEATDOWN: RANK THREE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "*",
-    "tags": [
+    "descriptors": [
       "*"
     ],
     "requires": "",
@@ -2436,7 +2436,7 @@
     "name": "GODAI TAIGEKI: SHODAN JUTSU (ELEMENTAL BEATDOWN: RANK ONE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "*",
-    "tags": [
+    "descriptors": [
       "*"
     ],
     "requires": "",
@@ -2470,7 +2470,7 @@
     "name": "GOKAN RANCHOU NO JUTSU (SENSES CONFUSION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 8,
     "complexity": "B",
@@ -2502,7 +2502,7 @@
     "name": "GOSHOKUZAME (FIVE HUNGRY SHARKS)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "Blood Pact Shark)(f",
@@ -2536,7 +2536,7 @@
     "name": "GOUKAKYUU NO JUTSU (GRAND FIREBALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -2570,7 +2570,7 @@
     "name": "GOUKA KASUI NO JUTSU (HELLFIRE SPIKE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -2604,7 +2604,7 @@
     "name": "GOUKA NO JUTSU (HELLFIRE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -2638,7 +2638,7 @@
     "name": "GUFUUDAN NO JUTSU (TORNADO BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -2672,7 +2672,7 @@
     "name": "GUFUUKEN NO JUTSU (TORNADO SLASH TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -2706,7 +2706,7 @@
     "name": "GUFUURAN NO JUTSU (TORNADO SLICER TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -2740,7 +2740,7 @@
     "name": "GUGENJUU NO JUTSU (BEASTLY MANIFESTATION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Henge no Jutsu (5) and Chakra Control 5 ranks",
     "rank": 10,
     "complexity": "S",
@@ -2772,7 +2772,7 @@
     "name": "GYOUKOU (GOOD FORTUNE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "D",
@@ -2804,7 +2804,7 @@
     "name": "HAISEKISHOU (BURNING ASH CLOUD)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -2838,7 +2838,7 @@
     "name": "HAKISUITOGE NO JUTSU (SPITTING WATER SPINES TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -2872,7 +2872,7 @@
     "name": "HARYUU MUUKOU (DEVASTATING ICE TIGER)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -2906,7 +2906,7 @@
     "name": "HEKIDEN NO JUTSU (ELECTRICAL SPLIT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -2940,7 +2940,7 @@
     "name": "HENGE NO JUTSU (TRANSFORMATION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "E",
@@ -2972,7 +2972,7 @@
     "name": "HIDAMA NO JUTSU (FIREBALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -3006,7 +3006,7 @@
     "name": "HIJOU KAWARIMI NO JUTSU (HEARTLESS BODY SUBSTITUTION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 7,
     "complexity": "B",
@@ -3038,7 +3038,7 @@
     "name": "HIKIRO RENKEN (FLYING DEMON STRIKE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 2,
     "complexity": "C",
@@ -3070,7 +3070,7 @@
     "name": "HIRYUU (SOARING DRAGON)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -3104,7 +3104,7 @@
     "name": "HISAJI NO MAI (DANCE OF THE FLYING SPOONS)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Ninpou: Chakra no Ito (3)",
     "rank": 6,
     "complexity": "C",
@@ -3136,7 +3136,7 @@
     "name": "HISEN NO JUTSU (RAY OF FIRE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -3170,7 +3170,7 @@
     "name": "HITO NINGYOUGEKI NO JUTSU (LIVING HUMAN PUPPETRY TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Ninpou: Chakra no Ito (5) and Puppetry (a)",
     "rank": 13,
     "complexity": "S",
@@ -3202,7 +3202,7 @@
     "name": "HOUDEN NO JUTSU (ELECTRICAL DISCHARGE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -3236,7 +3236,7 @@
     "name": "HOUSEKI BAKUDAN (GEM BOMB)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Force",
       "varies"
     ],
@@ -3271,7 +3271,7 @@
     "name": "HOUSENKA NO JUTSU (MYTHICAL PHOENIX FIRE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -3305,7 +3305,7 @@
     "name": "HYOUHEKI NO JUTSU (ICE WALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3339,7 +3339,7 @@
     "name": "HYOUKAIMEN NO JUTSU (ICE CRUSHER TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3373,7 +3373,7 @@
     "name": "HYOUKI NO JUTSU (ICE AGE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3407,7 +3407,7 @@
     "name": "HYOUKODAN (ICE TIGER MISSILE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3441,7 +3441,7 @@
     "name": "HYOUKORETSU NO JUTSU (VIOLENT ICE TIGER TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "Ninjutsu 12 ranks and Chakra Control 12 ranks",
@@ -3475,7 +3475,7 @@
     "name": "HYOUMETSUDAN (ICE RUIN BURST)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3509,7 +3509,7 @@
     "name": "HYOUNOMI NO JUTSU (SWALLOWING ICE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3543,7 +3543,7 @@
     "name": "HYOURAN NO JUTSU (HAILSTORM TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3577,7 +3577,7 @@
     "name": "HYOURENTO (FIERCE ICE DAGGERS)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3611,7 +3611,7 @@
     "name": "HYOURINDAN NO JUTSU (ICE RING BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3645,7 +3645,7 @@
     "name": "HYOUROU NO JUTSU (ICE PRISON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3679,7 +3679,7 @@
     "name": "HYOUSEIDAN NO JUTSU (ICE NOVA TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3713,7 +3713,7 @@
     "name": "HYOUSOU NO JUTSU (ICE CLAWS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3747,7 +3747,7 @@
     "name": "HYOUTAN NO JUTSU (ICE POINT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3781,7 +3781,7 @@
     "name": "ICHIJIN NO JUTSU (GUST OF WIND TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -3815,7 +3815,7 @@
     "name": "IKAKU HAKUGEI NO JUTSU (ONE-HORNED SNOW WHALE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -3849,7 +3849,7 @@
     "name": "IKKETSU NO JUTSU (HEMORRHAGE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 4,
     "complexity": "C",
@@ -3881,7 +3881,7 @@
     "name": "IRYOU NINJUTSU: CHIYU – NIDAN JUTSU (MEDICAL NINJUTSU: HEALING – SECOND RANK)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 9 ranks",
     "rank": 5,
     "complexity": "B",
@@ -3913,7 +3913,7 @@
     "name": "IRYOU NINJUTSU: CHIYU – SANDAN JUTSU (MEDICAL NINJUTSU: HEALING – THIRD RANK)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 12 ranks",
     "rank": 8,
     "complexity": "A",
@@ -3945,7 +3945,7 @@
     "name": "IRYOU NINJUTSU: CHIYU – SHODAN JUTSU (MEDICAL NINJUTSU: HEALING – FIRST RANK)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 7 ranks",
     "rank": 3,
     "complexity": "C",
@@ -3977,7 +3977,7 @@
     "name": "IRYOU NINJUTSU: CHIYU – YONDAN JUTSU (MEDICAL NINJUTSU: HEALING – FOURTH RANK)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 17 ranks",
     "rank": 12,
     "complexity": "S",
@@ -4009,7 +4009,7 @@
     "name": "IRYOU NINJUTSU: HIKEN – FUJIMI (MEDICAL NINJUTSU: SECRETS – PAIN NUMBING)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 9 ranks",
     "rank": 6,
     "complexity": "A",
@@ -4041,7 +4041,7 @@
     "name": "IRYOU NINJUTSU: HIKEN – IDENSHI TAISHA NO JUTSU (MEDICAL NINJUTSU: SECRET – GENETIC RECONSTRUCTION)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 18 ranks",
     "rank": 13,
     "complexity": "SS",
@@ -4073,7 +4073,7 @@
     "name": "IRYOU NINJUTSU: HIKEN – KATAWA JUUSHOU (MEDICAL NINJUTSU: SECRETS – CRIPPLING INJURY)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "B",
@@ -4105,7 +4105,7 @@
     "name": "IRYOU NINJUTSU: HIKEN – KATOU SAISEI (MEDICAL NINJUTSU: SECRETS – MINOR REBIRTH)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 15 ranks",
     "rank": 8,
     "complexity": "S",
@@ -4137,7 +4137,7 @@
     "name": "IRYOU NINJUTSU: HIKEN – KYOUI SAISEI (MEDICAL NINJUTSU: SECRETS – MIRACLE REBIRTH)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Treat Injury 18 ranks, Iryou Ninjutsu: Hiken - Nikuteki Taisha (t), and at least 4 other Iryou Ninjutsu techniques",
     "rank": 14,
     "complexity": "SS",
@@ -4169,7 +4169,7 @@
     "name": "IRYOU NINJUTSU: HIKEN – NIKUTEKI TAISHA (MEDICAL NINJUTSU: SECRETS – PHYSICAL RECONSTRUCTION)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 20 ranks",
     "rank": 12,
     "complexity": "S",
@@ -4201,7 +4201,7 @@
     "name": "IRYOU NINJUTSU: IJI – MASHUJUTSU (MEDICAL NINJUTSU: PRACTICE – MYSTICAL SURGERY)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 6 ranks and Chakra Scalpel (a)",
     "rank": 2,
     "complexity": "D",
@@ -4233,7 +4233,7 @@
     "name": "IRYOU NINJUTSU: IJI – SHIKETSU (MEDICAL NINJUTSU: PRACTICE – HEMOSTASIS)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 8 ranks",
     "rank": 5,
     "complexity": "A",
@@ -4265,7 +4265,7 @@
     "name": "RYOU NINJUTSU: IJI – SHINRYOU JUTSU (MEDICAL NINJUTSU: PRACTICE – DIAGNOSIS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 5 ranks",
     "rank": 2,
     "complexity": "C",
@@ -4297,7 +4297,7 @@
     "name": "IRYOU NINJUTSU: IJI – SHOUSEN JUTSU (MEDICAL NINJUTSU: PRACTICE – MYSTICAL PALM TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 6 ranks and Treat Injury 6 ranks",
     "rank": 2,
     "complexity": "D",
@@ -4329,7 +4329,7 @@
     "name": "IRYOU NINJUTSU: RYOJI – DOKUKESHI (MEDICAL NINJUTSU: TREATMENT – POISON PURGE)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 8 ranks",
     "rank": 4,
     "complexity": "B",
@@ -4361,7 +4361,7 @@
     "name": "IRYOU NINJUTSU: RYOJI – DOKUYOKE (MEDICAL NINJUTSU: TREATMENT – POISON WARD)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 15 ranks",
     "rank": 8,
     "complexity": "S",
@@ -4393,7 +4393,7 @@
     "name": "IRYOU NINJUTSU: RYOJI – JUUKI (MEDICAL NINJUTSU: TREATMENT – PARALYSIS)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 3,
     "complexity": "C",
@@ -4425,7 +4425,7 @@
     "name": "IRYOU NINJUTSU: RYOJI – KEKKI (MEDICAL NINJUTSU: TREATMENT – VIGOR)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "C",
@@ -4457,7 +4457,7 @@
     "name": "IRYOU NINJUTSU: RYOJI – KENTAI (MEDICAL NINJUTSU: TREATMENT – FATIGUE)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 6 ranks and Iryou Ninjutsu: Ryoji - Kekki (t)",
     "rank": 3,
     "complexity": "C",
@@ -4489,7 +4489,7 @@
     "name": "IRYOU NINJUTSU: RYOJI – MANNOUYAKU (MEDICAL NINJUTSU: TREATMENT – PANACEA)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 13 ranks",
     "rank": 10,
     "complexity": "S",
@@ -4521,7 +4521,7 @@
     "name": "IRYOU NINJUTSU: RYOJI – NANROUME (MEDICAL NINJUTSU: TREATMENT – EYE AND EAR DISORDER)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 13 ranks",
     "rank": 5,
     "complexity": "C",
@@ -4553,7 +4553,7 @@
     "name": "IRYOU NINJUTSU: RYOJI – RYOUKUDOU (MEDICAL NINJUTSU: TREATMENT – CHAKRA PATHWAYS)",
     "type": "Ninjutsu",
     "subtype": "Medical",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 5,
     "complexity": "C",
@@ -4585,7 +4585,7 @@
     "name": "ISHI NANKA NO JUTSU (SOFTEN STONE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -4619,7 +4619,7 @@
     "name": "ISHI SHURIKEN NO JUTSU (STONE SHURIKEN TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -4653,7 +4653,7 @@
     "name": "ISSUI SUBERI NO JUTSU (CURRENTS SLIDING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "Tadayou (t)",
@@ -4687,7 +4687,7 @@
     "name": "IWA BAKUHA NO JUTSU (ROCK EXPLOSION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -4721,7 +4721,7 @@
     "name": "IWA NI FUBATSU (STEADY AS A ROCK)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -4755,7 +4755,7 @@
     "name": "IWA NO SHO (ROCKBITE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -4789,7 +4789,7 @@
     "name": "IWAGAKURE NO JUTSU (ROCK CONCEALMENT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "Kakureimino no Jutsu (t)",
@@ -4823,7 +4823,7 @@
     "name": "IWAYADO KUZUSHI (CAVE-IN CRUSHER)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -4857,7 +4857,7 @@
     "name": "JAKUDEN (MINOR ELECTRIC CURRENT)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -4891,7 +4891,7 @@
     "name": "JIGEN UGOKU NO JUTSU (DIMENSIONAL SHIFT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Teleportation"
     ],
     "requires": "Chakra Control and Ninjutsu 10 ranks, Retrieval Expert (f)",
@@ -4925,7 +4925,7 @@
     "name": "JIGENSUU NO JUTSU (DIMENSIONAL DOOR TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Teleportation"
     ],
     "requires": "Chakra Control 12 ranks, Ninjutsu 12 ranks, Retrieval Expert (f), Jigen Ugoku no Jutsu (t) and 3 other Spacetime techniques",
@@ -4959,7 +4959,7 @@
     "name": "JIKUUKAN ROKEN (SPACETIME DETECTION)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [],
+    "descriptors": [],
     "requires": "Sense Chakra (a)",
     "rank": 8,
     "complexity": "B",
@@ -4991,7 +4991,7 @@
     "name": "JIKUUKAN ROSHUTSUSHOU (SPACETIME DISCLOSURE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 8,
     "complexity": "A",
@@ -5023,7 +5023,7 @@
     "name": "JIKUUKAN SHOUSATSU (SPACETIME OBSERVATION)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "B",
@@ -5055,7 +5055,7 @@
     "name": "JIMON NO JUTSU (TIME GATE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Teleportation"
     ],
     "requires": "Chakra Control 21 ranks, Ninjutsu 21 ranks, Retrieval Expert (f), Mugen Ugoku no Jutsu (t) and 8 other Spacetime techniques",
@@ -5089,7 +5089,7 @@
     "name": "JINRAI NO JUTSU (THUNDERCLAP TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -5123,7 +5123,7 @@
     "name": "JISATSU NO JUTSU (SUICIDE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 2,
     "complexity": "D",
@@ -5155,7 +5155,7 @@
     "name": "JISHIN NO JUTSU (EARTHQUAKE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -5189,7 +5189,7 @@
     "name": "JITOUSHA NO JUTSU (EAR PROJECTION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "B",
@@ -5221,7 +5221,7 @@
     "name": "JOU RAKUMUGAI NO JUTSU (GREATER HARMLESS FALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Shou Rakumugai no Jutsu (t)",
     "rank": 3,
     "complexity": "C",
@@ -5253,7 +5253,7 @@
     "name": "JOUSHOU HYOUKOUKEN (RISING ICE GUARDIANS)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -5287,7 +5287,7 @@
     "name": "JOUSHOU OOTORI NO JUTSU (RISING PHOENIX BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -5321,7 +5321,7 @@
     "name": "JUNKAZE NO JUTSU (SHIELDING WINDS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Armor",
       "Wind"
     ],
@@ -5356,7 +5356,7 @@
     "name": "JUURYOKU GACHAN (GRAVITY SLAM)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -5390,7 +5390,7 @@
     "name": "JUURYOKU KIHAN (GRAVITY SHACKLES)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -5424,7 +5424,7 @@
     "name": "JUURYOKU MYAKU (GRAVITY PULSE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "Kinobori (t) and Yukigutsu (t)",
@@ -5458,7 +5458,7 @@
     "name": "JUURYOKU ZANCHUU (GRAVITY PILLAR)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -5492,7 +5492,7 @@
     "name": "KAEN HOUDAN NO JUTSU (BLAZING CANNONBALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -5526,7 +5526,7 @@
     "name": "KAEN SHURIKEN (BLAZING SHURIKEN)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -5560,7 +5560,7 @@
     "name": "KAENGIRI (BLAZING SLASH)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "Homura Dama (t)",
@@ -5594,7 +5594,7 @@
     "name": "KAGE BUNSHIN NO TATE (SHADOW REPLICATION SHIELD)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Kage Bunshin no Jutsu (t)",
     "rank": 6,
     "complexity": "C",
@@ -5626,7 +5626,7 @@
     "name": "KAIGEKI CHITE NO JUTSU (LARGE CRUSHING EARTH HAND TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "Shouchite no Jutsu (t)",
@@ -5660,7 +5660,7 @@
     "name": "KAIHOUDAN (PRESSURE CANNON)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -5694,7 +5694,7 @@
     "name": "KAIRAI ENGEKI: KAMIDETERU (PUPPET THEATER: EXIT STAGE LEFT)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "Ninpou: Chakra no Ito (4) and Puppetry (a)",
@@ -5728,7 +5728,7 @@
     "name": "KAIRAI ENGEKI: SENKEN NO MAI (PUPPET THEATER: DANCE OF A  T HOUSAND BLADES)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Ninpou: Chakra no Ito (4) and Puppetry (a)",
     "rank": 4,
     "complexity": "C",
@@ -5760,7 +5760,7 @@
     "name": "KAIRAI ENGEKI: SHICHIHENGE (PUPPET THEATER: COSTUME CHANGE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Henge no Jutsu (1), Ninpou: Chakra no Ito (t) and Puppetry (a)",
     "rank": 3,
     "complexity": "C",
@@ -5792,7 +5792,7 @@
     "name": "KAISOKU NO JUTSU (NIMBLE-FOOTED TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 2,
     "complexity": "D",
@@ -5824,7 +5824,7 @@
     "name": "KAKUREIMINO NO JUTSU (MYTHICAL INVISIBILITY CLOAKING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "E",
@@ -5856,7 +5856,7 @@
     "name": "KAMAITACHI (SICKLING WIND BLAST)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -5890,7 +5890,7 @@
     "name": "KAN RAKUMUGAI NO JUTSU (PERFECT HARMLESS FALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Jou Rakumugai no Jutsu (t)",
     "rank": 5,
     "complexity": "C",
@@ -5922,7 +5922,7 @@
     "name": "KARYUU ENDAN (FIRE DRAGON BLAST)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -5956,7 +5956,7 @@
     "name": "KARYUU ENTOU NO JUTSU (BLAZING VENGEANCE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -5990,7 +5990,7 @@
     "name": "KARYUUDAN (FIRE DRAGON PROJECTILE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -6024,7 +6024,7 @@
     "name": "KARYUUGA NO JUTSU (FIRE DRAGON FANG TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -6058,7 +6058,7 @@
     "name": "KASUMI ENBU NO JUTSU (BLAZING MIST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -6092,7 +6092,7 @@
     "name": "KATAWA HAIJIN NO JUTSU (CRIPPLING FROSTBITE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -6126,7 +6126,7 @@
     "name": "KATSUTAI NO JUTSU (SLIPPERY BODY TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -6160,7 +6160,7 @@
     "name": "KAWARIMI NO JUTSU (BODY SUBSTITUTION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "D",
@@ -6192,7 +6192,7 @@
     "name": "KAZE NO KOGOE (WHISPERING WIND)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -6226,7 +6226,7 @@
     "name": "KAZE NO YAIBA (BLADE OF THE WIND)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -6260,7 +6260,7 @@
     "name": "KAZEBOE (HOWLING WINDS)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -6294,7 +6294,7 @@
     "name": "KAZEGAMA NO JUTSU (WIND SCYTHE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -6328,7 +6328,7 @@
     "name": "KEIREN NO JUTSU (CRAMP TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -6362,7 +6362,7 @@
     "name": "KINFUKU NO JUTSU (METAL MENDING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "Craft (Mechanical) 8 ranks",
@@ -6396,7 +6396,7 @@
     "name": "KIRIGAKURE NO JUTSU (CONCEALING MIST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -6430,7 +6430,7 @@
     "name": "KIRIGAKURE SHURIKEN NO JUTSU (SHURIKEN HIDDEN IN THE MIST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -6464,7 +6464,7 @@
     "name": "KIRITAI NO JUTSU (MIST BODY TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -6498,7 +6498,7 @@
     "name": "KOORI TANJOU NO JUTSU (ICE FORMATION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -6532,7 +6532,7 @@
     "name": "KOUHEKI NO JUTSU (ROARING THUNDER TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -6566,7 +6566,7 @@
     "name": "KOUDENISHOKU NO JUTSU (HIGH VOLTAGE TOUCH TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -6600,7 +6600,7 @@
     "name": "KOUSEN JIZAN RENDAN (IRON WIRE KILLER MAGNET COMBO)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "Kousen Shibari no Jutsu (t)",
@@ -6634,7 +6634,7 @@
     "name": "KOUSEN SHIBARI NO JUTSU (IRON WIRE BIND TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "C",
@@ -6666,7 +6666,7 @@
     "name": "KUCHIYOSE: KIRIKIRI MAI (SUMMONING: SPINNING WHIRL)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Kamaitachi no Jutsu (t)",
@@ -6700,7 +6700,7 @@
     "name": "KUCHIYOSE: SHUNKOKU KASEI (SUMMONING: INSTANT REINFORCEMENTS)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Ninjutsu 12 ranks and Retrieval Expert (f)",
@@ -6734,7 +6734,7 @@
     "name": "KUCHIYOSE NO JUTSU (SUMMONING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Blood Pact (any) (f)",
@@ -6768,7 +6768,7 @@
     "name": "KUGUTSU TEISHI NO JUTSU (PUPPET DEANIMATION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Ninpou: Chakra no Ito (5), Puppetry (a) and Advanced Puppetry IV (a)",
     "rank": 6,
     "complexity": "B",
@@ -6800,7 +6800,7 @@
     "name": "KUUDEN MYAKU NO JUTSU (STATIC PULSE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -6834,7 +6834,7 @@
     "name": "KUUHA BUKIGAKURE NO JUTSU (AIR CURRENT WEAPON CONCEALMENT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "Chakra Control 9 ranks and Genjutsu or Hide 6 ranks",
@@ -6868,7 +6868,7 @@
     "name": "KUUHA TOURAN NO JUTSU (AIR WAVE BLADE STORM TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "Ninjutsu 12 ranks and Kazegama no Jutsu (t)",
@@ -6902,7 +6902,7 @@
     "name": "KUUHAZAN (AIR WAVE SLASH)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -6936,7 +6936,7 @@
     "name": "KUUKIHEKI NO JUTSU (AIR WALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -6970,7 +6970,7 @@
     "name": "KUURYUUKEN NO JUTSU (AIR CURRENT DETECTION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -7004,7 +7004,7 @@
     "name": "KUUSETSUME NO JUTSU (REAPING AIR TALONS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -7038,7 +7038,7 @@
     "name": "KYOUGETSU NO JUTSU (WAILING MOON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -7072,7 +7072,7 @@
     "name": "KYUUDEN NO JUTSU (LIGHTNING BALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "Raishuriken no Jutsu (t)",
@@ -7106,7 +7106,7 @@
     "name": "KYUUSHIN NO JUTSU (MESSAGE CARRIER TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "",
@@ -7140,7 +7140,7 @@
     "name": "KYUUTEN NO RAIKIRI (HEAVENLY LIGHTNING CUTTER)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -7174,7 +7174,7 @@
     "name": "MASHOUHEKI (DEVIL'S BARRIER)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire",
       "Force"
     ],
@@ -7209,7 +7209,7 @@
     "name": "MEISAIGAKURE NO JUTSU (CONCEALING CAMOUFLAGE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Disguise or Hide 6 ranks",
     "rank": 5,
     "complexity": "B",
@@ -7241,7 +7241,7 @@
     "name": "MIKAN SEIHA NO JUTSU (LESSER DOMINATION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 3,
     "complexity": "C",
@@ -7273,7 +7273,7 @@
     "name": "MIMISEN NO JUTSU (EARPLUG TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 5,
     "complexity": "C",
@@ -7305,7 +7305,7 @@
     "name": "MIZU NO MUCHI (WATER WHIP)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -7339,7 +7339,7 @@
     "name": "MIZUAME NABARA (SYRUP CAPTURE FIELD)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "Yutsuba no Jutsu (t)",
@@ -7373,7 +7373,7 @@
     "name": "MIZUDAMA NO JUTSU (WATER SPHERE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -7407,7 +7407,7 @@
     "name": "MIZUDAN NO JUTSU (WATER BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -7441,7 +7441,7 @@
     "name": "MIZURAPPA (CRUSHING WATER WAVE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -7475,7 +7475,7 @@
     "name": "MIZUTEPPO (WATER BULLETS)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -7509,7 +7509,7 @@
     "name": "MUGEN KUUHAZAN (INFINITE AIR WAVE SLASH)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "Kuuhazan (t)",
@@ -7543,7 +7543,7 @@
     "name": "MUGEN SAJIN DAITOPPA (INFINITE SANDSTORM)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -7577,7 +7577,7 @@
     "name": "MUGEN UGOKU NO JUTSU (INFINITE SHIFT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Teleportation"
     ],
     "requires": "Chakra Control 15 ranks, Ninjutsu 15 ranks, Retrieval Expert (f) and Jigen Ugoku no Jutsu (t)",
@@ -7611,7 +7611,7 @@
     "name": "MUKIDOU SANPO NO JUTSU (TRACKLESS STEP TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 4,
     "complexity": "C",
@@ -7643,7 +7643,7 @@
     "name": "MUTSUTENSHI NO SHURIKEN (ELEMENTAL PRISM)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Varies"
     ],
     "requires": "",
@@ -7677,7 +7677,7 @@
     "name": "NAGAREI NO JUTSU  (COLD SPELL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -7711,7 +7711,7 @@
     "name": "NAWANUKE NO JUTSU (ESCAPING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "E",
@@ -7743,7 +7743,7 @@
     "name": "NEKO NO ME (CAT'S EYES)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Ninjutsu and Spot 4 ranks",
     "rank": 3,
     "complexity": "C",
@@ -7775,7 +7775,7 @@
     "name": "NINJOURYOKU NO JUTSU (EMPATHY POWER TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 5,
     "complexity": "B",
@@ -7807,7 +7807,7 @@
     "name": "NINJUTSU HIKEN: JIKUUKAN INGOKU (NINJUTSU SECRET: SPACETIME SECLUSION)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Teleportation"
     ],
     "requires": "Ninjutsu 18 ranks and Technique Focus (Spacetime) (f)",
@@ -7841,7 +7841,7 @@
     "name": "NINPOU: CHAKRA NAGASHI (NINJA ART: CHAKRA FLOW)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Varies"
     ],
     "requires": "",
@@ -7875,7 +7875,7 @@
     "name": "NINPOU: CHAKRA NO ITO (NINJA ART: CHAKRA THREADS)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Chakra Control 5 ranks",
     "rank": 2,
     "complexity": "D",
@@ -7907,7 +7907,7 @@
     "name": "NINPOU: CHISENDOU TANCHI (NINJA ART: TREMORSENSE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "Primary Affinity (Earth)",
@@ -7941,7 +7941,7 @@
     "name": "NINPOU: KIBAKU FUUDA NO WANA (NINJA ART: PAPER BOMB TRAP)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "Kakureimino no Jutsu (3)",
@@ -7975,7 +7975,7 @@
     "name": "NINPOU: KUNAI JOUWANA (NINJA ART: GREATER KUNAI TRAP)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Knowledge (Ninja Lore) or Craft (Mechanical) 9 Ranks and Ninpou: Kunai Wana (t)",
     "rank": 6,
     "complexity": "B",
@@ -8007,7 +8007,7 @@
     "name": "NINPOU: KUNAI KANWANA (NINJA ART: PERFECT KUNAI TRAP)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Knowledge (Ninja Lore) or Craft (Mechanical) 12 Ranks and Ninpou: Kunai Jouwana (t)",
     "rank": 9,
     "complexity": "A",
@@ -8039,7 +8039,7 @@
     "name": "NINPOU: KUNAI SHOUWANA (NINJA ART: MINOR KUNAI TRAP)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Knowledge (Ninja Lore) or Craft (Mechanical) 4 Ranks",
     "rank": 1,
     "complexity": "D",
@@ -8071,7 +8071,7 @@
     "name": "NINPOU: KUNAI WANA (NINJA ART: KUNAI TRAP)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Knowledge (Ninja Lore) or Craft (Mechanical) 6 Ranks and Ninpou: Kunai Shouwana (t)",
     "rank": 3,
     "complexity": "C",
@@ -8103,7 +8103,7 @@
     "name": "NINPOU: MAKIBISHI NO JUTSU (NINJA ART: EARTH CALTROPS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -8137,7 +8137,7 @@
     "name": "NINPOU: NOUSEI KOUYOU (NINJA ART: MEMORY ENHANCER)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "C",
@@ -8169,7 +8169,7 @@
     "name": "NINSHOUKAN NO JUTSU (EMPATHY BOND SUMMON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning",
       "Teleportation"
     ],
@@ -8204,7 +8204,7 @@
     "name": "ONMYOU HYOUKA TENCHI (PRINCIPLES OF DUALITY)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Cold",
       "Fire",
       "*"
@@ -8240,7 +8240,7 @@
     "name": "RAIDATE NO JUTSU (LIGHTNING SHIELD TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Armor",
       "Electric"
     ],
@@ -8275,7 +8275,7 @@
     "name": "RAIDOU NO JUTSU (LIGHTNING DISPLACEMENT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric",
       "Teleportation"
     ],
@@ -8310,7 +8310,7 @@
     "name": "RAIKODAN (LIGHTNING TIGER MISSILE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "Ninjutsu 15 ranks",
@@ -8344,7 +8344,7 @@
     "name": "RAIKOU NO TSURUGI (THUNDER SWORD)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -8378,7 +8378,7 @@
     "name": "RAIKOUDAN NO JUTSU (LIGHTNING PROJECTILES TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -8412,7 +8412,7 @@
     "name": "RAIKOUSEN NO JUTSU (RAY OF LIGHTNING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -8446,7 +8446,7 @@
     "name": "RAIKOUONO (THUNDERSTRIKE AXE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "Chakra Control and Taijutsu 12 ranks",
@@ -8480,7 +8480,7 @@
     "name": "RAIKUISHA NO JUTSU (LIGHTNING DEVOURER TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "Seidenki Reiki no Jutsu (t)",
@@ -8514,7 +8514,7 @@
     "name": "RAIRYUUDAN NO JUTSU (LIGHTNING DRAGON BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -8548,7 +8548,7 @@
     "name": "RAIRYUURETSU NO JUTSU (VIOLENT LIGHTNING DRAGON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "Chakra Control and Ninjutsu 14 ranks",
@@ -8582,7 +8582,7 @@
     "name": "RAISEIDAN NO JUTSU (LIGHTNING NOVA TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -8616,7 +8616,7 @@
     "name": "RAISHURIKEN NO JUTSU (LIGHTNING SHURIKEN TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -8650,7 +8650,7 @@
     "name": "RAISOKU (LIGHTNING SPEED)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -8684,7 +8684,7 @@
     "name": "RAITE NO JUTSU (HANDS OF THUNDER TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -8718,7 +8718,7 @@
     "name": "RAITSUME NO JUTSU (LIGHTNING CLAW TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -8752,7 +8752,7 @@
     "name": "RAKUNUMA NO JUTSU (DECAYING SWAMP TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "Chakra Control 14 ranks and Yomi Numa (t)",
@@ -8786,7 +8786,7 @@
     "name": "RAKURAI NO JUTSU (LIGHTNING BOLT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -8820,7 +8820,7 @@
     "name": "RENKU DAN (COMPRESSED AIR BLAST)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -8854,7 +8854,7 @@
     "name": "REPPUUTSUKI NO JUTSU (VIOLENT WIND THRUST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -8888,7 +8888,7 @@
     "name": "REPPUSHOU (GALE CRUSHER)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -8922,7 +8922,7 @@
     "name": "RETSUDO TENSHOU (EARTH SPLITTING FORCE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -8956,7 +8956,7 @@
     "name": "ROUGA NADARE NO JUTSU (WOLF FANG AVALANCHE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -8990,7 +8990,7 @@
     "name": "ROUSURO ONPA NO JUTSU (DEAFENING SOUND WAVE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Sonic"
     ],
     "requires": "",
@@ -9024,7 +9024,7 @@
     "name": "RYOUTOU SUIRYUUDAN NO JUTSU (TWO-HEADED WATER DRAGON BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "Suiryuudan no Jutsu (2)",
@@ -9058,7 +9058,7 @@
     "name": "RYUUKA NO JUTSU (DRAGON FIRE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -9092,7 +9092,7 @@
     "name": "RYUUSA NO JUTSU (QUICKSAND TECHNIQUE) Ninjutsu (Doton) [Earth]",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 7,
     "complexity": "B",
@@ -9124,7 +9124,7 @@
     "name": "SAN IBUKI NO JUTSU (ACIDIC BREATH TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "B",
@@ -9156,7 +9156,7 @@
     "name": "SARUBOU NO MAI (DANCE OF THE WILD MONKEY)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "Primary Affinity (Wind), Sarutobi no Jutsu (5), Torihane no Jutsu (2)",
@@ -9190,7 +9190,7 @@
     "name": "SARUTOBI NO JUTSU (FLYING MONKEY TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -9224,7 +9224,7 @@
     "name": "SEIDENKI REIKI NO JUTSU (STATIC ELECTRICITY AURA TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -9258,7 +9258,7 @@
     "name": "SEIHYOUROU NO JUTSU (ETERNAL ICE PRISON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -9292,7 +9292,7 @@
     "name": "SEISHINKO NO JUTSU (CELESTIAL ARC TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -9326,7 +9326,7 @@
     "name": "SEKIJUN HAYASHI NO JUTSU (STALAGMITE FOREST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -9360,7 +9360,7 @@
     "name": "SENSATSU SUISHOU NO JUTSU (FLYING WATER NEEDLES TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -9394,7 +9394,7 @@
     "name": "SHIGARASUGAN (DEATH IN THE EYE OF A CROW)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Blood Pact (Raven) (a)",
@@ -9428,7 +9428,7 @@
     "name": "SHINDO NO JUTSU (QUAKING EARTH TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -9462,7 +9462,7 @@
     "name": "SHINGEN NO JUTSU (LOCALIZED EARTHQUAKE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -9496,7 +9496,7 @@
     "name": "SHINHYOUKODAN NO JUTSU (ULTIMATE ICE TIGER BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -9530,7 +9530,7 @@
     "name": "SHINJUU ZANSHU NO JUTSU (INNER DECAPITATION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -9564,7 +9564,7 @@
     "name": "SHINKUUDAN NO JUTSU (AIR VOID BURST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -9598,7 +9598,7 @@
     "name": "SHINOBI HIKEN: KAMIKAKUSHI (SHINOBI SECRET: SPIRITED AWAY)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "B",
@@ -9630,7 +9630,7 @@
     "name": "SHINOBI NO JUTSU (INFILTRATION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 2,
     "complexity": "D",
@@ -9662,7 +9662,7 @@
     "name": "SHINRYUUDAN NO JUTSU (ULTIMATE DRAGON BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -9696,7 +9696,7 @@
     "name": "SHISHIKU NO JUTSU (LION'S ROAR TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Sonic"
     ],
     "requires": "",
@@ -9730,7 +9730,7 @@
     "name": "SHIPPUKEN (HURRICANE SWORD)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -9764,7 +9764,7 @@
     "name": "SHIROIYARI NO JUTSU (WHITE ICE SPEAR TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -9798,7 +9798,7 @@
     "name": "SHOU RAKUMUGAI NO JUTSU (MINOR HARMLESS FALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 1,
     "complexity": "E",
@@ -9830,7 +9830,7 @@
     "name": "SHOUCHIHOU NO JUTSU (FLYING EARTH SPIKES TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -9864,7 +9864,7 @@
     "name": "SHOUCHITE NO JUTSU (RISING EARTH HAND TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -9898,7 +9898,7 @@
     "name": "SHOUKAKYUU NO JUTSU (MINOR FIREBALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -9932,7 +9932,7 @@
     "name": "SHOUNADARE NO JUTSU (AVALANCHE WAVE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -9966,7 +9966,7 @@
     "name": "SHUKKETSUSHI NO JUTSU (PROFUSE BLEEDING TECHNIQUE) Ninjutsu (Medical; Requires Chakra Control 12 ranks)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 8,
     "complexity": "A",
@@ -9998,7 +9998,7 @@
     "name": "SHUNDA (BLINK ATTACK)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Teleportation"
     ],
     "requires": "Retrieval Expert (f), Chakra Control and Ninjutsu 10 ranks",
@@ -10032,7 +10032,7 @@
     "name": "SHUNKOKU MEIHOUJIN: BUSHI (MOMENTANEOUS ALLY FORMATION: SOLDIER)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Kuchiyose no Jutsu (t)",
@@ -10066,7 +10066,7 @@
     "name": "SHUNKOKU MEIHOUJIN: HOGOSHA (MOMENTANEOUS ALLY FORMATION: PROTECTOR)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Kuchiyose no Jutsu (2) and Shunkoku Meihoujin: Bushi (t)",
@@ -10100,7 +10100,7 @@
     "name": "SHUNKOKU MEIHOUJIN: SEIHEI (MOMENTANEOUS ALLY FORMATION: NOBLE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Kuchiyose no Jutsu (4) and Shunkoku Meihoujin: Shugorei (t)",
@@ -10134,7 +10134,7 @@
     "name": "SHUNKOKU MEIHOUJIN: SHINGEN (MOMENTANEOUS ALLY FORMATION: CHAMPION)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Kuchiyose no Jutsu (5) and Shunkoku Meihoujin: Seihei (t)",
@@ -10168,7 +10168,7 @@
     "name": "SHUNKOKU MEIHOUJIN: SHUGOREI (MOMENTANEOUS ALLY FORMATION: GUARDIAN)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Kuchiyose no Jutsu (3) and Shunkoku Meihoujin: Hogosha (t)",
@@ -10202,7 +10202,7 @@
     "name": "SHUNSHIN NO JUTSU (BODY FLICKER TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 3,
     "complexity": "D",
@@ -10234,7 +10234,7 @@
     "name": "SHUNTEN KAIHOU (INSTANT RELEASE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Ninjutsu 9 ranks",
@@ -10268,7 +10268,7 @@
     "name": "SHUNTOU NO JUTSU (INSTANT ESCAPE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Teleportation"
     ],
     "requires": "Retrieval Expert (f)",
@@ -10302,7 +10302,7 @@
     "name": "SHUNZEKI (BLINK GATE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Teleportation"
     ],
     "requires": "Chakra Control and Ninjutsu 14 ranks, Retrieval Expert (f) and at least 4 other Spacetime techniques",
@@ -10336,7 +10336,7 @@
     "name": "SHURIKENJUTSU: REPPURENSHOU (SHURIKEN SKILL: FIERCE GALE CRUSHER)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Armor",
       "Wind",
       "Combination"
@@ -10372,7 +10372,7 @@
     "name": "SHURIKENJUTSU: SHIPPURENSHOU (SHURIKEN SKILL: HURRICANE CRUSHER)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind",
       "Combination"
     ],
@@ -10407,7 +10407,7 @@
     "name": "SHUSEN: CHIBOUNUSHI (DEFENSIVE TECHNIQUE: RISING MUD GUARDIAN)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -10441,7 +10441,7 @@
     "name": "SHUURAI NO JUTSU (LIGHTNING STRIKE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -10475,7 +10475,7 @@
     "name": "SOUKOU NO JUTSU (FROST ARMOR TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -10509,7 +10509,7 @@
     "name": "SOUREI SAIJI NO JUTSU (RITE OF TWIN SOULS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "Blood Pact (f) and Kuchiyose no Jutsu (t)",
@@ -10543,7 +10543,7 @@
     "name": "SOUSHUUHA (ADVANCED BLADE MANIPULATION)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -10577,7 +10577,7 @@
     "name": "SUIBAKU NO JUTSU (WATER EXPLOSION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -10611,7 +10611,7 @@
     "name": "SUIBOUHEKI NO JUTSU (WATER SHIELD TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Armor",
       "Water"
     ],
@@ -10646,7 +10646,7 @@
     "name": "SUIDOUTAI NO JUTSU (WATER JET TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -10680,7 +10680,7 @@
     "name": "SUIGADAN NO JUTSU (WATER FANG BLAST TECHNIQUE) Ninjutsu (Suiton) [Water]",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 7,
     "complexity": "B",
@@ -10712,7 +10712,7 @@
     "name": "SUIJINHEKI NO JUTSU (WATER WALL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -10746,7 +10746,7 @@
     "name": "SUIKOUDAN NO JUTSU (SHARK WATER BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -10780,7 +10780,7 @@
     "name": "SUIROU NO JUTSU (WATER PRISON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -10814,7 +10814,7 @@
     "name": "SUIRYUUDAN NO JUTSU (WATER DRAGON BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -10848,7 +10848,7 @@
     "name": "SUIRYUUGA SOUGARAKI (FOCUSED WATER DRAGON FANG)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -10882,7 +10882,7 @@
     "name": "SUIRYUURETSU NO JUTSU (VIOLENT WATER DRAGON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "Chakra Control and Ninjutsu 14 ranks",
@@ -10916,7 +10916,7 @@
     "name": "SUISEIDAN NO JUTSU (WATER NOVA TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -10950,7 +10950,7 @@
     "name": "SUISENDAN NO JUTSU (DRILLING WATER BULLET TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -10984,7 +10984,7 @@
     "name": "SUISHOUHA NO JUTSU (GREAT WATER WAVE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -11018,7 +11018,7 @@
     "name": "SUITAI NO JUTSU (WEAKENING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 4,
     "complexity": "C",
@@ -11050,7 +11050,7 @@
     "name": "SUIZOU NO JUTSU (WATER FORMING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -11084,7 +11084,7 @@
     "name": "TAI'INTOKU NO JUTSU (BODY CONCEALMENT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Disguise or Hide 11 ranks and Meisaigakure no Jutsu (3)",
     "rank": 8,
     "complexity": "A",
@@ -11116,7 +11116,7 @@
     "name": "TAIFUUGAN (EYE OF THE STORM)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -11150,7 +11150,7 @@
     "name": "TAKITSUKE (FIRE IGNITER)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -11184,7 +11184,7 @@
     "name": "TANCHI NO SHIKAI (DETECTION FIELD)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 6,
     "complexity": "B",
@@ -11216,7 +11216,7 @@
     "name": "TEICHOU NO JUTSU (SLOWING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 4,
     "complexity": "C",
@@ -11248,7 +11248,7 @@
     "name": "TENGUKAZE (SUDDEN GUST OF WIND)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -11282,7 +11282,7 @@
     "name": "TENKOU BUNSHIN NO JUTSU (CLONE SHIFT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 7,
     "complexity": "B",
@@ -11314,7 +11314,7 @@
     "name": "TEPPOUDAMA NO JUTSU (WATER BULLET TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -11348,7 +11348,7 @@
     "name": "TOBI KUNAI (FLYING KUNAI)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -11382,7 +11382,7 @@
     "name": "TOBIENDAN NO JUTSU (SOARING BLAST TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "",
@@ -11416,7 +11416,7 @@
     "name": "TOBIGETSU (FLYING MOON)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "Chakra Control 6 ranks and Tobi Kunai (t)",
@@ -11450,7 +11450,7 @@
     "name": "TOBIKIRI KAWARIMI NO JUTSU (GREATER BODY REPLACEMENT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 7,
     "complexity": "A",
@@ -11482,7 +11482,7 @@
     "name": "TOBIKOMI NO JUTSU (DIVING TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "Swim speed",
@@ -11516,7 +11516,7 @@
     "name": "TOKAGE NO KAWA (LIZARD'S SKIN)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Henge no Jutsu (3)",
     "rank": 3,
     "complexity": "C",
@@ -11548,7 +11548,7 @@
     "name": "TORIHANE NO JUTSU (BIRD'S WINGS TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "Primary Affinity (Wind) and Sarutobi no Jutsu (2)",
@@ -11582,7 +11582,7 @@
     "name": "TOUJUN NO JUTSU (EARTH SHIELD TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Armor",
       "Earth"
     ],
@@ -11617,7 +11617,7 @@
     "name": "TOUDO NO JUTSU (FROZEN GROUND TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -11651,7 +11651,7 @@
     "name": "TOUKETSU KOUSHOU NO JUTSU (FROZEN ARSENAL TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -11685,7 +11685,7 @@
     "name": "TOUSHOU (FROSTBITE)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -11719,7 +11719,7 @@
     "name": "TSUBAME FUBUKI (SWALLOW STORM)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -11753,7 +11753,7 @@
     "name": "TSUCHI NO JUTSU (EARTH MALLET TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -11787,7 +11787,7 @@
     "name": "TSUCHI NO YOROI (EARTHEN ARMOR)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Armor",
       "Earth"
     ],
@@ -11822,7 +11822,7 @@
     "name": "TSUCHI YADORI NO JUTSU (EARTH HAVEN TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -11856,7 +11856,7 @@
     "name": "TSUCHIHOUDAN (EARTH DESTRUCTION BLAST)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -11890,7 +11890,7 @@
     "name": "TSUCHIRYUU NO JUTSU (EARTH DRAGON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -11924,7 +11924,7 @@
     "name": "TSUIHOU NO JUTSU (BANISHMENT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 7,
     "complexity": "S",
@@ -11956,7 +11956,7 @@
     "name": "TSUIRAIMOU NO JUTSU (TRACKING THUNDER WEB TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Raiton",
-    "tags": [
+    "descriptors": [
       "Electric"
     ],
     "requires": "",
@@ -11990,7 +11990,7 @@
     "name": "TSUKIGAKURE TOUKAI NO JUTSU (HIDDEN MOON CONCEALMENT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 9,
     "complexity": "A",
@@ -12022,7 +12022,7 @@
     "name": "TSUKU NO JUTSU (VOMIT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 2,
     "complexity": "D",
@@ -12054,7 +12054,7 @@
     "name": "TSUNAMI NO JUTSU (TIDAL WAVE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -12088,7 +12088,7 @@
     "name": "TSUUFUUKA NO JUTSU (GOUT OF FIRE TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Katon",
-    "tags": [
+    "descriptors": [
       "Fire"
     ],
     "requires": "Takitsuke (t)",
@@ -12122,7 +12122,7 @@
     "name": "TSUUSHIN NO JUTSU  (INFORMATION RELAY TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 3,
     "complexity": "C",
@@ -12154,7 +12154,7 @@
     "name": "UNAGITSUME NO JUTSU (EEL TALON TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "Tadayou (t) and Issui Suberi no Jutsu (t)",
@@ -12188,7 +12188,7 @@
     "name": "UTSUSEMI NO JUTSU (PROJECTION TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "",
     "rank": 3,
     "complexity": "D",
@@ -12220,7 +12220,7 @@
     "name": "YAIBAKI NO KUCHIYOSE (BLADE SPIRIT SUMMONING)",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
-    "tags": [
+    "descriptors": [
       "Summoning"
     ],
     "requires": "",
@@ -12254,7 +12254,7 @@
     "name": "YOMI NUMA (HELL SWAMP)",
     "type": "Ninjutsu",
     "subtype": "Doton",
-    "tags": [
+    "descriptors": [
       "Earth"
     ],
     "requires": "",
@@ -12288,7 +12288,7 @@
     "name": "YUKINOMORI (SNOW FOREST)",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
-    "tags": [
+    "descriptors": [
       "Cold"
     ],
     "requires": "",
@@ -12322,7 +12322,7 @@
     "name": "YUTSUBA NO JUTSU (OILY SPIT TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "Suiton",
-    "tags": [
+    "descriptors": [
       "Water"
     ],
     "requires": "",
@@ -12356,7 +12356,7 @@
     "name": "ZANKIDAN (SLICING DEMON BLAST)",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
-    "tags": [
+    "descriptors": [
       "Wind"
     ],
     "requires": "",
@@ -12390,7 +12390,7 @@
     "name": "ZENTENKOU NO WAZA (WEATHER-PROOF TECHNIQUE)",
     "type": "Ninjutsu",
     "subtype": "",
-    "tags": [],
+    "descriptors": [],
     "requires": "Unki Tate no Jutsu (2)",
     "rank": 5,
     "complexity": "B",
