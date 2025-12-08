@@ -9,13 +9,16 @@ from techniques.services.pdf_extractor import PDFExtractor
 
 # Page ranges for different technique types
 TECHNIQUE_PAGE_RANGES = {
+    'types_and_subtypes': (104, 105),
     'fuinjutsu': (211, 232),
     'taijutsu': (233, 258),
     'ninjutsu': (259, 304),
     'genjutsu': (305, 320),
     'chakra_control': (321, 332),
     'training': (333, 342),
-    'types_and_subtypes': (104, 105),
+    'hijutsu/kinjutsu': (258, 265),
+    'lost_hijutsu/kinjutsu': (265, 277),
+    'clan_org_hijutsu/kinjutsu': (277, 307),
 }
 
 
