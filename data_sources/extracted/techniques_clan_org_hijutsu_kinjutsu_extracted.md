@@ -483,7 +483,9 @@ Material Focus - A dagger of power to carve the seals.
 
 ## KETSUYOUJUTSU: KUDOU (BLOOD SORCERY: PATH OF PAIN)
 
-Fuinjutsu (Requires Blood Mage (f)) [Lost Kinjutsu] Rank: 8 (A); Learn DC: 23, 6 successes; Perform: 11 (DC 25); Time: 3 Minutes; Components: C, F, M, S; Range: Personal; Duration: 4 Hours (D) *; Cost: 10
+Fuinjutsu (Requires Blood Mage (f)) [Lost Kinjutsu]
+
+Rank: 8 (A); Learn DC: 23, 6 successes; Perform: 11 (DC 25); Time: 3 Minutes; Components: C, F, M, S; Range: Personal; Duration: 4 Hours (D) *; Cost: 10
 
 You carve glowing runes into your skin, which you then rub with Chakra-imbued magnesium powder. This seal remains dormant until activated as a swift action, at which point it remains active for 5 rounds, after which it disappears. While active, your nervous system is supercharged, granting the Speed Rank 3 extraordinary ability, a +4 bonus to Will saves and Spot and Listen checks, a blindsense out to 30 ft, a +20 bonus to Balance checks and the ability to Sense Chakra passively, with 30 ft range. You also take 50% additional damage from physical attacks.
 
@@ -1427,7 +1429,9 @@ If used as a follow-up to Kage Buyou, the trip attempt automatically succeeds, a
 
 ## KUROI RASENGAN (DARK SPIRAL BLAST)
 
-Ninjutsu (Katon; Requires Overwhelming Chakra (a) and Rasengan (t)) [Fire, Uzumaki Naruto Hijutsu] Rank: 9 (A); Learn DC: 24, 5 successes; Perform: 12 (DC 26); Time: Attack action; Components: C, E; Range: Personal; Duration: 1r/level; CR: Yes; Cost: 12 *
+Ninjutsu (Katon; Requires Overwhelming Chakra (a) and Rasengan (t)) [Fire, Uzumaki Naruto Hijutsu]
+
+Rank: 9 (A); Learn DC: 24, 5 successes; Perform: 12 (DC 26); Time: Attack action; Components: C, E; Range: Personal; Duration: 1r/level; CR: Yes; Cost: 12 *
 
 This improved version of Rasengan is made by infusing it with the Kyuubi's Chakra. To pay for this technique, you must use the Overwhelming Chakra ability, and spend all of the Chakra gained to pay for (part of) this technique. The resulting rasengan is a dark red orb of swirling flames, which will blind any creature that looks at it for 1 round, as long as they can See (Through) Chakra and are within 30 ft (Fortitude DC 15 negates).
 
