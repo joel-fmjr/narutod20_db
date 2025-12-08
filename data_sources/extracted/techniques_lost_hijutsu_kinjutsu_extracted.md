@@ -270,10 +270,6 @@ The target must be unable to pinpoint your location (such as while hidden, invis
 
 Material Focus - A light slashing weapon.
 
-## KUU BUNSHIN NO HAETORI (VOID CLONE DEATH TRAP)
-
-See Clone Techniques, p307.
-
 ## KUURYUUSAN NO JUTSU (AIRFLOW MANIPULATION TECHNIQUE)
 
 Ninjutsu (Fuuton; Requires Ichijin no Jutsu (t)) [Wind, Lost Hijutsu]
