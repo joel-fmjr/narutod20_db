@@ -1,6 +1,8 @@
 [
   {
     "name": "CHAKRA NO SOKKOKU TANJOU (INSTANT CHAKRA FORMATION)",
+    "japanese_name": "CHAKRA NO SOKKOKU TANJOU",
+    "english_name": "INSTANT CHAKRA FORMATION",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [],
@@ -33,6 +35,8 @@
   },
   {
     "name": "CRAFT GREATER CHAKRA STORING GEM",
+    "japanese_name": "CRAFT GREATER CHAKRA STORING GEM",
+    "english_name": "",
     "type": "Training",
     "subtype": "Ninjutsu or Fuinjutsu",
     "descriptors": [
@@ -67,6 +71,8 @@
   },
   {
     "name": "CRAFT LEAST CHAKRA STORING GEM",
+    "japanese_name": "CRAFT LEAST CHAKRA STORING GEM",
+    "english_name": "",
     "type": "Training",
     "subtype": "Ninjutsu or Fuinjutsu",
     "descriptors": [
@@ -101,6 +107,8 @@
   },
   {
     "name": "CRAFT LESSER CHAKRA STORING GEM",
+    "japanese_name": "CRAFT LESSER CHAKRA STORING GEM",
+    "english_name": "",
     "type": "Training",
     "subtype": "Ninjutsu or Fuinjutsu",
     "descriptors": [
@@ -135,6 +143,8 @@
   },
   {
     "name": "DANKOJI (UNWAVERING SPIRIT)",
+    "japanese_name": "DANKOJI",
+    "english_name": "UNWAVERING SPIRIT",
     "type": "Training",
     "subtype": "Genjutsu",
     "descriptors": [],
@@ -167,6 +177,8 @@
   },
   {
     "name": "GEINAGE (COUNTER THROW)",
+    "japanese_name": "GEINAGE",
+    "english_name": "COUNTER THROW",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [
@@ -201,6 +213,8 @@
   },
   {
     "name": "GODAN JOURYOKU (RANK FIVE STRENGTH)",
+    "japanese_name": "GODAN JOURYOKU",
+    "english_name": "RANK FIVE STRENGTH",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -233,6 +247,8 @@
   },
   {
     "name": "GODAN KOUSOKU (RANK FIVE SPEED)",
+    "japanese_name": "GODAN KOUSOKU",
+    "english_name": "RANK FIVE SPEED",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -265,6 +281,8 @@
   },
   {
     "name": "JIKUURYOKU (STAMINA)",
+    "japanese_name": "JIKUURYOKU",
+    "english_name": "STAMINA",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -297,6 +315,8 @@
   },
   {
     "name": "JUTSU TAI (TECHNIQUE COUNTER)",
+    "japanese_name": "JUTSU TAI",
+    "english_name": "TECHNIQUE COUNTER",
     "type": "Training",
     "subtype": "Ninjutsu",
     "descriptors": [],
@@ -329,6 +349,8 @@
   },
   {
     "name": "KINOBORI NO WAZA (METHOD OF TREE CLIMBING)",
+    "japanese_name": "KINOBORI NO WAZA",
+    "english_name": "METHOD OF TREE CLIMBING",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [],
@@ -361,6 +383,8 @@
   },
   {
     "name": "KIBAKU FUUDA KOIUKA NO WAZA (METHOD OF PAPER BOMB REFINEMENT)",
+    "japanese_name": "KIBAKU FUUDA KOIUKA NO WAZA",
+    "english_name": "METHOD OF PAPER BOMB REFINEMENT",
     "type": "Training",
     "subtype": "Ninjutsu",
     "descriptors": [],
@@ -393,6 +417,8 @@
   },
   {
     "name": "KIRIHEI NO ENGI NO WAZA (METHOD OF MIST FIGHTING ADAPTATION)",
+    "japanese_name": "KIRIHEI NO ENGI NO WAZA",
+    "english_name": "METHOD OF MIST FIGHTING ADAPTATION",
     "type": "Training",
     "subtype": "Ninjutsu",
     "descriptors": [],
@@ -425,6 +451,8 @@
   },
   {
     "name": "KOEMANE NO JUTSU (VOICE MIMICRY TECHNIQUE)",
+    "japanese_name": "KOEMANE NO JUTSU",
+    "english_name": "VOICE MIMICRY TECHNIQUE",
     "type": "Training",
     "subtype": "Ninjutsu",
     "descriptors": [],
@@ -457,6 +485,8 @@
   },
   {
     "name": "KUMA NO DAIRIKI (BEAR'S EXCEPTIONAL STRENGTH)",
+    "japanese_name": "KUMA NO DAIRIKI",
+    "english_name": "BEAR'S EXCEPTIONAL STRENGTH",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -489,6 +519,8 @@
   },
   {
     "name": "KYOUDO: NIDAN (INTENSITY: SECOND RANK)",
+    "japanese_name": "KYOUDO: NIDAN",
+    "english_name": "INTENSITY: SECOND RANK",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [],
@@ -521,6 +553,8 @@
   },
   {
     "name": "KYOUDO: SANDAN (INTENSITY: THIRD RANK)",
+    "japanese_name": "KYOUDO: SANDAN",
+    "english_name": "INTENSITY: THIRD RANK",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [],
@@ -553,6 +587,8 @@
   },
   {
     "name": "KYOUDO: SHODAN (INTENSITY: FIRST RANK)",
+    "japanese_name": "KYOUDO: SHODAN",
+    "english_name": "INTENSITY: FIRST RANK",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [],
@@ -585,6 +621,8 @@
   },
   {
     "name": "MUGEN SHUNPO (INFINITE FLASH STEP)",
+    "japanese_name": "MUGEN SHUNPO",
+    "english_name": "INFINITE FLASH STEP",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -616,9 +654,11 @@
     "seal_slots": ""
   },
   {
-    "name": "NAKIMANE NO JUTSU (ANIMAL CRY IMITATION TECHNIQUE) Training (Genjutsu)",
+    "name": "NAKIMANE NO JUTSU (ANIMAL CRY IMITATION TECHNIQUE)",
+    "japanese_name": "NAKIMANE NO JUTSU",
+    "english_name": "ANIMAL CRY IMITATION TECHNIQUE",
     "type": "Training",
-    "subtype": "",
+    "subtype": "Genjutsu",
     "descriptors": [],
     "requires": "",
     "rank": 1,
@@ -649,6 +689,8 @@
   },
   {
     "name": "NEKO NO BINSOKU (CAT'S GRACEFUL ELEGANCE)",
+    "japanese_name": "NEKO NO BINSOKU",
+    "english_name": "CAT'S GRACEFUL ELEGANCE",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -681,6 +723,8 @@
   },
   {
     "name": "NIDAN JOURYOKU (RANK TWO STRENGTH)",
+    "japanese_name": "NIDAN JOURYOKU",
+    "english_name": "RANK TWO STRENGTH",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -713,6 +757,8 @@
   },
   {
     "name": "NIDAN KOUSOKU (RANK TWO SPEED)",
+    "japanese_name": "NIDAN KOUSOKU",
+    "english_name": "RANK TWO SPEED",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -745,6 +791,8 @@
   },
   {
     "name": "NINJUTSU KENKYUU (NINJUTSU RESEARCH)",
+    "japanese_name": "NINJUTSU KENKYUU",
+    "english_name": "NINJUTSU RESEARCH",
     "type": "Training",
     "subtype": "Ninjutsu",
     "descriptors": [],
@@ -777,6 +825,8 @@
   },
   {
     "name": "NINKIDO: NIDAN (ENDURANCE: SECOND RANK)",
+    "japanese_name": "NINKIDO: NIDAN",
+    "english_name": "ENDURANCE: SECOND RANK",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [],
@@ -809,6 +859,8 @@
   },
   {
     "name": "NINKIDO: SANDAN (ENDURANCE: THIRD RANK)",
+    "japanese_name": "NINKIDO: SANDAN",
+    "english_name": "ENDURANCE: THIRD RANK",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [],
@@ -841,6 +893,8 @@
   },
   {
     "name": "NINKIDO: SHODAN (ENDURANCE: FIRST RANK)",
+    "japanese_name": "NINKIDO: SHODAN",
+    "english_name": "ENDURANCE: FIRST RANK",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [],
@@ -873,6 +927,8 @@
   },
   {
     "name": "SANDAN JOURYOKU (RANK THREE STRENGTH)",
+    "japanese_name": "SANDAN JOURYOKU",
+    "english_name": "RANK THREE STRENGTH",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -905,6 +961,8 @@
   },
   {
     "name": "SANDAN KOUSOKU (RANK THREE SPEED)",
+    "japanese_name": "SANDAN KOUSOKU",
+    "english_name": "RANK THREE SPEED",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -937,6 +995,8 @@
   },
   {
     "name": "SHODAN JOURYOKU (RANK ONE STRENGTH)",
+    "japanese_name": "SHODAN JOURYOKU",
+    "english_name": "RANK ONE STRENGTH",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -969,6 +1029,8 @@
   },
   {
     "name": "SHODAN KOUSOKU (RANK ONE SPEED)",
+    "japanese_name": "SHODAN KOUSOKU",
+    "english_name": "RANK ONE SPEED",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -1001,6 +1063,8 @@
   },
   {
     "name": "SUIMEN HOKOU NO WAZA (METHOD OF WATER WALKING)",
+    "japanese_name": "SUIMEN HOKOU NO WAZA",
+    "english_name": "METHOD OF WATER WALKING",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [],
@@ -1033,6 +1097,8 @@
   },
   {
     "name": "YONDAN JOURYOKU (RANK FOUR STRENGTH)",
+    "japanese_name": "YONDAN JOURYOKU",
+    "english_name": "RANK FOUR STRENGTH",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -1065,6 +1131,8 @@
   },
   {
     "name": "YONDAN KOUSOKU (RANK FOUR SPEED)",
+    "japanese_name": "YONDAN KOUSOKU",
+    "english_name": "RANK FOUR SPEED",
     "type": "Training",
     "subtype": "Taijutsu",
     "descriptors": [],
@@ -1097,6 +1165,8 @@
   },
   {
     "name": "YUKINADARE NO WAZA (METHOD OF SNOW STRIDING)",
+    "japanese_name": "YUKINADARE NO WAZA",
+    "english_name": "METHOD OF SNOW STRIDING",
     "type": "Training",
     "subtype": "Chakra Control",
     "descriptors": [],

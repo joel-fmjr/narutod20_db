@@ -1,6 +1,8 @@
 [
   {
     "name": "SHOUTEN NO JUTSU (SHAPESHIFTING TECHNIQUE)",
+    "japanese_name": "SHOUTEN NO JUTSU",
+    "english_name": "SHAPESHIFTING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -35,6 +37,8 @@
   },
   {
     "name": "BAIKA NO JUTSU (MULTI-SIZE TECHNIQUE)",
+    "japanese_name": "BAIKA NO JUTSU",
+    "english_name": "MULTI-SIZE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -69,6 +73,8 @@
   },
   {
     "name": "BUBUN BAIKA NO JUTSU (PARTIAL MULTI-SIZE TECHNIQUE)",
+    "japanese_name": "BUBUN BAIKA NO JUTSU",
+    "english_name": "PARTIAL MULTI-SIZE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -103,6 +109,8 @@
   },
   {
     "name": "CHOU BAIKA NO JUTSU (MEGA MULTI-SIZE TECHNIQUE)",
+    "japanese_name": "CHOU BAIKA NO JUTSU",
+    "english_name": "MEGA MULTI-SIZE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -137,6 +145,8 @@
   },
   {
     "name": "NIKUDAN SENSHA (MEAT TANK)",
+    "japanese_name": "NIKUDAN SENSHA",
+    "english_name": "MEAT TANK",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -171,6 +181,8 @@
   },
   {
     "name": "AME NO KISEKI (MIRACLE OF RAIN)",
+    "japanese_name": "AME NO KISEKI",
+    "english_name": "MIRACLE OF RAIN",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -206,6 +218,8 @@
   },
   {
     "name": "KOURYUU NO JUTSU (RAIN DRAGON TECHNIQUE)",
+    "japanese_name": "KOURYUU NO JUTSU",
+    "english_name": "RAIN DRAGON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -242,6 +256,8 @@
   },
   {
     "name": "KUUDENKOUU NO JUTSU (STATIC RAIN TECHNIQUE)",
+    "japanese_name": "KUUDENKOUU NO JUTSU",
+    "english_name": "STATIC RAIN TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -277,6 +293,8 @@
   },
   {
     "name": "SANSEIU NO JUTSU (ACID RAIN TECHNIQUE)",
+    "japanese_name": "SANSEIU NO JUTSU",
+    "english_name": "ACID RAIN TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -313,6 +331,8 @@
   },
   {
     "name": "TETSUKOUU NO JUTSU (IRON RAIN TECHNIQUE)",
+    "japanese_name": "TETSUKOUU NO JUTSU",
+    "english_name": "IRON RAIN TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -348,6 +368,8 @@
   },
   {
     "name": "NINPOU: SHIGAI KAIJIN (NINJA ART: BODY DESTRUCTION)",
+    "japanese_name": "NINPOU: SHIGAI KAIJIN",
+    "english_name": "NINJA ART: BODY DESTRUCTION",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -382,6 +404,8 @@
   },
   {
     "name": "KIBAKU NENDO (EXPLODING CLAY)",
+    "japanese_name": "KIBAKU NENDO",
+    "english_name": "EXPLODING CLAY",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -418,6 +442,8 @@
   },
   {
     "name": "KIBAKU NENDO: C3 NO BAKUHATSU (EXPLODING CLAY: C3 EXPLOSION)",
+    "japanese_name": "KIBAKU NENDO: C3 NO BAKUHATSU",
+    "english_name": "EXPLODING CLAY: C3 EXPLOSION",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -454,6 +480,8 @@
   },
   {
     "name": "NIGEKI RENDAN - HANA (TWO-HIT COMBO - FLOWER)",
+    "japanese_name": "NIGEKI RENDAN - HANA",
+    "english_name": "TWO-HIT COMBO - FLOWER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -488,6 +516,8 @@
   },
   {
     "name": "NIGEKI RENDAN - HARU NO SHUURAI (TWO-HIT COMBO - FALL OF THE BLOSSOM)",
+    "japanese_name": "NIGEKI RENDAN - HARU NO SHUURAI",
+    "english_name": "TWO-HIT COMBO - FALL OF THE BLOSSOM",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -522,6 +552,8 @@
   },
   {
     "name": "CHIDORI (THOUSAND BIRDS)",
+    "japanese_name": "CHIDORI",
+    "english_name": "THOUSAND BIRDS",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -556,6 +588,8 @@
   },
   {
     "name": "RAIKIRI (LIGHTNING EDGE)",
+    "japanese_name": "RAIKIRI",
+    "english_name": "LIGHTNING EDGE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -591,6 +625,8 @@
   },
   {
     "name": "SUIKOUSANDAN NO JUTSU (TRIPLE SHARK WATER BLAST TECHNIQUE)",
+    "japanese_name": "SUIKOUSANDAN NO JUTSU",
+    "english_name": "TRIPLE SHARK WATER BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -626,6 +662,8 @@
   },
   {
     "name": "ITAMI NO RAKUIN (BRAND OF PAIN)",
+    "japanese_name": "ITAMI NO RAKUIN",
+    "english_name": "BRAND OF PAIN",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -660,6 +698,8 @@
   },
   {
     "name": "RAKUINSHOU NO KIZU (WOUNDS OF THE BRANDED)",
+    "japanese_name": "RAKUINSHOU NO KIZU",
+    "english_name": "WOUNDS OF THE BRANDED",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -694,6 +734,8 @@
   },
   {
     "name": "ISHI NO TEASHI (LIMBS OF STONE)",
+    "japanese_name": "ISHI NO TEASHI",
+    "english_name": "LIMBS OF STONE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -729,6 +771,8 @@
   },
   {
     "name": "ISHIMARU RYU: NIDAN DACHI (ISHIMARU STYLE: SECOND STANCE)",
+    "japanese_name": "ISHIMARU RYU: NIDAN DACHI",
+    "english_name": "ISHIMARU STYLE: SECOND STANCE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -763,6 +807,8 @@
   },
   {
     "name": "ISHIMARU RYU: SANDAN DACHI (ISHIMARU STYLE: THIRD STANCE)",
+    "japanese_name": "ISHIMARU RYU: SANDAN DACHI",
+    "english_name": "ISHIMARU STYLE: THIRD STANCE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -797,6 +843,8 @@
   },
   {
     "name": "ISHIMARU RYU: SHODAN DACHI (ISHIMARY STYLE: FIRST STANCE)",
+    "japanese_name": "ISHIMARU RYU: SHODAN DACHI",
+    "english_name": "ISHIMARY STYLE: FIRST STANCE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -831,6 +879,8 @@
   },
   {
     "name": "DAISUKEBEI NO KAZE (WIND OF THE GREAT LECHER)",
+    "japanese_name": "DAISUKEBEI NO KAZE",
+    "english_name": "WIND OF THE GREAT LECHER",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -866,6 +916,8 @@
   },
   {
     "name": "ENKA RASENGAN (BLAZING FIRE SPIRAL BLAST)",
+    "japanese_name": "ENKA RASENGAN",
+    "english_name": "BLAZING FIRE SPIRAL BLAST",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -901,6 +953,8 @@
   },
   {
     "name": "HARI JIZOU (HAIR NEEDLE GUARDIAN)",
+    "japanese_name": "HARI JIZOU",
+    "english_name": "HAIR NEEDLE GUARDIAN",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -935,6 +989,8 @@
   },
   {
     "name": "TOUTON NO JUTSU (PEEPING TECHNIQUE)",
+    "japanese_name": "TOUTON NO JUTSU",
+    "english_name": "PEEPING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -969,6 +1025,8 @@
   },
   {
     "name": "KOKURYUU BOUFUUSETSU (BLACK DRAGON SNOWSTORM)",
+    "japanese_name": "KOKURYUU BOUFUUSETSU",
+    "english_name": "BLACK DRAGON SNOWSTORM",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -1004,6 +1062,8 @@
   },
   {
     "name": "SOURYUU BOUFUUSETSU (RISING DRAGON SNOWSTORM)",
+    "japanese_name": "SOURYUU BOUFUUSETSU",
+    "english_name": "RISING DRAGON SNOWSTORM",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -1039,6 +1099,8 @@
   },
   {
     "name": "KAO UTSUSHI NO JUTSU (FACE COPY TECHNIQUE)",
+    "japanese_name": "KAO UTSUSHI NO JUTSU",
+    "english_name": "FACE COPY TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -1073,6 +1135,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: ANSHI (BLOOD SORCERY: NIGHT VISION)",
+    "japanese_name": "KETSUYOUJUTSU: ANSHI",
+    "english_name": "BLOOD SORCERY: NIGHT VISION",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1107,6 +1171,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: EIBIN (BLOOD SORCERY: ACUITY)",
+    "japanese_name": "KETSUYOUJUTSU: EIBIN",
+    "english_name": "BLOOD SORCERY: ACUITY",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1141,6 +1207,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: FUJUTSU (BLOOD SORCERY: THAUMATURGY)",
+    "japanese_name": "KETSUYOUJUTSU: FUJUTSU",
+    "english_name": "BLOOD SORCERY: THAUMATURGY",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1175,6 +1243,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: GETEKKI (BLOOD SORCERY: LESSER MASTERY)",
+    "japanese_name": "KETSUYOUJUTSU: GETEKKI",
+    "english_name": "BLOOD SORCERY: LESSER MASTERY",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1209,6 +1279,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: GOUKI (BLOOD SORCERY: FORTITUDE)",
+    "japanese_name": "KETSUYOUJUTSU: GOUKI",
+    "english_name": "BLOOD SORCERY: FORTITUDE",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1243,6 +1315,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: HEBIGAN NO IN (BLOOD SORCERY: SNAKE EYE SEAL)",
+    "japanese_name": "KETSUYOUJUTSU: HEBIGAN NO IN",
+    "english_name": "BLOOD SORCERY: SNAKE EYE SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1277,6 +1351,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: INKATSU (BLOOD SORCERY: SEAL BREAKER)",
+    "japanese_name": "KETSUYOUJUTSU: INKATSU",
+    "english_name": "BLOOD SORCERY: SEAL BREAKER",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1311,6 +1387,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: JOUTEKKI (BLOOD SORCERY: GREATER MASTERY)",
+    "japanese_name": "KETSUYOUJUTSU: JOUTEKKI",
+    "english_name": "BLOOD SORCERY: GREATER MASTERY",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1345,6 +1423,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: KAISOKU (BLOOD SORCERY: CELERITY)",
+    "japanese_name": "KETSUYOUJUTSU: KAISOKU",
+    "english_name": "BLOOD SORCERY: CELERITY",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1379,6 +1459,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: KETSUEIKI (BLOOD SORCERY: BLOOD VIGOR)",
+    "japanese_name": "KETSUYOUJUTSU: KETSUEIKI",
+    "english_name": "BLOOD SORCERY: BLOOD VIGOR",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1413,6 +1495,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: KUDOU (BLOOD SORCERY: PATH OF PAIN)",
+    "japanese_name": "KETSUYOUJUTSU: KUDOU",
+    "english_name": "BLOOD SORCERY: PATH OF PAIN",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1447,6 +1531,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: KUUIN (BLOOD SORCERY: VOID SEAL)",
+    "japanese_name": "KETSUYOUJUTSU: KUUIN",
+    "english_name": "BLOOD SORCERY: VOID SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1481,6 +1567,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: MA'ENDOU (BLOOD SORCERY: PATH OF THE FIENDFIRE)",
+    "japanese_name": "KETSUYOUJUTSU: MA'ENDOU",
+    "english_name": "BLOOD SORCERY: PATH OF THE FIENDFIRE",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1515,6 +1603,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: RYOKU NO YOU (BLOOD SORCERY: BLADE OF POWER)",
+    "japanese_name": "KETSUYOUJUTSU: RYOKU NO YOU",
+    "english_name": "BLOOD SORCERY: BLADE OF POWER",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1549,6 +1639,8 @@
   },
   {
     "name": "KETSUYOUJUTSU: SEIRYOKU (BLOOD SORCERY: POTENCE)",
+    "japanese_name": "KETSUYOUJUTSU: SEIRYOKU",
+    "english_name": "BLOOD SORCERY: POTENCE",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1583,6 +1675,8 @@
   },
   {
     "name": "GOUKEN OUGI: OMOTE RENGE (IRON FIST SECRET SKILL: INITIAL LOTUS)",
+    "japanese_name": "GOUKEN OUGI: OMOTE RENGE",
+    "english_name": "IRON FIST SECRET SKILL: INITIAL LOTUS",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1618,6 +1712,8 @@
   },
   {
     "name": "GOUKEN OUGI: URA RENGE (IRON FIST SECRET SKILL: EXTREME LOTUS)",
+    "japanese_name": "GOUKEN OUGI: URA RENGE",
+    "english_name": "IRON FIST SECRET SKILL: EXTREME LOTUS",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1653,6 +1749,8 @@
   },
   {
     "name": "JIKOKU KAGE BUNSHIN NO JUTSU (INSTANT SHADOW REPLICATION TECHNIQUE)",
+    "japanese_name": "JIKOKU KAGE BUNSHIN NO JUTSU",
+    "english_name": "INSTANT SHADOW REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -1687,6 +1785,8 @@
   },
   {
     "name": "KAGE BUNSHIN SAI (SHADOW REPLICATION DESTRUCTION)",
+    "japanese_name": "KAGE BUNSHIN SAI",
+    "english_name": "SHADOW REPLICATION DESTRUCTION",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -1721,6 +1821,8 @@
   },
   {
     "name": "KOKUANGYOU NO JUTSU (ABSOLUTE DARKNESS TECHNIQUE)",
+    "japanese_name": "KOKUANGYOU NO JUTSU",
+    "english_name": "ABSOLUTE DARKNESS TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [
@@ -1755,6 +1857,8 @@
   },
   {
     "name": "KYOUKA KAGE BUNSHIN NO JUTSU (SHADOW REPLICATION REINFORCEMENT TECHNIQUE)",
+    "japanese_name": "KYOUKA KAGE BUNSHIN NO JUTSU",
+    "english_name": "SHADOW REPLICATION REINFORCEMENT TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [
@@ -1789,6 +1893,8 @@
   },
   {
     "name": "KYUUKYOKU ENKOUDATE (ULTIMATE FLAME SHIELD)",
+    "japanese_name": "KYUUKYOKU ENKOUDATE",
+    "english_name": "ULTIMATE FLAME SHIELD",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -1825,6 +1931,8 @@
   },
   {
     "name": "MOKUTON: SHICHUUKA NO JUTSU (WOOD RELEASE: FOUR PILLAR HOME TECHNIQUE)",
+    "japanese_name": "MOKUTON: SHICHUUKA NO JUTSU",
+    "english_name": "WOOD RELEASE: FOUR PILLAR HOME TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Mokuton",
     "descriptors": [
@@ -1860,6 +1968,8 @@
   },
   {
     "name": "NINPOU: KAGEMUSHA (NINJA ART: SHADOW WARRIOR)",
+    "japanese_name": "NINPOU: KAGEMUSHA",
+    "english_name": "NINJA ART: SHADOW WARRIOR",
     "type": "Ninjutsu",
     "subtype": "Shadow",
     "descriptors": [
@@ -1894,6 +2004,8 @@
   },
   {
     "name": "SENNEI JASHUU (HIDDEN SNAKE HANDS)",
+    "japanese_name": "SENNEI JASHUU",
+    "english_name": "HIDDEN SNAKE HANDS",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -1929,6 +2041,8 @@
   },
   {
     "name": "SENNEI TAJASHUU (MANY HIDDEN SNAKE HANDS)",
+    "japanese_name": "SENNEI TAJASHUU",
+    "english_name": "MANY HIDDEN SNAKE HANDS",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -1964,6 +2078,8 @@
   },
   {
     "name": "SENNEN GOROSHI (THOUSAND YEARS OF PAIN)",
+    "japanese_name": "SENNEN GOROSHI",
+    "english_name": "THOUSAND YEARS OF PAIN",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1999,6 +2115,8 @@
   },
   {
     "name": "SOUJA SOUSAI NO JUTSU (DOUBLE SNAKE ASSASSINATION TECHNIQUE)",
+    "japanese_name": "SOUJA SOUSAI NO JUTSU",
+    "english_name": "DOUBLE SNAKE ASSASSINATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -2034,6 +2152,8 @@
   },
   {
     "name": "KAIGAN (EYES OF DIVINATION)",
+    "japanese_name": "KAIGAN",
+    "english_name": "EYES OF DIVINATION",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -2068,6 +2188,8 @@
   },
   {
     "name": "RAIJIN RIKI: RAIJUU NO SOU (MIGHT OF THE THUNDER GOD: RAIJUU'S CLAW)",
+    "japanese_name": "RAIJIN RIKI: RAIJUU NO SOU",
+    "english_name": "MIGHT OF THE THUNDER GOD: RAIJUU'S CLAW",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -2103,6 +2225,8 @@
   },
   {
     "name": "SAIDO KAIIN (REDEMPTION UNSEALER)",
+    "japanese_name": "SAIDO KAIIN",
+    "english_name": "REDEMPTION UNSEALER",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -2137,6 +2261,8 @@
   },
   {
     "name": "TENCHUU (WRATH OF HEAVEN)",
+    "japanese_name": "TENCHUU",
+    "english_name": "WRATH OF HEAVEN",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -2172,6 +2298,8 @@
   },
   {
     "name": "KUSA KASUI NO JUTSU (GRASS SPIKES TECHNIQUE)",
+    "japanese_name": "KUSA KASUI NO JUTSU",
+    "english_name": "GRASS SPIKES TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -2206,6 +2334,8 @@
   },
   {
     "name": "MOKUTON: FUTORISUGI NO JUTSU (WOOD RELEASE: PLANT OVERGROWTH TECHNIQUE)",
+    "japanese_name": "MOKUTON: FUTORISUGI NO JUTSU",
+    "english_name": "WOOD RELEASE: PLANT OVERGROWTH TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Mokuton",
     "descriptors": [
@@ -2241,6 +2371,8 @@
   },
   {
     "name": "MOKUTON: KIUGOKU NO JUTSU (WOOD RELEASE: TREE DISPLACEMENT TECHNIQUE)",
+    "japanese_name": "MOKUTON: KIUGOKU NO JUTSU",
+    "english_name": "WOOD RELEASE: TREE DISPLACEMENT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Mokuton",
     "descriptors": [
@@ -2276,6 +2408,8 @@
   },
   {
     "name": "MOKUTON: TSUTAKADO NO JUTSU (WOOD RELEASE: VINE CAPTURE TECHNIQUE)",
+    "japanese_name": "MOKUTON: TSUTAKADO NO JUTSU",
+    "english_name": "WOOD RELEASE: VINE CAPTURE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Mokuton",
     "descriptors": [
@@ -2311,6 +2445,8 @@
   },
   {
     "name": "MOKUTON: TSUTAKAZURA ZOUDAI NO JUTSU (WOOD RELEASE: VINE GROWTH TECHNIQUE)",
+    "japanese_name": "MOKUTON: TSUTAKAZURA ZOUDAI NO JUTSU",
+    "english_name": "WOOD RELEASE: VINE GROWTH TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Mokuton",
     "descriptors": [
@@ -2346,6 +2482,8 @@
   },
   {
     "name": "OCHIBA AME NO JUTSU (RAIN OF FALLING LEAVES TECHNIQUE)",
+    "japanese_name": "OCHIBA AME NO JUTSU",
+    "english_name": "RAIN OF FALLING LEAVES TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -2380,6 +2518,8 @@
   },
   {
     "name": "SEISHUN NO CHIKARA!!! (POWER OF YOUTH!!!)",
+    "japanese_name": "SEISHUN NO CHIKARA!!!",
+    "english_name": "POWER OF YOUTH!!!",
     "type": "Hachimon Tonkou",
     "subtype": "",
     "descriptors": [
@@ -2414,6 +2554,8 @@
   },
   {
     "name": "TAIJUTSU: GOUKEN OUGI - ASA KUJAKU (TAIJUTSU: IRON FIST SECRET SKILL - MORNING PEACOCK)",
+    "japanese_name": "TAIJUTSU: GOUKEN OUGI - ASA KUJAKU",
+    "english_name": "TAIJUTSU: IRON FIST SECRET SKILL - MORNING PEACOCK",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2449,6 +2591,8 @@
   },
   {
     "name": "MSR: REKKA KOHA (BLAZING DARK WINGS)",
+    "japanese_name": "MSR: REKKA KOHA",
+    "english_name": "BLAZING DARK WINGS",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -2484,6 +2628,8 @@
   },
   {
     "name": "MSR: REKKA SHIROHANE (WHITE FEATHERY BLAST)",
+    "japanese_name": "MSR: REKKA SHIROHANE",
+    "english_name": "WHITE FEATHERY BLAST",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -2519,6 +2665,8 @@
   },
   {
     "name": "MSR: SEIFUU HOEKO (ROAR OF THE WIND TIGER)",
+    "japanese_name": "MSR: SEIFUU HOEKO",
+    "english_name": "ROAR OF THE WIND TIGER",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -2554,6 +2702,8 @@
   },
   {
     "name": "MSR: SEIFUU MOUKO (WILD WIND TIGER INCARNATION)",
+    "japanese_name": "MSR: SEIFUU MOUKO",
+    "english_name": "WILD WIND TIGER INCARNATION",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -2589,6 +2739,8 @@
   },
   {
     "name": "MSR: SEIFUU SHICHIHOURYUU (SEVEN FLOWING WATER DRAGONS)",
+    "japanese_name": "MSR: SEIFUU SHICHIHOURYUU",
+    "english_name": "SEVEN FLOWING WATER DRAGONS",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -2624,6 +2776,8 @@
   },
   {
     "name": "MSR: SUIHA RYUUGOKUTOU (RAGING WATER DRAGON)",
+    "japanese_name": "MSR: SUIHA RYUUGOKUTOU",
+    "english_name": "RAGING WATER DRAGON",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -2659,6 +2813,8 @@
   },
   {
     "name": "MSR: TSUI NO HIKEN - BYAKKO (SUCCESSION TECHNIQUE BYAKKO)",
+    "japanese_name": "MSR: TSUI NO HIKEN - BYAKKO",
+    "english_name": "SUCCESSION TECHNIQUE BYAKKO",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -2694,6 +2850,8 @@
   },
   {
     "name": "MSR: TSUI NO HIKEN - SEIRYUU (SUCCESSION TECHNIQUE SEIRYUU)",
+    "japanese_name": "MSR: TSUI NO HIKEN - SEIRYUU",
+    "english_name": "SUCCESSION TECHNIQUE SEIRYUU",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -2729,6 +2887,8 @@
   },
   {
     "name": "MSR: TSUI NO HIKEN - SUZAKU (SUCCESSION TECHNIQUE SUZAKU)",
+    "japanese_name": "MSR: TSUI NO HIKEN - SUZAKU",
+    "english_name": "SUCCESSION TECHNIQUE SUZAKU",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -2764,6 +2924,8 @@
   },
   {
     "name": "SEKIREIGAN (WAGTAIL EYE)",
+    "japanese_name": "SEKIREIGAN",
+    "english_name": "WAGTAIL EYE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -2798,6 +2960,8 @@
   },
   {
     "name": "KAGE KUBISHIBARI NO JUTSU (SHADOW NECK BIND TECHNIQUE)",
+    "japanese_name": "KAGE KUBISHIBARI NO JUTSU",
+    "english_name": "SHADOW NECK BIND TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Shadow",
     "descriptors": [
@@ -2832,6 +2996,8 @@
   },
   {
     "name": "KAGE MANE NO JUTSU (SHADOW IMITATION TECHNIQUE)",
+    "japanese_name": "KAGE MANE NO JUTSU",
+    "english_name": "SHADOW IMITATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Shadow",
     "descriptors": [
@@ -2866,6 +3032,8 @@
   },
   {
     "name": "KAGE MANE YUSOU NO JUTSU (SHADOW IMITATION TRANSPORTATION TECHNIQUE)",
+    "japanese_name": "KAGE MANE YUSOU NO JUTSU",
+    "english_name": "SHADOW IMITATION TRANSPORTATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Shadow",
     "descriptors": [
@@ -2900,6 +3068,8 @@
   },
   {
     "name": "EDO FUUMETSU (SEALED APOCALYPSE)",
+    "japanese_name": "EDO FUUMETSU",
+    "english_name": "SEALED APOCALYPSE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -2935,6 +3105,8 @@
   },
   {
     "name": "FUUJA SAISEI (ART OF SNAKE REBIRTH)",
+    "japanese_name": "FUUJA SAISEI",
+    "english_name": "ART OF SNAKE REBIRTH",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -2969,6 +3141,8 @@
   },
   {
     "name": "SHOUSHAGAN NO JUTSU (BODY MOLD TECHNIQUE)",
+    "japanese_name": "SHOUSHAGAN NO JUTSU",
+    "english_name": "BODY MOLD TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3003,6 +3177,8 @@
   },
   {
     "name": "BANKA NO JUTSU (RHAPSODY FOR THE FALLEN)",
+    "japanese_name": "BANKA NO JUTSU",
+    "english_name": "RHAPSODY FOR THE FALLEN",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3037,6 +3213,8 @@
   },
   {
     "name": "KYOUMEISEN (VIBRATING SOUND DRILL)",
+    "japanese_name": "KYOUMEISEN",
+    "english_name": "VIBRATING SOUND DRILL",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3072,6 +3250,8 @@
   },
   {
     "name": "ONBYOU NO JUTSU (SOUND WAVE NAUSEA TECHNIQUE)",
+    "japanese_name": "ONBYOU NO JUTSU",
+    "english_name": "SOUND WAVE NAUSEA TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3107,6 +3287,8 @@
   },
   {
     "name": "OTOBAKUHA NO JUTSU (SOUND BLAST TECHNIQUE)",
+    "japanese_name": "OTOBAKUHA NO JUTSU",
+    "english_name": "SOUND BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3142,6 +3324,8 @@
   },
   {
     "name": "GATOTSU: ZEROSHIKI (PIERCING FANG: ZERO FORM)",
+    "japanese_name": "GATOTSU: ZEROSHIKI",
+    "english_name": "PIERCING FANG: ZERO FORM",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3177,6 +3361,8 @@
   },
   {
     "name": "HOKAGE IZOU HIJUTSU: KUBIKIRI SHURIKEN - NIHAN! (HOKAGE'S SECRET LEGACY TECHNIQUE: DECAPITATING SHURIKEN - MARK II!)",
+    "japanese_name": "HOKAGE IZOU HIJUTSU: KUBIKIRI SHURIKEN - NIHAN!",
+    "english_name": "HOKAGE'S SECRET LEGACY TECHNIQUE: DECAPITATING SHURIKEN - MARK II!",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3211,6 +3397,8 @@
   },
   {
     "name": "HOKAGE SHIKI JIJUN JUTSU: KAKUAN NITTEN SUISHU (HOKAGE STYLE RETIREMENT TECHNIQUE: DARKNESS SEALING PALM)",
+    "japanese_name": "HOKAGE SHIKI JIJUN JUTSU: KAKUAN NITTEN SUISHU",
+    "english_name": "HOKAGE STYLE RETIREMENT TECHNIQUE: DARKNESS SEALING PALM",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -3245,6 +3433,8 @@
   },
   {
     "name": "KUBIKIRI SHURIKEN NO JUTSU (DECAPITATING SHURIKEN TECHNIQUE)",
+    "japanese_name": "KUBIKIRI SHURIKEN NO JUTSU",
+    "english_name": "DECAPITATING SHURIKEN TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3279,6 +3469,8 @@
   },
   {
     "name": "SHURIKEN KAGE BUNSHIN NO JUTSU (SHURIKEN SHADOW REPLICATION TECHNIQUE)",
+    "japanese_name": "SHURIKEN KAGE BUNSHIN NO JUTSU",
+    "english_name": "SHURIKEN SHADOW REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3313,6 +3505,8 @@
   },
   {
     "name": "TOMEGANE NO JUTSU (TELESCOPE TECHNIQUE)",
+    "japanese_name": "TOMEGANE NO JUTSU",
+    "english_name": "TELESCOPE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3347,6 +3541,8 @@
   },
   {
     "name": "SATETSU (IRON SAND)",
+    "japanese_name": "SATETSU",
+    "english_name": "IRON SAND",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -3381,6 +3577,8 @@
   },
   {
     "name": "HIEN JUTSU: IPPO (FLYING SWALLOW TECHNIQUE: FIRST STEP)",
+    "japanese_name": "HIEN JUTSU: IPPO",
+    "english_name": "FLYING SWALLOW TECHNIQUE: FIRST STEP",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -3416,6 +3614,8 @@
   },
   {
     "name": "SHIROI KUMO NO JUTSU (WHITE CLOUD TECHNIQUE)",
+    "japanese_name": "SHIROI KUMO NO JUTSU",
+    "english_name": "WHITE CLOUD TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -3451,6 +3651,8 @@
   },
   {
     "name": "HYOUKENSEISOU (ETERNITY TRAPPED IN ICE)",
+    "japanese_name": "HYOUKENSEISOU",
+    "english_name": "ETERNITY TRAPPED IN ICE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3486,6 +3688,8 @@
   },
   {
     "name": "MUHYOUGETEN (MIRAGE OF A FROZEN MOON IN THE HEAVENS)",
+    "japanese_name": "MUHYOUGETEN",
+    "english_name": "MIRAGE OF A FROZEN MOON IN THE HEAVENS",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3521,6 +3725,8 @@
   },
   {
     "name": "DAISAN NO ME (THIRD EYE)",
+    "japanese_name": "DAISAN NO ME",
+    "english_name": "THIRD EYE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3555,6 +3761,8 @@
   },
   {
     "name": "TATSUMAKI NO JUTSU (TORNADO TECHNIQUE)",
+    "japanese_name": "TATSUMAKI NO JUTSU",
+    "english_name": "TORNADO TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -3590,6 +3798,8 @@
   },
   {
     "name": "MIZUKIRI NO YAIBA (WATER EDGE BLADE)",
+    "japanese_name": "MIZUKIRI NO YAIBA",
+    "english_name": "WATER EDGE BLADE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -3625,6 +3835,8 @@
   },
   {
     "name": "TENSHUNREIKEN (HEAVENLY SPIRITUAL FIST)",
+    "japanese_name": "TENSHUNREIKEN",
+    "english_name": "HEAVENLY SPIRITUAL FIST",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -3661,6 +3873,8 @@
   },
   {
     "name": "KAIRIKI (SUPERHUMAN STRENGTH)",
+    "japanese_name": "KAIRIKI",
+    "english_name": "SUPERHUMAN STRENGTH",
     "type": "Chakra Control",
     "subtype": "",
     "descriptors": [
@@ -3695,6 +3909,8 @@
   },
   {
     "name": "SENNINRIKI (STRENGTH OF A THOUSAND)",
+    "japanese_name": "SENNINRIKI",
+    "english_name": "STRENGTH OF A THOUSAND",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3729,6 +3945,8 @@
   },
   {
     "name": "TENSHU KYAKU (SKY-SPLITTING HEEL DROP)",
+    "japanese_name": "TENSHU KYAKU",
+    "english_name": "SKY-SPLITTING HEEL DROP",
     "type": "Chakra Control",
     "subtype": "",
     "descriptors": [
@@ -3763,6 +3981,8 @@
   },
   {
     "name": "UKE RENDAN (LUCKY COMBO)",
+    "japanese_name": "UKE RENDAN",
+    "english_name": "LUCKY COMBO",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3797,6 +4017,8 @@
   },
   {
     "name": "GOUENKYUU (GREAT BLAZING SPHERE)",
+    "japanese_name": "GOUENKYUU",
+    "english_name": "GREAT BLAZING SPHERE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -3832,6 +4054,8 @@
   },
   {
     "name": "CHIDORI NAGASHI (THOUSAND BIRDS CURRENT)",
+    "japanese_name": "CHIDORI NAGASHI",
+    "english_name": "THOUSAND BIRDS CURRENT",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -3867,6 +4091,8 @@
   },
   {
     "name": "CHIDORI SENBON (THOUSAND BIRDS NEEDLES)",
+    "japanese_name": "CHIDORI SENBON",
+    "english_name": "THOUSAND BIRDS NEEDLES",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -3902,6 +4128,8 @@
   },
   {
     "name": "SHISHI RENDAN (LION COMBO)",
+    "japanese_name": "SHISHI RENDAN",
+    "english_name": "LION COMBO",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3937,6 +4165,8 @@
   },
   {
     "name": "KUROI RASENGAN (DARK SPIRAL BLAST)",
+    "japanese_name": "KUROI RASENGAN",
+    "english_name": "DARK SPIRAL BLAST",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -3972,6 +4202,8 @@
   },
   {
     "name": "NARUTO RYU: SENJUTSU - HIRYAKU (NARUTO STYLE: TACTICS - EVASIVE MANEUVER)",
+    "japanese_name": "NARUTO RYU: SENJUTSU - HIRYAKU",
+    "english_name": "NARUTO STYLE: TACTICS - EVASIVE MANEUVER",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -4006,6 +4238,8 @@
   },
   {
     "name": "OODAMA RASENGAN (GREAT SPHERE SPIRAL BLAST)",
+    "japanese_name": "OODAMA RASENGAN",
+    "english_name": "GREAT SPHERE SPIRAL BLAST",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -4041,6 +4275,8 @@
   },
   {
     "name": "RASENSHURIKEN (SPIRAL SHURIKEN)",
+    "japanese_name": "RASENSHURIKEN",
+    "english_name": "SPIRAL SHURIKEN",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -4076,6 +4312,8 @@
   },
   {
     "name": "SHUUGYOU: HOKAGE IZOU SHUUGYOU NO WAZA (TRAINING: METHOD OF HOKAGE LEGACY TRAINING)",
+    "japanese_name": "SHUUGYOU: HOKAGE IZOU SHUUGYOU NO WAZA",
+    "english_name": "TRAINING: METHOD OF HOKAGE LEGACY TRAINING",
     "type": "Training",
     "subtype": "Ninjutsu",
     "descriptors": [
@@ -4110,6 +4348,8 @@
   },
   {
     "name": "UZUMAKI NARUTO RENDAN (NARUTO UZUMAKI COMBO)",
+    "japanese_name": "UZUMAKI NARUTO RENDAN",
+    "english_name": "NARUTO UZUMAKI COMBO",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -4144,6 +4384,8 @@
   },
   {
     "name": "SHINMETSU NO JUTSU (MIND RUIN TECHNIQUE)",
+    "japanese_name": "SHINMETSU NO JUTSU",
+    "english_name": "MIND RUIN TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -4178,6 +4420,8 @@
   },
   {
     "name": "SHINRANSHIN NO JUTSU (BETRAYAL TECHNIQUE)",
+    "japanese_name": "SHINRANSHIN NO JUTSU",
+    "english_name": "BETRAYAL TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -4213,6 +4457,8 @@
   },
   {
     "name": "SHINTENSHIN NO JUTSU (MIND TRANSFER TECHNIQUE)",
+    "japanese_name": "SHINTENSHIN NO JUTSU",
+    "english_name": "MIND TRANSFER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -4247,6 +4493,8 @@
   },
   {
     "name": "HIRAISHIN NO JUTSU (FLYING THUNDER GOD TECHNIQUE)",
+    "japanese_name": "HIRAISHIN NO JUTSU",
+    "english_name": "FLYING THUNDER GOD TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -4282,6 +4530,8 @@
   },
   {
     "name": "RASENGAN (SPIRAL BLAST)",
+    "japanese_name": "RASENGAN",
+    "english_name": "SPIRAL BLAST",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -4317,6 +4567,8 @@
   },
   {
     "name": "SHIKEI NO IN (CAPITAL PUNISHMENT SEAL)",
+    "japanese_name": "SHIKEI NO IN",
+    "english_name": "CAPITAL PUNISHMENT SEAL",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [
@@ -4351,6 +4603,8 @@
   },
   {
     "name": "SAKURA KAIHOU NO JUTSU (CHERRY BLOSSOM ESCAPE TECHNIQUE)",
+    "japanese_name": "SAKURA KAIHOU NO JUTSU",
+    "english_name": "CHERRY BLOSSOM ESCAPE TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [

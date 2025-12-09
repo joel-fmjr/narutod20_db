@@ -2,7 +2,14 @@ from django.views.generic import ListView
 from django.views import View
 from django.http import JsonResponse
 from django.shortcuts import get_object_or_404
+from django_filters.rest_framework import DjangoFilterBackend
+from rest_framework import viewsets
+from rest_framework.decorators import action
+from rest_framework.response import Response
 from .models import Technique
+from .serializers import TechniqueSerializer, TechniqueListSerializer
+from .filters import TechniqueFilter, TechniqueOrderingFilter
+from .schema import technique_viewset_schema, filter_options_schema
 
 
 class TechniqueListView(ListView):
@@ -20,14 +27,39 @@ class TechniqueListView(ListView):
         technique_type = self.request.GET.get('type')
         subtype = self.request.GET.get('subtype')
         rank = self.request.GET.get('rank')
+        rank_min = self.request.GET.get('rank_min')
+        rank_max = self.request.GET.get('rank_max')
+        complexity = self.request.GET.get('complexity')
+        complexity_min = self.request.GET.get('complexity_min')
+        complexity_max = self.request.GET.get('complexity_max')
         search = self.request.GET.get('search')
 
         if technique_type:
             queryset = queryset.by_type(technique_type)
         if subtype:
             queryset = queryset.by_subtype(subtype)
+
+        # Rank filtering (exact, range, or min/max)
         if rank:
             queryset = queryset.by_rank(rank)
+        elif rank_min and rank_max:
+            queryset = queryset.filter(rank__gte=rank_min, rank__lte=rank_max)
+        elif rank_min:
+            queryset = queryset.filter(rank__gte=rank_min)
+        elif rank_max:
+            queryset = queryset.filter(rank__lte=rank_max)
+
+        # Complexity filtering (exact, range, or min/max)
+        if complexity:
+            queryset = queryset.by_complexity(complexity)
+        elif complexity_min and complexity_max:
+            # For letter grades, we need to handle ordering properly
+            queryset = queryset.filter(complexity__gte=complexity_max, complexity__lte=complexity_min)
+        elif complexity_min:
+            queryset = queryset.filter(complexity__lte=complexity_min)
+        elif complexity_max:
+            queryset = queryset.filter(complexity__gte=complexity_max)
+
         if search:
             queryset = queryset.search_name(search)
 
@@ -37,7 +69,7 @@ class TechniqueListView(ListView):
         order_by = self.request.GET.get('order_by', 'name')
         direction = self.request.GET.get('direction', 'asc')
 
-        valid_order_fields = ['name', 'type', 'subtype', 'rank', 'complexity']
+        valid_order_fields = ['name', 'type', 'subtype', 'rank', 'complexity', 'cost', 'learn_dc']
 
         if order_by not in valid_order_fields:
             return self.ordering
@@ -60,9 +92,16 @@ class TechniqueListView(ListView):
         context['current_type'] = self.request.GET.get('type', '')
         context['current_subtype'] = self.request.GET.get('subtype', '')
 
-        # Convert rank to int for proper comparison in template
+        # Rank filters
         rank_param = self.request.GET.get('rank', '')
         context['current_rank'] = int(rank_param) if rank_param else ''
+        context['current_rank_min'] = self.request.GET.get('rank_min', '')
+        context['current_rank_max'] = self.request.GET.get('rank_max', '')
+
+        # Complexity filters
+        context['current_complexity'] = self.request.GET.get('complexity', '')
+        context['current_complexity_min'] = self.request.GET.get('complexity_min', '')
+        context['current_complexity_max'] = self.request.GET.get('complexity_max', '')
 
         context['current_search'] = self.request.GET.get('search', '')
         context['current_order'] = self.request.GET.get('order_by', 'name')
@@ -112,3 +151,61 @@ class TechniqueDetailView(View):
         }
 
         return JsonResponse(data)
+
+
+# ============================================================================
+# Django REST Framework ViewSets
+# ============================================================================
+
+
+@technique_viewset_schema
+class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
+    """
+    API ViewSet for Technique model with advanced filtering and ordering.
+
+    Supports:
+    - Filtering: name search, type, subtype, rank, complexity, cost
+    - Ordering: name, type, subtype, rank, complexity, cost, learn_dc
+    - Pagination: 100 items per page
+
+    Endpoints:
+    - GET /api/techniques/ - List all techniques (paginated, filterable, orderable)
+    - GET /api/techniques/{id}/ - Retrieve technique by ID
+    - GET /api/techniques/filter_options/ - Get filter options for dropdowns
+    """
+
+    queryset = Technique.objects.all()
+    serializer_class = TechniqueSerializer
+    filterset_class = TechniqueFilter
+    filter_backends = [DjangoFilterBackend, TechniqueOrderingFilter]
+    ordering_fields = ['name', 'type', 'subtype', 'rank', 'complexity', 'cost', 'learn_dc']
+    ordering = ['name']
+
+    def get_serializer_class(self):
+        """Use lightweight serializer for list view, full serializer for detail view"""
+        if self.action == 'list':
+            return TechniqueListSerializer
+        return TechniqueSerializer
+
+    @filter_options_schema
+    @action(detail=False, methods=['get'])
+    def filter_options(self, request):
+        """
+        Custom endpoint to return filter options for dropdowns.
+
+        Returns:
+        - all_types: List of unique technique types
+        - all_subtypes: List of unique subtypes
+        - all_ranks: List of unique ranks
+        - all_complexities: List of unique complexities
+
+        Example: GET /api/techniques/filter_options/
+        """
+        return Response(
+            {
+                'all_types': list(Technique.objects.all_types()),
+                'all_subtypes': list(Technique.objects.all_subtypes()),
+                'all_ranks': list(Technique.objects.all_ranks()),
+                'all_complexities': list(Technique.objects.all_complexities()),
+            }
+        )

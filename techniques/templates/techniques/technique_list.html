@@ -1,438 +1,570 @@
+{% load static technique_tags %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Naruto D20 Techniques Database</title>
+    <title>Naruto d20 - Jutsu Database</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                fontFamily: {
+                    sans: ['Inter', 'sans-serif'],
+                },
+                extend: {
+                    colors: {
+                        background: '#0a0a0a',
+                        surface: '#121212',
+                        border: '#262626',
+                        primary: '#ededed',
+                        secondary: '#a1a1aa',
+                        accent: '#3b82f6',
+                    }
+                }
+            }
+        }
+    </script>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
         }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            padding: 20px;
+        ::-webkit-scrollbar-track {
+            background: transparent;
         }
-
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
-            overflow: hidden;
-        }
-
-        header {
-            background: linear-gradient(135deg, #434343 0%, #000000 100%);
-            color: white;
-            padding: 30px;
-            text-align: center;
-        }
-
-        h1 {
-            font-size: 2.5em;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: #ddd;
-            font-size: 1.1em;
-        }
-
-        .filters {
-            background: #f5f5f5;
-            padding: 20px;
-            border-bottom: 2px solid #e0e0e0;
-        }
-
-        .filter-group {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 15px;
-            margin-bottom: 15px;
-        }
-
-        .filter-item {
-            display: flex;
-            flex-direction: column;
-        }
-
-        label {
-            font-weight: 600;
-            margin-bottom: 5px;
-            color: #333;
-        }
-
-        select, input[type="text"] {
-            padding: 10px;
-            border: 2px solid #ddd;
-            border-radius: 5px;
-            font-size: 1em;
-            transition: border-color 0.3s;
-        }
-
-        select:focus, input[type="text"]:focus {
-            outline: none;
-            border-color: #667eea;
-        }
-
-        .button-group {
-            display: flex;
-            gap: 10px;
-        }
-
-        button {
-            padding: 10px 20px;
-            border: none;
-            border-radius: 5px;
-            font-size: 1em;
-            cursor: pointer;
-            transition: all 0.3s;
-            font-weight: 600;
-        }
-
-        .btn-primary {
-            background: #667eea;
-            color: white;
-        }
-
-        .btn-primary:hover {
-            background: #5568d3;
-        }
-
-        .btn-secondary {
-            background: #e0e0e0;
-            color: #333;
-        }
-
-        .btn-secondary:hover {
-            background: #d0d0d0;
-        }
-
-        .content-area {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 0;
-            height: calc(100vh - 400px);
-            min-height: 500px;
-        }
-
-        .techniques-list {
-            border-right: 2px solid #e0e0e0;
-            overflow-y: auto;
-        }
-
-        .technique-item {
-            padding: 15px 20px;
-            border-bottom: 1px solid #e0e0e0;
-            cursor: pointer;
-            transition: background 0.2s;
-        }
-
-        .technique-item:hover {
-            background: #f9f9f9;
-        }
-
-        .technique-item.active {
-            background: #667eea;
-            color: white;
-        }
-
-        .technique-name {
-            font-size: 1.1em;
-            font-weight: 600;
-            margin-bottom: 5px;
-        }
-
-        .technique-meta {
-            font-size: 0.9em;
-            color: #666;
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .technique-item.active .technique-meta {
-            color: rgba(255,255,255,0.9);
-        }
-
-        .technique-detail {
-            padding: 30px;
-            overflow-y: auto;
-            background: #fafafa;
-        }
-
-        .detail-empty {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 100%;
-            color: #999;
-            font-size: 1.2em;
-        }
-
-        .detail-content h2 {
-            color: #333;
-            margin-bottom: 10px;
-            font-size: 1.8em;
-        }
-
-        .detail-subtitle {
-            color: #666;
-            margin-bottom: 20px;
-            font-size: 1.1em;
-        }
-
-        .detail-section {
-            margin-bottom: 25px;
-        }
-
-        .detail-section h3 {
-            color: #667eea;
-            margin-bottom: 10px;
-            font-size: 1.2em;
-            border-bottom: 2px solid #667eea;
-            padding-bottom: 5px;
-        }
-
-        .detail-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 15px;
-            margin-bottom: 20px;
-        }
-
-        .detail-field {
-            background: white;
-            padding: 12px;
-            border-radius: 5px;
-            border-left: 3px solid #667eea;
-        }
-
-        .field-label {
-            font-weight: 600;
-            color: #333;
-            font-size: 0.9em;
-            margin-bottom: 5px;
-        }
-
-        .field-value {
-            color: #666;
-        }
-
-        .description-text {
-            background: white;
-            padding: 15px;
-            border-radius: 5px;
-            line-height: 1.6;
-            color: #333;
-        }
-
-        .tag {
-            display: inline-block;
-            background: #667eea;
-            color: white;
-            padding: 3px 10px;
+        ::-webkit-scrollbar-thumb {
+            background: #333;
             border-radius: 3px;
-            font-size: 0.85em;
-            margin-right: 5px;
         }
-
-        .pagination {
-            padding: 20px;
-            text-align: center;
-            background: #f5f5f5;
-            border-top: 2px solid #e0e0e0;
+        ::-webkit-scrollbar-thumb:hover {
+            background: #444;
         }
-
-        .pagination a, .pagination span {
-            display: inline-block;
-            padding: 8px 12px;
-            margin: 0 5px;
-            background: white;
-            border: 1px solid #ddd;
-            border-radius: 5px;
-            color: #333;
-            text-decoration: none;
-            transition: all 0.3s;
+        .custom-checkbox {
+            appearance: none;
+            background-color: transparent;
+            margin: 0;
+            font: inherit;
+            color: currentColor;
+            width: 1rem;
+            height: 1rem;
+            border: 1px solid #404040;
+            border-radius: 0.25rem;
+            display: grid;
+            place-content: center;
         }
-
-        .pagination a:hover {
-            background: #667eea;
-            color: white;
-            border-color: #667eea;
+        .custom-checkbox::before {
+            content: "";
+            width: 0.65em;
+            height: 0.65em;
+            transform: scale(0);
+            transition: 120ms transform ease-in-out;
+            box-shadow: inset 1em 1em white;
+            transform-origin: center;
+            clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
         }
-
-        .pagination .current {
-            background: #667eea;
-            color: white;
-            border-color: #667eea;
+        .custom-checkbox:checked::before {
+            transform: scale(1);
         }
-
-        .stats {
-            padding: 15px 20px;
-            background: #f9f9f9;
-            border-bottom: 2px solid #e0e0e0;
-            font-size: 0.95em;
-            color: #666;
+        .custom-checkbox:checked {
+            background-color: #262626;
+            border-color: #525252;
+        }
+        .drawer {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .drawer-closed {
+            transform: translateX(100%);
+        }
+        .drawer-open {
+            transform: translateX(0);
+        }
+        .filter-modal {
+            transition: opacity 0.2s ease-in-out;
+        }
+        .filter-modal.hidden {
+            opacity: 0;
+            pointer-events: none;
         }
     </style>
 </head>
-<body>
-    <div class="container">
-        <header>
-            <h1>Naruto D20 Techniques Database</h1>
-            <p class="subtitle">Browse and search all techniques from the NarutoD20 system</p>
-        </header>
+<body class="bg-background text-primary antialiased h-screen flex flex-col overflow-hidden selection:bg-white/20">
 
-        <div class="filters">
-            <form method="get" id="filterForm">
-                <div class="filter-group">
-                    <div class="filter-item">
-                        <label for="search">Search by Name:</label>
-                        <input type="text" id="search" name="search" value="{{ current_search }}" placeholder="Enter technique name...">
-                    </div>
-                    <div class="filter-item">
-                        <label for="type">Type:</label>
-                        <select id="type" name="type">
-                            <option value="">All Types</option>
-                            {% for t in all_types %}
-                            <option value="{{ t }}" {% if t == current_type %}selected{% endif %}>{{ t }}</option>
-                            {% endfor %}
-                        </select>
-                    </div>
-                    <div class="filter-item">
-                        <label for="subtype">Subtype:</label>
-                        <select id="subtype" name="subtype">
-                            <option value="">All Subtypes</option>
-                            {% for st in all_subtypes %}
-                            <option value="{{ st }}" {% if st == current_subtype %}selected{% endif %}>{{ st }}</option>
-                            {% endfor %}
-                        </select>
-                    </div>
-                    <div class="filter-item">
-                        <label for="rank">Rank:</label>
-                        <select id="rank" name="rank">
-                            <option value="">All Ranks</option>
-                            {% for r in all_ranks %}
-                            <option value="{{ r }}" {% if r == current_rank %}selected{% endif %}>{{ r }}</option>
-                            {% endfor %}
-                        </select>
-                    </div>
-                </div>
-                <div class="filter-group">
-                    <div class="filter-item">
-                        <label for="order_by">Order By:</label>
-                        <select id="order_by" name="order_by">
-                            <option value="name" {% if current_order == 'name' %}selected{% endif %}>Name</option>
-                            <option value="type" {% if current_order == 'type' %}selected{% endif %}>Type</option>
-                            <option value="subtype" {% if current_order == 'subtype' %}selected{% endif %}>Subtype</option>
-                            <option value="rank" {% if current_order == 'rank' %}selected{% endif %}>Rank</option>
-                            <option value="complexity" {% if current_order == 'complexity' %}selected{% endif %}>Complexity</option>
-                        </select>
-                    </div>
-                    <div class="filter-item">
-                        <label for="direction">Direction:</label>
-                        <select id="direction" name="direction">
-                            <option value="asc" {% if current_direction == 'asc' %}selected{% endif %}>Ascending</option>
-                            <option value="desc" {% if current_direction == 'desc' %}selected{% endif %}>Descending</option>
-                        </select>
-                    </div>
-                    <div class="filter-item" style="display: flex; align-items: flex-end;">
-                        <div class="button-group">
-                            <button type="submit" class="btn-primary">Apply Filters</button>
-                            <button type="button" class="btn-secondary" onclick="resetFilters()">Reset</button>
-                        </div>
-                    </div>
-                </div>
-            </form>
+    <!-- Navbar -->
+    <header class="h-14 border-b border-border flex items-center px-6 justify-between shrink-0 bg-background/80 backdrop-blur-md z-20">
+        <div class="flex items-center gap-2">
+            <div class="w-6 h-6 bg-gradient-to-tr from-white to-neutral-500 rounded flex items-center justify-center">
+                <span class="text-black font-semibold text-xs tracking-tighter">ND</span>
+            </div>
+            <span class="font-medium tracking-tight text-sm text-secondary"> / Techniques</span>
         </div>
 
-        <div class="stats">
-            Showing {{ page_obj.start_index }} - {{ page_obj.end_index }} of {{ page_obj.paginator.count }} techniques
+        <div class="flex items-center gap-4">
+            <div class="flex items-center gap-1 text-secondary text-xs hover:text-primary transition-colors cursor-pointer">
+                <span class="iconify" data-icon="lucide:help-circle" data-width="14" data-stroke-width="1.5"></span>
+                <span>Docs</span>
+            </div>
+            <div class="w-6 h-6 rounded-full bg-surface border border-border flex items-center justify-center text-xs text-secondary">
+                DM
+            </div>
         </div>
+    </header>
 
-        <div class="content-area">
-            <div class="techniques-list">
+    <!-- Main Content Layout -->
+    <div class="flex flex-1 overflow-hidden">
+
+        <!-- Sidebar Navigation -->
+        <nav class="w-56 border-r border-border flex flex-col py-4 hidden md:flex shrink-0 bg-background">
+            <div class="px-3 mb-4">
+                <div class="text-xs font-medium text-neutral-500 mb-2 px-2 uppercase tracking-wider">Library</div>
+                <ul class="space-y-0.5">
+                    <li>
+                        <a href="#" class="flex items-center gap-2 px-2 py-1.5 rounded-md text-sm text-secondary hover:text-primary hover:bg-white/5 transition-all">
+                            <span class="iconify" data-icon="lucide:users" data-width="16" data-stroke-width="1.5"></span>
+                            Characters
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/" class="flex items-center gap-2 px-2 py-1.5 rounded-md text-sm text-primary bg-white/5 font-medium transition-all">
+                            <span class="iconify" data-icon="lucide:zap" data-width="16" data-stroke-width="1.5"></span>
+                            Techniques
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex items-center gap-2 px-2 py-1.5 rounded-md text-sm text-secondary hover:text-primary hover:bg-white/5 transition-all">
+                            <span class="iconify" data-icon="lucide:sword" data-width="16" data-stroke-width="1.5"></span>
+                            Items & Seals
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex items-center gap-2 px-2 py-1.5 rounded-md text-sm text-secondary hover:text-primary hover:bg-white/5 transition-all">
+                            <span class="iconify" data-icon="lucide:scroll" data-width="16" data-stroke-width="1.5"></span>
+                            Clans
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Workspace -->
+        <main class="flex-1 flex flex-col min-w-0 relative">
+
+            <!-- Filter Toolbar -->
+            <div class="h-14 border-b border-border flex items-center justify-between px-6 shrink-0 bg-background">
+                <div class="flex items-center gap-3 w-full max-w-2xl">
+                    <!-- Search -->
+                    <div class="relative group w-full max-w-xs">
+                        <span class="absolute left-2.5 top-1/2 -translate-y-1/2 text-neutral-500 group-focus-within:text-neutral-300 transition-colors">
+                            <span class="iconify" data-icon="lucide:search" data-width="16" data-stroke-width="1.5"></span>
+                        </span>
+                        <input type="text" id="searchInput" placeholder="Filter by name..." value="{{ current_search }}" class="w-full h-8 pl-9 pr-3 bg-surface border border-border rounded-md text-sm placeholder:text-neutral-600 text-primary focus:outline-none focus:border-neutral-600 focus:ring-1 focus:ring-neutral-600 transition-all">
+                    </div>
+
+                    <div class="h-4 w-px bg-border mx-1"></div>
+
+                    <!-- Filter Chips -->
+                    <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+                        <button onclick="toggleFilterModal('rank')" id="rankFilterBtn" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
+                            <span class="iconify" data-icon="lucide:plus-circle" data-width="14" data-stroke-width="1.5"></span>
+                            <span id="rankFilterLabel">Rank</span>
+                        </button>
+                        <button onclick="toggleFilterModal('complexity')" id="complexityFilterBtn" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
+                            <span class="iconify" data-icon="lucide:plus-circle" data-width="14" data-stroke-width="1.5"></span>
+                            <span id="complexityFilterLabel">Complexity</span>
+                        </button>
+                        <button onclick="toggleFilterModal('type')" id="typeFilterBtn" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
+                            <span class="iconify" data-icon="lucide:plus-circle" data-width="14" data-stroke-width="1.5"></span>
+                            <span id="typeFilterLabel">Type</span>
+                        </button>
+                        {% if current_search or current_type or current_subtype or current_rank or current_rank_min or current_rank_max or current_complexity or current_complexity_min or current_complexity_max %}
+                        <button onclick="clearAllFilters()" class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-neutral-600 bg-white/5 text-xs text-neutral-300 hover:text-white hover:bg-white/10 transition-all whitespace-nowrap">
+                            <span class="iconify" data-icon="lucide:x" data-width="14" data-stroke-width="1.5"></span>
+                            Clear
+                        </button>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <button onclick="toggleFilterModal('sort')" class="h-7 w-7 flex items-center justify-center rounded hover:bg-white/10 text-secondary transition-colors">
+                        <span class="iconify" data-icon="lucide:arrow-up-down" data-width="16" data-stroke-width="1.5"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Table Header -->
+            <div class="flex items-center px-6 py-2 border-b border-border bg-surface/50 text-xs font-medium text-neutral-500 uppercase tracking-wider shrink-0">
+                <div class="w-8 shrink-0 flex justify-center">
+                    <input type="checkbox" class="custom-checkbox">
+                </div>
+                <div class="w-12 shrink-0 cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('rank')">
+                    Rank
+                    {% if current_order == 'rank' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+                <div class="flex-1 min-w-[200px] cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('name')">
+                    Name
+                    {% if current_order == 'name' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+                <div class="w-32 hidden md:block cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('type')">
+                    Type
+                    {% if current_order == 'type' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+                <div class="w-32 hidden lg:block cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('subtype')">
+                    Subtype
+                    {% if current_order == 'subtype' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+                <div class="w-24 text-right hidden sm:block cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('cost')">
+                    Cost
+                    {% if current_order == 'cost' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+                <div class="w-24 text-right pr-4 hidden xl:block cursor-pointer hover:text-neutral-300 transition-colors" onclick="sortBy('learn_dc')">
+                    DC
+                    {% if current_order == 'learn_dc' %}
+                    <span class="iconify inline-block" data-icon="lucide:{% if current_direction == 'asc' %}arrow-up{% else %}arrow-down{% endif %}" data-width="12"></span>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- Scrollable List -->
+            <div class="flex-1 overflow-y-auto" id="jutsu-list">
                 {% for technique in page_obj %}
-                <div class="technique-item" data-id="{{ technique.id }}" onclick="loadTechnique({{ technique.id }})">
-                    <div class="technique-name">{{ technique.name }}</div>
-                    <div class="technique-meta">
-                        <span>Type: {{ technique.technique_type }}</span>
-                        {% if technique.subtype %}<span>{{ technique.subtype }}</span>{% endif %}
-                        <span>Rank: {{ technique.rank }} ({{ technique.complexity }})</span>
+                <div class="group flex items-center px-6 py-3 border-b border-border hover:bg-surface cursor-pointer transition-colors" onclick="openDrawer({{ technique.id }})">
+                    <div class="w-8 shrink-0 flex justify-center text-neutral-600 group-hover:text-neutral-400">
+                        <input type="checkbox" class="custom-checkbox" onclick="event.stopPropagation()">
+                    </div>
+                    <div class="w-12 shrink-0">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded text-xs font-semibold border {{ technique.complexity|default:'E'|get_rank_style }}">{{ technique.complexity|default:'E' }}</span>
+                    </div>
+                    <div class="flex-1 min-w-[200px] flex flex-col justify-center">
+                        <span class="text-sm font-medium text-neutral-200 group-hover:text-white transition-colors">{{ technique.name }}</span>
+                        <span class="text-[11px] text-neutral-500 group-hover:text-neutral-400 font-serif italic">{{ technique.japanese_name|default:'' }}</span>
+                    </div>
+                    <div class="w-32 hidden md:flex items-center">
+                        <span class="text-xs text-neutral-400 border border-border px-1.5 py-0.5 rounded bg-surface/50">{{ technique.technique_type }}</span>
+                    </div>
+                    <div class="w-32 hidden lg:flex items-center text-xs text-neutral-500">
+                        {{ technique.subtype|default:'-' }}
+                    </div>
+                    <div class="w-24 text-right hidden sm:flex justify-end items-center text-xs text-neutral-400 font-mono">
+                        {{ technique.cost|default:'—' }}
+                    </div>
+                    <div class="w-24 text-right hidden xl:flex justify-end items-center text-xs text-neutral-500 font-mono pr-4">
+                        DC {{ technique.learn_dc|default:'—' }}
                     </div>
                 </div>
                 {% empty %}
-                <div style="padding: 20px; text-align: center; color: #999;">
+                <div class="flex items-center justify-center h-full text-neutral-500">
                     No techniques found matching your filters.
                 </div>
                 {% endfor %}
             </div>
 
-            <div class="technique-detail" id="detailPanel">
-                <div class="detail-empty">
+            <!-- Status Bar -->
+            <div class="h-8 border-t border-border bg-surface px-4 flex items-center justify-between text-xs text-neutral-500 shrink-0">
+                <div class="flex items-center gap-3">
+                    <span>{{ page_obj.paginator.count }} Techniques</span>
+                    <span class="w-1 h-1 rounded-full bg-neutral-700"></span>
+                    <span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-green-500/50"></span> Database Online</span>
+                </div>
+                <div>d20 System v3.5</div>
+            </div>
+
+        </main>
+
+        <!-- Slide-over Detail Panel -->
+        <aside id="drawer" class="drawer drawer-closed absolute top-0 right-0 h-full w-full md:w-[480px] bg-surface border-l border-border shadow-2xl z-30 flex flex-col">
+            <div class="h-14 border-b border-border flex items-center justify-between px-6 shrink-0 bg-surface">
+                <div class="flex items-center gap-2 text-neutral-400 text-xs">
+                    <span class="iconify" data-icon="lucide:hash" data-width="14"></span>
+                    <span id="detail-id">Select a technique</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button class="p-1.5 text-neutral-500 hover:text-primary rounded hover:bg-white/5 transition-colors">
+                        <span class="iconify" data-icon="lucide:more-horizontal" data-width="18" data-stroke-width="1.5"></span>
+                    </button>
+                    <button onclick="closeDrawer()" class="p-1.5 text-neutral-500 hover:text-primary rounded hover:bg-white/5 transition-colors">
+                        <span class="iconify" data-icon="lucide:x" data-width="18" data-stroke-width="1.5"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="flex-1 overflow-y-auto p-8" id="drawer-content">
+                <div class="flex items-center justify-center h-full text-neutral-500">
                     Click on a technique to view details
                 </div>
             </div>
+
+            <div class="p-4 border-t border-border bg-surface shrink-0 flex gap-3">
+                <button class="flex-1 h-9 bg-white text-black rounded text-sm font-medium hover:bg-neutral-200 transition-colors shadow-lg shadow-white/5">
+                    Prepare
+                </button>
+                <button class="h-9 px-3 border border-border rounded text-neutral-400 hover:text-white hover:bg-white/5 transition-colors">
+                    <span class="iconify" data-icon="lucide:bookmark" data-width="16"></span>
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Filter Modals -->
+    <!-- Rank Filter Modal -->
+    <div id="rankFilterModal" class="filter-modal hidden absolute top-32 left-1/2 -translate-x-1/2 bg-surface border border-border rounded-lg shadow-2xl p-4 w-96 z-40">
+        <div class="flex items-center justify-between mb-4">
+            <h3 class="text-sm font-semibold text-white">Filter by Rank</h3>
+            <button onclick="closeFilterModal('rank')" class="text-neutral-500 hover:text-white">
+                <span class="iconify" data-icon="lucide:x" data-width="16"></span>
+            </button>
         </div>
 
-        {% if page_obj.has_other_pages %}
-        <div class="pagination">
-            {% if page_obj.has_previous %}
-                <a href="?page=1{% if current_search %}&search={{ current_search }}{% endif %}{% if current_type %}&type={{ current_type }}{% endif %}{% if current_subtype %}&subtype={{ current_subtype }}{% endif %}{% if current_rank %}&rank={{ current_rank }}{% endif %}&order_by={{ current_order }}&direction={{ current_direction }}">&laquo; First</a>
-                <a href="?page={{ page_obj.previous_page_number }}{% if current_search %}&search={{ current_search }}{% endif %}{% if current_type %}&type={{ current_type }}{% endif %}{% if current_subtype %}&subtype={{ current_subtype }}{% endif %}{% if current_rank %}&rank={{ current_rank }}{% endif %}&order_by={{ current_order }}&direction={{ current_direction }}">&lsaquo; Previous</a>
-            {% endif %}
+        <div class="space-y-3">
+            <div>
+                <label class="text-xs text-neutral-400 mb-1 block">Filter Mode</label>
+                <select id="rankMode" onchange="updateRankFilter()" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="exact">Exact Rank</option>
+                    <option value="range">Range</option>
+                    <option value="min">Greater than or equal</option>
+                    <option value="max">Less than or equal</option>
+                </select>
+            </div>
 
-            <span class="current">Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span>
+            <div id="rankExact" class="rank-filter-section">
+                <label class="text-xs text-neutral-400 mb-1 block">Rank</label>
+                <select id="rankExactValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for r in all_ranks %}
+                    <option value="{{ r }}">{{ r }}</option>
+                    {% endfor %}
+                </select>
+            </div>
 
-            {% if page_obj.has_next %}
-                <a href="?page={{ page_obj.next_page_number }}{% if current_search %}&search={{ current_search }}{% endif %}{% if current_type %}&type={{ current_type }}{% endif %}{% if current_subtype %}&subtype={{ current_subtype }}{% endif %}{% if current_rank %}&rank={{ current_rank }}{% endif %}&order_by={{ current_order }}&direction={{ current_direction }}">Next &rsaquo;</a>
-                <a href="?page={{ page_obj.paginator.num_pages }}{% if current_search %}&search={{ current_search }}{% endif %}{% if current_type %}&type={{ current_type }}{% endif %}{% if current_subtype %}&subtype={{ current_subtype }}{% endif %}{% if current_rank %}&rank={{ current_rank }}{% endif %}&order_by={{ current_order }}&direction={{ current_direction }}">Last &raquo;</a>
-            {% endif %}
+            <div id="rankRange" class="rank-filter-section hidden">
+                <div class="grid grid-cols-2 gap-2">
+                    <div>
+                        <label class="text-xs text-neutral-400 mb-1 block">From</label>
+                        <select id="rankMin" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                            <option value="">Any</option>
+                            {% for r in all_ranks %}
+                            <option value="{{ r }}">{{ r }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div>
+                        <label class="text-xs text-neutral-400 mb-1 block">To</label>
+                        <select id="rankMax" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                            <option value="">Any</option>
+                            {% for r in all_ranks %}
+                            <option value="{{ r }}">{{ r }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div id="rankMinOnly" class="rank-filter-section hidden">
+                <label class="text-xs text-neutral-400 mb-1 block">Minimum Rank</label>
+                <select id="rankMinOnlyValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for r in all_ranks %}
+                    <option value="{{ r }}">{{ r }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div id="rankMaxOnly" class="rank-filter-section hidden">
+                <label class="text-xs text-neutral-400 mb-1 block">Maximum Rank</label>
+                <select id="rankMaxOnlyValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for r in all_ranks %}
+                    <option value="{{ r }}">{{ r }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="flex gap-2 pt-2">
+                <button onclick="applyRankFilter()" class="flex-1 bg-white text-black px-4 py-2 rounded text-sm font-medium hover:bg-neutral-200 transition-colors">
+                    Apply
+                </button>
+                <button onclick="clearRankFilter()" class="px-4 py-2 rounded text-sm border border-border text-neutral-400 hover:text-white hover:bg-white/5 transition-colors">
+                    Clear
+                </button>
+            </div>
         </div>
-        {% endif %}
+    </div>
+
+    <!-- Complexity Filter Modal -->
+    <div id="complexityFilterModal" class="filter-modal hidden absolute top-32 left-1/2 -translate-x-1/2 bg-surface border border-border rounded-lg shadow-2xl p-4 w-96 z-40">
+        <div class="flex items-center justify-between mb-4">
+            <h3 class="text-sm font-semibold text-white">Filter by Complexity</h3>
+            <button onclick="closeFilterModal('complexity')" class="text-neutral-500 hover:text-white">
+                <span class="iconify" data-icon="lucide:x" data-width="16"></span>
+            </button>
+        </div>
+
+        <div class="space-y-3">
+            <div>
+                <label class="text-xs text-neutral-400 mb-1 block">Filter Mode</label>
+                <select id="complexityMode" onchange="updateComplexityFilter()" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="exact">Exact Complexity</option>
+                    <option value="range">Range</option>
+                    <option value="min">Greater than or equal</option>
+                    <option value="max">Less than or equal</option>
+                </select>
+            </div>
+
+            <div id="complexityExact" class="complexity-filter-section">
+                <label class="text-xs text-neutral-400 mb-1 block">Complexity</label>
+                <select id="complexityExactValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for c in all_complexities %}
+                    <option value="{{ c }}">{{ c }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div id="complexityRange" class="complexity-filter-section hidden">
+                <div class="grid grid-cols-2 gap-2">
+                    <div>
+                        <label class="text-xs text-neutral-400 mb-1 block">From</label>
+                        <select id="complexityMin" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                            <option value="">Any</option>
+                            {% for c in all_complexities %}
+                            <option value="{{ c }}">{{ c }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div>
+                        <label class="text-xs text-neutral-400 mb-1 block">To</label>
+                        <select id="complexityMax" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                            <option value="">Any</option>
+                            {% for c in all_complexities %}
+                            <option value="{{ c }}">{{ c }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div id="complexityMinOnly" class="complexity-filter-section hidden">
+                <label class="text-xs text-neutral-400 mb-1 block">Minimum Complexity</label>
+                <select id="complexityMinOnlyValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for c in all_complexities %}
+                    <option value="{{ c }}">{{ c }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div id="complexityMaxOnly" class="complexity-filter-section hidden">
+                <label class="text-xs text-neutral-400 mb-1 block">Maximum Complexity</label>
+                <select id="complexityMaxOnlyValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for c in all_complexities %}
+                    <option value="{{ c }}">{{ c }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="flex gap-2 pt-2">
+                <button onclick="applyComplexityFilter()" class="flex-1 bg-white text-black px-4 py-2 rounded text-sm font-medium hover:bg-neutral-200 transition-colors">
+                    Apply
+                </button>
+                <button onclick="clearComplexityFilter()" class="px-4 py-2 rounded text-sm border border-border text-neutral-400 hover:text-white hover:bg-white/5 transition-colors">
+                    Clear
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Type Filter Modal -->
+    <div id="typeFilterModal" class="filter-modal hidden absolute top-32 left-1/2 -translate-x-1/2 bg-surface border border-border rounded-lg shadow-2xl p-4 w-96 z-40">
+        <div class="flex items-center justify-between mb-4">
+            <h3 class="text-sm font-semibold text-white">Filter by Type</h3>
+            <button onclick="closeFilterModal('type')" class="text-neutral-500 hover:text-white">
+                <span class="iconify" data-icon="lucide:x" data-width="16"></span>
+            </button>
+        </div>
+
+        <div class="space-y-3">
+            <div>
+                <label class="text-xs text-neutral-400 mb-1 block">Type</label>
+                <select id="typeValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for t in all_types %}
+                    <option value="{{ t }}">{{ t }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div>
+                <label class="text-xs text-neutral-400 mb-1 block">Subtype (optional)</label>
+                <select id="subtypeValue" class="w-full bg-background border border-border rounded px-3 py-2 text-sm text-primary focus:outline-none focus:border-neutral-500">
+                    <option value="">Any</option>
+                    {% for st in all_subtypes %}
+                    <option value="{{ st }}">{{ st }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="flex gap-2 pt-2">
+                <button onclick="applyTypeFilter()" class="flex-1 bg-white text-black px-4 py-2 rounded text-sm font-medium hover:bg-neutral-200 transition-colors">
+                    Apply
+                </button>
+                <button onclick="clearTypeFilter()" class="px-4 py-2 rounded text-sm border border-border text-neutral-400 hover:text-white hover:bg-white/5 transition-colors">
+                    Clear
+                </button>
+            </div>
+        </div>
     </div>
 
     <script>
-        function loadTechnique(id) {
-            // Remove active class from all items
-            document.querySelectorAll('.technique-item').forEach(item => {
-                item.classList.remove('active');
-            });
+        // Rank Styles Configuration
+        const rankStyles = {
+            'S': 'bg-yellow-500/10 text-yellow-500 border-yellow-500/20',
+            'A': 'bg-red-500/10 text-red-500 border-red-500/20',
+            'B': 'bg-blue-500/10 text-blue-500 border-blue-500/20',
+            'C': 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
+            'D': 'bg-neutral-500/10 text-neutral-400 border-neutral-500/20',
+            'E': 'bg-neutral-800/50 text-neutral-500 border-neutral-700/50',
+        };
 
-            // Add active class to clicked item
-            event.currentTarget.classList.add('active');
-
-            // Fetch technique details
-            fetch(`/api/technique/${id}/`)
-                .then(response => response.json())
-                .then(data => {
-                    displayTechniqueDetail(data);
-                })
-                .catch(error => {
-                    console.error('Error:', error);
-                    document.getElementById('detailPanel').innerHTML = '<div class="detail-empty">Error loading technique details</div>';
-                });
+        // Get current URL parameters
+        function getUrlParams() {
+            return new URLSearchParams(window.location.search);
         }
 
-        function displayTechniqueDetail(tech) {
-            let html = '<div class="detail-content">';
+        function updateUrl(params) {
+            const url = new URL(window.location);
+            url.search = params.toString();
+            window.location.href = url.toString();
+        }
 
-            html += `<h2>${tech.name}</h2>`;
-
-            if (tech.japanese_name || tech.english_name) {
-                html += `<div class="detail-subtitle">`;
-                if (tech.japanese_name) html += `${tech.japanese_name}`;
-                if (tech.english_name && tech.english_name !== tech.japanese_name) {
-                    html += ` (${tech.english_name})`;
+        // Filter Modal Management
+        function toggleFilterModal(type) {
+            const modal = document.getElementById(`${type}FilterModal`);
+            if (modal) {
+                const isHidden = modal.classList.contains('hidden');
+                // Close all modals first
+                document.querySelectorAll('.filter-modal').forEach(m => m.classList.add('hidden'));
+                if (isHidden) {
+                    modal.classList.remove('hidden');
+                    // Load current values
+                    loadFilterValues(type);
                 }
-                html += `</div>`;
             }
 
             // Basic Info Section
@@ -567,9 +699,392 @@
             document.getElementById('detailPanel').innerHTML = html;
         }
 
-        function resetFilters() {
+        function closeFilterModal(type) {
+            const modal = document.getElementById(`${type}FilterModal`);
+            if (modal) {
+                modal.classList.add('hidden');
+            }
+        }
+
+        // Close modals when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!e.target.closest('.filter-modal') && !e.target.closest('[onclick*="toggleFilterModal"]')) {
+                document.querySelectorAll('.filter-modal').forEach(m => m.classList.add('hidden'));
+            }
+        });
+
+        // Load current filter values from URL
+        function loadFilterValues(type) {
+            const params = getUrlParams();
+
+            if (type === 'rank') {
+                const rank = params.get('rank');
+                const rankMin = params.get('rank_min');
+                const rankMax = params.get('rank_max');
+
+                if (rank) {
+                    document.getElementById('rankMode').value = 'exact';
+                    document.getElementById('rankExactValue').value = rank;
+                } else if (rankMin && rankMax) {
+                    document.getElementById('rankMode').value = 'range';
+                    document.getElementById('rankMin').value = rankMin;
+                    document.getElementById('rankMax').value = rankMax;
+                } else if (rankMin) {
+                    document.getElementById('rankMode').value = 'min';
+                    document.getElementById('rankMinOnlyValue').value = rankMin;
+                } else if (rankMax) {
+                    document.getElementById('rankMode').value = 'max';
+                    document.getElementById('rankMaxOnlyValue').value = rankMax;
+                }
+                updateRankFilter();
+            } else if (type === 'complexity') {
+                const complexity = params.get('complexity');
+                const complexityMin = params.get('complexity_min');
+                const complexityMax = params.get('complexity_max');
+
+                if (complexity) {
+                    document.getElementById('complexityMode').value = 'exact';
+                    document.getElementById('complexityExactValue').value = complexity;
+                } else if (complexityMin && complexityMax) {
+                    document.getElementById('complexityMode').value = 'range';
+                    document.getElementById('complexityMin').value = complexityMin;
+                    document.getElementById('complexityMax').value = complexityMax;
+                } else if (complexityMin) {
+                    document.getElementById('complexityMode').value = 'min';
+                    document.getElementById('complexityMinOnlyValue').value = complexityMin;
+                } else if (complexityMax) {
+                    document.getElementById('complexityMode').value = 'max';
+                    document.getElementById('complexityMaxOnlyValue').value = complexityMax;
+                }
+                updateComplexityFilter();
+            } else if (type === 'type') {
+                document.getElementById('typeValue').value = params.get('type') || '';
+                document.getElementById('subtypeValue').value = params.get('subtype') || '';
+            }
+        }
+
+        // Update Rank Filter UI
+        function updateRankFilter() {
+            const mode = document.getElementById('rankMode').value;
+            document.querySelectorAll('.rank-filter-section').forEach(s => s.classList.add('hidden'));
+
+            if (mode === 'exact') {
+                document.getElementById('rankExact').classList.remove('hidden');
+            } else if (mode === 'range') {
+                document.getElementById('rankRange').classList.remove('hidden');
+            } else if (mode === 'min') {
+                document.getElementById('rankMinOnly').classList.remove('hidden');
+            } else if (mode === 'max') {
+                document.getElementById('rankMaxOnly').classList.remove('hidden');
+            }
+        }
+
+        // Update Complexity Filter UI
+        function updateComplexityFilter() {
+            const mode = document.getElementById('complexityMode').value;
+            document.querySelectorAll('.complexity-filter-section').forEach(s => s.classList.add('hidden'));
+
+            if (mode === 'exact') {
+                document.getElementById('complexityExact').classList.remove('hidden');
+            } else if (mode === 'range') {
+                document.getElementById('complexityRange').classList.remove('hidden');
+            } else if (mode === 'min') {
+                document.getElementById('complexityMinOnly').classList.remove('hidden');
+            } else if (mode === 'max') {
+                document.getElementById('complexityMaxOnly').classList.remove('hidden');
+            }
+        }
+
+        // Apply Filters
+        function applyRankFilter() {
+            const params = getUrlParams();
+            const mode = document.getElementById('rankMode').value;
+
+            // Clear existing rank params
+            params.delete('rank');
+            params.delete('rank_min');
+            params.delete('rank_max');
+
+            if (mode === 'exact') {
+                const value = document.getElementById('rankExactValue').value;
+                if (value) params.set('rank', value);
+            } else if (mode === 'range') {
+                const min = document.getElementById('rankMin').value;
+                const max = document.getElementById('rankMax').value;
+                if (min) params.set('rank_min', min);
+                if (max) params.set('rank_max', max);
+            } else if (mode === 'min') {
+                const min = document.getElementById('rankMinOnlyValue').value;
+                if (min) params.set('rank_min', min);
+            } else if (mode === 'max') {
+                const max = document.getElementById('rankMaxOnlyValue').value;
+                if (max) params.set('rank_max', max);
+            }
+
+            updateUrl(params);
+        }
+
+        function applyComplexityFilter() {
+            const params = getUrlParams();
+            const mode = document.getElementById('complexityMode').value;
+
+            // Clear existing complexity params
+            params.delete('complexity');
+            params.delete('complexity_min');
+            params.delete('complexity_max');
+
+            if (mode === 'exact') {
+                const value = document.getElementById('complexityExactValue').value;
+                if (value) params.set('complexity', value);
+            } else if (mode === 'range') {
+                const min = document.getElementById('complexityMin').value;
+                const max = document.getElementById('complexityMax').value;
+                if (min) params.set('complexity_min', min);
+                if (max) params.set('complexity_max', max);
+            } else if (mode === 'min') {
+                const min = document.getElementById('complexityMinOnlyValue').value;
+                if (min) params.set('complexity_min', min);
+            } else if (mode === 'max') {
+                const max = document.getElementById('complexityMaxOnlyValue').value;
+                if (max) params.set('complexity_max', max);
+            }
+
+            updateUrl(params);
+        }
+
+        function applyTypeFilter() {
+            const params = getUrlParams();
+            const type = document.getElementById('typeValue').value;
+            const subtype = document.getElementById('subtypeValue').value;
+
+            params.delete('type');
+            params.delete('subtype');
+
+            if (type) params.set('type', type);
+            if (subtype) params.set('subtype', subtype);
+
+            updateUrl(params);
+        }
+
+        // Clear Filters
+        function clearRankFilter() {
+            const params = getUrlParams();
+            params.delete('rank');
+            params.delete('rank_min');
+            params.delete('rank_max');
+            updateUrl(params);
+        }
+
+        function clearComplexityFilter() {
+            const params = getUrlParams();
+            params.delete('complexity');
+            params.delete('complexity_min');
+            params.delete('complexity_max');
+            updateUrl(params);
+        }
+
+        function clearTypeFilter() {
+            const params = getUrlParams();
+            params.delete('type');
+            params.delete('subtype');
+            updateUrl(params);
+        }
+
+        function clearAllFilters() {
             window.location.href = '/';
         }
+
+        // Sorting
+        function sortBy(field) {
+            const params = getUrlParams();
+            const currentOrder = params.get('order_by');
+            const currentDirection = params.get('direction') || 'asc';
+
+            if (currentOrder === field) {
+                // Toggle direction
+                params.set('direction', currentDirection === 'asc' ? 'desc' : 'asc');
+            } else {
+                // New field, default to ascending
+                params.set('order_by', field);
+                params.set('direction', 'asc');
+            }
+
+            updateUrl(params);
+        }
+
+        // Search with debounce
+        let searchTimeout;
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            clearTimeout(searchTimeout);
+            searchTimeout = setTimeout(() => {
+                const params = getUrlParams();
+                if (e.target.value) {
+                    params.set('search', e.target.value);
+                } else {
+                    params.delete('search');
+                }
+                updateUrl(params);
+            }, 500);
+        });
+
+        // Drawer Logic
+        const drawer = document.getElementById('drawer');
+
+        function openDrawer(techId) {
+            fetch(`/api/technique/${techId}/`)
+                .then(response => response.json())
+                .then(tech => {
+                    populateDrawer(tech);
+                    drawer.classList.remove('drawer-closed');
+                    drawer.classList.add('drawer-open');
+                })
+                .catch(error => {
+                    console.error('Error loading technique:', error);
+                });
+        }
+
+        function closeDrawer() {
+            drawer.classList.remove('drawer-open');
+            drawer.classList.add('drawer-closed');
+        }
+
+        function populateDrawer(tech) {
+            document.getElementById('detail-id').innerText = `ID-${tech.id}`;
+
+            let html = `
+                <div class="flex items-start justify-between mb-6">
+                    <div>
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold border uppercase tracking-wide ${rankStyles[tech.complexity] || rankStyles['E']}">Rank ${tech.complexity || 'E'}</span>
+                            <span class="text-xs text-neutral-400 font-medium">${tech.type || ''}${tech.subtype ? ' / ' + tech.subtype : ''}</span>
+                        </div>
+                        <h2 class="text-2xl font-semibold tracking-tight text-white mb-1">${tech.name}</h2>
+                        <div class="text-sm text-neutral-500 italic font-serif">${tech.japanese_name || tech.english_name || ''}</div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 mb-8">
+                    <div class="p-3 rounded border border-border bg-background/50">
+                        <div class="text-[10px] text-neutral-500 uppercase tracking-wider mb-1">Cast Time</div>
+                        <div class="text-sm font-medium">${tech.time || '—'}</div>
+                    </div>
+                    <div class="p-3 rounded border border-border bg-background/50">
+                        <div class="text-[10px] text-neutral-500 uppercase tracking-wider mb-1">Range</div>
+                        <div class="text-sm font-medium">${tech.range || '—'}</div>
+                    </div>
+                    <div class="p-3 rounded border border-border bg-background/50">
+                        <div class="text-[10px] text-neutral-500 uppercase tracking-wider mb-1">Cost</div>
+                        <div class="text-sm font-medium">${tech.cost || '—'}</div>
+                    </div>
+                    <div class="p-3 rounded border border-border bg-background/50">
+                        <div class="text-[10px] text-neutral-500 uppercase tracking-wider mb-1">Duration</div>
+                        <div class="text-sm font-medium">${tech.duration || '—'}</div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    ${tech.description ? `
+                    <div>
+                        <h3 class="text-sm font-medium text-white mb-2 flex items-center gap-2">
+                            <span class="iconify text-neutral-500" data-icon="lucide:align-left" data-width="16"></span>
+                            Description
+                        </h3>
+                        <p class="text-sm text-neutral-300 leading-relaxed">${tech.description}</p>
+                    </div>
+                    ` : ''}
+
+                    <div class="border-t border-border pt-6">
+                        <h3 class="text-sm font-medium text-white mb-3">Effect Mechanics</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between text-sm py-1 border-b border-border/50">
+                                <span class="text-neutral-500">Saving Throw</span>
+                                <span class="text-neutral-200">${tech.save || '—'}</span>
+                            </div>
+                            <div class="flex justify-between text-sm py-1 border-b border-border/50">
+                                <span class="text-neutral-500">Chakra Resistance</span>
+                                <span class="text-neutral-200">${tech.chakra_resistance || '—'}</span>
+                            </div>
+                            <div class="flex justify-between text-sm py-1 border-b border-border/50">
+                                <span class="text-neutral-500">Learning DC</span>
+                                <span class="text-neutral-200">${tech.learn_dc || '—'}</span>
+                            </div>
+                            ${tech.target ? `
+                            <div class="flex justify-between text-sm py-1 border-b border-border/50">
+                                <span class="text-neutral-500">Target</span>
+                                <span class="text-neutral-200">${tech.target}</span>
+                            </div>
+                            ` : ''}
+                            ${tech.area ? `
+                            <div class="flex justify-between text-sm py-1 border-b border-border/50">
+                                <span class="text-neutral-500">Area</span>
+                                <span class="text-neutral-200">${tech.area}</span>
+                            </div>
+                            ` : ''}
+                        </div>
+                    </div>
+
+                    ${tech.requirements ? `
+                    <div class="border-t border-border pt-6">
+                        <h3 class="text-sm font-medium text-white mb-2">Requirements</h3>
+                        <p class="text-sm text-neutral-300 leading-relaxed">${tech.requirements}</p>
+                    </div>
+                    ` : ''}
+
+                    ${tech.mastery ? `
+                    <div class="border-t border-border pt-6">
+                        <h3 class="text-sm font-medium text-white mb-2">Mastery</h3>
+                        <p class="text-sm text-neutral-300 leading-relaxed">${tech.mastery}</p>
+                    </div>
+                    ` : ''}
+                </div>
+            `;
+
+            document.getElementById('drawer-content').innerHTML = html;
+        }
+
+        // Update filter button labels based on active filters
+        function updateFilterLabels() {
+            const params = getUrlParams();
+
+            // Rank label
+            const rank = params.get('rank');
+            const rankMin = params.get('rank_min');
+            const rankMax = params.get('rank_max');
+            if (rank) {
+                document.getElementById('rankFilterLabel').textContent = `Rank: ${rank}`;
+                document.getElementById('rankFilterBtn').classList.add('border-solid', 'border-accent', 'text-accent');
+            } else if (rankMin || rankMax) {
+                const label = rankMin && rankMax ? `Rank: ${rankMin}-${rankMax}` : rankMin ? `Rank: ≥${rankMin}` : `Rank: ≤${rankMax}`;
+                document.getElementById('rankFilterLabel').textContent = label;
+                document.getElementById('rankFilterBtn').classList.add('border-solid', 'border-accent', 'text-accent');
+            }
+
+
+            // Complexity label
+            const complexity = params.get('complexity');
+            const complexityMin = params.get('complexity_min');
+            const complexityMax = params.get('complexity_max');
+            if (complexity) {
+                document.getElementById('complexityFilterLabel').textContent = `Complexity: ${complexity}`;
+                document.getElementById('complexityFilterBtn').classList.add('border-solid', 'border-accent', 'text-accent');
+            } else if (complexityMin || complexityMax) {
+                const label = complexityMin && complexityMax ? `Complexity: ${complexityMin}-${complexityMax}` : complexityMin ? `Complexity: ≥${complexityMin}` : `Complexity: ≤${complexityMax}`;
+                document.getElementById('complexityFilterLabel').textContent = label;
+                document.getElementById('complexityFilterBtn').classList.add('border-solid', 'border-accent', 'text-accent');
+            }
+
+            // Type label
+            const type = params.get('type');
+            const subtype = params.get('subtype');
+            if (type) {
+                const label = subtype ? `${type} / ${subtype}` : type;
+                document.getElementById('typeFilterLabel').textContent = label;
+                document.getElementById('typeFilterBtn').classList.add('border-solid', 'border-accent', 'text-accent');
+            }
+        }
+
+        // Initialize on page load
+        updateFilterLabels();
     </script>
-</body>
-</html>
+
+</body></html>

@@ -1,6 +1,8 @@
 [
   {
     "name": "AKUMU NO JUTSU (NIGHTMARE TECHNIQUE)",
+    "japanese_name": "AKUMU NO JUTSU",
+    "english_name": "NIGHTMARE TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -35,6 +37,8 @@
   },
   {
     "name": "BOUSHIYOU NO JUTSU (DREAM APPLICATION TECHNIQUE)",
+    "japanese_name": "BOUSHIYOU NO JUTSU",
+    "english_name": "DREAM APPLICATION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -69,6 +73,8 @@
   },
   {
     "name": "BYOURETSU NO JUTSU (VIOLENT SICKNESS TECHNIQUE)",
+    "japanese_name": "BYOURETSU NO JUTSU",
+    "english_name": "VIOLENT SICKNESS TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -103,6 +109,8 @@
   },
   {
     "name": "CHIYOKUBOU NO JUTSU (BLOODLUST TECHNIQUE)",
+    "japanese_name": "CHIYOKUBOU NO JUTSU",
+    "english_name": "BLOODLUST TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -137,6 +145,8 @@
   },
   {
     "name": "CHOUFUNRAN NO JUTSU (GREAT CONFUSION TECHNIQUE)",
+    "japanese_name": "CHOUFUNRAN NO JUTSU",
+    "english_name": "GREAT CONFUSION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [],
@@ -169,6 +179,8 @@
   },
   {
     "name": "DOMORI NO JUTSU (SPEECH IMPEDIMENT TECHNIQUE)",
+    "japanese_name": "DOMORI NO JUTSU",
+    "english_name": "SPEECH IMPEDIMENT TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -203,6 +215,8 @@
   },
   {
     "name": "DOUTA NO JUTSU (HAND MOTION CONFUSION TECHNIQUE)",
+    "japanese_name": "DOUTA NO JUTSU",
+    "english_name": "HAND MOTION CONFUSION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -237,6 +251,8 @@
   },
   {
     "name": "ESAGASHI NO JUTSU (HIDDEN VERSE TECHNIQUE)",
+    "japanese_name": "ESAGASHI NO JUTSU",
+    "english_name": "HIDDEN VERSE TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -271,6 +287,8 @@
   },
   {
     "name": "ESEFUKASHI NO WAZA (METHOD OF FALSE INVISIBILITY)",
+    "japanese_name": "ESEFUKASHI NO WAZA",
+    "english_name": "METHOD OF FALSE INVISIBILITY",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -305,6 +323,8 @@
   },
   {
     "name": "FUNRAN NO JUTSU (CONFUSION TECHNIQUE)",
+    "japanese_name": "FUNRAN NO JUTSU",
+    "english_name": "CONFUSION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [],
@@ -337,6 +357,8 @@
   },
   {
     "name": "GENZOU JISHIN NO JUTSU (ILLUSIONARY EARTHQUAKE TECHNIQUE)",
+    "japanese_name": "GENZOU JISHIN NO JUTSU",
+    "english_name": "ILLUSIONARY EARTHQUAKE TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -371,6 +393,8 @@
   },
   {
     "name": "HASAMIUCHI (FLANKING STRIKE)",
+    "japanese_name": "HASAMIUCHI",
+    "english_name": "FLANKING STRIKE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -405,6 +429,8 @@
   },
   {
     "name": "HICHISHI KYOUBU NO JUTSU (NONLETHAL BRUTALITY TECHNIQUE)",
+    "japanese_name": "HICHISHI KYOUBU NO JUTSU",
+    "english_name": "NONLETHAL BRUTALITY TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [
@@ -440,6 +466,8 @@
   },
   {
     "name": "IKAKU NO JUTSU (INTIMIDATION TECHNIQUE)",
+    "japanese_name": "IKAKU NO JUTSU",
+    "english_name": "INTIMIDATION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -474,6 +502,8 @@
   },
   {
     "name": "ISHIKIKA KASSEIKA NO JUTSU (SUBCONSCIOUS TRIGGER TECHNIQUE)",
+    "japanese_name": "ISHIKIKA KASSEIKA NO JUTSU",
+    "english_name": "SUBCONSCIOUS TRIGGER TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -508,6 +538,8 @@
   },
   {
     "name": "JISOKU NO JUTSU (PRETENSE OF SPEED TECHNIQUE)",
+    "japanese_name": "JISOKU NO JUTSU",
+    "english_name": "PRETENSE OF SPEED TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -542,6 +574,8 @@
   },
   {
     "name": "JOUGENZOU NO JUTSU (ADVANCED ILLUSION TECHNIQUE)",
+    "japanese_name": "JOUGENZOU NO JUTSU",
+    "english_name": "ADVANCED ILLUSION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -576,6 +610,8 @@
   },
   {
     "name": "JUKUSUI NO JUTSU (SLEEP TECHNIQUE)",
+    "japanese_name": "JUKUSUI NO JUTSU",
+    "english_name": "SLEEP TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [
@@ -611,6 +647,8 @@
   },
   {
     "name": "JUUKI NO JUTSU (ANIMAL MIND TECHNIQUE)",
+    "japanese_name": "JUUKI NO JUTSU",
+    "english_name": "ANIMAL MIND TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [],
@@ -643,6 +681,8 @@
   },
   {
     "name": "JUUSUJI (ANIMAL FURY)",
+    "japanese_name": "JUUSUJI",
+    "english_name": "ANIMAL FURY",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -677,6 +717,8 @@
   },
   {
     "name": "KAGEKOMU NO JUTSU (SHADOWMELD TECHNIQUE)",
+    "japanese_name": "KAGEKOMU NO JUTSU",
+    "english_name": "SHADOWMELD TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -711,6 +753,8 @@
   },
   {
     "name": "KAIGO NO JUTSU (REMORSE TECHNIQUE)",
+    "japanese_name": "KAIGO NO JUTSU",
+    "english_name": "REMORSE TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -745,6 +789,8 @@
   },
   {
     "name": "KANGENZOU NO JUTSU (PERFECT ILLUSION TECHNIQUE)",
+    "japanese_name": "KANGENZOU NO JUTSU",
+    "english_name": "PERFECT ILLUSION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -779,6 +825,8 @@
   },
   {
     "name": "KANKIWAMARU NO JUTSU (OVERWHELMING EMOTIONS TECHNIQUE)",
+    "japanese_name": "KANKIWAMARU NO JUTSU",
+    "english_name": "OVERWHELMING EMOTIONS TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -813,6 +861,8 @@
   },
   {
     "name": "KENSEI NO JUTSU (DIVERSION TECHNIQUE)",
+    "japanese_name": "KENSEI NO JUTSU",
+    "english_name": "DIVERSION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -847,6 +897,8 @@
   },
   {
     "name": "KOURI SAIMIN NO JUTSU (AUTOHYPNOSIS TECHNIQUE)",
+    "japanese_name": "KOURI SAIMIN NO JUTSU",
+    "english_name": "AUTOHYPNOSIS TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [],
@@ -879,6 +931,8 @@
   },
   {
     "name": "KUCHIJOUZU NO JUTSU (DIPLOMACY TECHNIQUE)",
+    "japanese_name": "KUCHIJOUZU NO JUTSU",
+    "english_name": "DIPLOMACY TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -913,6 +967,8 @@
   },
   {
     "name": "KYOUGAKU NO JUTSU (FRIGHT TECHNIQUE)",
+    "japanese_name": "KYOUGAKU NO JUTSU",
+    "english_name": "FRIGHT TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -948,6 +1004,8 @@
   },
   {
     "name": "KYOUHAKU WARAI NO JUTSU (COMPELLED LAUGHTER TECHNIQUE)",
+    "japanese_name": "KYOUHAKU WARAI NO JUTSU",
+    "english_name": "COMPELLED LAUGHTER TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -983,6 +1041,8 @@
   },
   {
     "name": "MAGEN: ANRAKUSHI (DEMONIC MIRAGE: ENDGAME RELIEF)",
+    "japanese_name": "MAGEN: ANRAKUSHI",
+    "english_name": "DEMONIC MIRAGE: ENDGAME RELIEF",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1017,6 +1077,8 @@
   },
   {
     "name": "MAGEN: CHITAIBAKUSHI (DEMONIC MIRAGE: EARTHBOUND DEATH)",
+    "japanese_name": "MAGEN: CHITAIBAKUSHI",
+    "english_name": "DEMONIC MIRAGE: EARTHBOUND DEATH",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1051,6 +1113,8 @@
   },
   {
     "name": "MAGEN: GOUSENJIN (DEMONIC MIRAGE: TORTURE OF A THOUSAND SWORDS)",
+    "japanese_name": "MAGEN: GOUSENJIN",
+    "english_name": "DEMONIC MIRAGE: TORTURE OF A THOUSAND SWORDS",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -1085,6 +1149,8 @@
   },
   {
     "name": "MAGEN: JAGAN (DEMONIC MIRAGE: EVIL EYE)",
+    "japanese_name": "MAGEN: JAGAN",
+    "english_name": "DEMONIC MIRAGE: EVIL EYE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -1119,6 +1185,8 @@
   },
   {
     "name": "MAGEN: JIBAKU SATSU (DEMONIC MIRAGE: TREE BINDING DEATH)",
+    "japanese_name": "MAGEN: JIBAKU SATSU",
+    "english_name": "DEMONIC MIRAGE: TREE BINDING DEATH",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -1153,6 +1221,8 @@
   },
   {
     "name": "MAGEN: JIGOKU KOUKA NO JUTSU (DEMONIC MIRAGE: HELL'S DESCENT TECHNIQUE)",
+    "japanese_name": "MAGEN: JIGOKU KOUKA NO JUTSU",
+    "english_name": "DEMONIC MIRAGE: HELL'S DESCENT TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1187,6 +1257,8 @@
   },
   {
     "name": "MAGEN: JIGOKU TENSHI NO JUTSU (DEMONIC MIRAGE: HELL'S ELEMENT TECHNIQUE)",
+    "japanese_name": "MAGEN: JIGOKU TENSHI NO JUTSU",
+    "english_name": "DEMONIC MIRAGE: HELL'S ELEMENT TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [
@@ -1221,6 +1293,8 @@
   },
   {
     "name": "MAGEN: KARASUGAN NO KYOUEN (DEMONIC MIRAGE: FEAST FOR CROWS)",
+    "japanese_name": "MAGEN: KARASUGAN NO KYOUEN",
+    "english_name": "DEMONIC MIRAGE: FEAST FOR CROWS",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1255,6 +1329,8 @@
   },
   {
     "name": "MAGEN: KUCHIRAKU NO JUTSU (DEMONIC MIRAGE: MOUTH OF HELL TECHNIQUE)",
+    "japanese_name": "MAGEN: KUCHIRAKU NO JUTSU",
+    "english_name": "DEMONIC MIRAGE: MOUTH OF HELL TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [
@@ -1290,6 +1366,8 @@
   },
   {
     "name": "MAGEN: MUGEN DOUTEI (DEMONIC MIRAGE: ENDLESS JOURNEY)",
+    "japanese_name": "MAGEN: MUGEN DOUTEI",
+    "english_name": "DEMONIC MIRAGE: ENDLESS JOURNEY",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1324,6 +1402,8 @@
   },
   {
     "name": "MAGEN: NARAKUMI NO JUTSU (DEMONIC MIRAGE: LIVING HELL TECHNIQUE)",
+    "japanese_name": "MAGEN: NARAKUMI NO JUTSU",
+    "english_name": "DEMONIC MIRAGE: LIVING HELL TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -1359,6 +1439,8 @@
   },
   {
     "name": "MAGEN: SHINKEI NIGAI (DEMONIC MIRAGE: NERVOUS CONVULSIONS)",
+    "japanese_name": "MAGEN: SHINKEI NIGAI",
+    "english_name": "DEMONIC MIRAGE: NERVOUS CONVULSIONS",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -1393,6 +1475,8 @@
   },
   {
     "name": "MAGEN: SHIROMANE NO JUTSU (DEMONIC MIRAGE: CASTLE I MITATION  T ECHNIQUE)",
+    "japanese_name": "MAGEN: SHIROMANE NO JUTSU",
+    "english_name": "DEMONIC MIRAGE: CASTLE I MITATION  T ECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1427,6 +1511,8 @@
   },
   {
     "name": "MAGEN: SHITSUENJOU NO JUTSU (DEMONIC MIRAGE: REALITY REVISION TECHNIQUE)",
+    "japanese_name": "MAGEN: SHITSUENJOU NO JUTSU",
+    "english_name": "DEMONIC MIRAGE: REALITY REVISION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1461,6 +1547,8 @@
   },
   {
     "name": "MEMAI NO JUTSU (VERTIGO TECHNIQUE)",
+    "japanese_name": "MEMAI NO JUTSU",
+    "english_name": "VERTIGO TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -1496,6 +1584,8 @@
   },
   {
     "name": "MIKKAI NO JUTSU (PRIVACY FIELD TECHNIQUE)",
+    "japanese_name": "MIKKAI NO JUTSU",
+    "english_name": "PRIVACY FIELD TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [],
@@ -1528,6 +1618,8 @@
   },
   {
     "name": "MORISHOUHEKI NO JUTSU (FOREST BARRIER TECHNIQUE)",
+    "japanese_name": "MORISHOUHEKI NO JUTSU",
+    "english_name": "FOREST BARRIER TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -1562,6 +1654,8 @@
   },
   {
     "name": "MUON JUNAN NO JUTSU (SOUNDLESS AGONY TECHNIQUE)",
+    "japanese_name": "MUON JUNAN NO JUTSU",
+    "english_name": "SOUNDLESS AGONY TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -1596,6 +1690,8 @@
   },
   {
     "name": "NEHAN SHOUJA NO JUTSU (TEMPLE OF NIRVANA TECHNIQUE)",
+    "japanese_name": "NEHAN SHOUJA NO JUTSU",
+    "english_name": "TEMPLE OF NIRVANA TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [
@@ -1631,6 +1727,8 @@
   },
   {
     "name": "NINPOU: KAGEMUKU GENJUTSU NO WAZA (NINJA ART: DOUBLE-LAYERED METHOD OF GENJUTSU)",
+    "japanese_name": "NINPOU: KAGEMUKU GENJUTSU NO WAZA",
+    "english_name": "NINJA ART: DOUBLE-LAYERED METHOD OF GENJUTSU",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1665,6 +1763,8 @@
   },
   {
     "name": "NINSEI (SEMBLANCE OF PERSONALITY)",
+    "japanese_name": "NINSEI",
+    "english_name": "SEMBLANCE OF PERSONALITY",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [],
@@ -1697,6 +1797,8 @@
   },
   {
     "name": "NOUYA SHOURETSU NO JUTSU (MIND DISRUPTION TECHNIQUE)",
+    "japanese_name": "NOUYA SHOURETSU NO JUTSU",
+    "english_name": "MIND DISRUPTION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [],
@@ -1729,6 +1831,8 @@
   },
   {
     "name": "ONPA BUNSHIN NO JUTSU (SOUND WAVE CLONE TECHNIQUE)",
+    "japanese_name": "ONPA BUNSHIN NO JUTSU",
+    "english_name": "SOUND WAVE CLONE TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1764,6 +1868,8 @@
   },
   {
     "name": "ONWAKU NO JUTSU (AURAL DELUSION TECHNIQUE)",
+    "japanese_name": "ONWAKU NO JUTSU",
+    "english_name": "AURAL DELUSION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -1798,6 +1904,8 @@
   },
   {
     "name": "SAIMIN JUTSU: KAGE KIAI  (HYPNOTISM TECHNIQUE: OTHERWORLDLY SCREAM)",
+    "japanese_name": "SAIMIN JUTSU: KAGE KIAI",
+    "english_name": "HYPNOTISM TECHNIQUE: OTHERWORLDLY SCREAM",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -1832,6 +1940,8 @@
   },
   {
     "name": "SAIMIN JUTSU: MUSOU NO JUTSU (HYPNOTISM TECHNIQUE: MIND BLANK TECHNIQUE)",
+    "japanese_name": "SAIMIN JUTSU: MUSOU NO JUTSU",
+    "english_name": "HYPNOTISM TECHNIQUE: MIND BLANK TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1866,6 +1976,8 @@
   },
   {
     "name": "SAIMIN JUTSU: YOKEN NO JUTSU (HYPNOTISM TECHNIQUE: FORESIGHT TECHNIQUE)",
+    "japanese_name": "SAIMIN JUTSU: YOKEN NO JUTSU",
+    "english_name": "HYPNOTISM TECHNIQUE: FORESIGHT TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -1900,6 +2012,8 @@
   },
   {
     "name": "SAIMIN NO JUTSU (HYPNOTISM TECHNIQUE)",
+    "japanese_name": "SAIMIN NO JUTSU",
+    "english_name": "HYPNOTISM TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -1934,6 +2048,8 @@
   },
   {
     "name": "SAKURA NO YUME (DREAMS OF CHERRY BLOSSOMS)",
+    "japanese_name": "SAKURA NO YUME",
+    "english_name": "DREAMS OF CHERRY BLOSSOMS",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -1968,6 +2084,8 @@
   },
   {
     "name": "SAKURAGENZOU NO JUTSU (MIRAGE OF CHERRY BLOSSOMS TECHNIQUE)",
+    "japanese_name": "SAKURAGENZOU NO JUTSU",
+    "english_name": "MIRAGE OF CHERRY BLOSSOMS TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -2002,6 +2120,8 @@
   },
   {
     "name": "SHIKISOSOU NO JUTSU (DEMOTIVATION TECHNIQUE)",
+    "japanese_name": "SHIKISOSOU NO JUTSU",
+    "english_name": "DEMOTIVATION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -2036,6 +2156,8 @@
   },
   {
     "name": "SHIMENUCHI (ATTACK FROM ALL SIDES)",
+    "japanese_name": "SHIMENUCHI",
+    "english_name": "ATTACK FROM ALL SIDES",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -2070,6 +2192,8 @@
   },
   {
     "name": "SHINHEKI NO JUTSU (MIND REND TECHNIQUE)",
+    "japanese_name": "SHINHEKI NO JUTSU",
+    "english_name": "MIND REND TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [],
@@ -2102,6 +2226,8 @@
   },
   {
     "name": "SHINKUJUU NO JUTSU (MENTAL AFFLICTION TECHNIQUE)",
+    "japanese_name": "SHINKUJUU NO JUTSU",
+    "english_name": "MENTAL AFFLICTION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -2137,6 +2263,8 @@
   },
   {
     "name": "SHINODOKU (POISON OF THE MIND)",
+    "japanese_name": "SHINODOKU",
+    "english_name": "POISON OF THE MIND",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -2171,6 +2299,8 @@
   },
   {
     "name": "SHINSHIN FUNKYUU NO JUTSU (MIND AND BODY DISORDER TECHNIQUE)",
+    "japanese_name": "SHINSHIN FUNKYUU NO JUTSU",
+    "english_name": "MIND AND BODY DISORDER TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [],
@@ -2203,6 +2333,8 @@
   },
   {
     "name": "SHITSUKENTOU NO JUTSU (DISORIENTATION TECHNIQUE)",
+    "japanese_name": "SHITSUKENTOU NO JUTSU",
+    "english_name": "DISORIENTATION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [
@@ -2237,6 +2369,8 @@
   },
   {
     "name": "SHITSUNEN NO JUTSU (MIND LAPSE TECHNIQUE)",
+    "japanese_name": "SHITSUNEN NO JUTSU",
+    "english_name": "MIND LAPSE TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [],
@@ -2269,6 +2403,8 @@
   },
   {
     "name": "SHOUGENZOU NO JUTSU (MINOR ILLUSION TECHNIQUE)",
+    "japanese_name": "SHOUGENZOU NO JUTSU",
+    "english_name": "MINOR ILLUSION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Phantasm",
     "descriptors": [
@@ -2303,6 +2439,8 @@
   },
   {
     "name": "TAIBAKUDOU NO JUTSU (BODY BINDING STARE TECHNIQUE)",
+    "japanese_name": "TAIBAKUDOU NO JUTSU",
+    "english_name": "BODY BINDING STARE TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -2338,6 +2476,8 @@
   },
   {
     "name": "TENKYOU NO JUTSU (INSANITY TECHNIQUE)",
+    "japanese_name": "TENKYOU NO JUTSU",
+    "english_name": "INSANITY TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -2372,6 +2512,8 @@
   },
   {
     "name": "TSUTAKAZURA GENZOU NO JUTSU (ILLUSORY VINES TECHNIQUE)",
+    "japanese_name": "TSUTAKAZURA GENZOU NO JUTSU",
+    "english_name": "ILLUSORY VINES TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "",
     "descriptors": [],
@@ -2404,6 +2546,8 @@
   },
   {
     "name": "ZOKUYUUIN NO JUTSU (CROWD ENTICEMENT TECHNIQUE)",
+    "japanese_name": "ZOKUYUUIN NO JUTSU",
+    "english_name": "CROWD ENTICEMENT TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [

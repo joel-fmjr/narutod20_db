@@ -247,7 +247,9 @@ Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Attack action; C
 
 You force Chakra through the pores of your skin, hardening it for protection and gaining a +1 natural armor bonus to Defense.
 
-## KAYOU YUUGYOU NO WAZA (METHOD OF RAPID SWIMMING) Chakra Control (Body)
+## KAYOU YUUGYOU NO WAZA (METHOD OF RAPID SWIMMING)
+
+Chakra Control (Body)
 
 Rank: 5 (D); Learn DC: 17, 1 success; Perform: 5 (DC 16); Time: Attack action; Components: C; Range: Personal; Duration: 1m/level (D); Cost: 4
 

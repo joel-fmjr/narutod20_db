@@ -1,0 +1,450 @@
+<html lang="en" class="dark"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naruto d20 - Jutsu Database</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                fontFamily: {
+                    sans: ['Inter', 'sans-serif'],
+                },
+                extend: {
+                    colors: {
+                        background: '#0a0a0a',
+                        surface: '#121212',
+                        border: '#262626',
+                        primary: '#ededed',
+                        secondary: '#a1a1aa',
+                        accent: '#3b82f6',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #444;
+        }
+        /* Custom checkbox */
+        .custom-checkbox {
+            appearance: none;
+            background-color: transparent;
+            margin: 0;
+            font: inherit;
+            color: currentColor;
+            width: 1rem;
+            height: 1rem;
+            border: 1px solid #404040;
+            border-radius: 0.25rem;
+            display: grid;
+            place-content: center;
+        }
+        .custom-checkbox::before {
+            content: "";
+            width: 0.65em;
+            height: 0.65em;
+            transform: scale(0);
+            transition: 120ms transform ease-in-out;
+            box-shadow: inset 1em 1em white;
+            transform-origin: center;
+            clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+        }
+        .custom-checkbox:checked::before {
+            transform: scale(1);
+        }
+        .custom-checkbox:checked {
+            background-color: #262626;
+            border-color: #525252;
+        }
+        /* Side panel transition */
+        .drawer {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .drawer-closed {
+            transform: translateX(100%);
+        }
+        .drawer-open {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="bg-background text-primary antialiased h-screen flex flex-col overflow-hidden selection:bg-white/20">
+
+    <!-- Navbar -->
+    <header class="h-14 border-b border-border flex items-center px-6 justify-between shrink-0 bg-background/80 backdrop-blur-md z-20">
+        <div class="flex items-center gap-2">
+            <div class="w-6 h-6 bg-gradient-to-tr from-white to-neutral-500 rounded flex items-center justify-center">
+                <span class="text-black font-semibold text-xs tracking-tighter">ND</span>
+            </div>
+            <span class="font-medium tracking-tight text-sm text-secondary"> / Techniques</span>
+        </div>
+        
+        <div class="flex items-center gap-4">
+            <div class="flex items-center gap-1 text-secondary text-xs hover:text-primary transition-colors cursor-pointer">
+                <span class="iconify" data-icon="lucide:help-circle" data-width="14" data-stroke-width="1.5"></span>
+                <span>Docs</span>
+            </div>
+            <div class="w-6 h-6 rounded-full bg-surface border border-border flex items-center justify-center text-xs text-secondary">
+                DM
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Layout -->
+    <div class="flex flex-1 overflow-hidden">
+        
+        <!-- Sidebar Navigation -->
+        <nav class="w-56 border-r border-border flex flex-col py-4 hidden md:flex shrink-0 bg-background">
+            <div class="px-3 mb-4">
+                <div class="text-xs font-medium text-neutral-500 mb-2 px-2 uppercase tracking-wider">Library</div>
+                <ul class="space-y-0.5">
+                    <li>
+                        <a href="#" class="flex items-center gap-2 px-2 py-1.5 rounded-md text-sm text-secondary hover:text-primary hover:bg-white/5 transition-all">
+                            <span class="iconify" data-icon="lucide:users" data-width="16" data-stroke-width="1.5"></span>
+                            Characters
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex items-center gap-2 px-2 py-1.5 rounded-md text-sm text-primary bg-white/5 font-medium transition-all">
+                            <span class="iconify" data-icon="lucide:zap" data-width="16" data-stroke-width="1.5"></span>
+                            Techniques
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex items-center gap-2 px-2 py-1.5 rounded-md text-sm text-secondary hover:text-primary hover:bg-white/5 transition-all">
+                            <span class="iconify" data-icon="lucide:sword" data-width="16" data-stroke-width="1.5"></span>
+                            Items &amp; Seals
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex items-center gap-2 px-2 py-1.5 rounded-md text-sm text-secondary hover:text-primary hover:bg-white/5 transition-all">
+                            <span class="iconify" data-icon="lucide:scroll" data-width="16" data-stroke-width="1.5"></span>
+                            Clans
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Workspace -->
+        <main class="flex-1 flex flex-col min-w-0 relative">
+            
+            <!-- Filter Toolbar -->
+            <div class="h-14 border-b border-border flex items-center justify-between px-6 shrink-0 bg-background">
+                <div class="flex items-center gap-3 w-full max-w-2xl">
+                    <!-- Search -->
+                    <div class="relative group w-full max-w-xs">
+                        <span class="absolute left-2.5 top-1/2 -translate-y-1/2 text-neutral-500 group-focus-within:text-neutral-300 transition-colors">
+                            <span class="iconify" data-icon="lucide:search" data-width="16" data-stroke-width="1.5"></span>
+                        </span>
+                        <input type="text" placeholder="Filter by name..." class="w-full h-8 pl-9 pr-3 bg-surface border border-border rounded-md text-sm placeholder:text-neutral-600 text-primary focus:outline-none focus:border-neutral-600 focus:ring-1 focus:ring-neutral-600 transition-all">
+                        <div class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-1">
+                            <kbd class="hidden sm:inline-block border border-border rounded px-1.5 text-[10px] text-neutral-500 bg-neutral-900 font-mono">⌘K</kbd>
+                        </div>
+                    </div>
+
+                    <div class="h-4 w-px bg-border mx-1"></div>
+
+                    <!-- Filter Chips -->
+                    <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+                        <button class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
+                            <span class="iconify" data-icon="lucide:plus-circle" data-width="14" data-stroke-width="1.5"></span>
+                            Rank
+                        </button>
+                         <button class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
+                            <span class="iconify" data-icon="lucide:plus-circle" data-width="14" data-stroke-width="1.5"></span>
+                            Type
+                        </button>
+                        <button class="flex items-center gap-1.5 h-7 px-2.5 rounded border border-dashed border-neutral-700 text-xs text-secondary hover:text-primary hover:border-neutral-500 hover:bg-white/5 transition-all whitespace-nowrap">
+                            <span class="iconify" data-icon="lucide:plus-circle" data-width="14" data-stroke-width="1.5"></span>
+                            Mastery
+                        </button>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <button class="h-7 w-7 flex items-center justify-center rounded hover:bg-white/10 text-secondary transition-colors">
+                        <span class="iconify" data-icon="lucide:layout-list" data-width="16" data-stroke-width="1.5"></span>
+                    </button>
+                    <button class="h-7 px-3 bg-white text-black text-xs font-medium rounded hover:bg-neutral-200 transition-colors flex items-center gap-1.5">
+                        <span class="iconify" data-icon="lucide:plus" data-width="14" data-stroke-width="1.5"></span>
+                        New Jutsu
+                    </button>
+                </div>
+            </div>
+
+            <!-- Table Header -->
+            <div class="flex items-center px-6 py-2 border-b border-border bg-surface/50 text-xs font-medium text-neutral-500 uppercase tracking-wider shrink-0">
+                <div class="w-8 shrink-0 flex justify-center">
+                    <input type="checkbox" class="custom-checkbox">
+                </div>
+                <div class="w-12 shrink-0">Rank</div>
+                <div class="flex-1 min-w-[200px]">Name</div>
+                <div class="w-32 hidden md:block">Type</div>
+                <div class="w-32 hidden lg:block">Subtype</div>
+                <div class="w-24 text-right hidden sm:block">Cost</div>
+                <div class="w-24 text-right pr-4 hidden xl:block">DC</div>
+            </div>
+
+            <!-- Scrollable List -->
+            <div class="flex-1 overflow-y-auto" id="jutsu-list">
+                <!-- Javascript will populate this -->
+            </div>
+            
+            <!-- Status Bar -->
+            <div class="h-8 border-t border-border bg-surface px-4 flex items-center justify-between text-xs text-neutral-500 shrink-0">
+                <div class="flex items-center gap-3">
+                    <span>142 Techniques</span>
+                    <span class="w-1 h-1 rounded-full bg-neutral-700"></span>
+                    <span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-green-500/50"></span> Database Online</span>
+                </div>
+                <div>d20 System v3.5</div>
+            </div>
+
+        </main>
+
+        <!-- Slide-over Detail Panel -->
+        <aside id="drawer" class="drawer drawer-closed absolute top-0 right-0 h-full w-full md:w-[480px] bg-surface border-l border-border shadow-2xl z-30 flex flex-col">
+            <!-- Drawer Header -->
+            <div class="h-14 border-b border-border flex items-center justify-between px-6 shrink-0 bg-surface">
+                <div class="flex items-center gap-2 text-neutral-400 text-xs">
+                    <span class="iconify" data-icon="lucide:hash" data-width="14"></span>
+                    <span id="detail-id">ID-8429</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button class="p-1.5 text-neutral-500 hover:text-primary rounded hover:bg-white/5 transition-colors">
+                        <span class="iconify" data-icon="lucide:more-horizontal" data-width="18" data-stroke-width="1.5"></span>
+                    </button>
+                    <button onclick="closeDrawer()" class="p-1.5 text-neutral-500 hover:text-primary rounded hover:bg-white/5 transition-colors">
+                        <span class="iconify" data-icon="lucide:x" data-width="18" data-stroke-width="1.5"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Drawer Content -->
+            <div class="flex-1 overflow-y-auto p-8">
+                <div class="flex items-start justify-between mb-6">
+                    <div>
+                        <div class="flex items-center gap-2 mb-2">
+                            <span id="detail-rank-badge" class="px-1.5 py-0.5 rounded text-[10px] font-semibold border uppercase tracking-wide">Rank</span>
+                            <span id="detail-type" class="text-xs text-neutral-400 font-medium">Type</span>
+                        </div>
+                        <h2 id="detail-name" class="text-2xl font-semibold tracking-tight text-white mb-1">Technique Name</h2>
+                        <div id="detail-jp-name" class="text-sm text-neutral-500 italic font-serif">Japanese Name</div>
+                    </div>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-2 gap-4 mb-8">
+                    <div class="p-3 rounded border border-border bg-background/50">
+                        <div class="text-[10px] text-neutral-500 uppercase tracking-wider mb-1">Cast Time</div>
+                        <div id="detail-time" class="text-sm font-medium">Standard Action</div>
+                    </div>
+                    <div class="p-3 rounded border border-border bg-background/50">
+                        <div class="text-[10px] text-neutral-500 uppercase tracking-wider mb-1">Range</div>
+                        <div id="detail-range" class="text-sm font-medium">30 ft. + 5 ft./2 levels</div>
+                    </div>
+                    <div class="p-3 rounded border border-border bg-background/50">
+                        <div class="text-[10px] text-neutral-500 uppercase tracking-wider mb-1">Cost</div>
+                        <div id="detail-cost" class="text-sm font-medium"></div>
+                    </div>
+                    <div class="p-3 rounded border border-border bg-background/50">
+                        <div class="text-[10px] text-neutral-500 uppercase tracking-wider mb-1">Duration</div>
+                        <div id="detail-duration" class="text-sm font-medium">Instantaneous</div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-sm font-medium text-white mb-2 flex items-center gap-2">
+                            <span class="iconify text-neutral-500" data-icon="lucide:align-left" data-width="16"></span>
+                            Description
+                        </h3>
+                        <p id="detail-desc" class="text-sm text-neutral-300 leading-relaxed">
+                            <!-- Desc content -->
+                        </p>
+                    </div>
+
+                    <div class="border-t border-border pt-6">
+                        <h3 class="text-sm font-medium text-white mb-3">Effect Mechanics</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between text-sm py-1 border-b border-border/50">
+                                <span class="text-neutral-500">Saving Throw</span>
+                                <span id="detail-save" class="text-neutral-200">Reflex Half</span>
+                            </div>
+                            <div class="flex justify-between text-sm py-1 border-b border-border/50">
+                                <span class="text-neutral-500">Spell Resistance</span>
+                                <span class="text-neutral-200">Yes</span>
+                            </div>
+                            <div class="flex justify-between text-sm py-1 border-b border-border/50">
+                                <span class="text-neutral-500">Learning DC</span>
+                                <span id="detail-learn-dc" class="text-neutral-200">18</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Drawer Footer -->
+            <div class="p-4 border-t border-border bg-surface shrink-0 flex gap-3">
+                <button class="flex-1 h-9 bg-white text-black rounded text-sm font-medium hover:bg-neutral-200 transition-colors shadow-lg shadow-white/5">
+                    Prepare
+                </button>
+                 <button class="h-9 px-3 border border-border rounded text-neutral-400 hover:text-white hover:bg-white/5 transition-colors">
+                    <span class="iconify" data-icon="lucide:bookmark" data-width="16"></span>
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <script>
+        // Data Mock
+        const techniques = [
+            { 
+                id: "NJ-001", name: "Fire Release: Great Fireball", jp: "Katon: Gōkakyū no Jutsu", rank: "C", type: "Ninjutsu", subtype: "Fire", cost: "4", 
+                cast: "Standard", range: "30 ft. line", duration: "Instantaneous", save: "Reflex half", learnDC: "15",
+                desc: "The user kneads chakra in their body and turns it into fire, which they expel from their mouth; the more chakra they use, the more flames are produced. The fire is expelled as a massive sphere of roaring flame."
+            },
+            { 
+                id: "NJ-002", name: "Chidori", jp: "Chidori", rank: "A", type: "Ninjutsu", subtype: "Lightning", cost: "10", 
+                cast: "Standard", range: "Touch", duration: "Instantaneous", save: "None", learnDC: "25",
+                desc: "The user gathers a massive amount of lightning chakra in their hand. The amount of chakra is so great that it becomes visible to the naked eye. The high concentration of electric energy produces a sound reminiscent of many birds chirping."
+            },
+            { 
+                id: "NJ-003", name: "Shadow Clone", jp: "Kage Bunshin no Jutsu", rank: "B", type: "Ninjutsu", subtype: "-", cost: "6", 
+                cast: "Standard", range: "Personal", duration: "1 min / level", save: "-", learnDC: "20",
+                desc: "This technique creates copies of the user. However, these are not mere illusions, but solid clones capable of attacking. The chakra of the user is evenly distributed among every clone."
+            },
+            { 
+                id: "GJ-001", name: "Temple of Nirvana", jp: "Nehan Shōja no Jutsu", rank: "A", type: "Genjutsu", subtype: "Mind-Affecting", cost: "12", 
+                cast: "Full-Round", range: "Area", duration: "Concentration", save: "Will negates", learnDC: "28",
+                desc: "A powerful genjutsu that generates a fluttering rain of sleep-inducing feathers. It sends a large group of people into a deep sleep."
+            },
+            { 
+                id: "TJ-005", name: "Leaf Hurricane", jp: "Konoha Reppū", rank: "D", type: "Taijutsu", subtype: "Martial", cost: "2", 
+                cast: "Attack Action", range: "Melee", duration: "Instantaneous", save: "-", learnDC: "12",
+                desc: "A simple but efficient spinning low kick, aimed at knocking the opponent off balance."
+            },
+            { 
+                id: "NJ-006", name: "Water Prison", jp: "Suirō no Jutsu", rank: "C", type: "Ninjutsu", subtype: "Water", cost: "5", 
+                cast: "Standard", range: "Touch", duration: "Concentration", save: "Reflex negates", learnDC: "16",
+                desc: "This technique traps a target in a sphere of water; the water can be drawn from the surroundings or expelled from the user's mouth."
+            },
+            { 
+                id: "NJ-007", name: "Rasengan", jp: "Rasengan", rank: "A", type: "Ninjutsu", subtype: "Shape", cost: "8", 
+                cast: "Standard", range: "Touch", duration: "Instantaneous", save: "Fortitude partial", learnDC: "26",
+                desc: "The Rasengan is a spinning ball of giant chakra formed and held in the palm of the user's hand."
+            },
+            { 
+                id: "NJ-008", name: "Flying Thunder God", jp: "Hiraishin no Jutsu", rank: "S", type: "Ninjutsu", subtype: "Space-Time", cost: "15", 
+                cast: "Move Action", range: "Unlimited", duration: "Instantaneous", save: "-", learnDC: "40",
+                desc: "A space-time ninjutsu that allows the user to teleport to any location they have marked with a special seal."
+            },
+        ];
+
+        // Configuration for Ranks
+        const rankStyles = {
+            'S': 'bg-yellow-500/10 text-yellow-500 border-yellow-500/20',
+            'A': 'bg-red-500/10 text-red-500 border-red-500/20',
+            'B': 'bg-blue-500/10 text-blue-500 border-blue-500/20',
+            'C': 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
+            'D': 'bg-neutral-500/10 text-neutral-400 border-neutral-500/20',
+            'E': 'bg-neutral-800/50 text-neutral-500 border-neutral-700/50',
+        };
+
+        // Render List
+        const listContainer = document.getElementById('jutsu-list');
+        
+        function renderList() {
+            listContainer.innerHTML = '';
+            techniques.forEach(tech => {
+                const row = document.createElement('div');
+                row.className = "group flex items-center px-6 py-3 border-b border-border hover:bg-surface cursor-pointer transition-colors";
+                row.onclick = () => openDrawer(tech);
+
+                row.innerHTML = `
+                    <div class="w-8 shrink-0 flex justify-center text-neutral-600 group-hover:text-neutral-400">
+                        <input type="checkbox" class="custom-checkbox" onclick="event.stopPropagation()">
+                    </div>
+                    <div class="w-12 shrink-0">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded text-xs font-semibold border ${rankStyles[tech.rank] || rankStyles['E']}">${tech.rank}</span>
+                    </div>
+                    <div class="flex-1 min-w-[200px] flex flex-col justify-center">
+                        <span class="text-sm font-medium text-neutral-200 group-hover:text-white transition-colors">${tech.name}</span>
+                        <span class="text-[11px] text-neutral-500 group-hover:text-neutral-400 font-serif italic">${tech.jp}</span>
+                    </div>
+                    <div class="w-32 hidden md:flex items-center">
+                        <span class="text-xs text-neutral-400 border border-border px-1.5 py-0.5 rounded bg-surface/50">${tech.type}</span>
+                    </div>
+                    <div class="w-32 hidden lg:flex items-center text-xs text-neutral-500">
+                        ${tech.subtype}
+                    </div>
+                    <div class="w-24 text-right hidden sm:flex justify-end items-center text-xs text-neutral-400 font-mono">
+                        ${tech.cost} CP
+                    </div>
+                     <div class="w-24 text-right hidden xl:flex justify-end items-center text-xs text-neutral-500 font-mono pr-4">
+                        DC ${tech.learnDC}
+                    </div>
+                `;
+                listContainer.appendChild(row);
+            });
+        }
+
+        // Drawer Logic
+        const drawer = document.getElementById('drawer');
+        
+        function openDrawer(tech) {
+            // Populate Data
+            document.getElementById('detail-id').innerText = tech.id;
+            document.getElementById('detail-name').innerText = tech.name;
+            document.getElementById('detail-jp-name').innerText = tech.jp;
+            document.getElementById('detail-type').innerText = `${tech.type} / ${tech.subtype}`;
+            document.getElementById('detail-desc').innerText = tech.desc;
+            
+            document.getElementById('detail-time').innerText = tech.cast;
+            document.getElementById('detail-range').innerText = tech.range;
+            document.getElementById('detail-cost').innerText = tech.cost + " Chakra";
+            document.getElementById('detail-duration').innerText = tech.duration;
+            document.getElementById('detail-save').innerText = tech.save;
+            document.getElementById('detail-learn-dc').innerText = tech.learnDC;
+
+            // Rank Badge Styling
+            const badge = document.getElementById('detail-rank-badge');
+            badge.innerText = `Rank ${tech.rank}`;
+            badge.className = `px-1.5 py-0.5 rounded text-[10px] font-semibold border uppercase tracking-wide ${rankStyles[tech.rank]}`;
+
+            // Open Animation
+            drawer.classList.remove('drawer-closed');
+            drawer.classList.add('drawer-open');
+        }
+
+        function closeDrawer() {
+            drawer.classList.remove('drawer-open');
+            drawer.classList.add('drawer-closed');
+        }
+
+        // Initial Render
+        renderList();
+
+    </script>
+
+</body></html>

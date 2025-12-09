@@ -272,7 +272,9 @@ The barrier cannot be seen, but an advanced seal will seem to float at its cente
 
 Material Focus - One advanced seal.
 
-## KETSUKAI HOUJIN (JOINT SEAL SQUARE BIND) Fuinjutsu
+## KETSUKAI HOUJIN (JOINT SEAL SQUARE BIND)
+
+Fuinjutsu
 
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: One round; Components: C, H, M; Range: Close; Area: 10 ft. square; Duration: Permanent; Save: Reflex halves; Cost: 4
 

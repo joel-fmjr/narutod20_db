@@ -68,7 +68,7 @@ class Command(BaseCommand):
                         'complexity': tech_data.get('complexity', ''),
                         'learn_dc': self.get_int_or_none(tech_data.get('learn_dc'), 0),
                         'learn_successes': self.get_int_or_none(tech_data.get('learn_successes'), 0),
-                        'perform_requirement': self.get_int_or_none(tech_data.get('perform_requirement'), 0),
+                        'perform_requirement': self.get_int_or_none(tech_data.get('perform'), 0),
                         'perform_dc': self.get_int_or_none(tech_data.get('perform_dc'), 0),
                         'time': tech_data.get('time', ''),
                         'components': tech_data.get('components', ''),
