@@ -140,10 +140,6 @@ Seal Slots: 1.
 
 Scribe - Fuinjutsu DC 23. 1 minute. If the technique is performed with a failed seal, the target is knocked unconscious for 1 hour.
 
-## KAGE BUNSHIN NO JUTSU (SHADOW REPLICATION TECHNIQUE)
-
-See Clone Techniques, p307.
-
 ## KAIYAKU FUUIN (CONTRACT CANCELLING SEAL)
 
 Fuinjutsu (Requires Sealweaver (f) and Fuinjutsu 19 ranks) [Kinjutsu]
