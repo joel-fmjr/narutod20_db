@@ -26,7 +26,7 @@ uv pip install django
 .venv/bin/python manage.py migrate
 
 # Load technique data from JSON (single file)
-.venv/bin/python manage.py load_techniques fuinjutsu_updated.json
+.venv/bin/python manage.py load_techniques fuinjutsu.json
 
 # Load all technique JSON files
 .venv/bin/python manage.py load_techniques --all
@@ -79,9 +79,9 @@ The data pipeline uses a multi-stage architecture with management commands:
 3. **Load into Database** - Import JSON data into Django database:
 ```bash
 # Load specific file
-.venv/bin/python manage.py load_techniques fuinjutsu_updated.json
+.venv/bin/python manage.py load_techniques fuinjutsu.json
 
-# Load all updated JSON files
+# Load all JSON files
 .venv/bin/python manage.py load_techniques --all
 ```
 
@@ -144,9 +144,9 @@ View supports URL parameters:
 - `data_sources/pdf/`: Source PDF files
   - `narutod20_redux.pdf`: NarutoD20 Redux PDF
 - `data_sources/extracted/`: Extracted markdown (intermediate)
-  - `techniques_fuinjutsu_extracted.md`, `techniques_taijutsu_extracted.md`, etc.
+  - `fuinjutsu.md`, `taijutsu.md`, `ninjutsu.md`, etc.
 - `data_sources/json/`: Processed JSON (final for import)
-  - `fuinjutsu_updated.json`, `taijutsu_updated.json`, etc.
+  - `fuinjutsu.json`, `taijutsu.json`, `ninjutsu.json`, etc.
 
 ### Service Layer
 - `techniques/services/`: Business logic for data processing
