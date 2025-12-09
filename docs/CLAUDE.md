@@ -66,8 +66,11 @@ The data pipeline uses a multi-stage architecture with management commands:
 # Process all types
 .venv/bin/python manage.py update_techniques --type all
 
-# Process and auto-load into database
+# Process and auto-load into database (automatically resolves references)
 .venv/bin/python manage.py update_techniques --type fuinjutsu --load
+
+# Process without resolving references
+.venv/bin/python manage.py update_techniques --type fuinjutsu --skip-references
 
 # Show statistics
 .venv/bin/python manage.py update_techniques --type fuinjutsu --stats
@@ -81,6 +84,8 @@ The data pipeline uses a multi-stage architecture with management commands:
 # Load all updated JSON files
 .venv/bin/python manage.py load_techniques --all
 ```
+
+**Note**: Reference resolution happens during step 2 (update_techniques), not during database loading. The JSON files contain complete stats after processing.
 
 ## Architecture
 
@@ -104,13 +109,22 @@ This is accomplished using the `db_column` parameter in model field definitions.
    - Base parser class with shared parsing logic
 4. **Management Commands** (`techniques/management/commands/`):
    - `extract_pdf.py`: Extract PDF pages to markdown
-   - `update_techniques.py`: Parse markdown and generate JSON
+   - `update_techniques.py`: Parse markdown, generate JSON (with automatic reference resolution), and optionally load into database
    - `load_techniques.py`: Load JSON into Django ORM
 5. **Model** (`techniques/models.py`): Technique model with indexed fields for filtering
 6. **Views** (`techniques/views.py`):
    - `technique_list`: Renders main page with filtered/sorted/paginated techniques
    - `technique_detail`: JSON API endpoint for AJAX detail requests
 7. **Template** (`techniques/templates/techniques/technique_list.html`): Single-page app with split-pane UI
+
+### Referenced Techniques
+Many techniques in the source data only reference another technique (e.g., "See Godai Taigeki: Shodan Jutsu"). During JSON processing, `update_techniques` automatically:
+- Identifies techniques with descriptions starting with "See <technique name>"
+- Locates the referenced "master" technique (techniques with subtype "*" and descriptors ["*"])
+- Copies all stat fields (rank, complexity, cost, range, etc.) from the referenced technique to the referencing technique in the JSON
+- Preserves the original technique name, subtype, descriptors, and "See X" description for reference
+
+This resolution happens at the JSON level during `update_techniques`, so the JSON files contain complete stats. Use `--skip-references` to disable this behavior if needed.
 
 ### Frontend Interaction
 The template uses vanilla JavaScript to fetch technique details via AJAX when a technique is clicked. Details are displayed in the right pane without page reload. The `loadTechnique(id)` function calls `/api/technique/<id>/` and populates the detail panel.

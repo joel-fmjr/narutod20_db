@@ -4,6 +4,7 @@ Django management command to update technique JSON from markdown extracts.
 
 import json
 import os
+import re
 
 from django.core.management import call_command
 from django.core.management.base import BaseCommand, CommandError
@@ -49,7 +50,7 @@ class Command(BaseCommand):
         parser.add_argument(
             '--skip-references',
             action='store_true',
-            help='Skip copying stats from referenced techniques (only used with --load)',
+            help='Skip resolving technique references in JSON',
         )
 
     def handle(self, *args, **options):
@@ -73,7 +74,7 @@ class Command(BaseCommand):
             )
             for tech_type in PARSER_MAP.keys():
                 try:
-                    self._process_type(tech_type, show_stats)
+                    self._process_type(tech_type, show_stats, skip_references)
                 except Exception as e:
                     self.stdout.write(
                         self.style.ERROR(f'Error processing {tech_type}: {e}')
@@ -87,16 +88,9 @@ class Command(BaseCommand):
                     )
                 )
                 call_command('load_techniques', '--all')
-
-                # Copy stats from referenced techniques unless --skip-references is set
-                if not skip_references:
-                    self.stdout.write('\n' + '=' * 70)
-                    self.stdout.write('Copying stats from referenced techniques...')
-                    self.stdout.write('=' * 70)
-                    call_command('copy_reference_stats')
         else:
             # Process single type
-            self._process_type(technique_type, show_stats)
+            self._process_type(technique_type, show_stats, skip_references)
 
             # Load if requested
             if auto_load:
@@ -110,20 +104,85 @@ class Command(BaseCommand):
                 )
                 call_command('load_techniques', output_file)
 
-                # Copy stats from referenced techniques unless --skip-references is set
-                if not skip_references:
-                    self.stdout.write('\n' + '=' * 70)
-                    self.stdout.write('Copying stats from referenced techniques...')
-                    self.stdout.write('=' * 70)
-                    call_command('copy_reference_stats')
+    def _resolve_references(self, json_techniques: list) -> tuple[list, int]:
+        """
+        Resolve technique references in JSON data.
 
-    def _process_type(self, technique_type: str, show_stats: bool = False):
+        Args:
+            json_techniques: List of technique dictionaries
+
+        Returns:
+            Tuple of (updated techniques list, count of resolved references)
+        """
+        # Find all techniques with references (descriptions starting with "See")
+        referencing = [t for t in json_techniques if t.get('description', '').startswith('See')]
+
+        # Find all referenced "master" techniques (subtype="*", descriptors=["*"])
+        referenced = {
+            t['name']: t
+            for t in json_techniques
+            if t.get('subtype') == '*' and t.get('descriptors') == ['*']
+        }
+
+        resolved_count = 0
+
+        for technique in referencing:
+            # Extract referenced technique name
+            match = re.match(
+                r'^See ([^(]+?)(?:\s*\([^)]*\))?\s*\.?$',
+                technique['description'].strip()
+            )
+
+            if not match:
+                continue
+
+            referenced_name = match.group(1).strip()
+
+            # Clean up the referenced name
+            referenced_name = re.sub(r'^the\s+', '', referenced_name, flags=re.IGNORECASE)
+            referenced_name = re.sub(r'\s+(technique|jutsu)$', '', referenced_name, flags=re.IGNORECASE)
+
+            # Try to find the referenced technique
+            ref_technique = None
+            for name, tech in referenced.items():
+                if referenced_name.upper() in name.upper():
+                    ref_technique = tech
+                    break
+
+            if not ref_technique:
+                continue
+
+            # Copy stats from referenced technique (preserve name, description, subtype, descriptors)
+            original_name = technique['name']
+            original_japanese_name = technique.get('japanese_name', '')
+            original_english_name = technique.get('english_name', '')
+            original_description = technique['description']
+            original_subtype = technique.get('subtype', '')
+            original_descriptors = technique.get('descriptors', [])
+
+            # Copy all fields from referenced technique
+            technique.update(ref_technique)
+
+            # Restore original identifying fields
+            technique['name'] = original_name
+            technique['japanese_name'] = original_japanese_name
+            technique['english_name'] = original_english_name
+            technique['description'] = original_description
+            technique['subtype'] = original_subtype
+            technique['descriptors'] = original_descriptors
+
+            resolved_count += 1
+
+        return json_techniques, resolved_count
+
+    def _process_type(self, technique_type: str, show_stats: bool = False, skip_references: bool = False):
         """
         Process a specific technique type.
 
         Args:
             technique_type: Type of technique to process
             show_stats: Whether to show statistics
+            skip_references: Whether to skip resolving references
         """
         self.stdout.write(self.style.SUCCESS(f'\n{"="*70}'))
         self.stdout.write(
@@ -165,6 +224,17 @@ class Command(BaseCommand):
         # Convert to JSON
         self.stdout.write('Converting to JSON format...')
         json_techniques = parser.convert_to_json(techniques_dict)
+
+        # Resolve references unless --skip-references is set
+        if not skip_references:
+            self.stdout.write('Resolving technique references...')
+            json_techniques, resolved_count = self._resolve_references(json_techniques)
+            if resolved_count > 0:
+                self.stdout.write(
+                    self.style.SUCCESS(
+                        f'Resolved {resolved_count} technique references'
+                    )
+                )
 
         # Ensure output directory exists
         os.makedirs(os.path.dirname(output_file), exist_ok=True)
