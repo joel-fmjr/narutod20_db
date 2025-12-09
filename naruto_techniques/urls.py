@@ -16,14 +16,23 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import include, path
+from rest_framework.routers import DefaultRouter
 from drf_spectacular.views import (
     SpectacularAPIView,
     SpectacularRedocView,
     SpectacularSwaggerView,
 )
+from techniques.views import TechniqueViewSet
+from feats.views import FeatViewSet
+
+# Create a single router and register all viewsets
+router = DefaultRouter()
+router.register(r'techniques', TechniqueViewSet, basename='technique')
+router.register(r'feats', FeatViewSet, basename='feat')
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('api/', include(router.urls)),
     path('api/schema/', SpectacularAPIView.as_view(), name='schema'),
     path(
         'api/docs/',
@@ -36,5 +45,4 @@ urlpatterns = [
         name='redoc',
     ),
     path('', include('techniques.urls')),
-    path('', include('feats.urls')),
 ]
