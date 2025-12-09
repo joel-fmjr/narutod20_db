@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 
+from django.core.management import call_command
 from django.core.management.base import BaseCommand
 
 from techniques.models import Technique
@@ -21,6 +22,11 @@ class Command(BaseCommand):
             '--all',
             action='store_true',
             help='Load all *_updated.json files from the data_sources/json directory',
+        )
+        parser.add_argument(
+            '--skip-references',
+            action='store_true',
+            help='Skip copying stats from referenced techniques',
         )
 
     def get_int_or_none(self, value, default=None):
@@ -201,3 +207,10 @@ class Command(BaseCommand):
             if '/' not in json_file:
                 json_file = f'data_sources/json/{json_file}'
             self.load_file(json_file)
+
+        # Copy stats from referenced techniques unless --skip-references is set
+        if not options['skip_references']:
+            self.stdout.write('\n' + '=' * 60)
+            self.stdout.write('Copying stats from referenced techniques...')
+            call_command('copy_reference_stats')
+            self.stdout.write('=' * 60)
