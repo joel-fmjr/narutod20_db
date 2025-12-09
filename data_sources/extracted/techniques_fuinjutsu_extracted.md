@@ -81,10 +81,10 @@ Rank: 9 (B); Learn DC: 23, 3 successes; Perform: 11 (DC 24); Time: 1 Minute; Cos
 
 This technique is the same as Gesouin, except:
 
--  The seal holds 20 lbs /level.
--  The cost to add more objects increases to 2.
--  The DC to undo the seal is 22.
--  Each step of mastery increases the capacity by 10 lbs.
+- The seal holds 20 lbs /level.
+- The cost to add more objects increases to 2.
+- The DC to undo the seal is 22.
+- Each step of mastery increases the capacity by 10 lbs.
 
 Scribe - Fuinjutsu DC 24, 1 minute.
 
@@ -138,9 +138,9 @@ Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: One round; Com
 
 You create seals to limit a target's strength, which is mainly used for training purposes. This technique has three different uses, and can be used on the target multiple times, as long as it has enough seal slots.
 
--  Arms (Up to 2 seal slots): Each seal slot used incurs a -2 penalty to attack and weapon damage rolls, as well as Strength- and Dexterity-based skill checks requiring the use of your arms and/or hands.
--  Chest (Up to 4 seal slots): Each seal slot used reduces the target's maximum Chakra Pool by 10 (minimum 1), and incurs a -2 penalty to Concentration checks.
--  Legs (Up to 2 seal slots): Each seal slot used incurs a  -2 penalty to unarmed attack and damage rolls, as well as to Strength- and Dexterity-based skill checks requiring specific use of your legs. In addition, each seal slot used incurs a -1 Speed Rank penalty.
+- Arms (Up to 2 seal slots): Each seal slot used incurs a -2 penalty to attack and weapon damage rolls, as well as Strength- and Dexterity-based skill checks requiring the use of your arms and/or hands.
+- Chest (Up to 4 seal slots): Each seal slot used reduces the target's maximum Chakra Pool by 10 (minimum 1), and incurs a -2 penalty to Concentration checks.
+- Legs (Up to 2 seal slots): Each seal slot used incurs a  -2 penalty to unarmed attack and damage rolls, as well as to Strength- and Dexterity-based skill checks requiring specific use of your legs. In addition, each seal slot used incurs a -1 Speed Rank penalty.
 
 The bearer can release one or more seals as a move action, which is generally accompanied by a burst of energy or a brief haze as their power is released.
 

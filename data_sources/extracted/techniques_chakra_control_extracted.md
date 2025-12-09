@@ -78,18 +78,18 @@ The Chakra Threads animating the target light up and become more clearly visible
 
 Chakra Control (Body)
 
-Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: 5 Rounds; Components: C, Mas; Range: Per- sonal; Duration: Concentration; Cost: 0
+Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: 5 Rounds; Components: C, Mas; Range: Personal; Duration: Concentration; Cost: 0
 
 You shrink yourself by one size (minimum Tiny), gain- ing the following effects:
 
--  +1 size bonus to Defense and attack rolls
--  +2 Dexterity, but -2 Strength and Constitution
--  +4 size bonus to Hide checks
--  Damage die of your unarmed and natural attacks are reduced by one step.
--  Your physical size is halved.
--  Your weight is reduced by two thirds.
--  +1 bonus to Chakra Control checks.
--  +1 bonus to Concentration checks.
+- +1 size bonus to Defense and attack rolls
+- +2 Dexterity, but -2 Strength and Constitution
+- +4 size bonus to Hide checks
+- Damage die of your unarmed and natural attacks are reduced by one step.
+- Your physical size is halved.
+- Your weight is reduced by two thirds.
+- +1 bonus to Chakra Control checks.
+- +1 bonus to Concentration checks.
 
 Your equipment does not shrink with you.
 
@@ -125,7 +125,7 @@ Mastery - The third step allows you to perform this technique as a Swift action 
 
 Chakra Control (Spirit)
 
-Rank: 4 (D); Learn DC: 16, 1 success; Perform: 4 (DC 15); Time: One round; Components: C; Range: Per- sonal; Duration: Concentration; Cost: 1
+Rank: 4 (D); Learn DC: 16, 1 success; Perform: 4 (DC 15); Time: One round; Components: C; Range: Personal; Duration: Concentration; Cost: 1
 
 Your effective Chakra Signature appears to be one category higher than it really is for creatures Sensing Chakra (up to Overwhelming). You cannot Suppress Chakra while this technique is in effect.
 

@@ -228,10 +228,10 @@ Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action;
 
 This technique was created by the main house of the Hyuuga clan in conjunction with Itami no Rakuin to keep the branch house(s) serving loyally. It is mainly taught to those of the main house once they reach the rank of Chuunin. The target must be affected by Itami no Rakuin, and suffers one of the following effects (your choice):
 
--  Headache: The subject is dazed for 1 round.
--  Intense Pain: The subject is stunned for 1d4 rounds (Fortitude negates).
--  Severe Pain: The subject suffers 5d6 damage (Fortitude halves).
--  Death Penalty: The subject must make a save against massive damage.
+- Headache: The subject is dazed for 1 round.
+- Intense Pain: The subject is stunned for 1d4 rounds (Fortitude negates).
+- Severe Pain: The subject suffers 5d6 damage (Fortitude halves).
+- Death Penalty: The subject must make a save against massive damage.
 
 ## ISHI NO TEASHI (LIMBS OF STONE)
 
@@ -1231,11 +1231,11 @@ You raise many pillars of ice to encase the area, trapping all creatures within 
 
 The prison consists of 40 pillars of ice, which project your image to those inside the prison, and each pillar has the following statistics:
 
--  5 HP.
--  Fire, electric and wind resistance 15.
--  Immunity to cold and water damage.
--  Immunity to rays and thrown weapons, which are reflected back to their origin (the creature will apply the attack roll/effects against itself).
--  If destroyed by a melee attack, the attacker takes 1d4 cold damage.
+- 5 HP.
+- Fire, electric and wind resistance 15.
+- Immunity to cold and water damage.
+- Immunity to rays and thrown weapons, which are reflected back to their origin (the creature will apply the attack roll/effects against itself).
+- If destroyed by a melee attack, the attacker takes 1d4 cold damage.
 
 Any cone or line attack used against the pillar(s) will also reflect back up to 10 ft with the same (Line) or maximum (Cone) possible width of the effect used. Such attacks still damage the pillar(s) normally. Once at least 15 adjacent pillars are destroyed, the prison crumbles. If you fall unconscious or die, the prison immediately collapses (no ill effects).
 
@@ -1517,11 +1517,11 @@ This signature technique of the Yamanaka Clan allows you to send out your mind t
 
 If the creature is hit, it may make a Will save to resist the technique only if it is at least 5 levels higher than you. If that save succeeds, you take 1d6 damage for every 5 points by which they beat the save DC. If the technique succeeds, your body falls unconscious while your mind takes over the target. Once your mind returns, you immediately wake up. While possessing a body, you lose all your physical attributes and gain those of the target's (except HP), which amounts to gaining the following:
 
--  The target's creature type, natural armor, natural weapons, movement speed and other physical characteristics of its body.
--  The target's Str, Dex and Con scores, which now modify your statistics and die rolls (except for HP).
--  The target's Chakra Signature and current Chakra Pool, as well as its Elemental Affinities.
--  The target's Extraordinary abilities and qualities (if any), and any Supernatural or Spell-like abilities that were already active, for as long as their durations remain. Strength and Speed ranks are inaccessible and inactive.
--  You lose all of the statistics and abilities listed above that your own body possesses. You retain your supernatural and spell-like abilities.
+- The target's creature type, natural armor, natural weapons, movement speed and other physical characteristics of its body.
+- The target's Str, Dex and Con scores, which now modify your statistics and die rolls (except for HP).
+- The target's Chakra Signature and current Chakra Pool, as well as its Elemental Affinities.
+- The target's Extraordinary abilities and qualities (if any), and any Supernatural or Spell-like abilities that were already active, for as long as their durations remain. Strength and Speed ranks are inaccessible and inactive.
+- You lose all of the statistics and abilities listed above that your own body possesses. You retain your supernatural and spell-like abilities.
 
 Note that your new statistics may make you unable to use some of the feats or special abilities, such as if an ability score does not meet its prerequisite.
 

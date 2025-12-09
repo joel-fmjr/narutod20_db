@@ -52,10 +52,10 @@ Rank: 4 (B); Learn DC: 18, 3 successes; Perform: 6 (DC 19); Time: Attack action;
 
 The subject slowly loses the ability to comprehend language in any way. They can attempt to speak, read or write languages they 'forgot', but the result is gibberish and cannot be understood. This technique progresses in stages based on the number of rounds since the subject was targeted.
 
--  First Round: Subject loses the ability to read and write its non-native (not granted by race) language(s).
--  Third Round: Subject loses the ability to speak and sign its non-native language(s).
--  Fifth Round: Subject loses the ability to read and write its native language(s).
--  Seventh Round: Subject loses the ability to speak and sign its native language(s).
+- First Round: Subject loses the ability to read and write its non-native (not granted by race) language(s).
+- Third Round: Subject loses the ability to speak and sign its non-native language(s).
+- Fifth Round: Subject loses the ability to read and write its native language(s).
+- Seventh Round: Subject loses the ability to speak and sign its native language(s).
 
 ## DOUTA NO JUTSU (HAND MOTION CONFUSION TECHNIQUE)
 
@@ -97,9 +97,9 @@ Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: 1 Minute; Comp
 
 You confuse one of three senses of all creatures in the area. This technique can affect the same target multiple times, once for each sense, and must be disbelieved separately for each of them. This technique can be dispelled.
 
--  Hearing: The creatures become deaf.
--  Sight: The creatures suffer a -4 penalty to Spot checks and attack rolls. Blind creatures are unaffected.
--  Smell: The creatures cannot use the Scent ability.
+- Hearing: The creatures become deaf.
+- Sight: The creatures suffer a -4 penalty to Spot checks and attack rolls. Blind creatures are unaffected.
+- Smell: The creatures cannot use the Scent ability.
 
 ## GENZOU JISHIN NO JUTSU (ILLUSIONARY EARTHQUAKE TECHNIQUE)
 
@@ -295,9 +295,9 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action;
 
 The subject is shown the illusion that it's body is slowly being covered in a layer of earth and rock, as though it is being petrified. The subject slowly suffers from progressive effects over time, which are cumulative:
 
--  First round: Subject cannot run or charge.
--  Second round: Subject moves at half its speed.
--  Third round: Subject cannot move or perform actions requiring any sort of movement (even speech). They can still breathe. The subject re-
+- First round: Subject cannot run or charge.
+- Second round: Subject moves at half its speed.
+- Third round: Subject cannot move or perform actions requiring any sort of movement (even speech). They can still breathe. The subject re-
 
 mains affected by this effect until the technique ends.
 
@@ -636,10 +636,10 @@ Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action;
 
 You implant a powerful aversion in the subject's brain, the effects of which depend on the aversion.
 
--  Creature or Object: The subject prefers not to be within 30 ft of the creature or object, and will actively try to move away it it comes too close.
--  Word or Phrase: The subject avoids speaking the word or phrase.
--  Action: The subject will not perform the action.
--  Event: The subject will not take part in or attend the event, if possible.
+- Creature or Object: The subject prefers not to be within 30 ft of the creature or object, and will actively try to move away it it comes too close.
+- Word or Phrase: The subject avoids speaking the word or phrase.
+- Action: The subject will not perform the action.
+- Event: The subject will not take part in or attend the event, if possible.
 
 The subject tries its best to follow this behavior, but will not put itself in danger to do so. If forced to take an action involving the thing it is averse to, it takes a -2 penalty to attack rolls, ability checks and skill checks for that action. The aversion counts as a weak source of fear for the purpose of the Magen: Narakumi no Jutsu technique (p136). This technique can be dispelled.
 

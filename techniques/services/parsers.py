@@ -212,6 +212,20 @@ class BaseTechniqueParser(ABC):
                 else:
                     stats[key] = value
 
+        # Enhance range with detailed distance information
+        if 'range' in stats:
+            range_value = stats['range'].strip()
+            range_details = {
+                'Close': ' (10 ft. + 5 ft./2 levels)',
+                'Medium': ' (20 ft. + 10 ft./2 levels)',
+                'Long': ' (30 ft. + 15 ft./2 levels)'
+            }
+
+            for range_type, detail in range_details.items():
+                if range_value == range_type:
+                    stats['range'] = range_value + detail
+                    break
+
         return stats
 
     def extract_description(self, lines: List[str], type_line_idx: int, stats_start_idx: int) -> Optional[str]:
