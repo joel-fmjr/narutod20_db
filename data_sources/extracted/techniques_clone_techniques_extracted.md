@@ -12,9 +12,9 @@ Control: Earth clones cannot swim (nor can they drown). If there is a direct pat
 
 Statistics: An earth clone applies the following:
 
--  Its maximum HP equals your character level
--  It has hardness 4
--  It has earth resistance 15
+- Its maximum HP equals your character level
+- It has hardness 4
+- It has earth resistance 15
 
 Earth clones count as one size larger when grappling or using or defending against bull rush, disarm and trip attempts.
 
@@ -44,10 +44,10 @@ Appearance: To those sensing Chakra, the strength of a shadow clone's Chakra Sig
 
 Statistics: Shadow clones apply the following:
 
--  Their maximum HP equals  1 /3 your character level.
--  They take a -4 penalty to attack rolls
--  They take a -5 penalty to Defense
--  They take a -2 penalty to saving throws
+- Their maximum HP equals  1 /3 your character level.
+- They take a -4 penalty to attack rolls
+- They take a -5 penalty to Defense
+- They take a -2 penalty to saving throws
 
 Combat: Shadow clones cannot make more than two attacks per round, and can perform techniques you know, up to Rank 4. Any Chakra costs a shadow clone must pay are taken directly from your Chakra pool, and any Chakra damage or drain they suffer is applied to your Chakra pool instead. Any clones it would create are considered created by you, with the same limits.
 
@@ -63,12 +63,12 @@ Rank: 6 (B); Learn DC: 20, 5 successes; Perform: 8 (DC 21); Time: One round; Com
 
 This forbidden technique creates a single mist clone, made from water vapor charged with Chakra. Each clone appears within the source it is created from. Statistics: Mist clones apply the following:
 
--  Their maximum HP equals ¼ your character level
--  They have a clumsy flight speed equal to half your base land speed
--  They take a -5 penalty to attack rolls
--  They do not gain any armor bonus to Defense
--  They take a -2 penalty to saving throws
--  They have wind resistance 5
+- Their maximum HP equals ¼ your character level
+- They have a clumsy flight speed equal to half your base land speed
+- They take a -5 penalty to attack rolls
+- They do not gain any armor bonus to Defense
+- They take a -2 penalty to saving throws
+- They have wind resistance 5
 
 Mist clones have a 20% chance to be completely unaffected when hit by an attack dealing ballistic, bludgeoning, piercing or slashing damage, unless the attack can hit incorporeal creatures.
 
@@ -122,13 +122,13 @@ Appearance: Water clones weigh half as much as you do (worn equipment included).
 
 Statistics: Water clones' have the following additions:
 
--  Their maximum HP equals your character level.
--  They have a swim speed equal to twice your base land speed
--  They take a -4 penalty to attack rolls
--  They take a -5 penalty to Defense
--  They take a -4 penalty to saving throws
--  They have water resistance 10
--  They can stand on liquid as if it were solid
+- Their maximum HP equals your character level.
+- They have a swim speed equal to twice your base land speed
+- They take a -4 penalty to attack rolls
+- They take a -5 penalty to Defense
+- They take a -4 penalty to saving throws
+- They have water resistance 10
+- They can stand on liquid as if it were solid
 
 Water clones suffer a -1 penalty to attack rolls and skill checks when moved further than 100 feet from the source of water that created them.
 
@@ -156,10 +156,10 @@ Control: Mass shadow clones disappear if they move more than half a mile from th
 
 Statistics: Mass shadow clones apply the following:
 
--  Their maximum HP equals  1 /6 your character level.
--  They take a -8 penalty to attack rolls
--  They take a -10 penalty to Defense
--  They take a -4 penalty to saving throws
+- Their maximum HP equals  1 /6 your character level.
+- They take a -8 penalty to attack rolls
+- They take a -10 penalty to Defense
+- They take a -4 penalty to saving throws
 
 Combat: Mass shadow clones cannot make more than one attack per round.
 
@@ -179,13 +179,13 @@ Appearance: Snow clones look like vicious, clawed snowmen with only a very crude
 
 Statistics: Snow clones apply the following:
 
--  Their maximum HP equals ½ your character level
--  They take a -4 penalty to attack rolls
--  They take a -5 penalty to Defense
--  They take a -2 penalty to saving throws
--  They have cold resistance 15
--  They take +50% fire damage
--  They have two natural claw attacks, dealing damage as humanoids of their size category (1d4 if Medium)
+- Their maximum HP equals ½ your character level
+- They take a -4 penalty to attack rolls
+- They take a -5 penalty to Defense
+- They take a -2 penalty to saving throws
+- They have cold resistance 15
+- They take +50% fire damage
+- They have two natural claw attacks, dealing damage as humanoids of their size category (1d4 if Medium)
 
 Snow clones suffer a -1 penalty to attack rolls and skill checks when moved further than 100 feet from the source of snow or ice that created them.
 

@@ -82,14 +82,14 @@ Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: 5 Rounds; Comp
 
 You shrink yourself by one size (minimum Tiny), gain- ing the following effects:
 
--  +1 size bonus to Defense and attack rolls
--  +2 Dexterity, but -2 Strength and Constitution
--  +4 size bonus to Hide checks
--  Damage die of your unarmed and natural attacks are reduced by one step.
--  Your physical size is halved.
--  Your weight is reduced by two thirds.
--  +1 bonus to Chakra Control checks.
--  +1 bonus to Concentration checks.
+- +1 size bonus to Defense and attack rolls
+- +2 Dexterity, but -2 Strength and Constitution
+- +4 size bonus to Hide checks
+- Damage die of your unarmed and natural attacks are reduced by one step.
+- Your physical size is halved.
+- Your weight is reduced by two thirds.
+- +1 bonus to Chakra Control checks.
+- +1 bonus to Concentration checks.
 
 Your equipment does not shrink with you.
 

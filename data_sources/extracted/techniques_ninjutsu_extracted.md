@@ -184,9 +184,9 @@ Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Full-round ac
 
 You create an earthen dragon that dives towards a primary target within the area, then surges toward up to one secondary target per 2 levels within the area, maximum 10 secondary targets total, dealing half the primary damage to each of them. The damage and cost depend on the size of the dragon:
 
--  Small (8 Chakra): 6d6 earth damage.
--  Medium (12 Chakra): 9d6 earth damage.
--  Large (17 Chakra): 12d6 earth damage.
+- Small (8 Chakra): 6d6 earth damage.
+- Medium (12 Chakra): 9d6 earth damage.
+- Large (17 Chakra): 12d6 earth damage.
 
 Material Focus - 100 (Small), 200 (Medium) or 300 (Large) lbs of earth, sand, mud and/or rock nearby.
 
@@ -634,12 +634,12 @@ Rank: 12 (A); Learn DC: 26, 4 successes; Perform: 15 (DC 29); Time: Attack actio
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you launch a series of powerful missiles against up to 5 separate creatures or objects within the area, dealing 8d6 damage. This technique has the following variants, each of which requires you have learned at least 4 techniques of its subtype.
 
--  Doryuuga Sougakari (Doton) [Earth]: Material Focus - At least 50 lbs of earth, stone or mud nearby.
--  Fuurensetsu no Jutsu (Fuuton) [Wind]
--  Karyuuga no Jutsu (Katon) [Fire]
--  Raitsume no Jutsu (Raiton) [Electric]
--  Shinhyoukodan no Jutsu (Hyouton) [Cold]: Material Focus - At least 50 cubic ft of snow or ice nearby.
--  Suiryuuga Sougakari (Suiton) [Water]: Material Focus - At least 50 liters of water nearby.
+- Doryuuga Sougakari (Doton) [Earth]: Material Focus - At least 50 lbs of earth, stone or mud nearby.
+- Fuurensetsu no Jutsu (Fuuton) [Wind]
+- Karyuuga no Jutsu (Katon) [Fire]
+- Raitsume no Jutsu (Raiton) [Electric]
+- Shinhyoukodan no Jutsu (Hyouton) [Cold]: Material Focus - At least 50 cubic ft of snow or ice nearby.
+- Suiryuuga Sougakari (Suiton) [Water]: Material Focus - At least 50 liters of water nearby.
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 20d6 (whichever is lower).
 
@@ -655,12 +655,12 @@ Rank: 14 (S); Learn DC: 30, 5 successes; Perform: 18 (DC 34); Time: Attack actio
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you fire a devastating elemental attack, dealing 10d6 damage of the appropriate type. This technique has the following variants, each of which requires you have learned at least 6 techniques of its subtype.
 
--  Chimetsu Daigeki (Doton) [Earth]: Material Focus At least 500 lbs of earth, stone or mud nearby.
--  Hyoumetsudan (Hyouton) [Cold]: Material Focus At least 500 cubic ft of snow or ice nearby.
--  Kougeki no Jutsu (Raiton) [Electric]
--  Kuusetsu no Jutsu (Fuuton) [Wind]
--  Shinryuudan no Jutsu (Katon) [Fire]
--  Tsunami no Jutsu (Suiton) [Water]: Material Focus At least 500 liters of water nearby.
+- Chimetsu Daigeki (Doton) [Earth]: Material Focus At least 500 lbs of earth, stone or mud nearby.
+- Hyoumetsudan (Hyouton) [Cold]: Material Focus At least 500 cubic ft of snow or ice nearby.
+- Kougeki no Jutsu (Raiton) [Electric]
+- Kuusetsu no Jutsu (Fuuton) [Wind]
+- Shinryuudan no Jutsu (Katon) [Fire]
+- Tsunami no Jutsu (Suiton) [Water]: Material Focus At least 500 liters of water nearby.
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 24d6 (whichever is lower).
 
@@ -674,12 +674,12 @@ Rank: 10 (B); Learn DC: 23, 3 successes; Perform: 12 (DC 25); Time: Attack actio
 
 This technique works like Godai Taigeki: Shodan Jutsu, but has you fire a cone of elemental energies, dealing 6d6 damage of the appropriate type. This technique has the following variants.
 
--  Hyouseidan no Jutsu (Hyouton) [Cold]: Material Focus - At least 15 cubic ft of snow or ice nearby.
--  Kaenhoudan no Jutsu (Katon) [Fire]
--  Raiseidan no Jutsu (Raiton) [Electric]
--  Shinkuudan no Jutsu (Fuuton) [Wind]
--  Suiseidan no Jutsu (Suiton) [Water]: Material Focus - At least 250 liters of water nearby.
--  Tsuchihoudan (Doton) [Earth]: Material Focus - At least 250 lbs of earth, stone or mud nearby.
+- Hyouseidan no Jutsu (Hyouton) [Cold]: Material Focus - At least 15 cubic ft of snow or ice nearby.
+- Kaenhoudan no Jutsu (Katon) [Fire]
+- Raiseidan no Jutsu (Raiton) [Electric]
+- Shinkuudan no Jutsu (Fuuton) [Wind]
+- Suiseidan no Jutsu (Suiton) [Water]: Material Focus - At least 250 liters of water nearby.
+- Tsuchihoudan (Doton) [Earth]: Material Focus - At least 250 lbs of earth, stone or mud nearby.
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 16d6 (whichever is lower).
 
@@ -693,12 +693,12 @@ Rank: 14 (S); Learn DC: 30, 5 successes; Perform: 18 (DC 34); Time: Attack actio
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you fire a ray of concentrated elemental power, dealing 12d6 damage of the appropriate type if it hits. This technique has the following variants, each of which requires you have learned at least 6 techniques of its subtype.
 
--  Dendousoku no Jutsu (Raiton) [Electric]: You gain a +2 circumstance bonus to the ray's attack roll.
--  Karyuu Entou no Jutsu (Katon) [Fire]: The target catches on fire (Reflex negates).
--  Shingen no Jutsu (Doton) [Earth]: Stuns the target for 1 round (Fortitude negates).
--  Shippuken (Fuuton) [Wind]: Deafens the target for 1 round (Fortitude negates).
--  Shiroiyari no Jutsu (Hyouton) [Cold]: Staggers the target for 1 round (Fortitude negates).
--  Suitoudai no Jutsu (Suiton) [Water]: Dazzles the target for 1 round (Reflex negates).
+- Dendousoku no Jutsu (Raiton) [Electric]: You gain a +2 circumstance bonus to the ray's attack roll.
+- Karyuu Entou no Jutsu (Katon) [Fire]: The target catches on fire (Reflex negates).
+- Shingen no Jutsu (Doton) [Earth]: Stuns the target for 1 round (Fortitude negates).
+- Shippuken (Fuuton) [Wind]: Deafens the target for 1 round (Fortitude negates).
+- Shiroiyari no Jutsu (Hyouton) [Cold]: Staggers the target for 1 round (Fortitude negates).
+- Suitoudai no Jutsu (Suiton) [Water]: Dazzles the target for 1 round (Reflex negates).
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or 24d6 (whichever is lower).
 
@@ -710,12 +710,12 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action;
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you launch elemental projectiles, dealing 3d6 damage to the targets. The following variants exist:
 
--  Denpo no Jutsu (Raiton) [Electric]: Can be empowered up to 11d6.
--  Doroga no Jutsu (Doton) [Earth]: Can be empowered up to 9d6. Material Focus - At least 25 lbs of earth, stone or mud nearby.
--  Enga no Jutsu (Katon) [Fire]: Can be empowered up to 11d6.
--  Gufuuken no Jutsu (Fuuton) [Wind]: Can be empowered up to 11d6.
--  Hyourento (Hyouton) [Cold]: Can be empowered up to 9d6. Material Focus - 5 ft 3 of snow or ice nearby.
--  Mizuteppo no Jutsu (Suiton) [Water]: Can be empowered up to 9d6. Material Focus - At least 25 litres of water nearby.
+- Denpo no Jutsu (Raiton) [Electric]: Can be empowered up to 11d6.
+- Doroga no Jutsu (Doton) [Earth]: Can be empowered up to 9d6. Material Focus - At least 25 lbs of earth, stone or mud nearby.
+- Enga no Jutsu (Katon) [Fire]: Can be empowered up to 11d6.
+- Gufuuken no Jutsu (Fuuton) [Wind]: Can be empowered up to 11d6.
+- Hyourento (Hyouton) [Cold]: Can be empowered up to 9d6. Material Focus - 5 ft 3 of snow or ice nearby.
+- Mizuteppo no Jutsu (Suiton) [Water]: Can be empowered up to 9d6. Material Focus - At least 25 litres of water nearby.
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or the maximum indicated per variant (whichever is lower).
 
@@ -729,12 +729,12 @@ Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action;
 
 This technique works like Godai Taigeki: Shodan Jutsu, except you launch an orb of elemental force, dealing 4d6 damage. This technique has the following variants:
 
--  Denshindou no Jutsu (Raiton) [Electric]: Can be empowered up to 12d6.
--  Dorodan no Jutsu (Doton) [Earth]: Can be empowered up to 10d6. Material Focus - At least 75 lbs of earth, stone or mud nearby.
--  Gehidama no Jutsu (Katon) [Fire]: Can be empowered up to 12d6.
--  Gufuudan no Jutsu (Fuuton) [Wind]: Can be empowered up to 12d6.
--  Hyourindan no Jutsu (Hyouton) [Cold]: Can be empowered up to 10d6. Material Focus - At least 15 cubic ft of snow or ice nearby.
--  Mizudan no Jutsu (Suiton) [Water]: Can be empowered up to 10d6. Material Focus - At least 75 litres of water nearby.
+- Denshindou no Jutsu (Raiton) [Electric]: Can be empowered up to 12d6.
+- Dorodan no Jutsu (Doton) [Earth]: Can be empowered up to 10d6. Material Focus - At least 75 lbs of earth, stone or mud nearby.
+- Gehidama no Jutsu (Katon) [Fire]: Can be empowered up to 12d6.
+- Gufuudan no Jutsu (Fuuton) [Wind]: Can be empowered up to 12d6.
+- Hyourindan no Jutsu (Hyouton) [Cold]: Can be empowered up to 10d6. Material Focus - At least 15 cubic ft of snow or ice nearby.
+- Mizudan no Jutsu (Suiton) [Water]: Can be empowered up to 10d6. Material Focus - At least 75 litres of water nearby.
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or the maximum indicated per variant (whichever is lower).
 
@@ -752,12 +752,12 @@ This technique cannot be learned or mastered, and feats or special abilities can
 
 You breathe out a cone of energy, dealing 2d6 damage. The cone's length cannot exceed 30 ft. This technique has the following variants:
 
--  Denha no Jutsu (Raiton) [Electric]: Can be empowered up to 10d6.
--  Doronami no Jutsu (Doton) [Earth]: Can be empowered up to 8d6. Material Focus - At least 25 lbs of earth, stone or mud nearby.
--  Goukakyuu no Jutsu (Katon) [Fire]: Can be empowered up to 10d6.
--  Gufuuran no Jutsu (Fuuton) [Wind]: Can be empowered up to 10d6.
--  Hyoukaimen no Jutsu (Hyouton) [Cold]: Can be empowered up to 8d6. Material Focus - At least 5 cubic ft of snow or ice nearby.
--  Mizurappa (Suiton) [Water]: Can be empowered up to 8d6. Material Focus - At least 25 liters of water nearby.
+- Denha no Jutsu (Raiton) [Electric]: Can be empowered up to 10d6.
+- Doronami no Jutsu (Doton) [Earth]: Can be empowered up to 8d6. Material Focus - At least 25 lbs of earth, stone or mud nearby.
+- Goukakyuu no Jutsu (Katon) [Fire]: Can be empowered up to 10d6.
+- Gufuuran no Jutsu (Fuuton) [Wind]: Can be empowered up to 10d6.
+- Hyoukaimen no Jutsu (Hyouton) [Cold]: Can be empowered up to 8d6. Material Focus - At least 5 cubic ft of snow or ice nearby.
+- Mizurappa (Suiton) [Water]: Can be empowered up to 8d6. Material Focus - At least 25 liters of water nearby.
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level or the maximum indicated per variant (whichever is lower).
 
@@ -837,13 +837,13 @@ Rank: 10 (S); Learn DC: 26, 5 successes; Perform: 14 (DC 30); Time: One round; C
 
 A more advanced form of Henge no Jutsu commonly used by beastmasters. You transform to take the shape of any Humanoid, Monstrous Humanoid, Magical Beast, Animal or Outsider that you have seen or studied, as long as it does not have more than 10 HD and is within one size category of your own. While transformed, you:
 
--  Lose all Extraordinary, Supernatural and Spell-like abilities, as well as any Templates you have (except Moujuu Aishou).
--  Assume the new form's shape, including all appendages, and gaining its natural weapons, though you still cannot use more than two limbs to attack.
--  Gain the Strength, Dexterity and Constitution scores of the new form, but retain your Wisdom, Intelligence and Charisma scores.
--  Gain the new form's Extraordinary abilities, as well as any special properties (such as resistance to cold weather), natural armor bonuses and species modifiers to skills.
--  Gain any natural feats the new form would have.
--  Gain the new form's mundane movement types and speeds (burrow, flight, swim speed etc. granted by natural appendages such as wings)
--  Retain all other stats (levels, HP, saves, etc.), modified by your new ability scores and new size if necessary.
+- Lose all Extraordinary, Supernatural and Spell-like abilities, as well as any Templates you have (except Moujuu Aishou).
+- Assume the new form's shape, including all appendages, and gaining its natural weapons, though you still cannot use more than two limbs to attack.
+- Gain the Strength, Dexterity and Constitution scores of the new form, but retain your Wisdom, Intelligence and Charisma scores.
+- Gain the new form's Extraordinary abilities, as well as any special properties (such as resistance to cold weather), natural armor bonuses and species modifiers to skills.
+- Gain any natural feats the new form would have.
+- Gain the new form's mundane movement types and speeds (burrow, flight, swim speed etc. granted by natural appendages such as wings)
+- Retain all other stats (levels, HP, saves, etc.), modified by your new ability scores and new size if necessary.
 
 You can perform techniques if you have the required body parts, and are capable of speech if the new form is capable of it. Unlike with Henge no Jutsu, your new form cannot be distinguished from the real thing, and your Chakra Signature and scent change to imitate one appropriate for your new form.
 
@@ -1020,12 +1020,12 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action;
 
 You focus Chakra into a Chakra Storing Gem to start an overload, then throw it like a grenade with a 10 ft range increment (D20 Modern, p148), dealing 3d6 force damage (Reflex halves), and has an additional effect based on your primary elemental affinity:
 
--  Earth: 1d6 earth damage, targets make a Fortitude save against being stunned 1 round.
--  Fire: 3d6 fire damage, damages unattended objects and sets fire to combustible materials.
--  Ice: 1d6 cold damage, targets make a Fortitude save against being unable to run or charge for 2 rounds.
--  Lightning: 1d6 electric damage, targets make a Fortitude save against being deafened 1d6 rounds.
--  Water: 2d6 water damage, douses small fires, damages paper and fragile fabrics, creates 10 liters of water.
--  Wind: 2d6 wind damage, snuffs out small fires.
+- Earth: 1d6 earth damage, targets make a Fortitude save against being stunned 1 round.
+- Fire: 3d6 fire damage, damages unattended objects and sets fire to combustible materials.
+- Ice: 1d6 cold damage, targets make a Fortitude save against being unable to run or charge for 2 rounds.
+- Lightning: 1d6 electric damage, targets make a Fortitude save against being deafened 1d6 rounds.
+- Water: 2d6 water damage, douses small fires, damages paper and fragile fabrics, creates 10 liters of water.
+- Wind: 2d6 wind damage, snuffs out small fires.
 
 Expendable Components - One Chakra Storing Gem.
 
@@ -1173,10 +1173,10 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action;
 
 You create a powerful gust of air (some 50 mph) that has an effect on creatures caught in it, based on their size:
 
--  Tiny or smaller: Knocked prone and sent rolling back for 1d6 x 15 ft, taking 1d4 nonlethal damage per 10 ft.
--  Small: Knocked prone and blown back 1d6 x 10 ft.
--  Medium: Blown back 1d6 x 5 ft.
--  Large or larger: No effect.
+- Tiny or smaller: Knocked prone and sent rolling back for 1d6 x 15 ft, taking 1d4 nonlethal damage per 10 ft.
+- Small: Knocked prone and blown back 1d6 x 10 ft.
+- Medium: Blown back 1d6 x 5 ft.
+- Large or larger: No effect.
 
 The technique cannot blow creatures back further than the edge of its area. Medium and smaller creatures are unable to move against the direction of the wind, and creatures inside the area take a -4 penalty to Listen checks and ranged attack rolls. The gust of wind does anything a powerful wind would be expected to do, such as blow out open fires (or fan larger ones), blowing away gases, etc. and has a 50% chance to blow out protected flames (such as those in lanterns).
 
@@ -1270,10 +1270,10 @@ Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action;
 
 You imbue your Chakra Scalpel with a charge which enhances its next successful hit. The technique ends when all charges are used. Chakra Scalpel attacks deal 1d6 additional damage, and when you hit you can ex- pend a charge to try and damage a specific limb, which can be saved against. The following effects last 8 hours and can be applied twice (except head/neck):
 
--  Arm: Target suffers a -1 penalty to attack and damage rolls.
--  Leg: Target suffers a -1 penalty to Defense and Reflex saves, and its land movement speed is reduced by 5 ft.
--  Torso: Target suffers a -2 penalty to Constitution checks and a -1 penalty to Fortitude saves.
--  Head/Neck: Target is blinded for 1d3 hours.
+- Arm: Target suffers a -1 penalty to attack and damage rolls.
+- Leg: Target suffers a -1 penalty to Defense and Reflex saves, and its land movement speed is reduced by 5 ft.
+- Torso: Target suffers a -2 penalty to Constitution checks and a -1 penalty to Fortitude saves.
+- Head/Neck: Target is blinded for 1d3 hours.
 
 The arm and leg debuffs can be healed as though they were 1 point of ability damage per debuff 'charge' (they count as the same type of ability damage). The torso damage counts as an exhaustion effect, which can only be removed by any ability that completely removes exhaustion (and not by any which merely turn it into fatigue).
 
@@ -1453,10 +1453,10 @@ Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action;
 
 You send your Chakra through the ground to cause up to one rock per 3 levels within range to explode. The Cost and effects of this technique depend on the size of the rocks targeted. You must may the Cost for each rock or boulder you target.
 
--  Small (2 Chakra): 5 ft Burst, 1d6 earth damage.
--  Medium (4 Chakra): 10 ft Burst, 2d8 earth damage.
--  Large (6 Chakra): 20 ft Burst, 3d10 earth damage.
--  Huge (8 Chakra): 30 ft Burst, 4d12 earth damage.
+- Small (2 Chakra): 5 ft Burst, 1d6 earth damage.
+- Medium (4 Chakra): 10 ft Burst, 2d8 earth damage.
+- Large (6 Chakra): 20 ft Burst, 3d10 earth damage.
+- Huge (8 Chakra): 30 ft Burst, 4d12 earth damage.
 
 The area is centered on the targeted rock(s), and creatures within the area(s) can make a Reflex save to halve the damage. You can target a stone object you created with Shouchite or Kaigeki Chite no Jutsu. Such objects count as Large boulders, and are destroyed after exploding.
 
@@ -1857,10 +1857,10 @@ Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action;
 
 You expel a wave of Chakra that causes flames within the area to flare up. The technique has each source of fire within the area emit a Burst, its damage and radius based on the size of the flame. Any creature caught in such an area can make a Reflex save (DC 15) for half damage.
 
--  Small (candle, torch): 5 ft radius, 2d6 fire damage.
--  Medium (campfire, grill): 10 ft radius, 3d6 fire damage.
--  Large (burning tree): 15 ft radius, 5d6 fire damage.
--  Huge (burning house): 20 ft radius, 8d6 fire damage.
+- Small (candle, torch): 5 ft radius, 2d6 fire damage.
+- Medium (campfire, grill): 10 ft radius, 3d6 fire damage.
+- Large (burning tree): 15 ft radius, 5d6 fire damage.
+- Huge (burning house): 20 ft radius, 8d6 fire damage.
 
 ## KATAWA HAIJIN NO JUTSU (CRIPPLING FROSTBITE TECHNIQUE)
 
@@ -2443,10 +2443,10 @@ Although they can manipulate objects at range, you still use your Strength score
 
 The basic use of this technique creates D-class threads. Mastery allows you to create higher class threads.
 
--  D-Class: These threads manipulate object as though they were a rope. You gain a +2 circumstance bonus to Trip or Disarm attempts made with them, and you suffer a -4 penalty to attacks rolls and skill checks requiring precision made with or through the objects.
--  C-Class: These threads manipulate object as though using a weak telekinetic force, allowing you to nudge it in any direction, and you suffer a -2 penalty to attacks rolls and skill checks requiring precision made with or through the objects.
--  B-Class: These threads manipulate objects as though they were a telekinetic force, and increase your effective Strength score by 2 when lifting or moving objects.
--  A-Class: These threads can manipulate objects as though using your own hands and increase your effective Strength score by 5 when lifting or moving objects.
+- D-Class: These threads manipulate object as though they were a rope. You gain a +2 circumstance bonus to Trip or Disarm attempts made with them, and you suffer a -4 penalty to attacks rolls and skill checks requiring precision made with or through the objects.
+- C-Class: These threads manipulate object as though using a weak telekinetic force, allowing you to nudge it in any direction, and you suffer a -2 penalty to attacks rolls and skill checks requiring precision made with or through the objects.
+- B-Class: These threads manipulate objects as though they were a telekinetic force, and increase your effective Strength score by 2 when lifting or moving objects.
+- A-Class: These threads can manipulate objects as though using your own hands and increase your effective Strength score by 5 when lifting or moving objects.
 
 Mastery - Each step grants a +1 bonus to the touch attack made to attach threads to an inanimate object.
 
@@ -2573,12 +2573,12 @@ Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action;
 
 You form opposite elemental energies in both your hands and fire them in a ray, dealing 2d6 cold and 2d6 fire damage, and having a random additional effect (roll a d6):
 
--  1 (Electric Release): The target is paralyzed for 1 round (Fortitude negates)
--  2 (Violent Explosion): The effect becomes a 5 ft Burst (it is no longer a ray), and allows a Reflex save for half damage.
--  3 (Cold Snap):  Frost creeps up the target's legs, entangling it for 1d4 rounds.
--  4 (Wind Shock): The target falls prone (Reflex negates).
--  5 (Bright Flash): The target becomes blinded for 1d3 rounds (Fortitude negates).
--  6 (Dark Matter): The ray deals 1d6 bonus force damage.
+- 1 (Electric Release): The target is paralyzed for 1 round (Fortitude negates)
+- 2 (Violent Explosion): The effect becomes a 5 ft Burst (it is no longer a ray), and allows a Reflex save for half damage.
+- 3 (Cold Snap):  Frost creeps up the target's legs, entangling it for 1d4 rounds.
+- 4 (Wind Shock): The target falls prone (Reflex negates).
+- 5 (Bright Flash): The target becomes blinded for 1d3 rounds (Fortitude negates).
+- 6 (Dark Matter): The ray deals 1d6 bonus force damage.
 
 Mastery - The fifth step allows you to reroll the random effect once per use of the technique.
 
@@ -3747,11 +3747,11 @@ Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: One round; Compo
 
 You focus Chakra in your mouth, breathing out a very short stream of fire against a creature within the same square of you, or an object within 1 ft of you. A creature takes 1 fire damage per round (Reflex negates, one save per round), while objects are affected differently and receive no save:
 
--  First Round - Combustible and easily flammable materials catch fire. Meat can be cooked 'very rare'.
--  Second Round - Metal becomes warm and uncomfortable to touch. Meat can be cooked 'medium'.
--  Third Round - Metal becomes hot, dealing 1 fire damage when touched. Meat can be cooked 'well done'.
--  Fourth Round - Metal becomes searing, dealing 1d4 fire damage when touched. Meat is severely overcooked and is barely edible.
--  Fifth Round and up - Metal can be used for crafting purposes such as smithing. Meat is carbonized and entirely inedible.
+- First Round - Combustible and easily flammable materials catch fire. Meat can be cooked 'very rare'.
+- Second Round - Metal becomes warm and uncomfortable to touch. Meat can be cooked 'medium'.
+- Third Round - Metal becomes hot, dealing 1 fire damage when touched. Meat can be cooked 'well done'.
+- Fourth Round - Metal becomes searing, dealing 1d4 fire damage when touched. Meat is severely overcooked and is barely edible.
+- Fifth Round and up - Metal can be used for crafting purposes such as smithing. Meat is carbonized and entirely inedible.
 
 Heated metal will cool within one round. Especially well-crafted or reinforced metallic items may be able to resist being melted down (GM's discretion).
 
