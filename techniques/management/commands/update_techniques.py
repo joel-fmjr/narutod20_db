@@ -46,12 +46,18 @@ class Command(BaseCommand):
             action='store_true',
             help='Show statistics after processing',
         )
+        parser.add_argument(
+            '--skip-references',
+            action='store_true',
+            help='Skip copying stats from referenced techniques (only used with --load)',
+        )
 
     def handle(self, *args, **options):
         """Execute the command."""
         technique_type = options.get('type')
         auto_load = options.get('load', False)
         show_stats = options.get('stats', False)
+        skip_references = options.get('skip_references', False)
 
         if not technique_type:
             self.stdout.write(
@@ -81,6 +87,13 @@ class Command(BaseCommand):
                     )
                 )
                 call_command('load_techniques', '--all')
+
+                # Copy stats from referenced techniques unless --skip-references is set
+                if not skip_references:
+                    self.stdout.write('\n' + '=' * 70)
+                    self.stdout.write('Copying stats from referenced techniques...')
+                    self.stdout.write('=' * 70)
+                    call_command('copy_reference_stats')
         else:
             # Process single type
             self._process_type(technique_type, show_stats)
@@ -96,6 +109,13 @@ class Command(BaseCommand):
                     )
                 )
                 call_command('load_techniques', output_file)
+
+                # Copy stats from referenced techniques unless --skip-references is set
+                if not skip_references:
+                    self.stdout.write('\n' + '=' * 70)
+                    self.stdout.write('Copying stats from referenced techniques...')
+                    self.stdout.write('=' * 70)
+                    call_command('copy_reference_stats')
 
     def _process_type(self, technique_type: str, show_stats: bool = False):
         """
