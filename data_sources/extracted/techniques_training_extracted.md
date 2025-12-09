@@ -170,7 +170,9 @@ Rank: 11 (B); Learn DC: 25, 3 successes
 
 While in the Shunpo stance, you gain an additional leap per move action if not hustling, or increase the amount of leaps granted while hustling by 50% (total 1.5 times your level).
 
-## NAKIMANE NO JUTSU (ANIMAL CRY IMITATION TECHNIQUE) Training (Genjutsu)
+## NAKIMANE NO JUTSU (ANIMAL CRY IMITATION TECHNIQUE)
+
+Training (Genjutsu)
 
 Rank: 1 (D); Learn DC: 13, 1 success
 

@@ -3683,9 +3683,7 @@ See Godai Ransatsu: Shodan Jutsu technique (p159).
 
 Ninjutsu (Doton) [Earth]
 
-Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10
-
-(DC 23) *; Time: Attack action; Components: F, H; Range: *; Area: *; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: *
+Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10 (DC 23) *; Time: Attack action; Components: F, H; Range: *; Area: *; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: *
 
 You create an earthen dragon of a certain size, whose Perform Requirements, Range, Area, Cost and damage change based on the dragon's size. In all cases, the damage is dealt to all creatures in the area, and a Reflex save can be made to halve the damage.
 
@@ -3795,21 +3793,11 @@ Ninjutsu (Spacetime) [Summoning]
 
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4
 
-(DC 16); Time: Move action; Components: C, F, M; Range: Close; Effect: Summoned weapon; Duration:
-
-10m/level (D); Cost: *
+(DC 16); Time: Move action; Components: C, F, M; Range: Close; Effect: Summoned weapon; Duration: 10m/level (D); Cost: *
 
 This very basic summoning technique conjures a bladed weapon, which rises from the ground at a location within range. The weapon functions like normal, but disappears when the duration runs out or when the duration runs out. The weapon you choose to summon determines the Cost (see table top right). You may double the cost to increase the weapon's size by one size category.
 
 You may increase the Perform Requirements by 10 to omit the expendable components.
-
-Expendable Components - One summoning scroll, not specific to any one blood pact.
-
-## YOMI NUMA (HELL SWAMP)
-
-Ninjutsu (Doton) [Earth]
-
-Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action; Components: H; Range: Close; Area: One 10ft square/level (S) (D);
 
 | Weapon        |   Cost | Weapon           |   Cost |
 |---------------|--------|------------------|--------|
@@ -3829,7 +3817,15 @@ Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action
 | Knuckle Blade |      1 | Tessen           |      1 |
 | Kodachi       |      1 | Wakizashi        |      1 |
 
-Duration: 1m/level; Save: Reflex negates *; Cost: 10 You turn all natural, unworked earth and stone in the area into a thick mud, to a depth of 1 ft per level (which may be reduced based on the ground's toughness or resilience, GM's discretion). Creatures caught in the mud must save each round to avoid sinking in and becoming immobilized for 1d6 rounds. If a creature is small enough, it may start drowning as well.
+Expendable Components - One summoning scroll, not specific to any one blood pact.
+
+## YOMI NUMA (HELL SWAMP)
+
+Ninjutsu (Doton) [Earth]
+
+Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action; Components: H; Range: Close; Area: One 10ft square/level (S) (D); Duration: 1m/level; Save: Reflex negates *; Cost: 10 
+
+You turn all natural, unworked earth and stone in the area into a thick mud, to a depth of 1 ft per level (which may be reduced based on the ground's toughness or resilience, GM's discretion). Creatures caught in the mud must save each round to avoid sinking in and becoming immobilized for 1d6 rounds. If a creature is small enough, it may start drowning as well.
 
 You have full control over the shape, size and depth of each patch of mud (within the technique's limits).
 

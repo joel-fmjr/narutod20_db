@@ -616,9 +616,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NAKIMANE NO JUTSU (ANIMAL CRY IMITATION TECHNIQUE) Training (Genjutsu)",
+    "name": "NAKIMANE NO JUTSU (ANIMAL CRY IMITATION TECHNIQUE)",
     "type": "Training",
-    "subtype": "",
+    "subtype": "Genjutsu",
     "descriptors": [],
     "requires": "",
     "rank": 1,
