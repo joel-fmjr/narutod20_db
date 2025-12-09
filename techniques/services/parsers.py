@@ -235,8 +235,15 @@ class BaseTechniqueParser(ABC):
             }
 
             for range_type, detail in range_details.items():
-                if range_value == range_type:
-                    stats['range'] = range_value + detail
+                # Check if range starts with the type (handles "Close *", etc.)
+                if range_value.startswith(range_type):
+                    # Insert detail before any trailing asterisks or other symbols
+                    if range_value == range_type:
+                        stats['range'] = range_value + detail
+                    else:
+                        # Extract the suffix (e.g., " *")
+                        suffix = range_value[len(range_type):]
+                        stats['range'] = range_type + detail + suffix
                     break
 
         return stats
@@ -307,7 +314,9 @@ class BaseTechniqueParser(ABC):
                     'XP Cost -',
                     'Seal Slots:',
                 ]
-                if any(normalized_line.startswith(sec) for sec in special_sections):
+                if any(
+                    normalized_line.startswith(sec) for sec in special_sections
+                ):
                     break
 
                 # Stop at next technique header
@@ -337,7 +346,7 @@ class BaseTechniqueParser(ABC):
         self, lines: List[str], section_prefix: str, stop_sections: List[str]
     ) -> Optional[str]:
         """
-        Extract a special section (Mastery, Empower, etc.) from technique lines,
+        Extract a special section (Mastery, Empower, etc.) from lines,
         preserving markdown formatting.
 
         Args:
@@ -356,7 +365,7 @@ class BaseTechniqueParser(ABC):
             if normalized_line.startswith(section_prefix):
                 # Add first line without the prefix
                 # Use normalized line to extract content after prefix
-                first_line = normalized_line[len(section_prefix) :].strip()
+                first_line = normalized_line[len(section_prefix):].strip()
                 if first_line:
                     section_lines.append(first_line)
 
@@ -371,7 +380,10 @@ class BaseTechniqueParser(ABC):
                     normalized_next_line = stripped_next_line.replace('–', '-')
 
                     # Stop at special sections or next technique
-                    if any(normalized_next_line.startswith(sec) for sec in stop_sections):
+                    if any(
+                        normalized_next_line.startswith(sec)
+                        for sec in stop_sections
+                    ):
                         break
                     if normalized_next_line.startswith('##'):
                         break
@@ -398,7 +410,8 @@ class BaseTechniqueParser(ABC):
 
     def parse_technique_name(self, name_line: str) -> tuple[str, str, str]:
         """
-        Parse technique name to extract full name, Japanese name, and English name.
+        Parse technique name to extract full name, Japanese name, and
+        English name.
 
         The format is typically: "JAPANESE NAME (ENGLISH NAME)"
         Examples:
@@ -420,8 +433,8 @@ class BaseTechniqueParser(ABC):
         # Remove markdown header markers
         name_line = name_line.lstrip('#').strip()
 
-        # Remove trailing technique type keywords that sometimes appear on the same line
-        # Common patterns: "Fuinjutsu", "Ninjutsu (Doton) [Earth]", "Taijutsu", etc.
+        # Remove trailing technique type keywords that sometimes appear on
+        # the same line. Common patterns: "Fuinjutsu", etc.
         type_keywords = [
             r'\s+Fuinjutsu\s*$',
             r'\s+Ninjutsu\s*(\([^)]+\))?\s*(\[[^\]]+\])?\s*$',
@@ -486,7 +499,7 @@ class BaseTechniqueParser(ABC):
         print('=' * 70)
 
         # Count field coverage
-        field_counts = {}
+        field_counts: dict[str, int] = {}
         for tech in techniques:
             for key, value in tech.items():
                 if value and value != '' and value != []:
@@ -514,9 +527,8 @@ class BaseTechniqueParser(ABC):
         for field in important_fields:
             count = field_counts.get(field, 0)
             percentage = (count / len(techniques)) * 100
-            print(
-                f'  {field:25s}: {count:3d}/{len(techniques)} ({percentage:5.1f}%)'
-            )
+            print(f'  {field:25s}: {count:3d}/{len(techniques)} '
+                  f'({percentage:5.1f}%)')
 
         # Sample technique
         print('\n' + '=' * 70)
