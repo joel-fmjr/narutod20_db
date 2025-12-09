@@ -36,4 +36,5 @@ urlpatterns = [
         name='redoc',
     ),
     path('', include('techniques.urls')),
+    path('', include('feats.urls')),
 ]
