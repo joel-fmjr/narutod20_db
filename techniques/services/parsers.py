@@ -245,7 +245,7 @@ class BaseTechniqueParser(ABC):
         self, lines: List[str], type_line_idx: int, stats_start_idx: int
     ) -> Optional[str]:
         """
-        Extract description from technique lines.
+        Extract description from technique lines, preserving markdown formatting.
 
         Args:
             lines: Lines of technique text
@@ -253,7 +253,7 @@ class BaseTechniqueParser(ABC):
             stats_start_idx: Index of stats line
 
         Returns:
-            Description text or None
+            Description text with markdown formatting or None
         """
         description_lines = []
         description_start_idx = (
@@ -287,8 +287,12 @@ class BaseTechniqueParser(ABC):
                 else:
                     break
 
+            # Track consecutive blank lines to preserve paragraph breaks
+            blank_line_count = 0
+
             for i in range(description_start_idx, len(lines)):
-                line = lines[i].strip()
+                line = lines[i]  # Keep original line with whitespace
+                stripped_line = line.strip()
 
                 # Stop at special sections
                 special_sections = [
@@ -301,21 +305,38 @@ class BaseTechniqueParser(ABC):
                     'XP Cost -',
                     'Seal Slots:',
                 ]
-                if any(line.startswith(sec) for sec in special_sections):
+                if any(stripped_line.startswith(sec) for sec in special_sections):
                     break
 
-                if line and not line.startswith('##'):
-                    description_lines.append(line)
+                # Stop at next technique header
+                if stripped_line.startswith('##'):
+                    break
+
+                # Handle blank lines for paragraph separation
+                if not stripped_line:
+                    blank_line_count += 1
+                    # Add blank line for paragraph break (but only one)
+                    if blank_line_count == 1 and description_lines:
+                        description_lines.append('')
+                else:
+                    blank_line_count = 0
+                    # Preserve markdown formatting by keeping the stripped line
+                    description_lines.append(stripped_line)
 
         if description_lines:
-            return ' '.join(description_lines)
+            # Join with newlines to preserve markdown structure
+            # Strip trailing blank lines
+            while description_lines and not description_lines[-1]:
+                description_lines.pop()
+            return '\n'.join(description_lines)
         return None
 
     def extract_special_section(
         self, lines: List[str], section_prefix: str, stop_sections: List[str]
     ) -> Optional[str]:
         """
-        Extract a special section (Mastery, Empower, etc.) from technique lines.
+        Extract a special section (Mastery, Empower, etc.) from technique lines,
+        preserving markdown formatting.
 
         Args:
             lines: Lines of technique text
@@ -323,29 +344,49 @@ class BaseTechniqueParser(ABC):
             stop_sections: List of section prefixes that stop collection
 
         Returns:
-            Section text or None
+            Section text with markdown formatting or None
         """
         section_lines = []
 
         for i, line in enumerate(lines):
             if line.strip().startswith(section_prefix):
-                section_lines.append(
-                    line.strip()[len(section_prefix) :].strip()
-                )
+                # Add first line without the prefix
+                first_line = line.strip()[len(section_prefix) :].strip()
+                if first_line:
+                    section_lines.append(first_line)
 
                 # Continue collecting section lines
                 j = i + 1
+                blank_line_count = 0
+
                 while j < len(lines):
-                    next_line = lines[j].strip()
-                    if any(next_line.startswith(sec) for sec in stop_sections):
+                    next_line = lines[j]
+                    stripped_next_line = next_line.strip()
+
+                    # Stop at special sections or next technique
+                    if any(stripped_next_line.startswith(sec) for sec in stop_sections):
                         break
-                    if next_line:
-                        section_lines.append(next_line)
+                    if stripped_next_line.startswith('##'):
+                        break
+
+                    # Handle blank lines for paragraph separation
+                    if not stripped_next_line:
+                        blank_line_count += 1
+                        # Add blank line for paragraph break (but only one)
+                        if blank_line_count == 1 and section_lines:
+                            section_lines.append('')
+                    else:
+                        blank_line_count = 0
+                        section_lines.append(stripped_next_line)
+
                     j += 1
                 break
 
         if section_lines:
-            return ' '.join(section_lines)
+            # Strip trailing blank lines
+            while section_lines and not section_lines[-1]:
+                section_lines.pop()
+            return '\n'.join(section_lines)
         return None
 
     def parse_technique_name(self, name_line: str) -> tuple[str, str, str]:

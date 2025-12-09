@@ -92,6 +92,67 @@
             opacity: 0;
             pointer-events: none;
         }
+        /* Markdown prose styling for dark theme */
+        .prose {
+            color: #d4d4d8;
+        }
+        .prose p {
+            margin-bottom: 1em;
+        }
+        .prose p:last-child {
+            margin-bottom: 0;
+        }
+        .prose ul, .prose ol {
+            margin-top: 0.5em;
+            margin-bottom: 1em;
+            padding-left: 1.5em;
+        }
+        .prose ul {
+            list-style-type: disc;
+        }
+        .prose ol {
+            list-style-type: decimal;
+        }
+        .prose li {
+            margin-bottom: 0.25em;
+        }
+        .prose table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1em;
+            margin-bottom: 1em;
+            font-size: 0.875rem;
+        }
+        .prose th {
+            background-color: #262626;
+            border: 1px solid #404040;
+            padding: 0.5em 0.75em;
+            text-align: left;
+            font-weight: 600;
+            color: #ededed;
+        }
+        .prose td {
+            border: 1px solid #404040;
+            padding: 0.5em 0.75em;
+            color: #a1a1aa;
+        }
+        .prose tbody tr:hover {
+            background-color: #1a1a1a;
+        }
+        .prose strong {
+            font-weight: 600;
+            color: #ededed;
+        }
+        .prose em {
+            font-style: italic;
+        }
+        .prose code {
+            background-color: #262626;
+            padding: 0.125em 0.25em;
+            border-radius: 0.25em;
+            font-family: monospace;
+            font-size: 0.875em;
+        }
     </style>
 </head>
 <body class="bg-background text-primary antialiased h-screen flex flex-col overflow-hidden selection:bg-white/20">
@@ -983,13 +1044,13 @@
                 </div>
 
                 <div class="space-y-6">
-                    ${tech.description ? `
+                    ${tech.description_html ? `
                     <div>
                         <h3 class="text-sm font-medium text-white mb-2 flex items-center gap-2">
                             <span class="iconify text-neutral-500" data-icon="lucide:align-left" data-width="16"></span>
                             Description
                         </h3>
-                        <p class="text-sm text-neutral-300 leading-relaxed">${tech.description}</p>
+                        <div class="text-sm text-neutral-300 leading-relaxed prose prose-invert prose-sm max-w-none">${tech.description_html}</div>
                     </div>
                     ` : ''}
 
@@ -1023,17 +1084,17 @@
                         </div>
                     </div>
 
-                    ${tech.requirements ? `
+                    ${tech.requirements_html ? `
                     <div class="border-t border-border pt-6">
                         <h3 class="text-sm font-medium text-white mb-2">Requirements</h3>
-                        <p class="text-sm text-neutral-300 leading-relaxed">${tech.requirements}</p>
+                        <div class="text-sm text-neutral-300 leading-relaxed prose prose-invert prose-sm max-w-none">${tech.requirements_html}</div>
                     </div>
                     ` : ''}
 
-                    ${tech.mastery ? `
+                    ${tech.mastery_html ? `
                     <div class="border-t border-border pt-6">
                         <h3 class="text-sm font-medium text-white mb-2">Mastery</h3>
-                        <p class="text-sm text-neutral-300 leading-relaxed">${tech.mastery}</p>
+                        <div class="text-sm text-neutral-300 leading-relaxed prose prose-invert prose-sm max-w-none">${tech.mastery_html}</div>
                     </div>
                     ` : ''}
                 </div>
