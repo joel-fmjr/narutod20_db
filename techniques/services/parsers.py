@@ -306,14 +306,34 @@ class BaseTechniqueParser(ABC):
         - "BUNSHIN NO JUTSU (DUPLICATION TECHNIQUE)"
         - "ADVANCED SEAL BAKUDAN (ADVANCED SEAL: BOMB)"
 
+        Sometimes the markdown has extra text like:
+        - "KETSUKAI HOUJIN (JOINT SEAL SQUARE BIND) Fuinjutsu"
+
         Args:
             name_line: Line containing technique name (usually from ## header)
 
         Returns:
             Tuple of (full_name, japanese_name, english_name)
+            - full_name: Complete name as it appears in markdown (with parentheses)
+            - japanese_name: The Japanese portion before parentheses
+            - english_name: The English portion inside parentheses
         """
         # Remove markdown header markers
         name_line = name_line.lstrip('#').strip()
+
+        # Remove trailing technique type keywords that sometimes appear on the same line
+        # Common patterns: "Fuinjutsu", "Ninjutsu (Doton) [Earth]", "Taijutsu", etc.
+        type_keywords = [
+            r'\s+Fuinjutsu\s*$',
+            r'\s+Ninjutsu\s*(\([^)]+\))?\s*(\[[^\]]+\])?\s*$',
+            r'\s+Taijutsu\s*(\([^)]+\))?\s*(\[[^\]]+\])?\s*$',
+            r'\s+Genjutsu\s*(\([^)]+\))?\s*(\[[^\]]+\])?\s*$',
+            r'\s+Chakra Control\s*(\([^)]+\))?\s*$',
+            r'\s+Training\s*$',
+            r'\s+Hijutsu/Kinjutsu\s*$',
+        ]
+        for pattern in type_keywords:
+            name_line = re.sub(pattern, '', name_line)
 
         # Try to match pattern: "JAPANESE NAME (ENGLISH NAME)"
         match = re.match(r'^(.+?)\s*\((.+?)\)\s*$', name_line)
@@ -321,10 +341,10 @@ class BaseTechniqueParser(ABC):
         if match:
             japanese_name = match.group(1).strip()
             english_name = match.group(2).strip()
-            # Full name is typically the Japanese name
-            full_name = japanese_name
+            # Full name includes the parentheses (complete original format)
+            full_name = name_line.strip()
         else:
-            # No parentheses found, use entire name as both
+            # No parentheses found, use entire name for all fields
             full_name = name_line.strip()
             japanese_name = full_name
             english_name = ''

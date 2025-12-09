@@ -1,6 +1,6 @@
 [
   {
-    "name": "AKARI",
+    "name": "AKARI (TRUE LIGHT)",
     "japanese_name": "AKARI",
     "english_name": "TRUE LIGHT",
     "type": "Chakra Control",
@@ -34,7 +34,7 @@
     "seal_slots": ""
   },
   {
-    "name": "BOUENKYOU SHIKAKU NO JUTSU",
+    "name": "BOUENKYOU SHIKAKU NO JUTSU (TELESCOPIC VISION TECHNIQUE)",
     "japanese_name": "BOUENKYOU SHIKAKU NO JUTSU",
     "english_name": "TELESCOPIC VISION TECHNIQUE",
     "type": "Chakra Control",
@@ -68,7 +68,7 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA GOMUMARI",
+    "name": "CHAKRA GOMUMARI (CHAKRA SUPER BALL)",
     "japanese_name": "CHAKRA GOMUMARI",
     "english_name": "CHAKRA SUPER BALL",
     "type": "Chakra Control",
@@ -102,7 +102,7 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA KANSHOUKI",
+    "name": "CHAKRA KANSHOUKI (CHAKRA BUFFER)",
     "japanese_name": "CHAKRA KANSHOUKI",
     "english_name": "CHAKRA BUFFER",
     "type": "Chakra Control",
@@ -136,7 +136,7 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA NO HIKARI",
+    "name": "CHAKRA NO HIKARI (CHAKRA LIGHT)",
     "japanese_name": "CHAKRA NO HIKARI",
     "english_name": "CHAKRA LIGHT",
     "type": "Chakra Control",
@@ -170,7 +170,7 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA NO KOGASU",
+    "name": "CHAKRA NO KOGASU (CHAKRA BURN)",
     "japanese_name": "CHAKRA NO KOGASU",
     "english_name": "CHAKRA BURN",
     "type": "Chakra Control",
@@ -204,7 +204,7 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA UTSUSHI NO JUTSU",
+    "name": "CHAKRA UTSUSHI NO JUTSU (CHAKRA REVEALING TECHNIQUE)",
     "japanese_name": "CHAKRA UTSUSHI NO JUTSU",
     "english_name": "CHAKRA REVEALING TECHNIQUE",
     "type": "Chakra Control",
@@ -238,7 +238,7 @@
     "seal_slots": ""
   },
   {
-    "name": "CHIBIZUKU NO JUTSU",
+    "name": "CHIBIZUKU NO JUTSU (COMPRESSION TECHNIQUE)",
     "japanese_name": "CHIBIZUKU NO JUTSU",
     "english_name": "COMPRESSION TECHNIQUE",
     "type": "Chakra Control",
@@ -272,7 +272,7 @@
     "seal_slots": ""
   },
   {
-    "name": "CHOUYAKU NO JUTSU",
+    "name": "CHOUYAKU NO JUTSU (JUMP TECHNIQUE)",
     "japanese_name": "CHOUYAKU NO JUTSU",
     "english_name": "JUMP TECHNIQUE",
     "type": "Chakra Control",
@@ -306,7 +306,7 @@
     "seal_slots": ""
   },
   {
-    "name": "DAI GAMIYARI",
+    "name": "DAI GAMIYARI (GREAT PAPER LANCE)",
     "japanese_name": "DAI GAMIYARI",
     "english_name": "GREAT PAPER LANCE",
     "type": "Chakra Control",
@@ -340,7 +340,7 @@
     "seal_slots": ""
   },
   {
-    "name": "DAICHOUYAKU NO JUTSU",
+    "name": "DAICHOUYAKU NO JUTSU (GREATER LEAP TECHNIQUE)",
     "japanese_name": "DAICHOUYAKU NO JUTSU",
     "english_name": "GREATER LEAP TECHNIQUE",
     "type": "Chakra Control",
@@ -374,7 +374,7 @@
     "seal_slots": ""
   },
   {
-    "name": "DENSETSU NO REIKI",
+    "name": "DENSETSU NO REIKI (AURA OF LEGEND)",
     "japanese_name": "DENSETSU NO REIKI",
     "english_name": "AURA OF LEGEND",
     "type": "Chakra Control",
@@ -408,7 +408,7 @@
     "seal_slots": ""
   },
   {
-    "name": "DOKU HAKKEN NO JUTSU",
+    "name": "DOKU HAKKEN NO JUTSU (POISON DETECTION TECHNIQUE)",
     "japanese_name": "DOKU HAKKEN NO JUTSU",
     "english_name": "POISON DETECTION TECHNIQUE",
     "type": "Chakra Control",
@@ -442,7 +442,7 @@
     "seal_slots": ""
   },
   {
-    "name": "GAMIYARI",
+    "name": "GAMIYARI (PAPER LANCE)",
     "japanese_name": "GAMIYARI",
     "english_name": "PAPER LANCE",
     "type": "Chakra Control",
@@ -476,7 +476,7 @@
     "seal_slots": ""
   },
   {
-    "name": "GEKITAI NO JUTSU",
+    "name": "GEKITAI NO JUTSU (REPULSION TECHNIQUE)",
     "japanese_name": "GEKITAI NO JUTSU",
     "english_name": "REPULSION TECHNIQUE",
     "type": "Chakra Control",
@@ -510,7 +510,7 @@
     "seal_slots": ""
   },
   {
-    "name": "GENJUTSU JOUKAI",
+    "name": "GENJUTSU JOUKAI (GREATER ILLUSION DISPEL)",
     "japanese_name": "GENJUTSU JOUKAI",
     "english_name": "GREATER ILLUSION DISPEL",
     "type": "Chakra Control",
@@ -544,7 +544,7 @@
     "seal_slots": ""
   },
   {
-    "name": "GENJUTSU KAI",
+    "name": "GENJUTSU KAI (ILLUSION DISPEL)",
     "japanese_name": "GENJUTSU KAI",
     "english_name": "ILLUSION DISPEL",
     "type": "Chakra Control",
@@ -578,7 +578,7 @@
     "seal_slots": ""
   },
   {
-    "name": "GISHI NO JUTSU",
+    "name": "GISHI NO JUTSU (FEIGN DEATH)",
     "japanese_name": "GISHI NO JUTSU",
     "english_name": "FEIGN DEATH",
     "type": "Chakra Control",
@@ -612,7 +612,7 @@
     "seal_slots": ""
   },
   {
-    "name": "HAKKEN NO JUTSU",
+    "name": "HAKKEN NO JUTSU (DETECTION TECHNIQUE)",
     "japanese_name": "HAKKEN NO JUTSU",
     "english_name": "DETECTION TECHNIQUE",
     "type": "Chakra Control",
@@ -646,7 +646,7 @@
     "seal_slots": ""
   },
   {
-    "name": "HANTEN CHOUYAKU",
+    "name": "HANTEN CHOUYAKU (LEAP TO THE SKY)",
     "japanese_name": "HANTEN CHOUYAKU",
     "english_name": "LEAP TO THE SKY",
     "type": "Chakra Control",
@@ -680,7 +680,7 @@
     "seal_slots": ""
   },
   {
-    "name": "INUHANA NO JUTSU",
+    "name": "INUHANA NO JUTSU (DOG'S NOSE TECHNIQUE)",
     "japanese_name": "INUHANA NO JUTSU",
     "english_name": "DOG'S NOSE TECHNIQUE",
     "type": "Chakra Control",
@@ -714,7 +714,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KAKUSU NIOI",
+    "name": "KAKUSU NIOI (CONCEAL ODOR)",
     "japanese_name": "KAKUSU NIOI",
     "english_name": "CONCEAL ODOR",
     "type": "Chakra Control",
@@ -748,7 +748,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KAMEHAMEHA",
+    "name": "KAMEHAMEHA (TURTLE WAVE BLAST)",
     "japanese_name": "KAMEHAMEHA",
     "english_name": "TURTLE WAVE BLAST",
     "type": "Chakra Control",
@@ -785,7 +785,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KAWA NO YOROI",
+    "name": "KAWA NO YOROI (SKIN ARMOR)",
     "japanese_name": "KAWA NO YOROI",
     "english_name": "SKIN ARMOR",
     "type": "Chakra Control",
@@ -819,11 +819,11 @@
     "seal_slots": ""
   },
   {
-    "name": "KAYOU YUUGYOU NO WAZA",
+    "name": "KAYOU YUUGYOU NO WAZA (METHOD OF RAPID SWIMMING)",
     "japanese_name": "KAYOU YUUGYOU NO WAZA",
-    "english_name": "METHOD OF RAPID SWIMMING) Chakra Control (Body",
+    "english_name": "METHOD OF RAPID SWIMMING",
     "type": "Chakra Control",
-    "subtype": "",
+    "subtype": "Body",
     "descriptors": [],
     "requires": "",
     "rank": 5,
@@ -853,7 +853,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KINOBORI",
+    "name": "KINOBORI (TREE CLIMBING TECHNIQUE)",
     "japanese_name": "KINOBORI",
     "english_name": "TREE CLIMBING TECHNIQUE",
     "type": "Chakra Control",
@@ -887,7 +887,7 @@
     "seal_slots": ""
   },
   {
-    "name": "MUGEN IBUKI NO JUTSU",
+    "name": "MUGEN IBUKI NO JUTSU (AIR SUPPLY TECHNIQUE)",
     "japanese_name": "MUGEN IBUKI NO JUTSU",
     "english_name": "AIR SUPPLY TECHNIQUE",
     "type": "Chakra Control",
@@ -921,7 +921,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RANSHINSOU",
+    "name": "RANSHINSOU (CHAOTIC MENTAL COLLISION)",
     "japanese_name": "RANSHINSOU",
     "english_name": "CHAOTIC MENTAL COLLISION",
     "type": "Chakra Control",
@@ -955,7 +955,7 @@
     "seal_slots": ""
   },
   {
-    "name": "REIKIHA",
+    "name": "REIKIHA (AURA WAVE)",
     "japanese_name": "REIKIHA",
     "english_name": "AURA WAVE",
     "type": "Chakra Control",
@@ -992,7 +992,7 @@
     "seal_slots": ""
   },
   {
-    "name": "REIRETSU",
+    "name": "REIRETSU (SPIRITUAL FURY)",
     "japanese_name": "REIRETSU",
     "english_name": "SPIRITUAL FURY",
     "type": "Chakra Control",
@@ -1026,7 +1026,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYOKUJUN NO JUTSU",
+    "name": "RYOKUJUN NO JUTSU (ENERGY SHIELD TECHNIQUE)",
     "japanese_name": "RYOKUJUN NO JUTSU",
     "english_name": "ENERGY SHIELD TECHNIQUE",
     "type": "Chakra Control",
@@ -1060,7 +1060,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SAIHOU NO JUTSU",
+    "name": "SAIHOU NO JUTSU (SEWING TECHNIQUE)",
     "japanese_name": "SAIHOU NO JUTSU",
     "english_name": "SEWING TECHNIQUE",
     "type": "Chakra Control",
@@ -1094,7 +1094,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEIREIHA",
+    "name": "SEIREIHA (SOUL EDGE)",
     "japanese_name": "SEIREIHA",
     "english_name": "SOUL EDGE",
     "type": "Chakra Control",
@@ -1128,7 +1128,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEISHOU BAKUHA",
+    "name": "SEISHOU BAKUHA (ENERGY EXPLOSION)",
     "japanese_name": "SEISHOU BAKUHA",
     "english_name": "ENERGY EXPLOSION",
     "type": "Chakra Control",
@@ -1164,7 +1164,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINOBI HIKEN: CHAKRA TOUSHI",
+    "name": "SHINOBI HIKEN: CHAKRA TOUSHI (SHINOBI SECRET: CHAKRA SIGHT)",
     "japanese_name": "SHINOBI HIKEN: CHAKRA TOUSHI",
     "english_name": "SHINOBI SECRET: CHAKRA SIGHT",
     "type": "Chakra Control",
@@ -1198,7 +1198,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SORAPO NO JUTSU",
+    "name": "SORAPO NO JUTSU (AIR WALKING TECHNIQUE)",
     "japanese_name": "SORAPO NO JUTSU",
     "english_name": "AIR WALKING TECHNIQUE",
     "type": "Chakra Control",
@@ -1232,7 +1232,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SUMI NAMARU NO JUTSU",
+    "name": "SUMI NAMARU NO JUTSU  (INK CONCEALMENT TECHNIQUE)",
     "japanese_name": "SUMI NAMARU NO JUTSU",
     "english_name": "INK CONCEALMENT TECHNIQUE",
     "type": "Chakra Control",
@@ -1266,7 +1266,7 @@
     "seal_slots": ""
   },
   {
-    "name": "TADAYOU",
+    "name": "TADAYOU (WATER STRIDER)",
     "japanese_name": "TADAYOU",
     "english_name": "WATER STRIDER",
     "type": "Chakra Control",
@@ -1300,7 +1300,7 @@
     "seal_slots": ""
   },
   {
-    "name": "UNKI TATE NO JUTSU",
+    "name": "UNKI TATE NO JUTSU (WARMTH SHIELD TECHNIQUE)",
     "japanese_name": "UNKI TATE NO JUTSU",
     "english_name": "WARMTH SHIELD TECHNIQUE",
     "type": "Chakra Control",
@@ -1334,7 +1334,7 @@
     "seal_slots": ""
   },
   {
-    "name": "YUKIGUTSU",
+    "name": "YUKIGUTSU (SNOW WALKING)",
     "japanese_name": "YUKIGUTSU",
     "english_name": "SNOW WALKING",
     "type": "Chakra Control",
@@ -1368,7 +1368,7 @@
     "seal_slots": ""
   },
   {
-    "name": "ZENSHIN FUZUI NO JUTSU",
+    "name": "ZENSHIN FUZUI NO JUTSU (COMPLETE PARALYSIS TECHNIQUE)",
     "japanese_name": "ZENSHIN FUZUI NO JUTSU",
     "english_name": "COMPLETE PARALYSIS TECHNIQUE",
     "type": "Chakra Control",

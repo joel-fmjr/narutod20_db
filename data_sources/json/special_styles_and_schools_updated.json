@@ -1,6 +1,6 @@
 [
   {
-    "name": "KAI-MON KAI",
+    "name": "KAI-MON KAI (INITIAL GATE RELEASE)",
     "japanese_name": "KAI-MON KAI",
     "english_name": "INITIAL GATE RELEASE",
     "type": "Hachimon Tonkou",
@@ -34,7 +34,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KYU-MON KAI",
+    "name": "KYU-MON KAI (HEAL GATE RELEASE)",
     "japanese_name": "KYU-MON KAI",
     "english_name": "HEAL GATE RELEASE",
     "type": "Hachimon Tonkou",
@@ -68,7 +68,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEI-MON KAI",
+    "name": "SEI-MON KAI (LIFE GATE RELEASE)",
     "japanese_name": "SEI-MON KAI",
     "english_name": "LIFE GATE RELEASE",
     "type": "Hachimon Tonkou",
@@ -102,7 +102,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SHOU-MON KAI",
+    "name": "SHOU-MON KAI (HARM GATE RELEASE)",
     "japanese_name": "SHOU-MON KAI",
     "english_name": "HARM GATE RELEASE",
     "type": "Hachimon Tonkou",
@@ -136,7 +136,7 @@
     "seal_slots": ""
   },
   {
-    "name": "TO-MON KAI",
+    "name": "TO-MON KAI (LIMIT GATE RELEASE)",
     "japanese_name": "TO-MON KAI",
     "english_name": "LIMIT GATE RELEASE",
     "type": "Hachimon Tonkou",
@@ -170,7 +170,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KEI-MON KAI",
+    "name": "KEI-MON KAI (VIEW GATE RELEASE)",
     "japanese_name": "KEI-MON KAI",
     "english_name": "VIEW GATE RELEASE",
     "type": "Hachimon Tonkou",
@@ -204,7 +204,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KYO-MON KAI",
+    "name": "KYO-MON KAI (WONDER GATE RELEASE)",
     "japanese_name": "KYO-MON KAI",
     "english_name": "WONDER GATE RELEASE",
     "type": "Hachimon Tonkou",
@@ -238,7 +238,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUUGYOU: RENGE HENSHOU",
+    "name": "SHUUGYOU: RENGE HENSHOU (TRAINING: THE LOTUS BLOOMS TWICE)",
     "japanese_name": "SHUUGYOU: RENGE HENSHOU",
     "english_name": "TRAINING: THE LOTUS BLOOMS TWICE",
     "type": "Training",
@@ -272,7 +272,7 @@
     "seal_slots": ""
   },
   {
-    "name": "DO RYU SEN",
+    "name": "DO RYU SEN (EARTH DRAGON FLASH)",
     "japanese_name": "DO RYU SEN",
     "english_name": "EARTH DRAGON FLASH",
     "type": "Taijutsu",
@@ -309,7 +309,7 @@
     "seal_slots": ""
   },
   {
-    "name": "HI RYU SEN",
+    "name": "HI RYU SEN (FLYING DRAGON FLASH)",
     "japanese_name": "HI RYU SEN",
     "english_name": "FLYING DRAGON FLASH",
     "type": "Taijutsu",
@@ -345,7 +345,7 @@
     "seal_slots": ""
   },
   {
-    "name": "HITEN MITSURUGI RYU: HIKEN - KUZU RYU SEN",
+    "name": "HITEN MITSURUGI RYU: HIKEN - KUZU RYU SEN (HITEN MITSURUGI STYLE: SECRET TECHNIQUE - NINE-HEADED DRAGON FLASH)",
     "japanese_name": "HITEN MITSURUGI RYU: HIKEN - KUZU RYU SEN",
     "english_name": "HITEN MITSURUGI STYLE: SECRET TECHNIQUE - NINE-HEADED DRAGON FLASH",
     "type": "Taijutsu",
@@ -381,7 +381,7 @@
     "seal_slots": ""
   },
   {
-    "name": "HITEN MITSURUGI RYU NO HIKEN: AMA KAKERU RYU NO HIRAMEKI",
+    "name": "HITEN MITSURUGI RYU NO HIKEN: AMA KAKERU RYU NO HIRAMEKI (HITEN MITSURUGI STYLE SUCCESSION TECHNIQUE: HEAVEN'S SOARING DRAGON FLASH)",
     "japanese_name": "HITEN MITSURUGI RYU NO HIKEN: AMA KAKERU RYU NO HIRAMEKI",
     "english_name": "HITEN MITSURUGI STYLE SUCCESSION TECHNIQUE: HEAVEN'S SOARING DRAGON FLASH",
     "type": "Taijutsu",
@@ -417,7 +417,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYU KAN SEN",
+    "name": "RYU KAN SEN (COILING DRAGON FLASH)",
     "japanese_name": "RYU KAN SEN",
     "english_name": "COILING DRAGON FLASH",
     "type": "Taijutsu",
@@ -453,7 +453,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYU KAN SEN KOGARASHI",
+    "name": "RYU KAN SEN KOGARASHI (WITHERING COILING DRAGON FLASH)",
     "japanese_name": "RYU KAN SEN KOGARASHI",
     "english_name": "WITHERING COILING DRAGON FLASH",
     "type": "Taijutsu",
@@ -489,7 +489,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYU KAN SEN TSUMUJI",
+    "name": "RYU KAN SEN TSUMUJI (COILING DRAGON SPINNING FLASH)",
     "japanese_name": "RYU KAN SEN TSUMUJI",
     "english_name": "COILING DRAGON SPINNING FLASH",
     "type": "Taijutsu",
@@ -525,7 +525,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYU MEI SEN",
+    "name": "RYU MEI SEN (DEAFENING DRAGON FLASH)",
     "japanese_name": "RYU MEI SEN",
     "english_name": "DEAFENING DRAGON FLASH",
     "type": "Taijutsu",
@@ -561,7 +561,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYU SHOU SEN",
+    "name": "RYU SHOU SEN (RISING DRAGON FLASH)",
     "japanese_name": "RYU SHOU SEN",
     "english_name": "RISING DRAGON FLASH",
     "type": "Taijutsu",
@@ -597,7 +597,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYU SOU SEN",
+    "name": "RYU SOU SEN (DOUBLE DRAGON FLASH)",
     "japanese_name": "RYU SOU SEN",
     "english_name": "DOUBLE DRAGON FLASH",
     "type": "Taijutsu",
@@ -633,7 +633,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYU SOU SEN GARAMI",
+    "name": "RYU SOU SEN GARAMI (DEADLY DOUBLE DRAGON FLASH)",
     "japanese_name": "RYU SOU SEN GARAMI",
     "english_name": "DEADLY DOUBLE DRAGON FLASH",
     "type": "Taijutsu",
@@ -669,7 +669,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYU TSUI SEN",
+    "name": "RYU TSUI SEN (DRAGON HAMMER FLASH)",
     "japanese_name": "RYU TSUI SEN",
     "english_name": "DRAGON HAMMER FLASH",
     "type": "Taijutsu",
@@ -705,7 +705,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYU TSUI SEN ZAN",
+    "name": "RYU TSUI SEN ZAN (SLAYING DRAGON HAMMER FLASH)",
     "japanese_name": "RYU TSUI SEN ZAN",
     "english_name": "SLAYING DRAGON HAMMER FLASH",
     "type": "Taijutsu",
@@ -741,7 +741,7 @@
     "seal_slots": ""
   },
   {
-    "name": "RYU TSUI SHOU SEN",
+    "name": "RYU TSUI SHOU SEN (RISING DRAGON HAMMER FLASH)",
     "japanese_name": "RYU TSUI SHOU SEN",
     "english_name": "RISING DRAGON HAMMER FLASH",
     "type": "Taijutsu",
@@ -778,7 +778,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SHI RYU SEN",
+    "name": "SHI RYU SEN (PIERCING DRAGON FLASH)",
     "japanese_name": "SHI RYU SEN",
     "english_name": "PIERCING DRAGON FLASH",
     "type": "Taijutsu",
@@ -814,7 +814,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SOU RYU SEN",
+    "name": "SOU RYU SEN (TWIN DRAGON FLASH)",
     "japanese_name": "SOU RYU SEN",
     "english_name": "TWIN DRAGON FLASH",
     "type": "Taijutsu",
@@ -850,7 +850,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SOU RYU SEN IKAZUCHI",
+    "name": "SOU RYU SEN IKAZUCHI (TWIN DRAGON THUNDER FLASH)",
     "japanese_name": "SOU RYU SEN IKAZUCHI",
     "english_name": "TWIN DRAGON THUNDER FLASH",
     "type": "Taijutsu",
@@ -886,7 +886,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KAGEHOUYOU NO JUTSU",
+    "name": "KAGEHOUYOU NO JUTSU (SHADOW EMBRACE TECHNIQUE)",
     "japanese_name": "KAGEHOUYOU NO JUTSU",
     "english_name": "SHADOW EMBRACE TECHNIQUE",
     "type": "Ninjutsu",
@@ -920,7 +920,7 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: KAGE NUI",
+    "name": "NINPOU: KAGE NUI (NINJA ART: SHADOW NEEDLES)",
     "japanese_name": "NINPOU: KAGE NUI",
     "english_name": "NINJA ART: SHADOW NEEDLES",
     "type": "Ninjutsu",
@@ -954,7 +954,7 @@
     "seal_slots": ""
   },
   {
-    "name": "ONIBUYOU",
+    "name": "ONIBUYOU (DEMON'S DANCE)",
     "japanese_name": "ONIBUYOU",
     "english_name": "DEMON'S DANCE",
     "type": "Ninjutsu",
@@ -988,7 +988,7 @@
     "seal_slots": ""
   },
   {
-    "name": "HI: FUUJIN RANBU",
+    "name": "HI: FUUJIN RANBU (RANGED: DUST DANCE)",
     "japanese_name": "HI: FUUJIN RANBU",
     "english_name": "RANGED: DUST DANCE",
     "type": "Taijutsu",
@@ -1024,7 +1024,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KEN: GURENKEN",
+    "name": "KEN: GURENKEN (FIST: RED LOTUS FIST)",
     "japanese_name": "KEN: GURENKEN",
     "english_name": "FIST: RED LOTUS FIST",
     "type": "Taijutsu",
@@ -1060,7 +1060,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KEN: RAIMEIKEN",
+    "name": "KEN: RAIMEIKEN (SWORD: LIGHTNING CUTTER)",
     "japanese_name": "KEN: RAIMEIKEN",
     "english_name": "SWORD: LIGHTNING CUTTER",
     "type": "Taijutsu",
@@ -1097,7 +1097,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KEN: RAIMEIKEN NI NO TACHI",
+    "name": "KEN: RAIMEIKEN NI NO TACHI (SWORD: LIGHTNING CUTTER SECOND STRIKE)",
     "japanese_name": "KEN: RAIMEIKEN NI NO TACHI",
     "english_name": "SWORD: LIGHTNING CUTTER SECOND STRIKE",
     "type": "Taijutsu",
@@ -1134,7 +1134,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KEN: ZANGANKEN",
+    "name": "KEN: ZANGANKEN (SWORD: STONE CUTTER)",
     "japanese_name": "KEN: ZANGANKEN",
     "english_name": "SWORD: STONE CUTTER",
     "type": "Taijutsu",
@@ -1170,7 +1170,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KEN: ZANGANKEN NI NO TACHI",
+    "name": "KEN: ZANGANKEN NI NO TACHI (SWORD: STONE CUTTER SECOND STRIKE)",
     "japanese_name": "KEN: ZANGANKEN NI NO TACHI",
     "english_name": "SWORD: STONE CUTTER SECOND STRIKE",
     "type": "Taijutsu",
@@ -1206,7 +1206,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KEN: ZANMAKEN",
+    "name": "KEN: ZANMAKEN (SWORD: DEMON SLAYING SWORD)",
     "japanese_name": "KEN: ZANMAKEN",
     "english_name": "SWORD: DEMON SLAYING SWORD",
     "type": "Taijutsu",
@@ -1243,7 +1243,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KEN: ZANMAKEN NI NO TACHI",
+    "name": "KEN: ZANMAKEN NI NO TACHI (SWORD: DEMON SLAYING SWORD SECOND STRIKE)",
     "japanese_name": "KEN: ZANMAKEN NI NO TACHI",
     "english_name": "SWORD: DEMON SLAYING SWORD SECOND STRIKE",
     "type": "Taijutsu",
@@ -1280,7 +1280,7 @@
     "seal_slots": ""
   },
   {
-    "name": "NAGEWAZA: UKIGUMO TSUMUJIISEN",
+    "name": "NAGEWAZA: UKIGUMO TSUMUJIISEN (GRAPPLE: FLOATING CLOUD TWISTING FLASH)",
     "japanese_name": "NAGEWAZA: UKIGUMO TSUMUJIISEN",
     "english_name": "GRAPPLE: FLOATING CLOUD TWISTING FLASH",
     "type": "Taijutsu",
@@ -1316,7 +1316,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEN: HYAKKARYOURAN",
+    "name": "SEN: HYAKKARYOURAN (FLASH: HUNDRED WARRING FLOWERS)",
     "japanese_name": "SEN: HYAKKARYOURAN",
     "english_name": "FLASH: HUNDRED WARRING FLOWERS",
     "type": "Taijutsu",
@@ -1352,7 +1352,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEN: JAKUZANKUUSEN",
+    "name": "SEN: JAKUZANKUUSEN (FLASH: WEAK SEVERING AIR FLASH)",
     "japanese_name": "SEN: JAKUZANKUUSEN",
     "english_name": "FLASH: WEAK SEVERING AIR FLASH",
     "type": "Taijutsu",
@@ -1388,7 +1388,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEN: KAKUSAN ZANKOUSEN",
+    "name": "SEN: KAKUSAN ZANKOUSEN (FLASH: SCATTERED SEVERING LIGHT FLASH)",
     "japanese_name": "SEN: KAKUSAN ZANKOUSEN",
     "english_name": "FLASH: SCATTERED SEVERING LIGHT FLASH",
     "type": "Taijutsu",
@@ -1425,7 +1425,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEN: ZANKOUSEN",
+    "name": "SEN: ZANKOUSEN (FLASH: SEVERING LIGHT FLASH)",
     "japanese_name": "SEN: ZANKOUSEN",
     "english_name": "FLASH: SEVERING LIGHT FLASH",
     "type": "Taijutsu",
@@ -1462,7 +1462,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEN: ZANKUUSEN",
+    "name": "SEN: ZANKUUSEN (FLASH: SEVERING AIR FLASH)",
     "japanese_name": "SEN: ZANKUUSEN",
     "english_name": "FLASH: SEVERING AIR FLASH",
     "type": "Taijutsu",
@@ -1498,7 +1498,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEN: ZANKUUSEN KAI",
+    "name": "SEN: ZANKUUSEN KAI (FLASH: REVISED SEVERING AIR FLASH)",
     "japanese_name": "SEN: ZANKUUSEN KAI",
     "english_name": "FLASH: REVISED SEVERING AIR FLASH",
     "type": "Taijutsu",
@@ -1534,7 +1534,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEN: ZANKUUSEN NI NO TACHI",
+    "name": "SEN: ZANKUUSEN NI NO TACHI (FLASH: SEVERING AIR FLASH SECOND STRIKE)",
     "japanese_name": "SEN: ZANKUUSEN NI NO TACHI",
     "english_name": "FLASH: SEVERING AIR FLASH SECOND STRIKE",
     "type": "Taijutsu",
@@ -1570,7 +1570,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEN: ZANMAKEN NI NO TACHI ISSEN",
+    "name": "SEN: ZANMAKEN NI NO TACHI ISSEN (FLASH: THOUSAND DEMON SLAYING SWORD SECOND STRIKE)",
     "japanese_name": "SEN: ZANMAKEN NI NO TACHI ISSEN",
     "english_name": "FLASH: THOUSAND DEMON SLAYING SWORD SECOND STRIKE",
     "type": "Taijutsu",
@@ -1607,7 +1607,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SEN: ZANTETSUSEN",
+    "name": "SEN: ZANTETSUSEN (FLASH: SEVERING STEEL FLASH)",
     "japanese_name": "SEN: ZANTETSUSEN",
     "english_name": "FLASH: SEVERING STEEL FLASH",
     "type": "Taijutsu",
@@ -1641,7 +1641,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINMEI RYU KESSEN OUGI: SHIN RAIKOUKEN",
+    "name": "SHINMEI RYU KESSEN OUGI: SHIN RAIKOUKEN (VOICE OF HEAVEN STYLE ABSOLUTE FIGHTING SKILL: TRUE LIGHTNING SLASH)",
     "japanese_name": "SHINMEI RYU KESSEN OUGI: SHIN RAIKOUKEN",
     "english_name": "VOICE OF HEAVEN STYLE ABSOLUTE FIGHTING SKILL: TRUE LIGHTNING SLASH",
     "type": "Taijutsu",
@@ -1678,7 +1678,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINMEI RYU OUGI: SEN - MESSETSU ZANKUU ZANMASEN",
+    "name": "SHINMEI RYU OUGI: SEN - MESSETSU ZANKUU ZANMASEN (VOICE OF HEAVEN STYLE SECRET SKILL: FLASH - DEMON CRUSHING AIR VOID FLASH)",
     "japanese_name": "SHINMEI RYU OUGI: SEN - MESSETSU ZANKUU ZANMASEN",
     "english_name": "VOICE OF HEAVEN STYLE SECRET SKILL: FLASH - DEMON CRUSHING AIR VOID FLASH",
     "type": "Taijutsu",
@@ -1716,7 +1716,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SHOU: ZANKUUSHOU",
+    "name": "SHOU: ZANKUUSHOU (PALM: CRUSHING AIR PALM)",
     "japanese_name": "SHOU: ZANKUUSHOU",
     "english_name": "PALM: CRUSHING AIR PALM",
     "type": "Taijutsu",
@@ -1753,7 +1753,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SHOU: ZANKUUSHOU SAN",
+    "name": "SHOU: ZANKUUSHOU SAN (PALM: SCATTERED CRUSHING AIR PALM)",
     "japanese_name": "SHOU: ZANKUUSHOU SAN",
     "english_name": "PALM: SCATTERED CRUSHING AIR PALM",
     "type": "Taijutsu",
@@ -1790,7 +1790,7 @@
     "seal_slots": ""
   },
   {
-    "name": "SHOU: ZANMASHOU NI NO TACHI",
+    "name": "SHOU: ZANMASHOU NI NO TACHI (PALM: DEMON CRUSHING PALM SECOND STRIKE)",
     "japanese_name": "SHOU: ZANMASHOU NI NO TACHI",
     "english_name": "PALM: DEMON CRUSHING PALM SECOND STRIKE",
     "type": "Taijutsu",
@@ -1824,7 +1824,7 @@
     "seal_slots": ""
   },
   {
-    "name": "ZAN: HIENBATTOU KASUMIKIRI",
+    "name": "ZAN: HIENBATTOU KASUMIKIRI (SLASH: FLYING SPARROW MIST CUT)",
     "japanese_name": "ZAN: HIENBATTOU KASUMIKIRI",
     "english_name": "SLASH: FLYING SPARROW MIST CUT",
     "type": "Taijutsu",
@@ -1860,7 +1860,7 @@
     "seal_slots": ""
   },
   {
-    "name": "ZAN: HYAKURETSU OUKAZAN",
+    "name": "ZAN: HYAKURETSU OUKAZAN (SLASH: HUNDRED RAGING CHERRY BLOSSOMS STRIKE)",
     "japanese_name": "ZAN: HYAKURETSU OUKAZAN",
     "english_name": "SLASH: HUNDRED RAGING CHERRY BLOSSOMS STRIKE",
     "type": "Taijutsu",
@@ -1896,7 +1896,7 @@
     "seal_slots": ""
   },
   {
-    "name": "ZAN: RYUUHAZAN",
+    "name": "ZAN: RYUUHAZAN (SLASH: DRAGON WAVE SLASH)",
     "japanese_name": "ZAN: RYUUHAZAN",
     "english_name": "SLASH: DRAGON WAVE SLASH",
     "type": "Taijutsu",
@@ -1932,7 +1932,7 @@
     "seal_slots": ""
   },
   {
-    "name": "ZAN: SAMIDAREKIRI",
+    "name": "ZAN: SAMIDAREKIRI (SLASH: MAY RAIN STRIKE)",
     "japanese_name": "ZAN: SAMIDAREKIRI",
     "english_name": "SLASH: MAY RAIN STRIKE",
     "type": "Taijutsu",

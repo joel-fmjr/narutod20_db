@@ -1,6 +1,6 @@
 [
   {
-    "name": "ISHI BUNSHIN NO JUTSU",
+    "name": "ISHI BUNSHIN NO JUTSU (STONE REPLICATION TECHNIQUE)",
     "japanese_name": "ISHI BUNSHIN NO JUTSU",
     "english_name": "STONE REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
@@ -37,7 +37,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KAGE BUNSHIN NO JUTSU",
+    "name": "KAGE BUNSHIN NO JUTSU (SHADOW REPLICATION TECHNIQUE)",
     "japanese_name": "KAGE BUNSHIN NO JUTSU",
     "english_name": "SHADOW REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
@@ -73,7 +73,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KASUMI BUNSHIN NO JUTSU",
+    "name": "KASUMI BUNSHIN NO JUTSU (MIST REPLICATION TECHNIQUE)",
     "japanese_name": "KASUMI BUNSHIN NO JUTSU",
     "english_name": "MIST REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
@@ -110,7 +110,7 @@
     "seal_slots": ""
   },
   {
-    "name": "KUU BUNSHIN NO HAETORI",
+    "name": "KUU BUNSHIN NO HAETORI (VOID REPLICATION DEATH TRAP)",
     "japanese_name": "KUU BUNSHIN NO HAETORI",
     "english_name": "VOID REPLICATION DEATH TRAP",
     "type": "Ninjutsu",
@@ -146,7 +146,7 @@
     "seal_slots": ""
   },
   {
-    "name": "MIZU BUNSHIN NO JUTSU",
+    "name": "MIZU BUNSHIN NO JUTSU (WATER REPLICATION TECHNIQUE)",
     "japanese_name": "MIZU BUNSHIN NO JUTSU",
     "english_name": "WATER REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
@@ -183,7 +183,7 @@
     "seal_slots": ""
   },
   {
-    "name": "TAJUU KAGE BUNSHIN NO JUTSU",
+    "name": "TAJUU KAGE BUNSHIN NO JUTSU (MULTIPLE SHADOW REPLICATION TECHNIQUE)",
     "japanese_name": "TAJUU KAGE BUNSHIN NO JUTSU",
     "english_name": "MULTIPLE SHADOW REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
@@ -219,7 +219,7 @@
     "seal_slots": ""
   },
   {
-    "name": "YUKI BUNSHIN NO JUTSU",
+    "name": "YUKI BUNSHIN NO JUTSU (SNOW REPLICATION TECHNIQUE)",
     "japanese_name": "YUKI BUNSHIN NO JUTSU",
     "english_name": "SNOW REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
