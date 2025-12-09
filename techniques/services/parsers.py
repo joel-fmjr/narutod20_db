@@ -293,6 +293,8 @@ class BaseTechniqueParser(ABC):
             for i in range(description_start_idx, len(lines)):
                 line = lines[i]  # Keep original line with whitespace
                 stripped_line = line.strip()
+                # Normalize en-dashes for special section detection
+                normalized_line = stripped_line.replace('–', '-')
 
                 # Stop at special sections
                 special_sections = [
@@ -305,11 +307,11 @@ class BaseTechniqueParser(ABC):
                     'XP Cost -',
                     'Seal Slots:',
                 ]
-                if any(stripped_line.startswith(sec) for sec in special_sections):
+                if any(normalized_line.startswith(sec) for sec in special_sections):
                     break
 
                 # Stop at next technique header
-                if stripped_line.startswith('##'):
+                if normalized_line.startswith('##'):
                     break
 
                 # Handle blank lines for paragraph separation
@@ -349,9 +351,12 @@ class BaseTechniqueParser(ABC):
         section_lines = []
 
         for i, line in enumerate(lines):
-            if line.strip().startswith(section_prefix):
+            # Normalize en-dashes (–) to regular hyphens (-) for comparison
+            normalized_line = line.strip().replace('–', '-')
+            if normalized_line.startswith(section_prefix):
                 # Add first line without the prefix
-                first_line = line.strip()[len(section_prefix) :].strip()
+                # Use normalized line to extract content after prefix
+                first_line = normalized_line[len(section_prefix) :].strip()
                 if first_line:
                     section_lines.append(first_line)
 
@@ -362,11 +367,13 @@ class BaseTechniqueParser(ABC):
                 while j < len(lines):
                     next_line = lines[j]
                     stripped_next_line = next_line.strip()
+                    # Normalize en-dashes for stop section detection too
+                    normalized_next_line = stripped_next_line.replace('–', '-')
 
                     # Stop at special sections or next technique
-                    if any(stripped_next_line.startswith(sec) for sec in stop_sections):
+                    if any(normalized_next_line.startswith(sec) for sec in stop_sections):
                         break
-                    if stripped_next_line.startswith('##'):
+                    if normalized_next_line.startswith('##'):
                         break
 
                     # Handle blank lines for paragraph separation
