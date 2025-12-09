@@ -100,7 +100,9 @@ class Technique(models.Model):
     perform_dc = models.IntegerField(default=0)
     time = models.CharField(max_length=100, blank=True)
     components = models.CharField(max_length=100, blank=True)
-    range_value = models.CharField(max_length=100, blank=True, db_column='range')
+    range_value = models.CharField(
+        max_length=100, blank=True, db_column='range'
+    )
     target = models.CharField(max_length=255, blank=True)
     area = models.CharField(max_length=255, blank=True)
     effect = models.CharField(max_length=255, blank=True)

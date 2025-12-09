@@ -105,11 +105,13 @@ class BaseTechniqueParser(ABC):
         Returns:
             Tuple of (stats_text, stats_start_idx)
         """
-        stats_text = ""
+        stats_text = ''
         stats_start_idx = -1
 
         for i, line in enumerate(lines):
-            if line.strip().startswith('Rank:') or line.strip().startswith('Rank '):
+            if line.strip().startswith('Rank:') or line.strip().startswith(
+                'Rank '
+            ):
                 stats_start_idx = i
                 stats_text = line.strip()
 
@@ -136,9 +138,18 @@ class BaseTechniqueParser(ABC):
                     blank_line_count = 0
 
                     stat_keywords = [
-                        'Range:', 'Target:', 'Duration:', 'Save:', 'Cost:',
-                        'Time:', 'Components:', 'Perform:', 'Learn DC:',
-                        'Area:', 'Effect:', 'CR:'
+                        'Range:',
+                        'Target:',
+                        'Duration:',
+                        'Save:',
+                        'Cost:',
+                        'Time:',
+                        'Components:',
+                        'Perform:',
+                        'Learn DC:',
+                        'Area:',
+                        'Effect:',
+                        'CR:',
                     ]
                     if any(keyword in next_line for keyword in stat_keywords):
                         stats_text += ' ' + next_line
@@ -173,7 +184,9 @@ class BaseTechniqueParser(ABC):
         if learn_dc_match:
             stats['learn_dc'] = int(learn_dc_match.group(1))
 
-        learn_succ_match = re.search(r'Learn DC:.*?(\d+)\s+s[eu]cc?ess(?:es)?', stats_text)
+        learn_succ_match = re.search(
+            r'Learn DC:.*?(\d+)\s+s[eu]cc?ess(?:es)?', stats_text
+        )
         if learn_succ_match:
             stats['learn_successes'] = int(learn_succ_match.group(1))
 
@@ -218,7 +231,7 @@ class BaseTechniqueParser(ABC):
             range_details = {
                 'Close': ' (10 ft. + 5 ft./2 levels)',
                 'Medium': ' (20 ft. + 10 ft./2 levels)',
-                'Long': ' (30 ft. + 15 ft./2 levels)'
+                'Long': ' (30 ft. + 15 ft./2 levels)',
             }
 
             for range_type, detail in range_details.items():
@@ -228,7 +241,9 @@ class BaseTechniqueParser(ABC):
 
         return stats
 
-    def extract_description(self, lines: List[str], type_line_idx: int, stats_start_idx: int) -> Optional[str]:
+    def extract_description(
+        self, lines: List[str], type_line_idx: int, stats_start_idx: int
+    ) -> Optional[str]:
         """
         Extract description from technique lines.
 
@@ -241,20 +256,33 @@ class BaseTechniqueParser(ABC):
             Description text or None
         """
         description_lines = []
-        description_start_idx = stats_start_idx + 1 if stats_start_idx >= 0 else type_line_idx + 1
+        description_start_idx = (
+            stats_start_idx + 1 if stats_start_idx >= 0 else type_line_idx + 1
+        )
 
         if description_start_idx > 0:
             # Skip blank lines AND any remaining stat lines after stats_start_idx
             stat_keywords = [
-                'Range:', 'Target:', 'Duration:', 'Save:', 'Cost:',
-                'Time:', 'Components:', 'Perform:', 'Learn DC:',
-                'Area:', 'Effect:', 'CR:'
+                'Range:',
+                'Target:',
+                'Duration:',
+                'Save:',
+                'Cost:',
+                'Time:',
+                'Components:',
+                'Perform:',
+                'Learn DC:',
+                'Area:',
+                'Effect:',
+                'CR:',
             ]
 
             while description_start_idx < len(lines):
                 line = lines[description_start_idx].strip()
                 # Skip blank lines or stat continuation lines
-                if not line or any(keyword in line for keyword in stat_keywords):
+                if not line or any(
+                    keyword in line for keyword in stat_keywords
+                ):
                     description_start_idx += 1
                 else:
                     break
@@ -264,9 +292,14 @@ class BaseTechniqueParser(ABC):
 
                 # Stop at special sections
                 special_sections = [
-                    'Mastery -', 'Material Focus -', 'Empower -',
-                    'Defensive Maneuver', 'Expendable Component',
-                    'Scribe -', 'XP Cost -', 'Seal Slots:'
+                    'Mastery -',
+                    'Material Focus -',
+                    'Empower -',
+                    'Defensive Maneuver',
+                    'Expendable Component',
+                    'Scribe -',
+                    'XP Cost -',
+                    'Seal Slots:',
                 ]
                 if any(line.startswith(sec) for sec in special_sections):
                     break
@@ -278,7 +311,9 @@ class BaseTechniqueParser(ABC):
             return ' '.join(description_lines)
         return None
 
-    def extract_special_section(self, lines: List[str], section_prefix: str, stop_sections: List[str]) -> Optional[str]:
+    def extract_special_section(
+        self, lines: List[str], section_prefix: str, stop_sections: List[str]
+    ) -> Optional[str]:
         """
         Extract a special section (Mastery, Empower, etc.) from technique lines.
 
@@ -294,7 +329,9 @@ class BaseTechniqueParser(ABC):
 
         for i, line in enumerate(lines):
             if line.strip().startswith(section_prefix):
-                section_lines.append(line.strip()[len(section_prefix):].strip())
+                section_lines.append(
+                    line.strip()[len(section_prefix) :].strip()
+                )
 
                 # Continue collecting section lines
                 j = i + 1
@@ -379,7 +416,9 @@ class BaseTechniqueParser(ABC):
         if descriptors:
             all_descriptors = []
             for descriptor_group in descriptors:
-                all_descriptors.extend([d.strip() for d in descriptor_group.split(',')])
+                all_descriptors.extend(
+                    [d.strip() for d in descriptor_group.split(',')]
+                )
             return all_descriptors
         return []
 
@@ -391,12 +430,12 @@ class BaseTechniqueParser(ABC):
             techniques: List of parsed techniques
         """
         if not techniques:
-            print("No techniques to analyze.")
+            print('No techniques to analyze.')
             return
 
-        print("\n" + "="*70)
-        print("STATISTICS")
-        print("="*70)
+        print('\n' + '=' * 70)
+        print('STATISTICS')
+        print('=' * 70)
 
         # Count field coverage
         field_counts = {}
@@ -405,28 +444,54 @@ class BaseTechniqueParser(ABC):
                 if value and value != '' and value != []:
                     field_counts[key] = field_counts.get(key, 0) + 1
 
-        print("\nField coverage (non-empty values):")
+        print('\nField coverage (non-empty values):')
         important_fields = [
-            'subtype', 'descriptors', 'learn_successes', 'perform',
-            'mastery', 'material_focus', 'empower', 'description',
-            'effect', 'cr', 'defensive_maneuver', 'requires',
-            'expendable_component', 'scribe', 'xp_cost', 'seal_slots'
+            'subtype',
+            'descriptors',
+            'learn_successes',
+            'perform',
+            'mastery',
+            'material_focus',
+            'empower',
+            'description',
+            'effect',
+            'cr',
+            'defensive_maneuver',
+            'requires',
+            'expendable_component',
+            'scribe',
+            'xp_cost',
+            'seal_slots',
         ]
         for field in important_fields:
             count = field_counts.get(field, 0)
             percentage = (count / len(techniques)) * 100
-            print(f"  {field:25s}: {count:3d}/{len(techniques)} ({percentage:5.1f}%)")
+            print(
+                f'  {field:25s}: {count:3d}/{len(techniques)} ({percentage:5.1f}%)'
+            )
 
         # Sample technique
-        print("\n" + "="*70)
-        print("Sample technique: " + techniques[0]['name'])
-        print("="*70)
+        print('\n' + '=' * 70)
+        print('Sample technique: ' + techniques[0]['name'])
+        print('=' * 70)
         sample = techniques[0]
         display_fields = [
-            'name', 'type', 'subtype', 'rank', 'complexity',
-            'learn_dc', 'learn_successes', 'perform', 'perform_dc',
-            'time', 'components', 'cost', 'descriptors', 'effect', 'cr'
+            'name',
+            'type',
+            'subtype',
+            'rank',
+            'complexity',
+            'learn_dc',
+            'learn_successes',
+            'perform',
+            'perform_dc',
+            'time',
+            'components',
+            'cost',
+            'descriptors',
+            'effect',
+            'cr',
         ]
         for key in display_fields:
             if key in sample and sample[key]:
-                print(f"  {key:18s}: {sample[key]}")
+                print(f'  {key:18s}: {sample[key]}')

@@ -43,15 +43,17 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
                 continue
 
             # Parse technique name to extract Japanese and English names
-            full_name, japanese_name, english_name = self.parse_technique_name(lines[0])
+            full_name, japanese_name, english_name = self.parse_technique_name(
+                lines[0]
+            )
             technique_data = {
                 'name': full_name,
                 'japanese_name': japanese_name,
-                'english_name': english_name
+                'english_name': english_name,
             }
 
             # Find type line - first non-empty line after name
-            type_line = ""
+            type_line = ''
             type_line_idx = -1
             is_reference_technique = False
 
@@ -72,7 +74,9 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
 
             if type_line and not is_reference_technique:
                 self._parse_type_line(type_line, technique_data)
-                technique_data['descriptors'] = self.extract_descriptors(type_line)
+                technique_data['descriptors'] = self.extract_descriptors(
+                    type_line
+                )
 
             # Extract stats
             stats_text, stats_start_idx = self.extract_stats(lines)
@@ -90,9 +94,15 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
 
             # Extract special sections
             stop_sections = [
-                '##', 'Material Focus -', 'Empower -', 'Mastery -',
-                'Defensive Maneuver', 'Expendable Component',
-                'Scribe -', 'XP Cost -', 'Seal Slots:'
+                '##',
+                'Material Focus -',
+                'Empower -',
+                'Mastery -',
+                'Defensive Maneuver',
+                'Expendable Component',
+                'Scribe -',
+                'XP Cost -',
+                'Seal Slots:',
             ]
 
             mastery = self.extract_special_section(
@@ -116,31 +126,33 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
             # Material Focus
             for line in lines:
                 if line.strip().startswith('Material Focus -'):
-                    technique_data['material_focus'] = (
-                        line.strip()[len('Material Focus -'):].strip()
-                    )
+                    technique_data['material_focus'] = line.strip()[
+                        len('Material Focus -') :
+                    ].strip()
                     break
-            
+
             # Scribe
             for line in lines:
                 if line.strip().startswith('Scribe -'):
-                    technique_data['scribe'] = (
-                        line.strip()[len('Scribe -'):].strip()
-                    )
+                    technique_data['scribe'] = line.strip()[
+                        len('Scribe -') :
+                    ].strip()
                     break
 
             # Seal Slots
             for line in lines:
                 if line.strip().startswith('Seal Slots:'):
-                    technique_data['seal_slots'] = (
-                        line.strip()[len('Seal Slots:'):].strip()
-                    )
+                    technique_data['seal_slots'] = line.strip()[
+                        len('Seal Slots:') :
+                    ].strip()
                     break
 
             # Use uppercase name as key
             techniques[full_name.upper()] = technique_data
 
-        print(f"Parsed {len(techniques)} {self.technique_type} techniques from markdown")
+        print(
+            f'Parsed {len(techniques)} {self.technique_type} techniques from markdown'
+        )
         return techniques
 
     def _parse_type_line(self, type_line: str, technique_data: Dict):
@@ -183,9 +195,9 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
                 # Extract requires clause if present
                 for part in parts[1:]:
                     if part.startswith('Requires'):
-                        technique_data['requires'] = (
-                            part.replace('Requires', '').strip()
-                        )
+                        technique_data['requires'] = part.replace(
+                            'Requires', ''
+                        ).strip()
 
     def _create_technique_dict(self, md_data: Dict) -> Dict:
         """
@@ -200,9 +212,9 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
         """
         # Get base dictionary
         technique = super()._create_technique_dict(md_data)
-        
+
         # Override type if present in parsed data
         if 'type' in md_data:
             technique['type'] = md_data['type']
-            
+
         return technique

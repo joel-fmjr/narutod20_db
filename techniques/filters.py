@@ -1,8 +1,8 @@
-from django.db.models import Case, When, IntegerField
+from django.db.models import Case, IntegerField, When
 from django_filters import rest_framework as filters
 from rest_framework.filters import OrderingFilter
-from .models import Technique
 
+from .models import Technique
 
 # Complexity mapping: E < D < C < B < A < S < SS
 COMPLEXITY_ORDER = {
@@ -23,7 +23,9 @@ class TechniqueFilter(filters.FilterSet):
     search = filters.CharFilter(method='filter_search')
 
     # Type and subtype (exact, case-insensitive)
-    type = filters.CharFilter(field_name='technique_type', lookup_expr='iexact')
+    type = filters.CharFilter(
+        field_name='technique_type', lookup_expr='iexact'
+    )
     subtype = filters.CharFilter(field_name='subtype', lookup_expr='iexact')
 
     # Rank filters (exact, min, max)
@@ -32,7 +34,9 @@ class TechniqueFilter(filters.FilterSet):
     rank_max = filters.NumberFilter(field_name='rank', lookup_expr='lte')
 
     # Complexity filters (exact, min, max) - custom logic for letter ordering
-    complexity = filters.CharFilter(field_name='complexity', lookup_expr='iexact')
+    complexity = filters.CharFilter(
+        field_name='complexity', lookup_expr='iexact'
+    )
     complexity_min = filters.CharFilter(method='filter_complexity_min')
     complexity_max = filters.CharFilter(method='filter_complexity_max')
 
@@ -93,7 +97,7 @@ class TechniqueFilter(filters.FilterSet):
         try:
             cost_value = float(value)
             return queryset.extra(
-                where=["CAST(cost AS REAL) = %s"], params=[cost_value]
+                where=['CAST(cost AS REAL) = %s'], params=[cost_value]
             )
         except (ValueError, TypeError):
             return queryset.none()
@@ -106,7 +110,7 @@ class TechniqueFilter(filters.FilterSet):
         try:
             cost_value = float(value)
             return queryset.extra(
-                where=["CAST(cost AS REAL) >= %s"], params=[cost_value]
+                where=['CAST(cost AS REAL) >= %s'], params=[cost_value]
             )
         except (ValueError, TypeError):
             return queryset.none()
@@ -119,7 +123,7 @@ class TechniqueFilter(filters.FilterSet):
         try:
             cost_value = float(value)
             return queryset.extra(
-                where=["CAST(cost AS REAL) <= %s"], params=[cost_value]
+                where=['CAST(cost AS REAL) <= %s'], params=[cost_value]
             )
         except (ValueError, TypeError):
             return queryset.none()

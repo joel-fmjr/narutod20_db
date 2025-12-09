@@ -7,36 +7,75 @@ class Migration(migrations.Migration):
 
     initial = True
 
-    dependencies = [
-    ]
+    dependencies = []
 
     operations = [
         migrations.CreateModel(
             name='Technique',
             fields=[
-                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                (
+                    'id',
+                    models.BigAutoField(
+                        auto_created=True,
+                        primary_key=True,
+                        serialize=False,
+                        verbose_name='ID',
+                    ),
+                ),
                 ('name', models.CharField(max_length=255, unique=True)),
-                ('japanese_name', models.CharField(blank=True, max_length=255)),
+                (
+                    'japanese_name',
+                    models.CharField(blank=True, max_length=255),
+                ),
                 ('english_name', models.CharField(blank=True, max_length=255)),
-                ('technique_type', models.CharField(blank=True, db_column='type', db_index=True, max_length=100)),
-                ('subtype', models.CharField(blank=True, db_index=True, max_length=100)),
+                (
+                    'technique_type',
+                    models.CharField(
+                        blank=True,
+                        db_column='type',
+                        db_index=True,
+                        max_length=100,
+                    ),
+                ),
+                (
+                    'subtype',
+                    models.CharField(
+                        blank=True, db_index=True, max_length=100
+                    ),
+                ),
                 ('tags', models.JSONField(blank=True, default=list)),
                 ('requirements', models.TextField(blank=True)),
                 ('rank_number', models.IntegerField(db_index=True, default=0)),
-                ('rank_letter', models.CharField(blank=True, db_index=True, max_length=1)),
+                (
+                    'rank_letter',
+                    models.CharField(blank=True, db_index=True, max_length=1),
+                ),
                 ('learn_dc', models.IntegerField(default=0)),
                 ('learn_successes', models.IntegerField(default=0)),
                 ('perform_requirement', models.IntegerField(default=0)),
                 ('perform_dc', models.IntegerField(default=0)),
                 ('time', models.CharField(blank=True, max_length=100)),
                 ('components', models.CharField(blank=True, max_length=100)),
-                ('range_value', models.CharField(blank=True, db_column='range', max_length=100)),
+                (
+                    'range_value',
+                    models.CharField(
+                        blank=True, db_column='range', max_length=100
+                    ),
+                ),
                 ('target', models.CharField(blank=True, max_length=255)),
                 ('area', models.CharField(blank=True, max_length=255)),
                 ('effect', models.CharField(blank=True, max_length=255)),
                 ('duration', models.CharField(blank=True, max_length=255)),
-                ('save_value', models.CharField(blank=True, db_column='save', max_length=100)),
-                ('chakra_resistance', models.CharField(blank=True, max_length=10)),
+                (
+                    'save_value',
+                    models.CharField(
+                        blank=True, db_column='save', max_length=100
+                    ),
+                ),
+                (
+                    'chakra_resistance',
+                    models.CharField(blank=True, max_length=10),
+                ),
                 ('cost', models.CharField(blank=True, max_length=50)),
                 ('description', models.TextField(blank=True)),
                 ('mastery', models.TextField(blank=True)),

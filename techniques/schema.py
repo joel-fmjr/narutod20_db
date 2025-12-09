@@ -4,22 +4,21 @@ OpenAPI schema configuration for Technique API endpoints.
 Separates API documentation from view logic for cleaner code.
 """
 
+from drf_spectacular.types import OpenApiTypes
 from drf_spectacular.utils import (
-    extend_schema,
-    extend_schema_view,
     OpenApiParameter,
     OpenApiResponse,
+    extend_schema,
+    extend_schema_view,
 )
-from drf_spectacular.types import OpenApiTypes
-
 
 # ViewSet-level schema configuration
 technique_viewset_schema = extend_schema_view(
     list=extend_schema(
-        summary="List techniques",
+        summary='List techniques',
         description=(
-            "List all Naruto D20 techniques with filtering, ordering, "
-            "and pagination support."
+            'List all Naruto D20 techniques with filtering, ordering, '
+            'and pagination support.'
         ),
         parameters=[
             OpenApiParameter(
@@ -79,22 +78,22 @@ technique_viewset_schema = extend_schema_view(
         ],
     ),
     retrieve=extend_schema(
-        summary="Retrieve technique",
-        description="Get detailed information about a specific technique by ID.",
+        summary='Retrieve technique',
+        description='Get detailed information about a specific technique by ID.',
     ),
 )
 
 
 # Custom action schema configuration
 filter_options_schema = extend_schema(
-    summary="Get filter options",
+    summary='Get filter options',
     description=(
-        "Returns all available filter options for building "
-        "dynamic filter dropdowns."
+        'Returns all available filter options for building '
+        'dynamic filter dropdowns.'
     ),
     responses={
         200: OpenApiResponse(
-            description="Filter options",
+            description='Filter options',
             response={
                 'type': 'object',
                 'properties': {

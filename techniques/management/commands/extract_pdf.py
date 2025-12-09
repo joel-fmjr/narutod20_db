@@ -3,9 +3,10 @@ Django management command to extract techniques from PDF using docling.
 """
 
 import os
-from django.core.management.base import BaseCommand, CommandError
-from techniques.services.pdf_extractor import PDFExtractor
 
+from django.core.management.base import BaseCommand, CommandError
+
+from techniques.services.pdf_extractor import PDFExtractor
 
 # Page ranges for different technique types
 TECHNIQUE_PAGE_RANGES = {
@@ -23,6 +24,7 @@ TECHNIQUE_PAGE_RANGES = {
     'clone_techniques': (307, 310),
 }
 
+
 class Command(BaseCommand):
     """Extract technique data from PDF using docling."""
 
@@ -34,27 +36,25 @@ class Command(BaseCommand):
             type=str,
             nargs='?',
             default='data_sources/pdf/narutod20_redux.pdf',
-            help='Path to PDF file (default: data_sources/pdf/narutod20_redux.pdf)'
+            help='Path to PDF file (default: data_sources/pdf/narutod20_redux.pdf)',
         )
         parser.add_argument(
             '--type',
             type=str,
-            help=f'Extract specific technique type: {", ".join(TECHNIQUE_PAGE_RANGES.keys())}'
+            help=f'Extract specific technique type: {", ".join(TECHNIQUE_PAGE_RANGES.keys())}',
         )
         parser.add_argument(
             '--pages',
             type=str,
-            help='Page range to extract (format: START-END, e.g., 104-105)'
+            help='Page range to extract (format: START-END, e.g., 104-105)',
         )
         parser.add_argument(
             '--output',
             type=str,
-            help='Output file path (default: data_sources/extracted/techniques_TYPE_extracted.md)'
+            help='Output file path (default: data_sources/extracted/techniques_TYPE_extracted.md)',
         )
         parser.add_argument(
-            '--all',
-            action='store_true',
-            help='Extract all technique types'
+            '--all', action='store_true', help='Extract all technique types'
         )
 
     def handle(self, *args, **options):
@@ -70,7 +70,9 @@ class Command(BaseCommand):
 
         # Extract all types
         if extract_all:
-            self.stdout.write(self.style.SUCCESS('Extracting all technique types...'))
+            self.stdout.write(
+                self.style.SUCCESS('Extracting all technique types...')
+            )
             for tech_type in TECHNIQUE_PAGE_RANGES.keys():
                 if tech_type == 'types_and_subtypes':
                     continue
@@ -84,7 +86,9 @@ class Command(BaseCommand):
 
         # Extract specific type
         if technique_type:
-            self._extract_type(extractor, pdf_path, technique_type, output_path)
+            self._extract_type(
+                extractor, pdf_path, technique_type, output_path
+            )
             return
 
         # Extract custom page range
@@ -95,12 +99,16 @@ class Command(BaseCommand):
             try:
                 start, end = map(int, pages.split('-'))
             except ValueError:
-                raise CommandError('Invalid page range format. Use: START-END (e.g., 104-105)')
+                raise CommandError(
+                    'Invalid page range format. Use: START-END (e.g., 104-105)'
+                )
 
             try:
                 extractor.extract_pages(pdf_path, output_path, start, end)
                 self.stdout.write(
-                    self.style.SUCCESS(f'Extracted pages {start}-{end} to {output_path}')
+                    self.style.SUCCESS(
+                        f'Extracted pages {start}-{end} to {output_path}'
+                    )
                 )
             except FileNotFoundError as e:
                 raise CommandError(str(e))
@@ -117,7 +125,7 @@ class Command(BaseCommand):
         extractor: PDFExtractor,
         pdf_path: str,
         technique_type: str,
-        output_path: str = None
+        output_path: str = None,
     ):
         """
         Extract a specific technique type.
@@ -139,8 +147,7 @@ class Command(BaseCommand):
             output_dir = 'data_sources/extracted'
             os.makedirs(output_dir, exist_ok=True)
             output_path = os.path.join(
-                output_dir,
-                f'techniques_{technique_type.lower()}_extracted.md'
+                output_dir, f'techniques_{technique_type.lower()}_extracted.md'
             )
 
         try:
@@ -148,7 +155,7 @@ class Command(BaseCommand):
                 pdf_path,
                 technique_type,
                 os.path.dirname(output_path),
-                TECHNIQUE_PAGE_RANGES
+                TECHNIQUE_PAGE_RANGES,
             )
             self.stdout.write(
                 self.style.SUCCESS(

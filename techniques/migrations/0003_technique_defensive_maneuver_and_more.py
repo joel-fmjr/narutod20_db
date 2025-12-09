@@ -6,7 +6,10 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ('techniques', '0002_rename_rank_letter_technique_complexity_and_more'),
+        (
+            'techniques',
+            '0002_rename_rank_letter_technique_complexity_and_more',
+        ),
     ]
 
     operations = [

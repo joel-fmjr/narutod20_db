@@ -1,5 +1,6 @@
-from django.urls import path, include
+from django.urls import include, path
 from rest_framework.routers import DefaultRouter
+
 from . import views
 
 app_name = 'techniques'
@@ -13,5 +14,9 @@ urlpatterns = [
     path('api/', include(router.urls)),
     # Legacy endpoints (backward compatibility)
     path('', views.TechniqueListView.as_view(), name='list'),
-    path('api/technique/<int:technique_id>/', views.TechniqueDetailView.as_view(), name='detail'),
+    path(
+        'api/technique/<int:technique_id>/',
+        views.TechniqueDetailView.as_view(),
+        name='detail',
+    ),
 ]

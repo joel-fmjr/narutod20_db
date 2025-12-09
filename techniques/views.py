@@ -1,15 +1,16 @@
-from django.views.generic import ListView
-from django.views import View
 from django.http import JsonResponse
 from django.shortcuts import get_object_or_404
+from django.views import View
+from django.views.generic import ListView
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework import viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
-from .models import Technique
-from .serializers import TechniqueSerializer, TechniqueListSerializer
+
 from .filters import TechniqueFilter, TechniqueOrderingFilter
-from .schema import technique_viewset_schema, filter_options_schema
+from .models import Technique
+from .schema import filter_options_schema, technique_viewset_schema
+from .serializers import TechniqueListSerializer, TechniqueSerializer
 
 
 class TechniqueListView(ListView):
@@ -54,7 +55,9 @@ class TechniqueListView(ListView):
             queryset = queryset.by_complexity(complexity)
         elif complexity_min and complexity_max:
             # For letter grades, we need to handle ordering properly
-            queryset = queryset.filter(complexity__gte=complexity_max, complexity__lte=complexity_min)
+            queryset = queryset.filter(
+                complexity__gte=complexity_max, complexity__lte=complexity_min
+            )
         elif complexity_min:
             queryset = queryset.filter(complexity__lte=complexity_min)
         elif complexity_max:
@@ -69,7 +72,15 @@ class TechniqueListView(ListView):
         order_by = self.request.GET.get('order_by', 'name')
         direction = self.request.GET.get('direction', 'asc')
 
-        valid_order_fields = ['name', 'type', 'subtype', 'rank', 'complexity', 'cost', 'learn_dc']
+        valid_order_fields = [
+            'name',
+            'type',
+            'subtype',
+            'rank',
+            'complexity',
+            'cost',
+            'learn_dc',
+        ]
 
         if order_by not in valid_order_fields:
             return self.ordering
@@ -100,8 +111,12 @@ class TechniqueListView(ListView):
 
         # Complexity filters
         context['current_complexity'] = self.request.GET.get('complexity', '')
-        context['current_complexity_min'] = self.request.GET.get('complexity_min', '')
-        context['current_complexity_max'] = self.request.GET.get('complexity_max', '')
+        context['current_complexity_min'] = self.request.GET.get(
+            'complexity_min', ''
+        )
+        context['current_complexity_max'] = self.request.GET.get(
+            'complexity_max', ''
+        )
 
         context['current_search'] = self.request.GET.get('search', '')
         context['current_order'] = self.request.GET.get('order_by', 'name')
@@ -178,7 +193,15 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
     serializer_class = TechniqueSerializer
     filterset_class = TechniqueFilter
     filter_backends = [DjangoFilterBackend, TechniqueOrderingFilter]
-    ordering_fields = ['name', 'type', 'subtype', 'rank', 'complexity', 'cost', 'learn_dc']
+    ordering_fields = [
+        'name',
+        'type',
+        'subtype',
+        'rank',
+        'complexity',
+        'cost',
+        'learn_dc',
+    ]
     ordering = ['name']
 
     def get_serializer_class(self):

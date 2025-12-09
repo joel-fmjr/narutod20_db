@@ -43,15 +43,17 @@ class TaijutsuParser(BaseTechniqueParser):
                 continue
 
             # Parse technique name to extract Japanese and English names
-            full_name, japanese_name, english_name = self.parse_technique_name(lines[0])
+            full_name, japanese_name, english_name = self.parse_technique_name(
+                lines[0]
+            )
             technique_data = {
                 'name': full_name,
                 'japanese_name': japanese_name,
-                'english_name': english_name
+                'english_name': english_name,
             }
 
             # Find type line
-            type_line = ""
+            type_line = ''
             type_line_idx = -1
             for i, line in enumerate(lines[1:], 1):
                 if self.technique_type in line:
@@ -63,7 +65,9 @@ class TaijutsuParser(BaseTechniqueParser):
                 # Parse subtype and requires (Taijutsu-specific logic)
                 self._parse_type_line(type_line, technique_data)
                 # Extract descriptors
-                technique_data['descriptors'] = self.extract_descriptors(type_line)
+                technique_data['descriptors'] = self.extract_descriptors(
+                    type_line
+                )
 
             # Extract stats
             stats_text, stats_start_idx = self.extract_stats(lines)
@@ -80,9 +84,14 @@ class TaijutsuParser(BaseTechniqueParser):
 
             # Extract special sections
             stop_sections = [
-                '##', 'Material Focus -', 'Empower -', 'Mastery -',
-                'Defensive Maneuver', 'Expendable Component',
-                'Scribe -', 'XP Cost -'
+                '##',
+                'Material Focus -',
+                'Empower -',
+                'Mastery -',
+                'Defensive Maneuver',
+                'Expendable Component',
+                'Scribe -',
+                'XP Cost -',
             ]
 
             mastery = self.extract_special_section(
@@ -106,15 +115,17 @@ class TaijutsuParser(BaseTechniqueParser):
             # Material Focus
             for line in lines:
                 if line.strip().startswith('Material Focus -'):
-                    technique_data['material_focus'] = (
-                        line.strip()[len('Material Focus -'):].strip()
-                    )
+                    technique_data['material_focus'] = line.strip()[
+                        len('Material Focus -') :
+                    ].strip()
                     break
 
             # Use uppercase name as key
             techniques[full_name.upper()] = technique_data
 
-        print(f"Parsed {len(techniques)} {self.technique_type} techniques from markdown")
+        print(
+            f'Parsed {len(techniques)} {self.technique_type} techniques from markdown'
+        )
         return techniques
 
     def _parse_type_line(self, type_line: str, technique_data: Dict):
@@ -151,6 +162,6 @@ class TaijutsuParser(BaseTechniqueParser):
                 # Extract requires clause if present
                 for part in parts[1:]:
                     if part.startswith('Requires'):
-                        technique_data['requires'] = (
-                            part.replace('Requires', '').strip()
-                        )
+                        technique_data['requires'] = part.replace(
+                            'Requires', ''
+                        ).strip()

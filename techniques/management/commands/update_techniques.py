@@ -4,9 +4,9 @@ Django management command to update technique JSON from markdown extracts.
 
 import json
 import os
-from django.core.management.base import BaseCommand, CommandError
-from django.core.management import call_command
 
+from django.core.management import call_command
+from django.core.management.base import BaseCommand, CommandError
 
 # Parser mapping
 PARSER_MAP = {
@@ -34,17 +34,17 @@ class Command(BaseCommand):
             '--type',
             type=str,
             choices=list(PARSER_MAP.keys()) + ['all'],
-            help=f'Technique type to update: {", ".join(PARSER_MAP.keys())}, or "all"'
+            help=f'Technique type to update: {", ".join(PARSER_MAP.keys())}, or "all"',
         )
         parser.add_argument(
             '--load',
             action='store_true',
-            help='Automatically load updated JSON into database'
+            help='Automatically load updated JSON into database',
         )
         parser.add_argument(
             '--stats',
             action='store_true',
-            help='Show statistics after processing'
+            help='Show statistics after processing',
         )
 
     def handle(self, *args, **options):
@@ -70,15 +70,15 @@ class Command(BaseCommand):
                     self._process_type(tech_type, show_stats)
                 except Exception as e:
                     self.stdout.write(
-                        self.style.ERROR(
-                            f'Error processing {tech_type}: {e}'
-                        )
+                        self.style.ERROR(f'Error processing {tech_type}: {e}')
                     )
 
             # Load all if requested
             if auto_load:
                 self.stdout.write(
-                    self.style.SUCCESS('\nLoading all techniques into database...')
+                    self.style.SUCCESS(
+                        '\nLoading all techniques into database...'
+                    )
                 )
                 call_command('load_techniques', '--all')
         else:
@@ -88,8 +88,7 @@ class Command(BaseCommand):
             # Load if requested
             if auto_load:
                 output_file = os.path.join(
-                    'data_sources/json',
-                    f'{technique_type}_updated.json'
+                    'data_sources/json', f'{technique_type}_updated.json'
                 )
                 self.stdout.write(
                     self.style.SUCCESS(
@@ -106,15 +105,11 @@ class Command(BaseCommand):
             technique_type: Type of technique to process
             show_stats: Whether to show statistics
         """
-        self.stdout.write(
-            self.style.SUCCESS(f'\n{"="*70}')
-        )
+        self.stdout.write(self.style.SUCCESS(f'\n{"="*70}'))
         self.stdout.write(
             self.style.SUCCESS(f'Processing {technique_type}...')
         )
-        self.stdout.write(
-            self.style.SUCCESS(f'{"="*70}')
-        )
+        self.stdout.write(self.style.SUCCESS(f'{"="*70}'))
 
         # Get parser class
         parser_path = PARSER_MAP[technique_type]
@@ -122,6 +117,7 @@ class Command(BaseCommand):
 
         # Import parser dynamically
         import importlib
+
         module = importlib.import_module(module_path)
         parser_class = getattr(module, class_name)
         parser = parser_class()
@@ -129,11 +125,10 @@ class Command(BaseCommand):
         # Define paths
         input_file = os.path.join(
             'data_sources/extracted',
-            f'techniques_{technique_type}_extracted.md'
+            f'techniques_{technique_type}_extracted.md',
         )
         output_file = os.path.join(
-            'data_sources/json',
-            f'{technique_type}_updated.json'
+            'data_sources/json', f'{technique_type}_updated.json'
         )
 
         # Check input file exists

@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
+
 from django.core.management.base import BaseCommand
+
 from techniques.models import Technique
 
 
@@ -13,12 +15,12 @@ class Command(BaseCommand):
             type=str,
             default='training_updated.json',
             nargs='?',
-            help='Filename of the JSON file (in data_sources/json/ directory)'
+            help='Filename of the JSON file (in data_sources/json/ directory)',
         )
         parser.add_argument(
             '--all',
             action='store_true',
-            help='Load all *_updated.json files from the data_sources/json directory'
+            help='Load all *_updated.json files from the data_sources/json directory',
         )
 
     def get_int_or_none(self, value, default=None):
@@ -45,53 +47,77 @@ class Command(BaseCommand):
                 try:
                     # Convert descriptors from string to list if needed
                     # Also handle old 'tags' field for backward compatibility
-                    descriptors_key = 'descriptors' if 'descriptors' in tech_data else 'tags'
+                    descriptors_key = (
+                        'descriptors' if 'descriptors' in tech_data else 'tags'
+                    )
                     if isinstance(tech_data.get(descriptors_key), str):
                         try:
-                            tech_data['descriptors'] = json.loads(tech_data[descriptors_key])
+                            tech_data['descriptors'] = json.loads(
+                                tech_data[descriptors_key]
+                            )
                         except (json.JSONDecodeError, ValueError):
                             tech_data['descriptors'] = []
                     else:
-                        tech_data['descriptors'] = tech_data.get(descriptors_key, [])
+                        tech_data['descriptors'] = tech_data.get(
+                            descriptors_key, []
+                        )
 
                     # Create or update technique
                     technique, created = Technique.objects.update_or_create(
-                    name=tech_data['name'],
-                    defaults={
-                        'japanese_name': tech_data.get('japanese_name', ''),
-                        'english_name': tech_data.get('english_name', ''),
-                        'technique_type': tech_data.get('type', ''),
-                        'subtype': tech_data.get('subtype', ''),
-                        'descriptors': tech_data.get('descriptors', []),
-                        'requirements': tech_data.get('requires', ''),
-                        'rank': self.get_int_or_none(tech_data.get('rank'), 0),
-                        'complexity': tech_data.get('complexity', ''),
-                        'learn_dc': self.get_int_or_none(tech_data.get('learn_dc'), 0),
-                        'learn_successes': self.get_int_or_none(tech_data.get('learn_successes'), 0),
-                        'perform_requirement': self.get_int_or_none(tech_data.get('perform'), 0),
-                        'perform_dc': self.get_int_or_none(tech_data.get('perform_dc'), 0),
-                        'time': tech_data.get('time', ''),
-                        'components': tech_data.get('components', ''),
-                        'range_value': tech_data.get('range', ''),
-                        'target': tech_data.get('target', ''),
-                        'area': tech_data.get('area', ''),
-                        'effect': tech_data.get('effect', ''),
-                        'duration': tech_data.get('duration', ''),
-                        'save_value': tech_data.get('save', ''),
-                        'chakra_resistance': tech_data.get('cr', ''),
-                        'cost': tech_data.get('cost', ''),
-                        'description': tech_data.get('description', ''),
-                        'mastery': tech_data.get('mastery', ''),
-                        'empower': tech_data.get('empower', ''),
-                        'material_focus': tech_data.get('material_focus', ''),
-                        'defensive_maneuver': tech_data.get('defensive_maneuver', ''),
-                        'expendable_component': tech_data.get('expendable_component', ''),
-                        'scribe': tech_data.get('scribe', ''),
-                        'xp_cost': tech_data.get('xp_cost', ''),
-                        'seal_slots': tech_data.get('seal_slots', ''),
-                        'raw_text': tech_data.get('raw_text', ''),
-                    }
-                )
+                        name=tech_data['name'],
+                        defaults={
+                            'japanese_name': tech_data.get(
+                                'japanese_name', ''
+                            ),
+                            'english_name': tech_data.get('english_name', ''),
+                            'technique_type': tech_data.get('type', ''),
+                            'subtype': tech_data.get('subtype', ''),
+                            'descriptors': tech_data.get('descriptors', []),
+                            'requirements': tech_data.get('requires', ''),
+                            'rank': self.get_int_or_none(
+                                tech_data.get('rank'), 0
+                            ),
+                            'complexity': tech_data.get('complexity', ''),
+                            'learn_dc': self.get_int_or_none(
+                                tech_data.get('learn_dc'), 0
+                            ),
+                            'learn_successes': self.get_int_or_none(
+                                tech_data.get('learn_successes'), 0
+                            ),
+                            'perform_requirement': self.get_int_or_none(
+                                tech_data.get('perform'), 0
+                            ),
+                            'perform_dc': self.get_int_or_none(
+                                tech_data.get('perform_dc'), 0
+                            ),
+                            'time': tech_data.get('time', ''),
+                            'components': tech_data.get('components', ''),
+                            'range_value': tech_data.get('range', ''),
+                            'target': tech_data.get('target', ''),
+                            'area': tech_data.get('area', ''),
+                            'effect': tech_data.get('effect', ''),
+                            'duration': tech_data.get('duration', ''),
+                            'save_value': tech_data.get('save', ''),
+                            'chakra_resistance': tech_data.get('cr', ''),
+                            'cost': tech_data.get('cost', ''),
+                            'description': tech_data.get('description', ''),
+                            'mastery': tech_data.get('mastery', ''),
+                            'empower': tech_data.get('empower', ''),
+                            'material_focus': tech_data.get(
+                                'material_focus', ''
+                            ),
+                            'defensive_maneuver': tech_data.get(
+                                'defensive_maneuver', ''
+                            ),
+                            'expendable_component': tech_data.get(
+                                'expendable_component', ''
+                            ),
+                            'scribe': tech_data.get('scribe', ''),
+                            'xp_cost': tech_data.get('xp_cost', ''),
+                            'seal_slots': tech_data.get('seal_slots', ''),
+                            'raw_text': tech_data.get('raw_text', ''),
+                        },
+                    )
 
                     if created:
                         created_count += 1
@@ -99,13 +125,18 @@ class Command(BaseCommand):
                         updated_count += 1
 
                     if (created_count + updated_count) % 100 == 0:
-                        self.stdout.write(f'Processed {created_count + updated_count} techniques...')
+                        self.stdout.write(
+                            f'Processed {created_count + updated_count} techniques...'
+                        )
 
                 except Exception as e:
                     self.stdout.write(
-                        self.style.ERROR(f'Error processing technique {tech_data.get("name", "unknown")}: {e}')
+                        self.style.ERROR(
+                            f'Error processing technique {tech_data.get("name", "unknown")}: {e}'
+                        )
                     )
                     import traceback
+
                     traceback.print_exc()
 
             self.stdout.write(
@@ -116,14 +147,10 @@ class Command(BaseCommand):
             return created_count, updated_count
 
         except FileNotFoundError:
-            self.stdout.write(
-                self.style.ERROR(f'File not found: {json_file}')
-            )
+            self.stdout.write(self.style.ERROR(f'File not found: {json_file}'))
             return 0, 0
         except json.JSONDecodeError as e:
-            self.stdout.write(
-                self.style.ERROR(f'Error parsing JSON: {e}')
-            )
+            self.stdout.write(self.style.ERROR(f'Error parsing JSON: {e}'))
             return 0, 0
         except Exception as e:
             self.stdout.write(
@@ -137,14 +164,18 @@ class Command(BaseCommand):
             json_dir = Path('data_sources/json')
             if not json_dir.exists():
                 self.stdout.write(
-                    self.style.ERROR(f'Directory not found: {json_dir}. Please create it and move your JSON files there.')
+                    self.style.ERROR(
+                        f'Directory not found: {json_dir}. Please create it and move your JSON files there.'
+                    )
                 )
                 return
 
             json_files = sorted(json_dir.glob('*_updated.json'))
             if not json_files:
                 self.stdout.write(
-                    self.style.WARNING(f'No *_updated.json files found in {json_dir}')
+                    self.style.WARNING(
+                        f'No *_updated.json files found in {json_dir}'
+                    )
                 )
                 return
 
