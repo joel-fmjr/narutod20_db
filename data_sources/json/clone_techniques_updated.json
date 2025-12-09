@@ -1,6 +1,8 @@
 [
   {
-    "name": "ISHI BUNSHIN NO JUTSU (STONE REPLICATION TECHNIQUE)",
+    "name": "ISHI BUNSHIN NO JUTSU",
+    "japanese_name": "ISHI BUNSHIN NO JUTSU",
+    "english_name": "STONE REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -35,7 +37,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAGE BUNSHIN NO JUTSU (SHADOW REPLICATION TECHNIQUE)",
+    "name": "KAGE BUNSHIN NO JUTSU",
+    "japanese_name": "KAGE BUNSHIN NO JUTSU",
+    "english_name": "SHADOW REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -69,7 +73,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KASUMI BUNSHIN NO JUTSU (MIST REPLICATION TECHNIQUE)",
+    "name": "KASUMI BUNSHIN NO JUTSU",
+    "japanese_name": "KASUMI BUNSHIN NO JUTSU",
+    "english_name": "MIST REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -104,7 +110,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUU BUNSHIN NO HAETORI (VOID REPLICATION DEATH TRAP)",
+    "name": "KUU BUNSHIN NO HAETORI",
+    "japanese_name": "KUU BUNSHIN NO HAETORI",
+    "english_name": "VOID REPLICATION DEATH TRAP",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -138,7 +146,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MIZU BUNSHIN NO JUTSU (WATER REPLICATION TECHNIQUE)",
+    "name": "MIZU BUNSHIN NO JUTSU",
+    "japanese_name": "MIZU BUNSHIN NO JUTSU",
+    "english_name": "WATER REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Sution",
     "descriptors": [
@@ -173,7 +183,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAJUU KAGE BUNSHIN NO JUTSU (MULTIPLE SHADOW REPLICATION TECHNIQUE)",
+    "name": "TAJUU KAGE BUNSHIN NO JUTSU",
+    "japanese_name": "TAJUU KAGE BUNSHIN NO JUTSU",
+    "english_name": "MULTIPLE SHADOW REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -207,7 +219,9 @@
     "seal_slots": ""
   },
   {
-    "name": "YUKI BUNSHIN NO JUTSU (SNOW REPLICATION TECHNIQUE)",
+    "name": "YUKI BUNSHIN NO JUTSU",
+    "japanese_name": "YUKI BUNSHIN NO JUTSU",
+    "english_name": "SNOW REPLICATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [

@@ -1,6 +1,8 @@
 [
   {
-    "name": "BAKURETSU JUNJIRU NO JUTSU (EXPLOSIVE SACRIFICE TECHNIQUE)",
+    "name": "BAKURETSU JUNJIRU NO JUTSU",
+    "japanese_name": "BAKURETSU JUNJIRU NO JUTSU",
+    "english_name": "EXPLOSIVE SACRIFICE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -34,7 +36,9 @@
     "seal_slots": ""
   },
   {
-    "name": "BIFUU NO JUTSU (ZEPHYR TECHNIQUE)",
+    "name": "BIFUU NO JUTSU",
+    "japanese_name": "BIFUU NO JUTSU",
+    "english_name": "ZEPHYR TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -68,7 +72,9 @@
     "seal_slots": ""
   },
   {
-    "name": "BUNSHIN NO JUTSU (DUPLICATION TECHNIQUE)",
+    "name": "BUNSHIN NO JUTSU",
+    "japanese_name": "BUNSHIN NO JUTSU",
+    "english_name": "DUPLICATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -100,7 +106,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA JIRAI NO JUTSU (CHAKRA LANDMINE TECHNIQUE)",
+    "name": "CHAKRA JIRAI NO JUTSU",
+    "japanese_name": "CHAKRA JIRAI NO JUTSU",
+    "english_name": "CHAKRA LANDMINE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -135,7 +143,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA NO BAKUDAN (CHAKRA BOMB)",
+    "name": "CHAKRA NO BAKUDAN",
+    "japanese_name": "CHAKRA NO BAKUDAN",
+    "english_name": "CHAKRA BOMB",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -169,7 +179,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA SHORI NO WAZA (METHOD OF CHAKRA READING)",
+    "name": "CHAKRA SHORI NO WAZA",
+    "japanese_name": "CHAKRA SHORI NO WAZA",
+    "english_name": "METHOD OF CHAKRA READING",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -201,7 +213,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHI HAKAIHA NO JUTSU (EARTH DESTRUCTION WAVE TECHNIQUE)",
+    "name": "CHI HAKAIHA NO JUTSU",
+    "japanese_name": "CHI HAKAIHA NO JUTSU",
+    "english_name": "EARTH DESTRUCTION WAVE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -235,7 +249,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHI KATAME NO JUTSU (HARDEN EARTH TECHNIQUE)",
+    "name": "CHI KATAME NO JUTSU",
+    "japanese_name": "CHI KATAME NO JUTSU",
+    "english_name": "HARDEN EARTH TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -269,7 +285,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHIHOU NO JUTSU (EARTH COMPASS TECHNIQUE)",
+    "name": "CHIHOU NO JUTSU",
+    "japanese_name": "CHIHOU NO JUTSU",
+    "english_name": "EARTH COMPASS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -303,7 +321,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHIJIMU NO JUTSU (SHRINKING TECHNIQUE)",
+    "name": "CHIJIMU NO JUTSU",
+    "japanese_name": "CHIJIMU NO JUTSU",
+    "english_name": "SHRINKING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -335,7 +355,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHIMETSU DAIGEKI (EARTH-SHATTERING BLAST)",
+    "name": "CHIMETSU DAIGEKI",
+    "japanese_name": "CHIMETSU DAIGEKI",
+    "english_name": "EARTH-SHATTERING BLAST",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -369,7 +391,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHIROU NO JUTSU (EARTH PRISON TECHNIQUE)",
+    "name": "CHIROU NO JUTSU",
+    "japanese_name": "CHIROU NO JUTSU",
+    "english_name": "EARTH PRISON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -403,7 +427,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHITENKYOU NO JUTSU (BRIDGE OF HEAVEN AND EARTH TECHNIQUE)",
+    "name": "CHITENKYOU NO JUTSU",
+    "japanese_name": "CHITENKYOU NO JUTSU",
+    "english_name": "BRIDGE OF HEAVEN AND EARTH TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -437,7 +463,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHITENRAISOU (THOUSAND HEAVENLY SPEARS)",
+    "name": "CHITENRAISOU",
+    "japanese_name": "CHITENRAISOU",
+    "english_name": "THOUSAND HEAVENLY SPEARS",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -471,7 +499,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHOUMETSU NO JUTSU (PITCH DESTRUCTION TECHNIQUE)",
+    "name": "CHOUMETSU NO JUTSU",
+    "japanese_name": "CHOUMETSU NO JUTSU",
+    "english_name": "PITCH DESTRUCTION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -505,7 +535,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DAI KAMAITACHI NO JUTSU (GREAT SICKLING WIND BLAST TECHNIQUE)",
+    "name": "DAI KAMAITACHI NO JUTSU",
+    "japanese_name": "DAI KAMAITACHI NO JUTSU",
+    "english_name": "GREAT SICKLING WIND BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -539,7 +571,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DAI TATSUMAKI NO JUTSU (GREAT TORNADO TECHNIQUE)",
+    "name": "DAI TATSUMAKI NO JUTSU",
+    "japanese_name": "DAI TATSUMAKI NO JUTSU",
+    "english_name": "GREAT TORNADO TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -573,7 +607,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DAI TSUCHIRYUU NO JUTSU (GREAT EARTH DRAGON TECHNIQUE)",
+    "name": "DAI TSUCHIRYUU NO JUTSU",
+    "japanese_name": "DAI TSUCHIRYUU NO JUTSU",
+    "english_name": "GREAT EARTH DRAGON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -607,7 +643,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DAIBAKUFU NO JUTSU (GREAT WATERFALL TECHNIQUE)",
+    "name": "DAIBAKUFU NO JUTSU",
+    "japanese_name": "DAIBAKUFU NO JUTSU",
+    "english_name": "GREAT WATERFALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -641,7 +679,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DAIKODAN NO JUTSU (GREAT TIGER PROJECTILE)",
+    "name": "DAIKODAN NO JUTSU",
+    "japanese_name": "DAIKODAN NO JUTSU",
+    "english_name": "GREAT TIGER PROJECTILE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -675,7 +715,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DAIRYUUDAN NO JUTSU (GREAT DRAGON PROJECTILE)",
+    "name": "DAIRYUUDAN NO JUTSU",
+    "japanese_name": "DAIRYUUDAN NO JUTSU",
+    "english_name": "GREAT DRAGON PROJECTILE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -709,7 +751,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DAMASHIUCHI NO JUTSU (SNEAK ATTACK TECHNIQUE)",
+    "name": "DAMASHIUCHI NO JUTSU",
+    "japanese_name": "DAMASHIUCHI NO JUTSU",
+    "english_name": "SNEAK ATTACK TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -741,7 +785,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DEISHOUHA NO JUTSU (CRUSHING MUD WAVE TECHNIQUE)",
+    "name": "DEISHOUHA NO JUTSU",
+    "japanese_name": "DEISHOUHA NO JUTSU",
+    "english_name": "CRUSHING MUD WAVE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -775,7 +821,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DENDOUSOKU NO JUTSU (CONDUCTOR SHOCK TECHNIQUE)",
+    "name": "DENDOUSOKU NO JUTSU",
+    "japanese_name": "DENDOUSOKU NO JUTSU",
+    "english_name": "CONDUCTOR SHOCK TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -809,7 +857,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DENGAN NO JUTSU (STUNGUN TECHNIQUE)",
+    "name": "DENGAN NO JUTSU",
+    "japanese_name": "DENGAN NO JUTSU",
+    "english_name": "STUNGUN TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -843,7 +893,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DENHA NO JUTSU (STATIC BURST TECHNIQUE)",
+    "name": "DENHA NO JUTSU",
+    "japanese_name": "DENHA NO JUTSU",
+    "english_name": "STATIC BURST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -877,7 +929,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DENKAI NO JUTSU (ELECTROLYSIS TECHNIQUE)",
+    "name": "DENKAI NO JUTSU",
+    "japanese_name": "DENKAI NO JUTSU",
+    "english_name": "ELECTROLYSIS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -911,7 +965,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DENPO NO JUTSU (STATIC BULLET TECHNIQUE)",
+    "name": "DENPO NO JUTSU",
+    "japanese_name": "DENPO NO JUTSU",
+    "english_name": "STATIC BULLET TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -945,7 +1001,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DENSHINDOU NO JUTSU (STATIC SHOCK TECHNIQUE)",
+    "name": "DENSHINDOU NO JUTSU",
+    "japanese_name": "DENSHINDOU NO JUTSU",
+    "english_name": "STATIC SHOCK TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -979,7 +1037,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DOCHUU ENGYOU NO JUTSU (UNDERGROUND DISPLACEMENT TECHNIQUE)",
+    "name": "DOCHUU ENGYOU NO JUTSU",
+    "japanese_name": "DOCHUU ENGYOU NO JUTSU",
+    "english_name": "UNDERGROUND DISPLACEMENT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1013,7 +1073,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DOKUKIRI NO JUTSU (POISON MIST TECHNIQUE)",
+    "name": "DOKUKIRI NO JUTSU",
+    "japanese_name": "DOKUKIRI NO JUTSU",
+    "english_name": "POISON MIST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -1047,7 +1109,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DOKUTSUME NO JUTSU (POISON CLAW TECHNIQUE)",
+    "name": "DOKUTSUME NO JUTSU",
+    "japanese_name": "DOKUTSUME NO JUTSU",
+    "english_name": "POISON CLAW TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -1081,7 +1145,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DORODAN NO JUTSU (MUD BLAST TECHNIQUE)",
+    "name": "DORODAN NO JUTSU",
+    "japanese_name": "DORODAN NO JUTSU",
+    "english_name": "MUD BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1115,7 +1181,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DOROGA NO JUTSU (MUD FANG TECHNIQUE)",
+    "name": "DOROGA NO JUTSU",
+    "japanese_name": "DOROGA NO JUTSU",
+    "english_name": "MUD FANG TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1149,7 +1217,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DORONAMI NO JUTSU (MUD WAVE TECHNIQUE)",
+    "name": "DORONAMI NO JUTSU",
+    "japanese_name": "DORONAMI NO JUTSU",
+    "english_name": "MUD WAVE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1183,7 +1253,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DOROKU GAESHI (LAND WALL FLIP)",
+    "name": "DOROKU GAESHI",
+    "japanese_name": "DOROKU GAESHI",
+    "english_name": "LAND WALL FLIP",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1217,7 +1289,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DORYOU DANGO (OVERSIZED ROCK DUMPLING)",
+    "name": "DORYOU DANGO",
+    "japanese_name": "DORYOU DANGO",
+    "english_name": "OVERSIZED ROCK DUMPLING",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1251,7 +1325,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DORYUU TAIGA NO JUTSU (MUD RIVER TECHNIQUE)",
+    "name": "DORYUU TAIGA NO JUTSU",
+    "japanese_name": "DORYUU TAIGA NO JUTSU",
+    "english_name": "MUD RIVER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1285,7 +1361,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DORYUUDAN (MUD DRAGON CANNON)",
+    "name": "DORYUUDAN",
+    "japanese_name": "DORYUUDAN",
+    "english_name": "MUD DRAGON CANNON",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1319,7 +1397,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DORYUUGA SOUGAKARI (FOCUSED EARTH DRAGON FANG)",
+    "name": "DORYUUGA SOUGAKARI",
+    "japanese_name": "DORYUUGA SOUGAKARI",
+    "english_name": "FOCUSED EARTH DRAGON FANG",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1353,7 +1433,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DORYUUHEKI (MUDSLIDE BARRIER)",
+    "name": "DORYUUHEKI",
+    "japanese_name": "DORYUUHEKI",
+    "english_name": "MUDSLIDE BARRIER",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1387,7 +1469,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DOTON: TOURIKI (EARTH RELEASE: TOWER OF MIGHT)",
+    "name": "DOTON: TOURIKI",
+    "japanese_name": "DOTON: TOURIKI",
+    "english_name": "EARTH RELEASE: TOWER OF MIGHT",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1421,7 +1505,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DOTON: TSUIGA NO JUTSU (EARTH RELEASE: TRACKING FANG TECHNIQUE)",
+    "name": "DOTON: TSUIGA NO JUTSU",
+    "japanese_name": "DOTON: TSUIGA NO JUTSU",
+    "english_name": "EARTH RELEASE: TRACKING FANG TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -1455,7 +1541,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DOUHEKI NO JUTSU (EARTH SPLIT TECHNIQUE)",
+    "name": "DOUHEKI NO JUTSU",
+    "japanese_name": "DOUHEKI NO JUTSU",
+    "english_name": "EARTH SPLIT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1489,7 +1577,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DOUKA DORODOMU NO JUTSU (VAMPIRE MUD DOME TECHNIQUE)",
+    "name": "DOUKA DORODOMU NO JUTSU",
+    "japanese_name": "DOUKA DORODOMU NO JUTSU",
+    "english_name": "VAMPIRE MUD DOME TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -1523,7 +1613,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ENBUARASHI NO JUTSU (FIRESTORM TECHNIQUE)",
+    "name": "ENBUARASHI NO JUTSU",
+    "japanese_name": "ENBUARASHI NO JUTSU",
+    "english_name": "FIRESTORM TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [],
@@ -1555,7 +1647,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ENGA NO JUTSU (FIRE FANGS TECHNIQUE)",
+    "name": "ENGA NO JUTSU",
+    "japanese_name": "ENGA NO JUTSU",
+    "english_name": "FIRE FANGS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -1589,7 +1683,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ENKOUDATE NO JUTSU (BLAZING SHIELD TECHNIQUE)",
+    "name": "ENKOUDATE NO JUTSU",
+    "japanese_name": "ENKOUDATE NO JUTSU",
+    "english_name": "BLAZING SHIELD TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -1624,7 +1720,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ENKOUNEBAI NO JUTSU (STICKY FIRE TECHNIQUE)",
+    "name": "ENKOUNEBAI NO JUTSU",
+    "japanese_name": "ENKOUNEBAI NO JUTSU",
+    "english_name": "STICKY FIRE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -1658,7 +1756,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ENKOUU NO JUTSU (FIERY RAIN TECHNIQUE)",
+    "name": "ENKOUU NO JUTSU",
+    "japanese_name": "ENKOUU NO JUTSU",
+    "english_name": "FIERY RAIN TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -1692,7 +1792,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ENMA IBUKI NO JUTSU (HADES' BREATH TECHNIQUE)",
+    "name": "ENMA IBUKI NO JUTSU",
+    "japanese_name": "ENMA IBUKI NO JUTSU",
+    "english_name": "HADES' BREATH TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -1727,7 +1829,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ENTOU NO JUTSU (FLAME SWORD TECHNIQUE)",
+    "name": "ENTOU NO JUTSU",
+    "japanese_name": "ENTOU NO JUTSU",
+    "english_name": "FLAME SWORD TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -1761,7 +1865,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUBUKI NO JUTSU (BLIZZARD TECHNIQUE)",
+    "name": "FUBUKI NO JUTSU",
+    "japanese_name": "FUBUKI NO JUTSU",
+    "english_name": "BLIZZARD TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -1795,7 +1901,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUKE NO JUTSU (AGING TECHNIQUE)",
+    "name": "FUKE NO JUTSU",
+    "japanese_name": "FUKE NO JUTSU",
+    "english_name": "AGING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -1827,7 +1935,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUKUMIHARI (HIDDEN NEEDLES)",
+    "name": "FUKUMIHARI",
+    "japanese_name": "FUKUMIHARI",
+    "english_name": "HIDDEN NEEDLES",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -1859,7 +1969,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUKUROUGAN (OWL'S EYES)",
+    "name": "FUKUROUGAN",
+    "japanese_name": "FUKUROUGAN",
+    "english_name": "OWL'S EYES",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -1891,7 +2003,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUROUFUSHI NO JUTSU (PERPETUAL YOUTH TECHNIQUE)",
+    "name": "FUROUFUSHI NO JUTSU",
+    "japanese_name": "FUROUFUSHI NO JUTSU",
+    "english_name": "PERPETUAL YOUTH TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -1923,7 +2037,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUUCHOUDAN NO JUTSU (WIND BIRD MISSILE TECHNIQUE)",
+    "name": "FUUCHOUDAN NO JUTSU",
+    "japanese_name": "FUUCHOUDAN NO JUTSU",
+    "english_name": "WIND BIRD MISSILE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -1957,7 +2073,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUUDOU NO JUTSU (WIND TUNNEL TECHNIQUE)",
+    "name": "FUUDOU NO JUTSU",
+    "japanese_name": "FUUDOU NO JUTSU",
+    "english_name": "WIND TUNNEL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -1991,7 +2109,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUUKADAN NO JUTSU (WIND FLOWER MISSILE TECHNIQUE)",
+    "name": "FUUKADAN NO JUTSU",
+    "japanese_name": "FUUKADAN NO JUTSU",
+    "english_name": "WIND FLOWER MISSILE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -2025,7 +2145,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUUKAKOI NO JUTSU (WIND ENCLOSURE TECHNIQUE)",
+    "name": "FUUKAKOI NO JUTSU",
+    "japanese_name": "FUUKAKOI NO JUTSU",
+    "english_name": "WIND ENCLOSURE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -2059,7 +2181,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUURENSETSU NO JUTSU (REAPING WINDS TECHNIQUE)",
+    "name": "FUURENSETSU NO JUTSU",
+    "japanese_name": "FUURENSETSU NO JUTSU",
+    "english_name": "REAPING WINDS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -2093,7 +2217,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GAMAYU ENDAN (TOAD OIL BLAST)",
+    "name": "GAMAYU ENDAN",
+    "japanese_name": "GAMAYU ENDAN",
+    "english_name": "TOAD OIL BLAST",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -2127,7 +2253,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GEHIDAMA NO JUTSU (MINOR FIREBALL TECHNIQUE)",
+    "name": "GEHIDAMA NO JUTSU",
+    "japanese_name": "GEHIDAMA NO JUTSU",
+    "english_name": "MINOR FIREBALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -2161,7 +2289,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GEKIROU NO JUTSU (RAGING SEA TECHNIQUE)",
+    "name": "GEKIROU NO JUTSU",
+    "japanese_name": "GEKIROU NO JUTSU",
+    "english_name": "RAGING SEA TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -2195,7 +2325,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GENWAKUDORO NO JUTSU (BLINDING MUD TECHNIQUE)",
+    "name": "GENWAKUDORO NO JUTSU",
+    "japanese_name": "GENWAKUDORO NO JUTSU",
+    "english_name": "BLINDING MUD TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -2229,7 +2361,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GODAI RANSATSU: NIDAN JUTSU (ELEMENTAL DESTRUCTION: RANK TWO TECHNIQUE)",
+    "name": "GODAI RANSATSU: NIDAN JUTSU",
+    "japanese_name": "GODAI RANSATSU: NIDAN JUTSU",
+    "english_name": "ELEMENTAL DESTRUCTION: RANK TWO TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "*",
     "descriptors": [
@@ -2263,7 +2397,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GODAI RANSATSU: SANDAN JUTSU (ELEMENTAL DESTRUCTION: RANK THREE TECHNIQUE)",
+    "name": "GODAI RANSATSU: SANDAN JUTSU",
+    "japanese_name": "GODAI RANSATSU: SANDAN JUTSU",
+    "english_name": "ELEMENTAL DESTRUCTION: RANK THREE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "*",
     "descriptors": [
@@ -2297,7 +2433,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GODAI RANSATSU: SHODAN JUTSU (ELEMENTAL DESTRUCTION: RANK ONE TECHNIQUE)",
+    "name": "GODAI RANSATSU: SHODAN JUTSU",
+    "japanese_name": "GODAI RANSATSU: SHODAN JUTSU",
+    "english_name": "ELEMENTAL DESTRUCTION: RANK ONE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "*",
     "descriptors": [
@@ -2331,7 +2469,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GODAI RANSATSU: YONDAN JUTSU (ELEMENTAL DESTRUCTION: RANK FOUR TECHNIQUE)",
+    "name": "GODAI RANSATSU: YONDAN JUTSU",
+    "japanese_name": "GODAI RANSATSU: YONDAN JUTSU",
+    "english_name": "ELEMENTAL DESTRUCTION: RANK FOUR TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "*",
     "descriptors": [
@@ -2365,7 +2505,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GODAI TAIGEKI: NIDAN JUTSU (ELEMENTAL BEATDOWN: RANK TWO TECHNIQUE)",
+    "name": "GODAI TAIGEKI: NIDAN JUTSU",
+    "japanese_name": "GODAI TAIGEKI: NIDAN JUTSU",
+    "english_name": "ELEMENTAL BEATDOWN: RANK TWO TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "*",
     "descriptors": [
@@ -2399,7 +2541,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GODAI TAIGEKI: SANDAN JUTSU (ELEMENTAL BEATDOWN: RANK THREE TECHNIQUE)",
+    "name": "GODAI TAIGEKI: SANDAN JUTSU",
+    "japanese_name": "GODAI TAIGEKI: SANDAN JUTSU",
+    "english_name": "ELEMENTAL BEATDOWN: RANK THREE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "*",
     "descriptors": [
@@ -2433,7 +2577,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GODAI TAIGEKI: SHODAN JUTSU (ELEMENTAL BEATDOWN: RANK ONE TECHNIQUE)",
+    "name": "GODAI TAIGEKI: SHODAN JUTSU",
+    "japanese_name": "GODAI TAIGEKI: SHODAN JUTSU",
+    "english_name": "ELEMENTAL BEATDOWN: RANK ONE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "*",
     "descriptors": [
@@ -2467,7 +2613,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOKAN RANCHOU NO JUTSU (SENSES CONFUSION TECHNIQUE)",
+    "name": "GOKAN RANCHOU NO JUTSU",
+    "japanese_name": "GOKAN RANCHOU NO JUTSU",
+    "english_name": "SENSES CONFUSION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -2499,7 +2647,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOSHOKUZAME (FIVE HUNGRY SHARKS)",
+    "name": "GOSHOKUZAME",
+    "japanese_name": "GOSHOKUZAME",
+    "english_name": "FIVE HUNGRY SHARKS",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -2533,7 +2683,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKAKYUU NO JUTSU (GRAND FIREBALL TECHNIQUE)",
+    "name": "GOUKAKYUU NO JUTSU",
+    "japanese_name": "GOUKAKYUU NO JUTSU",
+    "english_name": "GRAND FIREBALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -2567,7 +2719,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKA KASUI NO JUTSU (HELLFIRE SPIKE TECHNIQUE)",
+    "name": "GOUKA KASUI NO JUTSU",
+    "japanese_name": "GOUKA KASUI NO JUTSU",
+    "english_name": "HELLFIRE SPIKE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -2601,7 +2755,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKA NO JUTSU (HELLFIRE TECHNIQUE)",
+    "name": "GOUKA NO JUTSU",
+    "japanese_name": "GOUKA NO JUTSU",
+    "english_name": "HELLFIRE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -2635,7 +2791,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GUFUUDAN NO JUTSU (TORNADO BLAST TECHNIQUE)",
+    "name": "GUFUUDAN NO JUTSU",
+    "japanese_name": "GUFUUDAN NO JUTSU",
+    "english_name": "TORNADO BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -2669,7 +2827,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GUFUUKEN NO JUTSU (TORNADO SLASH TECHNIQUE)",
+    "name": "GUFUUKEN NO JUTSU",
+    "japanese_name": "GUFUUKEN NO JUTSU",
+    "english_name": "TORNADO SLASH TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -2703,7 +2863,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GUFUURAN NO JUTSU (TORNADO SLICER TECHNIQUE)",
+    "name": "GUFUURAN NO JUTSU",
+    "japanese_name": "GUFUURAN NO JUTSU",
+    "english_name": "TORNADO SLICER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -2737,7 +2899,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GUGENJUU NO JUTSU (BEASTLY MANIFESTATION TECHNIQUE)",
+    "name": "GUGENJUU NO JUTSU",
+    "japanese_name": "GUGENJUU NO JUTSU",
+    "english_name": "BEASTLY MANIFESTATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -2769,7 +2933,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GYOUKOU (GOOD FORTUNE)",
+    "name": "GYOUKOU",
+    "japanese_name": "GYOUKOU",
+    "english_name": "GOOD FORTUNE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -2801,7 +2967,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HAISEKISHOU (BURNING ASH CLOUD)",
+    "name": "HAISEKISHOU",
+    "japanese_name": "HAISEKISHOU",
+    "english_name": "BURNING ASH CLOUD",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -2835,7 +3003,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HAKISUITOGE NO JUTSU (SPITTING WATER SPINES TECHNIQUE)",
+    "name": "HAKISUITOGE NO JUTSU",
+    "japanese_name": "HAKISUITOGE NO JUTSU",
+    "english_name": "SPITTING WATER SPINES TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -2869,7 +3039,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HARYUU MUUKOU (DEVASTATING ICE TIGER)",
+    "name": "HARYUU MUUKOU",
+    "japanese_name": "HARYUU MUUKOU",
+    "english_name": "DEVASTATING ICE TIGER",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -2903,7 +3075,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HEKIDEN NO JUTSU (ELECTRICAL SPLIT TECHNIQUE)",
+    "name": "HEKIDEN NO JUTSU",
+    "japanese_name": "HEKIDEN NO JUTSU",
+    "english_name": "ELECTRICAL SPLIT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -2937,7 +3111,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HENGE NO JUTSU (TRANSFORMATION TECHNIQUE)",
+    "name": "HENGE NO JUTSU",
+    "japanese_name": "HENGE NO JUTSU",
+    "english_name": "TRANSFORMATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -2969,7 +3145,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HIDAMA NO JUTSU (FIREBALL TECHNIQUE)",
+    "name": "HIDAMA NO JUTSU",
+    "japanese_name": "HIDAMA NO JUTSU",
+    "english_name": "FIREBALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -3003,7 +3181,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HIJOU KAWARIMI NO JUTSU (HEARTLESS BODY SUBSTITUTION TECHNIQUE)",
+    "name": "HIJOU KAWARIMI NO JUTSU",
+    "japanese_name": "HIJOU KAWARIMI NO JUTSU",
+    "english_name": "HEARTLESS BODY SUBSTITUTION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -3035,7 +3215,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HIKIRO RENKEN (FLYING DEMON STRIKE)",
+    "name": "HIKIRO RENKEN",
+    "japanese_name": "HIKIRO RENKEN",
+    "english_name": "FLYING DEMON STRIKE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -3067,7 +3249,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HIRYUU (SOARING DRAGON)",
+    "name": "HIRYUU",
+    "japanese_name": "HIRYUU",
+    "english_name": "SOARING DRAGON",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -3101,7 +3285,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HISAJI NO MAI (DANCE OF THE FLYING SPOONS)",
+    "name": "HISAJI NO MAI",
+    "japanese_name": "HISAJI NO MAI",
+    "english_name": "DANCE OF THE FLYING SPOONS",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -3133,7 +3319,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HISEN NO JUTSU (RAY OF FIRE TECHNIQUE)",
+    "name": "HISEN NO JUTSU",
+    "japanese_name": "HISEN NO JUTSU",
+    "english_name": "RAY OF FIRE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -3167,7 +3355,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HITO NINGYOUGEKI NO JUTSU (LIVING HUMAN PUPPETRY TECHNIQUE)",
+    "name": "HITO NINGYOUGEKI NO JUTSU",
+    "japanese_name": "HITO NINGYOUGEKI NO JUTSU",
+    "english_name": "LIVING HUMAN PUPPETRY TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -3199,7 +3389,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HOUDEN NO JUTSU (ELECTRICAL DISCHARGE TECHNIQUE)",
+    "name": "HOUDEN NO JUTSU",
+    "japanese_name": "HOUDEN NO JUTSU",
+    "english_name": "ELECTRICAL DISCHARGE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -3233,7 +3425,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HOUSEKI BAKUDAN (GEM BOMB)",
+    "name": "HOUSEKI BAKUDAN",
+    "japanese_name": "HOUSEKI BAKUDAN",
+    "english_name": "GEM BOMB",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -3268,7 +3462,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HOUSENKA NO JUTSU (MYTHICAL PHOENIX FIRE TECHNIQUE)",
+    "name": "HOUSENKA NO JUTSU",
+    "japanese_name": "HOUSENKA NO JUTSU",
+    "english_name": "MYTHICAL PHOENIX FIRE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -3302,7 +3498,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUHEKI NO JUTSU (ICE WALL TECHNIQUE)",
+    "name": "HYOUHEKI NO JUTSU",
+    "japanese_name": "HYOUHEKI NO JUTSU",
+    "english_name": "ICE WALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3336,7 +3534,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUKAIMEN NO JUTSU (ICE CRUSHER TECHNIQUE)",
+    "name": "HYOUKAIMEN NO JUTSU",
+    "japanese_name": "HYOUKAIMEN NO JUTSU",
+    "english_name": "ICE CRUSHER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3370,7 +3570,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUKI NO JUTSU (ICE AGE TECHNIQUE)",
+    "name": "HYOUKI NO JUTSU",
+    "japanese_name": "HYOUKI NO JUTSU",
+    "english_name": "ICE AGE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3404,7 +3606,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUKODAN (ICE TIGER MISSILE)",
+    "name": "HYOUKODAN",
+    "japanese_name": "HYOUKODAN",
+    "english_name": "ICE TIGER MISSILE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3438,7 +3642,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUKORETSU NO JUTSU (VIOLENT ICE TIGER TECHNIQUE)",
+    "name": "HYOUKORETSU NO JUTSU",
+    "japanese_name": "HYOUKORETSU NO JUTSU",
+    "english_name": "VIOLENT ICE TIGER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3472,7 +3678,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUMETSUDAN (ICE RUIN BURST)",
+    "name": "HYOUMETSUDAN",
+    "japanese_name": "HYOUMETSUDAN",
+    "english_name": "ICE RUIN BURST",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3506,7 +3714,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUNOMI NO JUTSU (SWALLOWING ICE TECHNIQUE)",
+    "name": "HYOUNOMI NO JUTSU",
+    "japanese_name": "HYOUNOMI NO JUTSU",
+    "english_name": "SWALLOWING ICE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3540,7 +3750,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOURAN NO JUTSU (HAILSTORM TECHNIQUE)",
+    "name": "HYOURAN NO JUTSU",
+    "japanese_name": "HYOURAN NO JUTSU",
+    "english_name": "HAILSTORM TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3574,7 +3786,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOURENTO (FIERCE ICE DAGGERS)",
+    "name": "HYOURENTO",
+    "japanese_name": "HYOURENTO",
+    "english_name": "FIERCE ICE DAGGERS",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3608,7 +3822,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOURINDAN NO JUTSU (ICE RING BLAST TECHNIQUE)",
+    "name": "HYOURINDAN NO JUTSU",
+    "japanese_name": "HYOURINDAN NO JUTSU",
+    "english_name": "ICE RING BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3642,7 +3858,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUROU NO JUTSU (ICE PRISON TECHNIQUE)",
+    "name": "HYOUROU NO JUTSU",
+    "japanese_name": "HYOUROU NO JUTSU",
+    "english_name": "ICE PRISON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3676,7 +3894,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUSEIDAN NO JUTSU (ICE NOVA TECHNIQUE)",
+    "name": "HYOUSEIDAN NO JUTSU",
+    "japanese_name": "HYOUSEIDAN NO JUTSU",
+    "english_name": "ICE NOVA TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3710,7 +3930,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUSOU NO JUTSU (ICE CLAWS TECHNIQUE)",
+    "name": "HYOUSOU NO JUTSU",
+    "japanese_name": "HYOUSOU NO JUTSU",
+    "english_name": "ICE CLAWS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3744,7 +3966,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HYOUTAN NO JUTSU (ICE POINT TECHNIQUE)",
+    "name": "HYOUTAN NO JUTSU",
+    "japanese_name": "HYOUTAN NO JUTSU",
+    "english_name": "ICE POINT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3778,7 +4002,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ICHIJIN NO JUTSU (GUST OF WIND TECHNIQUE)",
+    "name": "ICHIJIN NO JUTSU",
+    "japanese_name": "ICHIJIN NO JUTSU",
+    "english_name": "GUST OF WIND TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -3812,7 +4038,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IKAKU HAKUGEI NO JUTSU (ONE-HORNED SNOW WHALE TECHNIQUE)",
+    "name": "IKAKU HAKUGEI NO JUTSU",
+    "japanese_name": "IKAKU HAKUGEI NO JUTSU",
+    "english_name": "ONE-HORNED SNOW WHALE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -3846,7 +4074,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IKKETSU NO JUTSU (HEMORRHAGE TECHNIQUE)",
+    "name": "IKKETSU NO JUTSU",
+    "japanese_name": "IKKETSU NO JUTSU",
+    "english_name": "HEMORRHAGE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -3878,7 +4108,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: CHIYU – NIDAN JUTSU (MEDICAL NINJUTSU: HEALING – SECOND RANK)",
+    "name": "IRYOU NINJUTSU: CHIYU – NIDAN JUTSU",
+    "japanese_name": "IRYOU NINJUTSU: CHIYU – NIDAN JUTSU",
+    "english_name": "MEDICAL NINJUTSU: HEALING – SECOND RANK",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -3910,7 +4142,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: CHIYU – SANDAN JUTSU (MEDICAL NINJUTSU: HEALING – THIRD RANK)",
+    "name": "IRYOU NINJUTSU: CHIYU – SANDAN JUTSU",
+    "japanese_name": "IRYOU NINJUTSU: CHIYU – SANDAN JUTSU",
+    "english_name": "MEDICAL NINJUTSU: HEALING – THIRD RANK",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -3942,7 +4176,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: CHIYU – SHODAN JUTSU (MEDICAL NINJUTSU: HEALING – FIRST RANK)",
+    "name": "IRYOU NINJUTSU: CHIYU – SHODAN JUTSU",
+    "japanese_name": "IRYOU NINJUTSU: CHIYU – SHODAN JUTSU",
+    "english_name": "MEDICAL NINJUTSU: HEALING – FIRST RANK",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -3974,7 +4210,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: CHIYU – YONDAN JUTSU (MEDICAL NINJUTSU: HEALING – FOURTH RANK)",
+    "name": "IRYOU NINJUTSU: CHIYU – YONDAN JUTSU",
+    "japanese_name": "IRYOU NINJUTSU: CHIYU – YONDAN JUTSU",
+    "english_name": "MEDICAL NINJUTSU: HEALING – FOURTH RANK",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4006,7 +4244,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: HIKEN – FUJIMI (MEDICAL NINJUTSU: SECRETS – PAIN NUMBING)",
+    "name": "IRYOU NINJUTSU: HIKEN – FUJIMI",
+    "japanese_name": "IRYOU NINJUTSU: HIKEN – FUJIMI",
+    "english_name": "MEDICAL NINJUTSU: SECRETS – PAIN NUMBING",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4038,7 +4278,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: HIKEN – IDENSHI TAISHA NO JUTSU (MEDICAL NINJUTSU: SECRET – GENETIC RECONSTRUCTION)",
+    "name": "IRYOU NINJUTSU: HIKEN – IDENSHI TAISHA NO JUTSU",
+    "japanese_name": "IRYOU NINJUTSU: HIKEN – IDENSHI TAISHA NO JUTSU",
+    "english_name": "MEDICAL NINJUTSU: SECRET – GENETIC RECONSTRUCTION",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4070,7 +4312,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: HIKEN – KATAWA JUUSHOU (MEDICAL NINJUTSU: SECRETS – CRIPPLING INJURY)",
+    "name": "IRYOU NINJUTSU: HIKEN – KATAWA JUUSHOU",
+    "japanese_name": "IRYOU NINJUTSU: HIKEN – KATAWA JUUSHOU",
+    "english_name": "MEDICAL NINJUTSU: SECRETS – CRIPPLING INJURY",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -4102,7 +4346,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: HIKEN – KATOU SAISEI (MEDICAL NINJUTSU: SECRETS – MINOR REBIRTH)",
+    "name": "IRYOU NINJUTSU: HIKEN – KATOU SAISEI",
+    "japanese_name": "IRYOU NINJUTSU: HIKEN – KATOU SAISEI",
+    "english_name": "MEDICAL NINJUTSU: SECRETS – MINOR REBIRTH",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4134,7 +4380,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: HIKEN – KYOUI SAISEI (MEDICAL NINJUTSU: SECRETS – MIRACLE REBIRTH)",
+    "name": "IRYOU NINJUTSU: HIKEN – KYOUI SAISEI",
+    "japanese_name": "IRYOU NINJUTSU: HIKEN – KYOUI SAISEI",
+    "english_name": "MEDICAL NINJUTSU: SECRETS – MIRACLE REBIRTH",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4166,7 +4414,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: HIKEN – NIKUTEKI TAISHA (MEDICAL NINJUTSU: SECRETS – PHYSICAL RECONSTRUCTION)",
+    "name": "IRYOU NINJUTSU: HIKEN – NIKUTEKI TAISHA",
+    "japanese_name": "IRYOU NINJUTSU: HIKEN – NIKUTEKI TAISHA",
+    "english_name": "MEDICAL NINJUTSU: SECRETS – PHYSICAL RECONSTRUCTION",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4198,7 +4448,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: IJI – MASHUJUTSU (MEDICAL NINJUTSU: PRACTICE – MYSTICAL SURGERY)",
+    "name": "IRYOU NINJUTSU: IJI – MASHUJUTSU",
+    "japanese_name": "IRYOU NINJUTSU: IJI – MASHUJUTSU",
+    "english_name": "MEDICAL NINJUTSU: PRACTICE – MYSTICAL SURGERY",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4230,7 +4482,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: IJI – SHIKETSU (MEDICAL NINJUTSU: PRACTICE – HEMOSTASIS)",
+    "name": "IRYOU NINJUTSU: IJI – SHIKETSU",
+    "japanese_name": "IRYOU NINJUTSU: IJI – SHIKETSU",
+    "english_name": "MEDICAL NINJUTSU: PRACTICE – HEMOSTASIS",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4262,7 +4516,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RYOU NINJUTSU: IJI – SHINRYOU JUTSU (MEDICAL NINJUTSU: PRACTICE – DIAGNOSIS TECHNIQUE)",
+    "name": "RYOU NINJUTSU: IJI – SHINRYOU JUTSU",
+    "japanese_name": "RYOU NINJUTSU: IJI – SHINRYOU JUTSU",
+    "english_name": "MEDICAL NINJUTSU: PRACTICE – DIAGNOSIS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4294,7 +4550,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: IJI – SHOUSEN JUTSU (MEDICAL NINJUTSU: PRACTICE – MYSTICAL PALM TECHNIQUE)",
+    "name": "IRYOU NINJUTSU: IJI – SHOUSEN JUTSU",
+    "japanese_name": "IRYOU NINJUTSU: IJI – SHOUSEN JUTSU",
+    "english_name": "MEDICAL NINJUTSU: PRACTICE – MYSTICAL PALM TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4326,7 +4584,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: RYOJI – DOKUKESHI (MEDICAL NINJUTSU: TREATMENT – POISON PURGE)",
+    "name": "IRYOU NINJUTSU: RYOJI – DOKUKESHI",
+    "japanese_name": "IRYOU NINJUTSU: RYOJI – DOKUKESHI",
+    "english_name": "MEDICAL NINJUTSU: TREATMENT – POISON PURGE",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4358,7 +4618,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: RYOJI – DOKUYOKE (MEDICAL NINJUTSU: TREATMENT – POISON WARD)",
+    "name": "IRYOU NINJUTSU: RYOJI – DOKUYOKE",
+    "japanese_name": "IRYOU NINJUTSU: RYOJI – DOKUYOKE",
+    "english_name": "MEDICAL NINJUTSU: TREATMENT – POISON WARD",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4390,7 +4652,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: RYOJI – JUUKI (MEDICAL NINJUTSU: TREATMENT – PARALYSIS)",
+    "name": "IRYOU NINJUTSU: RYOJI – JUUKI",
+    "japanese_name": "IRYOU NINJUTSU: RYOJI – JUUKI",
+    "english_name": "MEDICAL NINJUTSU: TREATMENT – PARALYSIS",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4422,7 +4686,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: RYOJI – KEKKI (MEDICAL NINJUTSU: TREATMENT – VIGOR)",
+    "name": "IRYOU NINJUTSU: RYOJI – KEKKI",
+    "japanese_name": "IRYOU NINJUTSU: RYOJI – KEKKI",
+    "english_name": "MEDICAL NINJUTSU: TREATMENT – VIGOR",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4454,7 +4720,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: RYOJI – KENTAI (MEDICAL NINJUTSU: TREATMENT – FATIGUE)",
+    "name": "IRYOU NINJUTSU: RYOJI – KENTAI",
+    "japanese_name": "IRYOU NINJUTSU: RYOJI – KENTAI",
+    "english_name": "MEDICAL NINJUTSU: TREATMENT – FATIGUE",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4486,7 +4754,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: RYOJI – MANNOUYAKU (MEDICAL NINJUTSU: TREATMENT – PANACEA)",
+    "name": "IRYOU NINJUTSU: RYOJI – MANNOUYAKU",
+    "japanese_name": "IRYOU NINJUTSU: RYOJI – MANNOUYAKU",
+    "english_name": "MEDICAL NINJUTSU: TREATMENT – PANACEA",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4518,7 +4788,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: RYOJI – NANROUME (MEDICAL NINJUTSU: TREATMENT – EYE AND EAR DISORDER)",
+    "name": "IRYOU NINJUTSU: RYOJI – NANROUME",
+    "japanese_name": "IRYOU NINJUTSU: RYOJI – NANROUME",
+    "english_name": "MEDICAL NINJUTSU: TREATMENT – EYE AND EAR DISORDER",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4550,7 +4822,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: RYOJI – RYOUKUDOU (MEDICAL NINJUTSU: TREATMENT – CHAKRA PATHWAYS)",
+    "name": "IRYOU NINJUTSU: RYOJI – RYOUKUDOU",
+    "japanese_name": "IRYOU NINJUTSU: RYOJI – RYOUKUDOU",
+    "english_name": "MEDICAL NINJUTSU: TREATMENT – CHAKRA PATHWAYS",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [],
@@ -4582,7 +4856,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ISHI NANKA NO JUTSU (SOFTEN STONE TECHNIQUE)",
+    "name": "ISHI NANKA NO JUTSU",
+    "japanese_name": "ISHI NANKA NO JUTSU",
+    "english_name": "SOFTEN STONE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -4616,7 +4892,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ISHI SHURIKEN NO JUTSU (STONE SHURIKEN TECHNIQUE)",
+    "name": "ISHI SHURIKEN NO JUTSU",
+    "japanese_name": "ISHI SHURIKEN NO JUTSU",
+    "english_name": "STONE SHURIKEN TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -4650,7 +4928,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ISSUI SUBERI NO JUTSU (CURRENTS SLIDING TECHNIQUE)",
+    "name": "ISSUI SUBERI NO JUTSU",
+    "japanese_name": "ISSUI SUBERI NO JUTSU",
+    "english_name": "CURRENTS SLIDING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -4684,7 +4964,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IWA BAKUHA NO JUTSU (ROCK EXPLOSION TECHNIQUE)",
+    "name": "IWA BAKUHA NO JUTSU",
+    "japanese_name": "IWA BAKUHA NO JUTSU",
+    "english_name": "ROCK EXPLOSION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -4718,7 +5000,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IWA NI FUBATSU (STEADY AS A ROCK)",
+    "name": "IWA NI FUBATSU",
+    "japanese_name": "IWA NI FUBATSU",
+    "english_name": "STEADY AS A ROCK",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -4752,7 +5036,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IWA NO SHO (ROCKBITE)",
+    "name": "IWA NO SHO",
+    "japanese_name": "IWA NO SHO",
+    "english_name": "ROCKBITE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -4786,7 +5072,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IWAGAKURE NO JUTSU (ROCK CONCEALMENT TECHNIQUE)",
+    "name": "IWAGAKURE NO JUTSU",
+    "japanese_name": "IWAGAKURE NO JUTSU",
+    "english_name": "ROCK CONCEALMENT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -4820,7 +5108,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IWAYADO KUZUSHI (CAVE-IN CRUSHER)",
+    "name": "IWAYADO KUZUSHI",
+    "japanese_name": "IWAYADO KUZUSHI",
+    "english_name": "CAVE-IN CRUSHER",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -4854,7 +5144,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JAKUDEN (MINOR ELECTRIC CURRENT)",
+    "name": "JAKUDEN",
+    "japanese_name": "JAKUDEN",
+    "english_name": "MINOR ELECTRIC CURRENT",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -4888,7 +5180,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JIGEN UGOKU NO JUTSU (DIMENSIONAL SHIFT TECHNIQUE)",
+    "name": "JIGEN UGOKU NO JUTSU",
+    "japanese_name": "JIGEN UGOKU NO JUTSU",
+    "english_name": "DIMENSIONAL SHIFT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -4922,7 +5216,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JIGENSUU NO JUTSU (DIMENSIONAL DOOR TECHNIQUE)",
+    "name": "JIGENSUU NO JUTSU",
+    "japanese_name": "JIGENSUU NO JUTSU",
+    "english_name": "DIMENSIONAL DOOR TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -4956,7 +5252,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JIKUUKAN ROKEN (SPACETIME DETECTION)",
+    "name": "JIKUUKAN ROKEN",
+    "japanese_name": "JIKUUKAN ROKEN",
+    "english_name": "SPACETIME DETECTION",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [],
@@ -4988,7 +5286,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JIKUUKAN ROSHUTSUSHOU (SPACETIME DISCLOSURE)",
+    "name": "JIKUUKAN ROSHUTSUSHOU",
+    "japanese_name": "JIKUUKAN ROSHUTSUSHOU",
+    "english_name": "SPACETIME DISCLOSURE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [],
@@ -5020,7 +5320,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JIKUUKAN SHOUSATSU (SPACETIME OBSERVATION)",
+    "name": "JIKUUKAN SHOUSATSU",
+    "japanese_name": "JIKUUKAN SHOUSATSU",
+    "english_name": "SPACETIME OBSERVATION",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [],
@@ -5052,7 +5354,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JIMON NO JUTSU (TIME GATE TECHNIQUE)",
+    "name": "JIMON NO JUTSU",
+    "japanese_name": "JIMON NO JUTSU",
+    "english_name": "TIME GATE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -5086,7 +5390,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JINRAI NO JUTSU (THUNDERCLAP TECHNIQUE)",
+    "name": "JINRAI NO JUTSU",
+    "japanese_name": "JINRAI NO JUTSU",
+    "english_name": "THUNDERCLAP TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -5120,7 +5426,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JISATSU NO JUTSU (SUICIDE TECHNIQUE)",
+    "name": "JISATSU NO JUTSU",
+    "japanese_name": "JISATSU NO JUTSU",
+    "english_name": "SUICIDE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -5152,7 +5460,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JISHIN NO JUTSU (EARTHQUAKE TECHNIQUE)",
+    "name": "JISHIN NO JUTSU",
+    "japanese_name": "JISHIN NO JUTSU",
+    "english_name": "EARTHQUAKE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -5186,7 +5496,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JITOUSHA NO JUTSU (EAR PROJECTION TECHNIQUE)",
+    "name": "JITOUSHA NO JUTSU",
+    "japanese_name": "JITOUSHA NO JUTSU",
+    "english_name": "EAR PROJECTION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -5218,7 +5530,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JOU RAKUMUGAI NO JUTSU (GREATER HARMLESS FALL TECHNIQUE)",
+    "name": "JOU RAKUMUGAI NO JUTSU",
+    "japanese_name": "JOU RAKUMUGAI NO JUTSU",
+    "english_name": "GREATER HARMLESS FALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -5250,7 +5564,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JOUSHOU HYOUKOUKEN (RISING ICE GUARDIANS)",
+    "name": "JOUSHOU HYOUKOUKEN",
+    "japanese_name": "JOUSHOU HYOUKOUKEN",
+    "english_name": "RISING ICE GUARDIANS",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -5284,7 +5600,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JOUSHOU OOTORI NO JUTSU (RISING PHOENIX BLAST TECHNIQUE)",
+    "name": "JOUSHOU OOTORI NO JUTSU",
+    "japanese_name": "JOUSHOU OOTORI NO JUTSU",
+    "english_name": "RISING PHOENIX BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -5318,7 +5636,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUNKAZE NO JUTSU (SHIELDING WINDS TECHNIQUE)",
+    "name": "JUNKAZE NO JUTSU",
+    "japanese_name": "JUNKAZE NO JUTSU",
+    "english_name": "SHIELDING WINDS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -5353,7 +5673,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYOKU GACHAN (GRAVITY SLAM)",
+    "name": "JUURYOKU GACHAN",
+    "japanese_name": "JUURYOKU GACHAN",
+    "english_name": "GRAVITY SLAM",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -5387,7 +5709,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYOKU KIHAN (GRAVITY SHACKLES)",
+    "name": "JUURYOKU KIHAN",
+    "japanese_name": "JUURYOKU KIHAN",
+    "english_name": "GRAVITY SHACKLES",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -5421,7 +5745,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYOKU MYAKU (GRAVITY PULSE)",
+    "name": "JUURYOKU MYAKU",
+    "japanese_name": "JUURYOKU MYAKU",
+    "english_name": "GRAVITY PULSE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -5455,7 +5781,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYOKU ZANCHUU (GRAVITY PILLAR)",
+    "name": "JUURYOKU ZANCHUU",
+    "japanese_name": "JUURYOKU ZANCHUU",
+    "english_name": "GRAVITY PILLAR",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -5489,7 +5817,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAEN HOUDAN NO JUTSU (BLAZING CANNONBALL TECHNIQUE)",
+    "name": "KAEN HOUDAN NO JUTSU",
+    "japanese_name": "KAEN HOUDAN NO JUTSU",
+    "english_name": "BLAZING CANNONBALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -5523,7 +5853,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAEN SHURIKEN (BLAZING SHURIKEN)",
+    "name": "KAEN SHURIKEN",
+    "japanese_name": "KAEN SHURIKEN",
+    "english_name": "BLAZING SHURIKEN",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -5557,7 +5889,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAENGIRI (BLAZING SLASH)",
+    "name": "KAENGIRI",
+    "japanese_name": "KAENGIRI",
+    "english_name": "BLAZING SLASH",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -5591,7 +5925,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAGE BUNSHIN NO TATE (SHADOW REPLICATION SHIELD)",
+    "name": "KAGE BUNSHIN NO TATE",
+    "japanese_name": "KAGE BUNSHIN NO TATE",
+    "english_name": "SHADOW REPLICATION SHIELD",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -5623,7 +5959,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAIGEKI CHITE NO JUTSU (LARGE CRUSHING EARTH HAND TECHNIQUE)",
+    "name": "KAIGEKI CHITE NO JUTSU",
+    "japanese_name": "KAIGEKI CHITE NO JUTSU",
+    "english_name": "LARGE CRUSHING EARTH HAND TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -5657,7 +5995,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAIHOUDAN (PRESSURE CANNON)",
+    "name": "KAIHOUDAN",
+    "japanese_name": "KAIHOUDAN",
+    "english_name": "PRESSURE CANNON",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -5691,7 +6031,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAIRAI ENGEKI: KAMIDETERU (PUPPET THEATER: EXIT STAGE LEFT)",
+    "name": "KAIRAI ENGEKI: KAMIDETERU",
+    "japanese_name": "KAIRAI ENGEKI: KAMIDETERU",
+    "english_name": "PUPPET THEATER: EXIT STAGE LEFT",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -5725,7 +6067,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAIRAI ENGEKI: SENKEN NO MAI (PUPPET THEATER: DANCE OF A  T HOUSAND BLADES)",
+    "name": "KAIRAI ENGEKI: SENKEN NO MAI",
+    "japanese_name": "KAIRAI ENGEKI: SENKEN NO MAI",
+    "english_name": "PUPPET THEATER: DANCE OF A  T HOUSAND BLADES",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -5757,7 +6101,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAIRAI ENGEKI: SHICHIHENGE (PUPPET THEATER: COSTUME CHANGE)",
+    "name": "KAIRAI ENGEKI: SHICHIHENGE",
+    "japanese_name": "KAIRAI ENGEKI: SHICHIHENGE",
+    "english_name": "PUPPET THEATER: COSTUME CHANGE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -5789,7 +6135,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAISOKU NO JUTSU (NIMBLE-FOOTED TECHNIQUE)",
+    "name": "KAISOKU NO JUTSU",
+    "japanese_name": "KAISOKU NO JUTSU",
+    "english_name": "NIMBLE-FOOTED TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -5821,7 +6169,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAKUREIMINO NO JUTSU (MYTHICAL INVISIBILITY CLOAKING TECHNIQUE)",
+    "name": "KAKUREIMINO NO JUTSU",
+    "japanese_name": "KAKUREIMINO NO JUTSU",
+    "english_name": "MYTHICAL INVISIBILITY CLOAKING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -5853,7 +6203,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAMAITACHI (SICKLING WIND BLAST)",
+    "name": "KAMAITACHI",
+    "japanese_name": "KAMAITACHI",
+    "english_name": "SICKLING WIND BLAST",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -5887,7 +6239,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAN RAKUMUGAI NO JUTSU (PERFECT HARMLESS FALL TECHNIQUE)",
+    "name": "KAN RAKUMUGAI NO JUTSU",
+    "japanese_name": "KAN RAKUMUGAI NO JUTSU",
+    "english_name": "PERFECT HARMLESS FALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -5919,7 +6273,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KARYUU ENDAN (FIRE DRAGON BLAST)",
+    "name": "KARYUU ENDAN",
+    "japanese_name": "KARYUU ENDAN",
+    "english_name": "FIRE DRAGON BLAST",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -5953,7 +6309,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KARYUU ENTOU NO JUTSU (BLAZING VENGEANCE TECHNIQUE)",
+    "name": "KARYUU ENTOU NO JUTSU",
+    "japanese_name": "KARYUU ENTOU NO JUTSU",
+    "english_name": "BLAZING VENGEANCE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -5987,7 +6345,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KARYUUDAN (FIRE DRAGON PROJECTILE)",
+    "name": "KARYUUDAN",
+    "japanese_name": "KARYUUDAN",
+    "english_name": "FIRE DRAGON PROJECTILE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -6021,7 +6381,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KARYUUGA NO JUTSU (FIRE DRAGON FANG TECHNIQUE)",
+    "name": "KARYUUGA NO JUTSU",
+    "japanese_name": "KARYUUGA NO JUTSU",
+    "english_name": "FIRE DRAGON FANG TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -6055,7 +6417,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KASUMI ENBU NO JUTSU (BLAZING MIST TECHNIQUE)",
+    "name": "KASUMI ENBU NO JUTSU",
+    "japanese_name": "KASUMI ENBU NO JUTSU",
+    "english_name": "BLAZING MIST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -6089,7 +6453,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KATAWA HAIJIN NO JUTSU (CRIPPLING FROSTBITE TECHNIQUE)",
+    "name": "KATAWA HAIJIN NO JUTSU",
+    "japanese_name": "KATAWA HAIJIN NO JUTSU",
+    "english_name": "CRIPPLING FROSTBITE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -6123,7 +6489,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KATSUTAI NO JUTSU (SLIPPERY BODY TECHNIQUE)",
+    "name": "KATSUTAI NO JUTSU",
+    "japanese_name": "KATSUTAI NO JUTSU",
+    "english_name": "SLIPPERY BODY TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -6157,7 +6525,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAWARIMI NO JUTSU (BODY SUBSTITUTION TECHNIQUE)",
+    "name": "KAWARIMI NO JUTSU",
+    "japanese_name": "KAWARIMI NO JUTSU",
+    "english_name": "BODY SUBSTITUTION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -6189,7 +6559,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAZE NO KOGOE (WHISPERING WIND)",
+    "name": "KAZE NO KOGOE",
+    "japanese_name": "KAZE NO KOGOE",
+    "english_name": "WHISPERING WIND",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -6223,7 +6595,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAZE NO YAIBA (BLADE OF THE WIND)",
+    "name": "KAZE NO YAIBA",
+    "japanese_name": "KAZE NO YAIBA",
+    "english_name": "BLADE OF THE WIND",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -6257,7 +6631,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAZEBOE (HOWLING WINDS)",
+    "name": "KAZEBOE",
+    "japanese_name": "KAZEBOE",
+    "english_name": "HOWLING WINDS",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -6291,7 +6667,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAZEGAMA NO JUTSU (WIND SCYTHE TECHNIQUE)",
+    "name": "KAZEGAMA NO JUTSU",
+    "japanese_name": "KAZEGAMA NO JUTSU",
+    "english_name": "WIND SCYTHE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -6325,7 +6703,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KEIREN NO JUTSU (CRAMP TECHNIQUE)",
+    "name": "KEIREN NO JUTSU",
+    "japanese_name": "KEIREN NO JUTSU",
+    "english_name": "CRAMP TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -6359,7 +6739,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KINFUKU NO JUTSU (METAL MENDING TECHNIQUE)",
+    "name": "KINFUKU NO JUTSU",
+    "japanese_name": "KINFUKU NO JUTSU",
+    "english_name": "METAL MENDING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -6393,7 +6775,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KIRIGAKURE NO JUTSU (CONCEALING MIST TECHNIQUE)",
+    "name": "KIRIGAKURE NO JUTSU",
+    "japanese_name": "KIRIGAKURE NO JUTSU",
+    "english_name": "CONCEALING MIST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -6427,7 +6811,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KIRIGAKURE SHURIKEN NO JUTSU (SHURIKEN HIDDEN IN THE MIST TECHNIQUE)",
+    "name": "KIRIGAKURE SHURIKEN NO JUTSU",
+    "japanese_name": "KIRIGAKURE SHURIKEN NO JUTSU",
+    "english_name": "SHURIKEN HIDDEN IN THE MIST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -6461,7 +6847,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KIRITAI NO JUTSU (MIST BODY TECHNIQUE)",
+    "name": "KIRITAI NO JUTSU",
+    "japanese_name": "KIRITAI NO JUTSU",
+    "english_name": "MIST BODY TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -6495,7 +6883,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KOORI TANJOU NO JUTSU (ICE FORMATION TECHNIQUE)",
+    "name": "KOORI TANJOU NO JUTSU",
+    "japanese_name": "KOORI TANJOU NO JUTSU",
+    "english_name": "ICE FORMATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -6529,7 +6919,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KOUHEKI NO JUTSU (ROARING THUNDER TECHNIQUE)",
+    "name": "KOUHEKI NO JUTSU",
+    "japanese_name": "KOUHEKI NO JUTSU",
+    "english_name": "ROARING THUNDER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -6563,7 +6955,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KOUDENISHOKU NO JUTSU (HIGH VOLTAGE TOUCH TECHNIQUE)",
+    "name": "KOUDENISHOKU NO JUTSU",
+    "japanese_name": "KOUDENISHOKU NO JUTSU",
+    "english_name": "HIGH VOLTAGE TOUCH TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -6597,7 +6991,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KOUSEN JIZAN RENDAN (IRON WIRE KILLER MAGNET COMBO)",
+    "name": "KOUSEN JIZAN RENDAN",
+    "japanese_name": "KOUSEN JIZAN RENDAN",
+    "english_name": "IRON WIRE KILLER MAGNET COMBO",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -6631,7 +7027,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KOUSEN SHIBARI NO JUTSU (IRON WIRE BIND TECHNIQUE)",
+    "name": "KOUSEN SHIBARI NO JUTSU",
+    "japanese_name": "KOUSEN SHIBARI NO JUTSU",
+    "english_name": "IRON WIRE BIND TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -6663,7 +7061,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUCHIYOSE: KIRIKIRI MAI (SUMMONING: SPINNING WHIRL)",
+    "name": "KUCHIYOSE: KIRIKIRI MAI",
+    "japanese_name": "KUCHIYOSE: KIRIKIRI MAI",
+    "english_name": "SUMMONING: SPINNING WHIRL",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -6697,7 +7097,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUCHIYOSE: SHUNKOKU KASEI (SUMMONING: INSTANT REINFORCEMENTS)",
+    "name": "KUCHIYOSE: SHUNKOKU KASEI",
+    "japanese_name": "KUCHIYOSE: SHUNKOKU KASEI",
+    "english_name": "SUMMONING: INSTANT REINFORCEMENTS",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -6731,7 +7133,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUCHIYOSE NO JUTSU (SUMMONING TECHNIQUE)",
+    "name": "KUCHIYOSE NO JUTSU",
+    "japanese_name": "KUCHIYOSE NO JUTSU",
+    "english_name": "SUMMONING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -6765,7 +7169,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUGUTSU TEISHI NO JUTSU (PUPPET DEANIMATION TECHNIQUE)",
+    "name": "KUGUTSU TEISHI NO JUTSU",
+    "japanese_name": "KUGUTSU TEISHI NO JUTSU",
+    "english_name": "PUPPET DEANIMATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -6797,7 +7203,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUUDEN MYAKU NO JUTSU (STATIC PULSE TECHNIQUE)",
+    "name": "KUUDEN MYAKU NO JUTSU",
+    "japanese_name": "KUUDEN MYAKU NO JUTSU",
+    "english_name": "STATIC PULSE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -6831,7 +7239,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUUHA BUKIGAKURE NO JUTSU (AIR CURRENT WEAPON CONCEALMENT TECHNIQUE)",
+    "name": "KUUHA BUKIGAKURE NO JUTSU",
+    "japanese_name": "KUUHA BUKIGAKURE NO JUTSU",
+    "english_name": "AIR CURRENT WEAPON CONCEALMENT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -6865,7 +7275,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUUHA TOURAN NO JUTSU (AIR WAVE BLADE STORM TECHNIQUE)",
+    "name": "KUUHA TOURAN NO JUTSU",
+    "japanese_name": "KUUHA TOURAN NO JUTSU",
+    "english_name": "AIR WAVE BLADE STORM TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -6899,7 +7311,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUUHAZAN (AIR WAVE SLASH)",
+    "name": "KUUHAZAN",
+    "japanese_name": "KUUHAZAN",
+    "english_name": "AIR WAVE SLASH",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -6933,7 +7347,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUUKIHEKI NO JUTSU (AIR WALL TECHNIQUE)",
+    "name": "KUUKIHEKI NO JUTSU",
+    "japanese_name": "KUUKIHEKI NO JUTSU",
+    "english_name": "AIR WALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -6967,7 +7383,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUURYUUKEN NO JUTSU (AIR CURRENT DETECTION TECHNIQUE)",
+    "name": "KUURYUUKEN NO JUTSU",
+    "japanese_name": "KUURYUUKEN NO JUTSU",
+    "english_name": "AIR CURRENT DETECTION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -7001,7 +7419,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KUUSETSUME NO JUTSU (REAPING AIR TALONS TECHNIQUE)",
+    "name": "KUUSETSUME NO JUTSU",
+    "japanese_name": "KUUSETSUME NO JUTSU",
+    "english_name": "REAPING AIR TALONS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -7035,7 +7455,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYOUGETSU NO JUTSU (WAILING MOON TECHNIQUE)",
+    "name": "KYOUGETSU NO JUTSU",
+    "japanese_name": "KYOUGETSU NO JUTSU",
+    "english_name": "WAILING MOON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -7069,7 +7491,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYUUDEN NO JUTSU (LIGHTNING BALL TECHNIQUE)",
+    "name": "KYUUDEN NO JUTSU",
+    "japanese_name": "KYUUDEN NO JUTSU",
+    "english_name": "LIGHTNING BALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -7103,7 +7527,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYUUSHIN NO JUTSU (MESSAGE CARRIER TECHNIQUE)",
+    "name": "KYUUSHIN NO JUTSU",
+    "japanese_name": "KYUUSHIN NO JUTSU",
+    "english_name": "MESSAGE CARRIER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -7137,7 +7563,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYUUTEN NO RAIKIRI (HEAVENLY LIGHTNING CUTTER)",
+    "name": "KYUUTEN NO RAIKIRI",
+    "japanese_name": "KYUUTEN NO RAIKIRI",
+    "english_name": "HEAVENLY LIGHTNING CUTTER",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -7171,7 +7599,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MASHOUHEKI (DEVIL'S BARRIER)",
+    "name": "MASHOUHEKI",
+    "japanese_name": "MASHOUHEKI",
+    "english_name": "DEVIL'S BARRIER",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -7206,7 +7636,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MEISAIGAKURE NO JUTSU (CONCEALING CAMOUFLAGE TECHNIQUE)",
+    "name": "MEISAIGAKURE NO JUTSU",
+    "japanese_name": "MEISAIGAKURE NO JUTSU",
+    "english_name": "CONCEALING CAMOUFLAGE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -7238,7 +7670,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MIKAN SEIHA NO JUTSU (LESSER DOMINATION TECHNIQUE)",
+    "name": "MIKAN SEIHA NO JUTSU",
+    "japanese_name": "MIKAN SEIHA NO JUTSU",
+    "english_name": "LESSER DOMINATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -7270,7 +7704,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MIMISEN NO JUTSU (EARPLUG TECHNIQUE)",
+    "name": "MIMISEN NO JUTSU",
+    "japanese_name": "MIMISEN NO JUTSU",
+    "english_name": "EARPLUG TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -7302,7 +7738,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MIZU NO MUCHI (WATER WHIP)",
+    "name": "MIZU NO MUCHI",
+    "japanese_name": "MIZU NO MUCHI",
+    "english_name": "WATER WHIP",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -7336,7 +7774,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MIZUAME NABARA (SYRUP CAPTURE FIELD)",
+    "name": "MIZUAME NABARA",
+    "japanese_name": "MIZUAME NABARA",
+    "english_name": "SYRUP CAPTURE FIELD",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -7370,7 +7810,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MIZUDAMA NO JUTSU (WATER SPHERE TECHNIQUE)",
+    "name": "MIZUDAMA NO JUTSU",
+    "japanese_name": "MIZUDAMA NO JUTSU",
+    "english_name": "WATER SPHERE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -7404,7 +7846,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MIZUDAN NO JUTSU (WATER BLAST TECHNIQUE)",
+    "name": "MIZUDAN NO JUTSU",
+    "japanese_name": "MIZUDAN NO JUTSU",
+    "english_name": "WATER BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -7438,7 +7882,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MIZURAPPA (CRUSHING WATER WAVE)",
+    "name": "MIZURAPPA",
+    "japanese_name": "MIZURAPPA",
+    "english_name": "CRUSHING WATER WAVE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -7472,7 +7918,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MIZUTEPPO (WATER BULLETS)",
+    "name": "MIZUTEPPO",
+    "japanese_name": "MIZUTEPPO",
+    "english_name": "WATER BULLETS",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -7506,7 +7954,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MUGEN KUUHAZAN (INFINITE AIR WAVE SLASH)",
+    "name": "MUGEN KUUHAZAN",
+    "japanese_name": "MUGEN KUUHAZAN",
+    "english_name": "INFINITE AIR WAVE SLASH",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -7540,7 +7990,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MUGEN SAJIN DAITOPPA (INFINITE SANDSTORM)",
+    "name": "MUGEN SAJIN DAITOPPA",
+    "japanese_name": "MUGEN SAJIN DAITOPPA",
+    "english_name": "INFINITE SANDSTORM",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -7574,7 +8026,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MUGEN UGOKU NO JUTSU (INFINITE SHIFT TECHNIQUE)",
+    "name": "MUGEN UGOKU NO JUTSU",
+    "japanese_name": "MUGEN UGOKU NO JUTSU",
+    "english_name": "INFINITE SHIFT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -7608,7 +8062,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MUKIDOU SANPO NO JUTSU (TRACKLESS STEP TECHNIQUE)",
+    "name": "MUKIDOU SANPO NO JUTSU",
+    "japanese_name": "MUKIDOU SANPO NO JUTSU",
+    "english_name": "TRACKLESS STEP TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -7640,7 +8096,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MUTSUTENSHI NO SHURIKEN (ELEMENTAL PRISM)",
+    "name": "MUTSUTENSHI NO SHURIKEN",
+    "japanese_name": "MUTSUTENSHI NO SHURIKEN",
+    "english_name": "ELEMENTAL PRISM",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -7674,7 +8132,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NAGAREI NO JUTSU  (COLD SPELL TECHNIQUE)",
+    "name": "NAGAREI NO JUTSU",
+    "japanese_name": "NAGAREI NO JUTSU",
+    "english_name": "COLD SPELL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -7708,7 +8168,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NAWANUKE NO JUTSU (ESCAPING TECHNIQUE)",
+    "name": "NAWANUKE NO JUTSU",
+    "japanese_name": "NAWANUKE NO JUTSU",
+    "english_name": "ESCAPING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -7740,7 +8202,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NEKO NO ME (CAT'S EYES)",
+    "name": "NEKO NO ME",
+    "japanese_name": "NEKO NO ME",
+    "english_name": "CAT'S EYES",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -7772,7 +8236,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINJOURYOKU NO JUTSU (EMPATHY POWER TECHNIQUE)",
+    "name": "NINJOURYOKU NO JUTSU",
+    "japanese_name": "NINJOURYOKU NO JUTSU",
+    "english_name": "EMPATHY POWER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -7804,7 +8270,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINJUTSU HIKEN: JIKUUKAN INGOKU (NINJUTSU SECRET: SPACETIME SECLUSION)",
+    "name": "NINJUTSU HIKEN: JIKUUKAN INGOKU",
+    "japanese_name": "NINJUTSU HIKEN: JIKUUKAN INGOKU",
+    "english_name": "NINJUTSU SECRET: SPACETIME SECLUSION",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -7838,7 +8306,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: CHAKRA NAGASHI (NINJA ART: CHAKRA FLOW)",
+    "name": "NINPOU: CHAKRA NAGASHI",
+    "japanese_name": "NINPOU: CHAKRA NAGASHI",
+    "english_name": "NINJA ART: CHAKRA FLOW",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -7872,7 +8342,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: CHAKRA NO ITO (NINJA ART: CHAKRA THREADS)",
+    "name": "NINPOU: CHAKRA NO ITO",
+    "japanese_name": "NINPOU: CHAKRA NO ITO",
+    "english_name": "NINJA ART: CHAKRA THREADS",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -7904,7 +8376,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: CHISENDOU TANCHI (NINJA ART: TREMORSENSE)",
+    "name": "NINPOU: CHISENDOU TANCHI",
+    "japanese_name": "NINPOU: CHISENDOU TANCHI",
+    "english_name": "NINJA ART: TREMORSENSE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -7938,7 +8412,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: KIBAKU FUUDA NO WANA (NINJA ART: PAPER BOMB TRAP)",
+    "name": "NINPOU: KIBAKU FUUDA NO WANA",
+    "japanese_name": "NINPOU: KIBAKU FUUDA NO WANA",
+    "english_name": "NINJA ART: PAPER BOMB TRAP",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -7972,7 +8448,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: KUNAI JOUWANA (NINJA ART: GREATER KUNAI TRAP)",
+    "name": "NINPOU: KUNAI JOUWANA",
+    "japanese_name": "NINPOU: KUNAI JOUWANA",
+    "english_name": "NINJA ART: GREATER KUNAI TRAP",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -8004,7 +8482,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: KUNAI KANWANA (NINJA ART: PERFECT KUNAI TRAP)",
+    "name": "NINPOU: KUNAI KANWANA",
+    "japanese_name": "NINPOU: KUNAI KANWANA",
+    "english_name": "NINJA ART: PERFECT KUNAI TRAP",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -8036,7 +8516,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: KUNAI SHOUWANA (NINJA ART: MINOR KUNAI TRAP)",
+    "name": "NINPOU: KUNAI SHOUWANA",
+    "japanese_name": "NINPOU: KUNAI SHOUWANA",
+    "english_name": "NINJA ART: MINOR KUNAI TRAP",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -8068,7 +8550,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: KUNAI WANA (NINJA ART: KUNAI TRAP)",
+    "name": "NINPOU: KUNAI WANA",
+    "japanese_name": "NINPOU: KUNAI WANA",
+    "english_name": "NINJA ART: KUNAI TRAP",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -8100,7 +8584,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: MAKIBISHI NO JUTSU (NINJA ART: EARTH CALTROPS TECHNIQUE)",
+    "name": "NINPOU: MAKIBISHI NO JUTSU",
+    "japanese_name": "NINPOU: MAKIBISHI NO JUTSU",
+    "english_name": "NINJA ART: EARTH CALTROPS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -8134,7 +8620,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINPOU: NOUSEI KOUYOU (NINJA ART: MEMORY ENHANCER)",
+    "name": "NINPOU: NOUSEI KOUYOU",
+    "japanese_name": "NINPOU: NOUSEI KOUYOU",
+    "english_name": "NINJA ART: MEMORY ENHANCER",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -8166,7 +8654,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINSHOUKAN NO JUTSU (EMPATHY BOND SUMMON TECHNIQUE)",
+    "name": "NINSHOUKAN NO JUTSU",
+    "japanese_name": "NINSHOUKAN NO JUTSU",
+    "english_name": "EMPATHY BOND SUMMON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -8201,7 +8691,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ONMYOU HYOUKA TENCHI (PRINCIPLES OF DUALITY)",
+    "name": "ONMYOU HYOUKA TENCHI",
+    "japanese_name": "ONMYOU HYOUKA TENCHI",
+    "english_name": "PRINCIPLES OF DUALITY",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -8237,7 +8729,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAIDATE NO JUTSU (LIGHTNING SHIELD TECHNIQUE)",
+    "name": "RAIDATE NO JUTSU",
+    "japanese_name": "RAIDATE NO JUTSU",
+    "english_name": "LIGHTNING SHIELD TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8272,7 +8766,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAIDOU NO JUTSU (LIGHTNING DISPLACEMENT TECHNIQUE)",
+    "name": "RAIDOU NO JUTSU",
+    "japanese_name": "RAIDOU NO JUTSU",
+    "english_name": "LIGHTNING DISPLACEMENT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8307,7 +8803,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAIKODAN (LIGHTNING TIGER MISSILE)",
+    "name": "RAIKODAN",
+    "japanese_name": "RAIKODAN",
+    "english_name": "LIGHTNING TIGER MISSILE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8341,7 +8839,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAIKOU NO TSURUGI (THUNDER SWORD)",
+    "name": "RAIKOU NO TSURUGI",
+    "japanese_name": "RAIKOU NO TSURUGI",
+    "english_name": "THUNDER SWORD",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8375,7 +8875,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAIKOUDAN NO JUTSU (LIGHTNING PROJECTILES TECHNIQUE)",
+    "name": "RAIKOUDAN NO JUTSU",
+    "japanese_name": "RAIKOUDAN NO JUTSU",
+    "english_name": "LIGHTNING PROJECTILES TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8409,7 +8911,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAIKOUSEN NO JUTSU (RAY OF LIGHTNING TECHNIQUE)",
+    "name": "RAIKOUSEN NO JUTSU",
+    "japanese_name": "RAIKOUSEN NO JUTSU",
+    "english_name": "RAY OF LIGHTNING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8443,7 +8947,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAIKOUONO (THUNDERSTRIKE AXE)",
+    "name": "RAIKOUONO",
+    "japanese_name": "RAIKOUONO",
+    "english_name": "THUNDERSTRIKE AXE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8477,7 +8983,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAIKUISHA NO JUTSU (LIGHTNING DEVOURER TECHNIQUE)",
+    "name": "RAIKUISHA NO JUTSU",
+    "japanese_name": "RAIKUISHA NO JUTSU",
+    "english_name": "LIGHTNING DEVOURER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8511,7 +9019,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAIRYUUDAN NO JUTSU (LIGHTNING DRAGON BLAST TECHNIQUE)",
+    "name": "RAIRYUUDAN NO JUTSU",
+    "japanese_name": "RAIRYUUDAN NO JUTSU",
+    "english_name": "LIGHTNING DRAGON BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8545,7 +9055,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAIRYUURETSU NO JUTSU (VIOLENT LIGHTNING DRAGON TECHNIQUE)",
+    "name": "RAIRYUURETSU NO JUTSU",
+    "japanese_name": "RAIRYUURETSU NO JUTSU",
+    "english_name": "VIOLENT LIGHTNING DRAGON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8579,7 +9091,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAISEIDAN NO JUTSU (LIGHTNING NOVA TECHNIQUE)",
+    "name": "RAISEIDAN NO JUTSU",
+    "japanese_name": "RAISEIDAN NO JUTSU",
+    "english_name": "LIGHTNING NOVA TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8613,7 +9127,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAISHURIKEN NO JUTSU (LIGHTNING SHURIKEN TECHNIQUE)",
+    "name": "RAISHURIKEN NO JUTSU",
+    "japanese_name": "RAISHURIKEN NO JUTSU",
+    "english_name": "LIGHTNING SHURIKEN TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8647,7 +9163,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAISOKU (LIGHTNING SPEED)",
+    "name": "RAISOKU",
+    "japanese_name": "RAISOKU",
+    "english_name": "LIGHTNING SPEED",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8681,7 +9199,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAITE NO JUTSU (HANDS OF THUNDER TECHNIQUE)",
+    "name": "RAITE NO JUTSU",
+    "japanese_name": "RAITE NO JUTSU",
+    "english_name": "HANDS OF THUNDER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8715,7 +9235,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAITSUME NO JUTSU (LIGHTNING CLAW TECHNIQUE)",
+    "name": "RAITSUME NO JUTSU",
+    "japanese_name": "RAITSUME NO JUTSU",
+    "english_name": "LIGHTNING CLAW TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8749,7 +9271,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAKUNUMA NO JUTSU (DECAYING SWAMP TECHNIQUE)",
+    "name": "RAKUNUMA NO JUTSU",
+    "japanese_name": "RAKUNUMA NO JUTSU",
+    "english_name": "DECAYING SWAMP TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -8783,7 +9307,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RAKURAI NO JUTSU (LIGHTNING BOLT TECHNIQUE)",
+    "name": "RAKURAI NO JUTSU",
+    "japanese_name": "RAKURAI NO JUTSU",
+    "english_name": "LIGHTNING BOLT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -8817,7 +9343,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RENKU DAN (COMPRESSED AIR BLAST)",
+    "name": "RENKU DAN",
+    "japanese_name": "RENKU DAN",
+    "english_name": "COMPRESSED AIR BLAST",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -8851,7 +9379,9 @@
     "seal_slots": ""
   },
   {
-    "name": "REPPUUTSUKI NO JUTSU (VIOLENT WIND THRUST TECHNIQUE)",
+    "name": "REPPUUTSUKI NO JUTSU",
+    "japanese_name": "REPPUUTSUKI NO JUTSU",
+    "english_name": "VIOLENT WIND THRUST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -8885,7 +9415,9 @@
     "seal_slots": ""
   },
   {
-    "name": "REPPUSHOU (GALE CRUSHER)",
+    "name": "REPPUSHOU",
+    "japanese_name": "REPPUSHOU",
+    "english_name": "GALE CRUSHER",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -8919,7 +9451,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RETSUDO TENSHOU (EARTH SPLITTING FORCE)",
+    "name": "RETSUDO TENSHOU",
+    "japanese_name": "RETSUDO TENSHOU",
+    "english_name": "EARTH SPLITTING FORCE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -8953,7 +9487,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ROUGA NADARE NO JUTSU (WOLF FANG AVALANCHE TECHNIQUE)",
+    "name": "ROUGA NADARE NO JUTSU",
+    "japanese_name": "ROUGA NADARE NO JUTSU",
+    "english_name": "WOLF FANG AVALANCHE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -8987,7 +9523,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ROUSURO ONPA NO JUTSU (DEAFENING SOUND WAVE TECHNIQUE)",
+    "name": "ROUSURO ONPA NO JUTSU",
+    "japanese_name": "ROUSURO ONPA NO JUTSU",
+    "english_name": "DEAFENING SOUND WAVE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -9021,7 +9559,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RYOUTOU SUIRYUUDAN NO JUTSU (TWO-HEADED WATER DRAGON BLAST TECHNIQUE)",
+    "name": "RYOUTOU SUIRYUUDAN NO JUTSU",
+    "japanese_name": "RYOUTOU SUIRYUUDAN NO JUTSU",
+    "english_name": "TWO-HEADED WATER DRAGON BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -9055,7 +9595,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RYUUKA NO JUTSU (DRAGON FIRE TECHNIQUE)",
+    "name": "RYUUKA NO JUTSU",
+    "japanese_name": "RYUUKA NO JUTSU",
+    "english_name": "DRAGON FIRE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -9090,6 +9632,8 @@
   },
   {
     "name": "RYUUSA NO JUTSU (QUICKSAND TECHNIQUE) Ninjutsu (Doton) [Earth]",
+    "japanese_name": "RYUUSA NO JUTSU (QUICKSAND TECHNIQUE) Ninjutsu (Doton) [Earth]",
+    "english_name": "",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -9121,7 +9665,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SAN IBUKI NO JUTSU (ACIDIC BREATH TECHNIQUE)",
+    "name": "SAN IBUKI NO JUTSU",
+    "japanese_name": "SAN IBUKI NO JUTSU",
+    "english_name": "ACIDIC BREATH TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -9153,7 +9699,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SARUBOU NO MAI (DANCE OF THE WILD MONKEY)",
+    "name": "SARUBOU NO MAI",
+    "japanese_name": "SARUBOU NO MAI",
+    "english_name": "DANCE OF THE WILD MONKEY",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -9187,7 +9735,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SARUTOBI NO JUTSU (FLYING MONKEY TECHNIQUE)",
+    "name": "SARUTOBI NO JUTSU",
+    "japanese_name": "SARUTOBI NO JUTSU",
+    "english_name": "FLYING MONKEY TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -9221,7 +9771,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SEIDENKI REIKI NO JUTSU (STATIC ELECTRICITY AURA TECHNIQUE)",
+    "name": "SEIDENKI REIKI NO JUTSU",
+    "japanese_name": "SEIDENKI REIKI NO JUTSU",
+    "english_name": "STATIC ELECTRICITY AURA TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -9255,7 +9807,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SEIHYOUROU NO JUTSU (ETERNAL ICE PRISON TECHNIQUE)",
+    "name": "SEIHYOUROU NO JUTSU",
+    "japanese_name": "SEIHYOUROU NO JUTSU",
+    "english_name": "ETERNAL ICE PRISON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -9289,7 +9843,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SEISHINKO NO JUTSU (CELESTIAL ARC TECHNIQUE)",
+    "name": "SEISHINKO NO JUTSU",
+    "japanese_name": "SEISHINKO NO JUTSU",
+    "english_name": "CELESTIAL ARC TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -9323,7 +9879,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SEKIJUN HAYASHI NO JUTSU (STALAGMITE FOREST TECHNIQUE)",
+    "name": "SEKIJUN HAYASHI NO JUTSU",
+    "japanese_name": "SEKIJUN HAYASHI NO JUTSU",
+    "english_name": "STALAGMITE FOREST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -9357,7 +9915,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SENSATSU SUISHOU NO JUTSU (FLYING WATER NEEDLES TECHNIQUE)",
+    "name": "SENSATSU SUISHOU NO JUTSU",
+    "japanese_name": "SENSATSU SUISHOU NO JUTSU",
+    "english_name": "FLYING WATER NEEDLES TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -9391,7 +9951,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHIGARASUGAN (DEATH IN THE EYE OF A CROW)",
+    "name": "SHIGARASUGAN",
+    "japanese_name": "SHIGARASUGAN",
+    "english_name": "DEATH IN THE EYE OF A CROW",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -9425,7 +9987,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINDO NO JUTSU (QUAKING EARTH TECHNIQUE)",
+    "name": "SHINDO NO JUTSU",
+    "japanese_name": "SHINDO NO JUTSU",
+    "english_name": "QUAKING EARTH TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -9459,7 +10023,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINGEN NO JUTSU (LOCALIZED EARTHQUAKE TECHNIQUE)",
+    "name": "SHINGEN NO JUTSU",
+    "japanese_name": "SHINGEN NO JUTSU",
+    "english_name": "LOCALIZED EARTHQUAKE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -9493,7 +10059,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINHYOUKODAN NO JUTSU (ULTIMATE ICE TIGER BLAST TECHNIQUE)",
+    "name": "SHINHYOUKODAN NO JUTSU",
+    "japanese_name": "SHINHYOUKODAN NO JUTSU",
+    "english_name": "ULTIMATE ICE TIGER BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -9527,7 +10095,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINJUU ZANSHU NO JUTSU (INNER DECAPITATION TECHNIQUE)",
+    "name": "SHINJUU ZANSHU NO JUTSU",
+    "japanese_name": "SHINJUU ZANSHU NO JUTSU",
+    "english_name": "INNER DECAPITATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -9561,7 +10131,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINKUUDAN NO JUTSU (AIR VOID BURST TECHNIQUE)",
+    "name": "SHINKUUDAN NO JUTSU",
+    "japanese_name": "SHINKUUDAN NO JUTSU",
+    "english_name": "AIR VOID BURST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -9595,7 +10167,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINOBI HIKEN: KAMIKAKUSHI (SHINOBI SECRET: SPIRITED AWAY)",
+    "name": "SHINOBI HIKEN: KAMIKAKUSHI",
+    "japanese_name": "SHINOBI HIKEN: KAMIKAKUSHI",
+    "english_name": "SHINOBI SECRET: SPIRITED AWAY",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -9627,7 +10201,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINOBI NO JUTSU (INFILTRATION TECHNIQUE)",
+    "name": "SHINOBI NO JUTSU",
+    "japanese_name": "SHINOBI NO JUTSU",
+    "english_name": "INFILTRATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -9659,7 +10235,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINRYUUDAN NO JUTSU (ULTIMATE DRAGON BLAST TECHNIQUE)",
+    "name": "SHINRYUUDAN NO JUTSU",
+    "japanese_name": "SHINRYUUDAN NO JUTSU",
+    "english_name": "ULTIMATE DRAGON BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -9693,7 +10271,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHISHIKU NO JUTSU (LION'S ROAR TECHNIQUE)",
+    "name": "SHISHIKU NO JUTSU",
+    "japanese_name": "SHISHIKU NO JUTSU",
+    "english_name": "LION'S ROAR TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -9727,7 +10307,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHIPPUKEN (HURRICANE SWORD)",
+    "name": "SHIPPUKEN",
+    "japanese_name": "SHIPPUKEN",
+    "english_name": "HURRICANE SWORD",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -9761,7 +10343,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHIROIYARI NO JUTSU (WHITE ICE SPEAR TECHNIQUE)",
+    "name": "SHIROIYARI NO JUTSU",
+    "japanese_name": "SHIROIYARI NO JUTSU",
+    "english_name": "WHITE ICE SPEAR TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -9795,7 +10379,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHOU RAKUMUGAI NO JUTSU (MINOR HARMLESS FALL TECHNIQUE)",
+    "name": "SHOU RAKUMUGAI NO JUTSU",
+    "japanese_name": "SHOU RAKUMUGAI NO JUTSU",
+    "english_name": "MINOR HARMLESS FALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -9827,7 +10413,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHOUCHIHOU NO JUTSU (FLYING EARTH SPIKES TECHNIQUE)",
+    "name": "SHOUCHIHOU NO JUTSU",
+    "japanese_name": "SHOUCHIHOU NO JUTSU",
+    "english_name": "FLYING EARTH SPIKES TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -9861,7 +10449,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHOUCHITE NO JUTSU (RISING EARTH HAND TECHNIQUE)",
+    "name": "SHOUCHITE NO JUTSU",
+    "japanese_name": "SHOUCHITE NO JUTSU",
+    "english_name": "RISING EARTH HAND TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -9895,7 +10485,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHOUKAKYUU NO JUTSU (MINOR FIREBALL TECHNIQUE)",
+    "name": "SHOUKAKYUU NO JUTSU",
+    "japanese_name": "SHOUKAKYUU NO JUTSU",
+    "english_name": "MINOR FIREBALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -9929,7 +10521,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHOUNADARE NO JUTSU (AVALANCHE WAVE TECHNIQUE)",
+    "name": "SHOUNADARE NO JUTSU",
+    "japanese_name": "SHOUNADARE NO JUTSU",
+    "english_name": "AVALANCHE WAVE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -9963,7 +10557,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUKKETSUSHI NO JUTSU (PROFUSE BLEEDING TECHNIQUE) Ninjutsu (Medical; Requires Chakra Control 12 ranks)",
+    "name": "SHUKKETSUSHI NO JUTSU",
+    "japanese_name": "SHUKKETSUSHI NO JUTSU",
+    "english_name": "PROFUSE BLEEDING TECHNIQUE) Ninjutsu (Medical; Requires Chakra Control 12 ranks",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -9995,7 +10591,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNDA (BLINK ATTACK)",
+    "name": "SHUNDA",
+    "japanese_name": "SHUNDA",
+    "english_name": "BLINK ATTACK",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -10029,7 +10627,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNKOKU MEIHOUJIN: BUSHI (MOMENTANEOUS ALLY FORMATION: SOLDIER)",
+    "name": "SHUNKOKU MEIHOUJIN: BUSHI",
+    "japanese_name": "SHUNKOKU MEIHOUJIN: BUSHI",
+    "english_name": "MOMENTANEOUS ALLY FORMATION: SOLDIER",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -10063,7 +10663,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNKOKU MEIHOUJIN: HOGOSHA (MOMENTANEOUS ALLY FORMATION: PROTECTOR)",
+    "name": "SHUNKOKU MEIHOUJIN: HOGOSHA",
+    "japanese_name": "SHUNKOKU MEIHOUJIN: HOGOSHA",
+    "english_name": "MOMENTANEOUS ALLY FORMATION: PROTECTOR",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -10097,7 +10699,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNKOKU MEIHOUJIN: SEIHEI (MOMENTANEOUS ALLY FORMATION: NOBLE)",
+    "name": "SHUNKOKU MEIHOUJIN: SEIHEI",
+    "japanese_name": "SHUNKOKU MEIHOUJIN: SEIHEI",
+    "english_name": "MOMENTANEOUS ALLY FORMATION: NOBLE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -10131,7 +10735,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNKOKU MEIHOUJIN: SHINGEN (MOMENTANEOUS ALLY FORMATION: CHAMPION)",
+    "name": "SHUNKOKU MEIHOUJIN: SHINGEN",
+    "japanese_name": "SHUNKOKU MEIHOUJIN: SHINGEN",
+    "english_name": "MOMENTANEOUS ALLY FORMATION: CHAMPION",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -10165,7 +10771,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNKOKU MEIHOUJIN: SHUGOREI (MOMENTANEOUS ALLY FORMATION: GUARDIAN)",
+    "name": "SHUNKOKU MEIHOUJIN: SHUGOREI",
+    "japanese_name": "SHUNKOKU MEIHOUJIN: SHUGOREI",
+    "english_name": "MOMENTANEOUS ALLY FORMATION: GUARDIAN",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -10199,7 +10807,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNSHIN NO JUTSU (BODY FLICKER TECHNIQUE)",
+    "name": "SHUNSHIN NO JUTSU",
+    "japanese_name": "SHUNSHIN NO JUTSU",
+    "english_name": "BODY FLICKER TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -10231,7 +10841,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNTEN KAIHOU (INSTANT RELEASE)",
+    "name": "SHUNTEN KAIHOU",
+    "japanese_name": "SHUNTEN KAIHOU",
+    "english_name": "INSTANT RELEASE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -10265,7 +10877,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNTOU NO JUTSU (INSTANT ESCAPE TECHNIQUE)",
+    "name": "SHUNTOU NO JUTSU",
+    "japanese_name": "SHUNTOU NO JUTSU",
+    "english_name": "INSTANT ESCAPE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -10299,7 +10913,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNZEKI (BLINK GATE)",
+    "name": "SHUNZEKI",
+    "japanese_name": "SHUNZEKI",
+    "english_name": "BLINK GATE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -10333,7 +10949,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHURIKENJUTSU: REPPURENSHOU (SHURIKEN SKILL: FIERCE GALE CRUSHER)",
+    "name": "SHURIKENJUTSU: REPPURENSHOU",
+    "japanese_name": "SHURIKENJUTSU: REPPURENSHOU",
+    "english_name": "SHURIKEN SKILL: FIERCE GALE CRUSHER",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -10369,7 +10987,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHURIKENJUTSU: SHIPPURENSHOU (SHURIKEN SKILL: HURRICANE CRUSHER)",
+    "name": "SHURIKENJUTSU: SHIPPURENSHOU",
+    "japanese_name": "SHURIKENJUTSU: SHIPPURENSHOU",
+    "english_name": "SHURIKEN SKILL: HURRICANE CRUSHER",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -10404,7 +11024,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUSEN: CHIBOUNUSHI (DEFENSIVE TECHNIQUE: RISING MUD GUARDIAN)",
+    "name": "SHUSEN: CHIBOUNUSHI",
+    "japanese_name": "SHUSEN: CHIBOUNUSHI",
+    "english_name": "DEFENSIVE TECHNIQUE: RISING MUD GUARDIAN",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -10438,7 +11060,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUURAI NO JUTSU (LIGHTNING STRIKE TECHNIQUE)",
+    "name": "SHUURAI NO JUTSU",
+    "japanese_name": "SHUURAI NO JUTSU",
+    "english_name": "LIGHTNING STRIKE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -10472,7 +11096,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUKOU NO JUTSU (FROST ARMOR TECHNIQUE)",
+    "name": "SOUKOU NO JUTSU",
+    "japanese_name": "SOUKOU NO JUTSU",
+    "english_name": "FROST ARMOR TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -10506,7 +11132,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUREI SAIJI NO JUTSU (RITE OF TWIN SOULS TECHNIQUE)",
+    "name": "SOUREI SAIJI NO JUTSU",
+    "japanese_name": "SOUREI SAIJI NO JUTSU",
+    "english_name": "RITE OF TWIN SOULS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -10540,7 +11168,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUSHUUHA (ADVANCED BLADE MANIPULATION)",
+    "name": "SOUSHUUHA",
+    "japanese_name": "SOUSHUUHA",
+    "english_name": "ADVANCED BLADE MANIPULATION",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -10574,7 +11204,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIBAKU NO JUTSU (WATER EXPLOSION TECHNIQUE)",
+    "name": "SUIBAKU NO JUTSU",
+    "japanese_name": "SUIBAKU NO JUTSU",
+    "english_name": "WATER EXPLOSION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10608,7 +11240,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIBOUHEKI NO JUTSU (WATER SHIELD TECHNIQUE)",
+    "name": "SUIBOUHEKI NO JUTSU",
+    "japanese_name": "SUIBOUHEKI NO JUTSU",
+    "english_name": "WATER SHIELD TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10643,7 +11277,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIDOUTAI NO JUTSU (WATER JET TECHNIQUE)",
+    "name": "SUIDOUTAI NO JUTSU",
+    "japanese_name": "SUIDOUTAI NO JUTSU",
+    "english_name": "WATER JET TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10678,6 +11314,8 @@
   },
   {
     "name": "SUIGADAN NO JUTSU (WATER FANG BLAST TECHNIQUE) Ninjutsu (Suiton) [Water]",
+    "japanese_name": "SUIGADAN NO JUTSU (WATER FANG BLAST TECHNIQUE) Ninjutsu (Suiton) [Water]",
+    "english_name": "",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -10709,7 +11347,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIJINHEKI NO JUTSU (WATER WALL TECHNIQUE)",
+    "name": "SUIJINHEKI NO JUTSU",
+    "japanese_name": "SUIJINHEKI NO JUTSU",
+    "english_name": "WATER WALL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10743,7 +11383,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIKOUDAN NO JUTSU (SHARK WATER BLAST TECHNIQUE)",
+    "name": "SUIKOUDAN NO JUTSU",
+    "japanese_name": "SUIKOUDAN NO JUTSU",
+    "english_name": "SHARK WATER BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10777,7 +11419,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIROU NO JUTSU (WATER PRISON TECHNIQUE)",
+    "name": "SUIROU NO JUTSU",
+    "japanese_name": "SUIROU NO JUTSU",
+    "english_name": "WATER PRISON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10811,7 +11455,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIRYUUDAN NO JUTSU (WATER DRAGON BLAST TECHNIQUE)",
+    "name": "SUIRYUUDAN NO JUTSU",
+    "japanese_name": "SUIRYUUDAN NO JUTSU",
+    "english_name": "WATER DRAGON BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10845,7 +11491,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIRYUUGA SOUGARAKI (FOCUSED WATER DRAGON FANG)",
+    "name": "SUIRYUUGA SOUGARAKI",
+    "japanese_name": "SUIRYUUGA SOUGARAKI",
+    "english_name": "FOCUSED WATER DRAGON FANG",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10879,7 +11527,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIRYUURETSU NO JUTSU (VIOLENT WATER DRAGON TECHNIQUE)",
+    "name": "SUIRYUURETSU NO JUTSU",
+    "japanese_name": "SUIRYUURETSU NO JUTSU",
+    "english_name": "VIOLENT WATER DRAGON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10913,7 +11563,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUISEIDAN NO JUTSU (WATER NOVA TECHNIQUE)",
+    "name": "SUISEIDAN NO JUTSU",
+    "japanese_name": "SUISEIDAN NO JUTSU",
+    "english_name": "WATER NOVA TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10947,7 +11599,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUISENDAN NO JUTSU (DRILLING WATER BULLET TECHNIQUE)",
+    "name": "SUISENDAN NO JUTSU",
+    "japanese_name": "SUISENDAN NO JUTSU",
+    "english_name": "DRILLING WATER BULLET TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -10981,7 +11635,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUISHOUHA NO JUTSU (GREAT WATER WAVE TECHNIQUE)",
+    "name": "SUISHOUHA NO JUTSU",
+    "japanese_name": "SUISHOUHA NO JUTSU",
+    "english_name": "GREAT WATER WAVE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -11015,7 +11671,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUITAI NO JUTSU (WEAKENING TECHNIQUE)",
+    "name": "SUITAI NO JUTSU",
+    "japanese_name": "SUITAI NO JUTSU",
+    "english_name": "WEAKENING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -11047,7 +11705,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIZOU NO JUTSU (WATER FORMING TECHNIQUE)",
+    "name": "SUIZOU NO JUTSU",
+    "japanese_name": "SUIZOU NO JUTSU",
+    "english_name": "WATER FORMING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -11081,7 +11741,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAI'INTOKU NO JUTSU (BODY CONCEALMENT TECHNIQUE)",
+    "name": "TAI'INTOKU NO JUTSU",
+    "japanese_name": "TAI'INTOKU NO JUTSU",
+    "english_name": "BODY CONCEALMENT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -11113,7 +11775,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIFUUGAN (EYE OF THE STORM)",
+    "name": "TAIFUUGAN",
+    "japanese_name": "TAIFUUGAN",
+    "english_name": "EYE OF THE STORM",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -11147,7 +11811,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAKITSUKE (FIRE IGNITER)",
+    "name": "TAKITSUKE",
+    "japanese_name": "TAKITSUKE",
+    "english_name": "FIRE IGNITER",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -11181,7 +11847,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TANCHI NO SHIKAI (DETECTION FIELD)",
+    "name": "TANCHI NO SHIKAI",
+    "japanese_name": "TANCHI NO SHIKAI",
+    "english_name": "DETECTION FIELD",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -11213,7 +11881,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TEICHOU NO JUTSU (SLOWING TECHNIQUE)",
+    "name": "TEICHOU NO JUTSU",
+    "japanese_name": "TEICHOU NO JUTSU",
+    "english_name": "SLOWING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -11245,7 +11915,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TENGUKAZE (SUDDEN GUST OF WIND)",
+    "name": "TENGUKAZE",
+    "japanese_name": "TENGUKAZE",
+    "english_name": "SUDDEN GUST OF WIND",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -11279,7 +11951,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TENKOU BUNSHIN NO JUTSU (CLONE SHIFT TECHNIQUE)",
+    "name": "TENKOU BUNSHIN NO JUTSU",
+    "japanese_name": "TENKOU BUNSHIN NO JUTSU",
+    "english_name": "CLONE SHIFT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -11311,7 +11985,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TEPPOUDAMA NO JUTSU (WATER BULLET TECHNIQUE)",
+    "name": "TEPPOUDAMA NO JUTSU",
+    "japanese_name": "TEPPOUDAMA NO JUTSU",
+    "english_name": "WATER BULLET TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -11345,7 +12021,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOBI KUNAI (FLYING KUNAI)",
+    "name": "TOBI KUNAI",
+    "japanese_name": "TOBI KUNAI",
+    "english_name": "FLYING KUNAI",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -11379,7 +12057,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOBIENDAN NO JUTSU (SOARING BLAST TECHNIQUE)",
+    "name": "TOBIENDAN NO JUTSU",
+    "japanese_name": "TOBIENDAN NO JUTSU",
+    "english_name": "SOARING BLAST TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -11413,7 +12093,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOBIGETSU (FLYING MOON)",
+    "name": "TOBIGETSU",
+    "japanese_name": "TOBIGETSU",
+    "english_name": "FLYING MOON",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -11447,7 +12129,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOBIKIRI KAWARIMI NO JUTSU (GREATER BODY REPLACEMENT TECHNIQUE)",
+    "name": "TOBIKIRI KAWARIMI NO JUTSU",
+    "japanese_name": "TOBIKIRI KAWARIMI NO JUTSU",
+    "english_name": "GREATER BODY REPLACEMENT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -11479,7 +12163,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOBIKOMI NO JUTSU (DIVING TECHNIQUE)",
+    "name": "TOBIKOMI NO JUTSU",
+    "japanese_name": "TOBIKOMI NO JUTSU",
+    "english_name": "DIVING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -11513,7 +12199,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOKAGE NO KAWA (LIZARD'S SKIN)",
+    "name": "TOKAGE NO KAWA",
+    "japanese_name": "TOKAGE NO KAWA",
+    "english_name": "LIZARD'S SKIN",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -11545,7 +12233,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TORIHANE NO JUTSU (BIRD'S WINGS TECHNIQUE)",
+    "name": "TORIHANE NO JUTSU",
+    "japanese_name": "TORIHANE NO JUTSU",
+    "english_name": "BIRD'S WINGS TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -11579,7 +12269,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOUJUN NO JUTSU (EARTH SHIELD TECHNIQUE)",
+    "name": "TOUJUN NO JUTSU",
+    "japanese_name": "TOUJUN NO JUTSU",
+    "english_name": "EARTH SHIELD TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -11614,7 +12306,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOUDO NO JUTSU (FROZEN GROUND TECHNIQUE)",
+    "name": "TOUDO NO JUTSU",
+    "japanese_name": "TOUDO NO JUTSU",
+    "english_name": "FROZEN GROUND TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -11648,7 +12342,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOUKETSU KOUSHOU NO JUTSU (FROZEN ARSENAL TECHNIQUE)",
+    "name": "TOUKETSU KOUSHOU NO JUTSU",
+    "japanese_name": "TOUKETSU KOUSHOU NO JUTSU",
+    "english_name": "FROZEN ARSENAL TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -11682,7 +12378,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOUSHOU (FROSTBITE)",
+    "name": "TOUSHOU",
+    "japanese_name": "TOUSHOU",
+    "english_name": "FROSTBITE",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -11716,7 +12414,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUBAME FUBUKI (SWALLOW STORM)",
+    "name": "TSUBAME FUBUKI",
+    "japanese_name": "TSUBAME FUBUKI",
+    "english_name": "SWALLOW STORM",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -11750,7 +12450,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUCHI NO JUTSU (EARTH MALLET TECHNIQUE)",
+    "name": "TSUCHI NO JUTSU",
+    "japanese_name": "TSUCHI NO JUTSU",
+    "english_name": "EARTH MALLET TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -11784,7 +12486,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUCHI NO YOROI (EARTHEN ARMOR)",
+    "name": "TSUCHI NO YOROI",
+    "japanese_name": "TSUCHI NO YOROI",
+    "english_name": "EARTHEN ARMOR",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -11819,7 +12523,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUCHI YADORI NO JUTSU (EARTH HAVEN TECHNIQUE)",
+    "name": "TSUCHI YADORI NO JUTSU",
+    "japanese_name": "TSUCHI YADORI NO JUTSU",
+    "english_name": "EARTH HAVEN TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -11853,7 +12559,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUCHIHOUDAN (EARTH DESTRUCTION BLAST)",
+    "name": "TSUCHIHOUDAN",
+    "japanese_name": "TSUCHIHOUDAN",
+    "english_name": "EARTH DESTRUCTION BLAST",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -11887,7 +12595,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUCHIRYUU NO JUTSU (EARTH DRAGON TECHNIQUE)",
+    "name": "TSUCHIRYUU NO JUTSU",
+    "japanese_name": "TSUCHIRYUU NO JUTSU",
+    "english_name": "EARTH DRAGON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -11921,7 +12631,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUIHOU NO JUTSU (BANISHMENT TECHNIQUE)",
+    "name": "TSUIHOU NO JUTSU",
+    "japanese_name": "TSUIHOU NO JUTSU",
+    "english_name": "BANISHMENT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -11953,7 +12665,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUIRAIMOU NO JUTSU (TRACKING THUNDER WEB TECHNIQUE)",
+    "name": "TSUIRAIMOU NO JUTSU",
+    "japanese_name": "TSUIRAIMOU NO JUTSU",
+    "english_name": "TRACKING THUNDER WEB TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Raiton",
     "descriptors": [
@@ -11987,7 +12701,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUKIGAKURE TOUKAI NO JUTSU (HIDDEN MOON CONCEALMENT TECHNIQUE)",
+    "name": "TSUKIGAKURE TOUKAI NO JUTSU",
+    "japanese_name": "TSUKIGAKURE TOUKAI NO JUTSU",
+    "english_name": "HIDDEN MOON CONCEALMENT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -12019,7 +12735,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUKU NO JUTSU (VOMIT TECHNIQUE)",
+    "name": "TSUKU NO JUTSU",
+    "japanese_name": "TSUKU NO JUTSU",
+    "english_name": "VOMIT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -12051,7 +12769,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUNAMI NO JUTSU (TIDAL WAVE TECHNIQUE)",
+    "name": "TSUNAMI NO JUTSU",
+    "japanese_name": "TSUNAMI NO JUTSU",
+    "english_name": "TIDAL WAVE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -12085,7 +12805,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUUFUUKA NO JUTSU (GOUT OF FIRE TECHNIQUE)",
+    "name": "TSUUFUUKA NO JUTSU",
+    "japanese_name": "TSUUFUUKA NO JUTSU",
+    "english_name": "GOUT OF FIRE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -12119,7 +12841,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUUSHIN NO JUTSU  (INFORMATION RELAY TECHNIQUE)",
+    "name": "TSUUSHIN NO JUTSU",
+    "japanese_name": "TSUUSHIN NO JUTSU",
+    "english_name": "INFORMATION RELAY TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -12151,7 +12875,9 @@
     "seal_slots": ""
   },
   {
-    "name": "UNAGITSUME NO JUTSU (EEL TALON TECHNIQUE)",
+    "name": "UNAGITSUME NO JUTSU",
+    "japanese_name": "UNAGITSUME NO JUTSU",
+    "english_name": "EEL TALON TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -12185,7 +12911,9 @@
     "seal_slots": ""
   },
   {
-    "name": "UTSUSEMI NO JUTSU (PROJECTION TECHNIQUE)",
+    "name": "UTSUSEMI NO JUTSU",
+    "japanese_name": "UTSUSEMI NO JUTSU",
+    "english_name": "PROJECTION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],
@@ -12217,7 +12945,9 @@
     "seal_slots": ""
   },
   {
-    "name": "YAIBAKI NO KUCHIYOSE (BLADE SPIRIT SUMMONING)",
+    "name": "YAIBAKI NO KUCHIYOSE",
+    "japanese_name": "YAIBAKI NO KUCHIYOSE",
+    "english_name": "BLADE SPIRIT SUMMONING",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -12251,7 +12981,9 @@
     "seal_slots": ""
   },
   {
-    "name": "YOMI NUMA (HELL SWAMP)",
+    "name": "YOMI NUMA",
+    "japanese_name": "YOMI NUMA",
+    "english_name": "HELL SWAMP",
     "type": "Ninjutsu",
     "subtype": "Doton",
     "descriptors": [
@@ -12285,7 +13017,9 @@
     "seal_slots": ""
   },
   {
-    "name": "YUKINOMORI (SNOW FOREST)",
+    "name": "YUKINOMORI",
+    "japanese_name": "YUKINOMORI",
+    "english_name": "SNOW FOREST",
     "type": "Ninjutsu",
     "subtype": "Hyouton",
     "descriptors": [
@@ -12319,7 +13053,9 @@
     "seal_slots": ""
   },
   {
-    "name": "YUTSUBA NO JUTSU (OILY SPIT TECHNIQUE)",
+    "name": "YUTSUBA NO JUTSU",
+    "japanese_name": "YUTSUBA NO JUTSU",
+    "english_name": "OILY SPIT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Suiton",
     "descriptors": [
@@ -12353,7 +13089,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ZANKIDAN (SLICING DEMON BLAST)",
+    "name": "ZANKIDAN",
+    "japanese_name": "ZANKIDAN",
+    "english_name": "SLICING DEMON BLAST",
     "type": "Ninjutsu",
     "subtype": "Fuuton",
     "descriptors": [
@@ -12387,7 +13125,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ZENTENKOU NO WAZA (WEATHER-PROOF TECHNIQUE)",
+    "name": "ZENTENKOU NO WAZA",
+    "japanese_name": "ZENTENKOU NO WAZA",
+    "english_name": "WEATHER-PROOF TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [],

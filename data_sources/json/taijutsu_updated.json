@@ -1,6 +1,8 @@
 [
   {
-    "name": "AMATSU NO KARADA (HEAVENLY BODY)",
+    "name": "AMATSU NO KARADA",
+    "japanese_name": "AMATSU NO KARADA",
+    "english_name": "HEAVENLY BODY",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -34,7 +36,9 @@
     "seal_slots": ""
   },
   {
-    "name": "BAKUHATSURYOKU (EXPLOSIVE SPEED)",
+    "name": "BAKUHATSURYOKU",
+    "japanese_name": "BAKUHATSURYOKU",
+    "english_name": "EXPLOSIVE SPEED",
     "type": "Taijutsu",
     "subtype": "Mobility",
     "descriptors": [],
@@ -66,7 +70,9 @@
     "seal_slots": ""
   },
   {
-    "name": "BOUGYOWARU (DEFENSE BREAKER)",
+    "name": "BOUGYOWARU",
+    "japanese_name": "BOUGYOWARU",
+    "english_name": "DEFENSE BREAKER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -98,7 +104,9 @@
     "seal_slots": ""
   },
   {
-    "name": "BUNKAI SABAKI NO JUTSU (MOVEMENT ANALYSIS TECHNIQUE)",
+    "name": "BUNKAI SABAKI NO JUTSU",
+    "japanese_name": "BUNKAI SABAKI NO JUTSU",
+    "english_name": "MOVEMENT ANALYSIS TECHNIQUE",
     "type": "Taijutsu",
     "subtype": "",
     "descriptors": [],
@@ -130,7 +138,9 @@
     "seal_slots": ""
   },
   {
-    "name": "BUTSUKARI (CHARGE BREAKER)",
+    "name": "BUTSUKARI",
+    "japanese_name": "BUTSUKARI",
+    "english_name": "CHARGE BREAKER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -162,7 +172,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GATOTSU: ISSHIKI (PIERCING FANG: FIRST FORM)",
+    "name": "GATOTSU: ISSHIKI",
+    "japanese_name": "GATOTSU: ISSHIKI",
+    "english_name": "PIERCING FANG: FIRST FORM",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -196,7 +208,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GATOTSU: NISHIKI (PIERCING FANG: SECOND FORM)",
+    "name": "GATOTSU: NISHIKI",
+    "japanese_name": "GATOTSU: NISHIKI",
+    "english_name": "PIERCING FANG: SECOND FORM",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -230,7 +244,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GATOTSU: SANSHIKI (PIERCING FANG: THIRD FORM)",
+    "name": "GATOTSU: SANSHIKI",
+    "japanese_name": "GATOTSU: SANSHIKI",
+    "english_name": "PIERCING FANG: THIRD FORM",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -264,7 +280,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GATOTSUGYAKU (PIERCING FANG REVERSAL)",
+    "name": "GATOTSUGYAKU",
+    "japanese_name": "GATOTSUGYAKU",
+    "english_name": "PIERCING FANG REVERSAL",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -298,7 +316,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKEN (IRON FIST)",
+    "name": "GOUKEN",
+    "japanese_name": "GOUKEN",
+    "english_name": "IRON FIST",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -332,7 +352,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKEN: KONOHA DAISENPUU (IRON FIST: LEAF'S GREAT SPINNING WIND)",
+    "name": "GOUKEN: KONOHA DAISENPUU",
+    "japanese_name": "GOUKEN: KONOHA DAISENPUU",
+    "english_name": "IRON FIST: LEAF'S GREAT SPINNING WIND",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -366,7 +388,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKEN: KONOHA GOURIKI SENPUU (IRON FIST: LEAF'S HERCULEAN SPINNING WIND)",
+    "name": "GOUKEN: KONOHA GOURIKI SENPUU",
+    "japanese_name": "GOUKEN: KONOHA GOURIKI SENPUU",
+    "english_name": "IRON FIST: LEAF'S HERCULEAN SPINNING WIND",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -400,7 +424,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKEN: KONOHA KAIGANSHOU (IRON FIST: LEAF'S BOULDER BUSTER)",
+    "name": "GOUKEN: KONOHA KAIGANSHOU",
+    "japanese_name": "GOUKEN: KONOHA KAIGANSHOU",
+    "english_name": "IRON FIST: LEAF'S BOULDER BUSTER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -434,7 +460,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKEN: KONOHA REPPUU (IRON FIST: LEAF'S VIOLENT WIND)",
+    "name": "GOUKEN: KONOHA REPPUU",
+    "japanese_name": "GOUKEN: KONOHA REPPUU",
+    "english_name": "IRON FIST: LEAF'S VIOLENT WIND",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -468,7 +496,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKEN: KONOHA SENPUU (IRON FIST: LEAF'S SPINNING WIND)",
+    "name": "GOUKEN: KONOHA SENPUU",
+    "japanese_name": "GOUKEN: KONOHA SENPUU",
+    "english_name": "IRON FIST: LEAF'S SPINNING WIND",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -502,7 +532,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKEN: KONOHA SHOUFUU (IRON FIST: LEAF'S RISING GUST)",
+    "name": "GOUKEN: KONOHA SHOUFUU",
+    "japanese_name": "GOUKEN: KONOHA SHOUFUU",
+    "english_name": "IRON FIST: LEAF'S RISING GUST",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -536,7 +568,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKEN: SHIN TAIHOUKEN (IRON FIST: TRUE FIST ROCKET)",
+    "name": "GOUKEN: SHIN TAIHOUKEN",
+    "japanese_name": "GOUKEN: SHIN TAIHOUKEN",
+    "english_name": "IRON FIST: TRUE FIST ROCKET",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -570,7 +604,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOUKEN: TAIHOUKEN (IRON FIST: FIST ROCKET)",
+    "name": "GOUKEN: TAIHOUKEN",
+    "japanese_name": "GOUKEN: TAIHOUKEN",
+    "english_name": "IRON FIST: FIST ROCKET",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -604,7 +640,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HIKEN DACHI: BANKYOU HEBI (SECRET STANCE: COILED SERPENT)",
+    "name": "HIKEN DACHI: BANKYOU HEBI",
+    "japanese_name": "HIKEN DACHI: BANKYOU HEBI",
+    "english_name": "SECRET STANCE: COILED SERPENT",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],
@@ -636,7 +674,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HIKEN DACHI: HACHIDORI NO YARI (SECRET STANCE: LANCE OF THE HUMMINGBIRD)",
+    "name": "HIKEN DACHI: HACHIDORI NO YARI",
+    "japanese_name": "HIKEN DACHI: HACHIDORI NO YARI",
+    "english_name": "SECRET STANCE: LANCE OF THE HUMMINGBIRD",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],
@@ -668,7 +708,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HIKEN DACHI: SHOUJA (SECRET STANCE: SMALL SERPENT)",
+    "name": "HIKEN DACHI: SHOUJA",
+    "japanese_name": "HIKEN DACHI: SHOUJA",
+    "english_name": "SECRET STANCE: SMALL SERPENT",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],
@@ -700,7 +742,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HIKEN DACHI: TORAGEKI (SECRET STANCE: STRIKING TIGER)",
+    "name": "HIKEN DACHI: TORAGEKI",
+    "japanese_name": "HIKEN DACHI: TORAGEKI",
+    "english_name": "SECRET STANCE: STRIKING TIGER",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],
@@ -732,7 +776,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HIKEN DACHI: YASEI KUMA (SECRET STANCE: WILD BEAR)",
+    "name": "HIKEN DACHI: YASEI KUMA",
+    "japanese_name": "HIKEN DACHI: YASEI KUMA",
+    "english_name": "SECRET STANCE: WILD BEAR",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],
@@ -764,7 +810,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HOKOJUTSU: DAIBUTSU (ARMED TECHNIQUE: POWERFUL BLOW)",
+    "name": "HOKOJUTSU: DAIBUTSU",
+    "japanese_name": "HOKOJUTSU: DAIBUTSU",
+    "english_name": "ARMED TECHNIQUE: POWERFUL BLOW",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -798,7 +846,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HOKOJUTSU: HOROKUTSU (ARMED TECHNIQUE: BONE SHATTER)",
+    "name": "HOKOJUTSU: HOROKUTSU",
+    "japanese_name": "HOKOJUTSU: HOROKUTSU",
+    "english_name": "ARMED TECHNIQUE: BONE SHATTER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -832,7 +882,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HOKOJUTSU: KABUTO-KAKUSHI DACHI (ARMED TECHNIQUE: HELM SPLITTER STANCE)",
+    "name": "HOKOJUTSU: KABUTO-KAKUSHI DACHI",
+    "japanese_name": "HOKOJUTSU: KABUTO-KAKUSHI DACHI",
+    "english_name": "ARMED TECHNIQUE: HELM SPLITTER STANCE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -866,7 +918,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HOKOJUTSU: KINMETSU (ARMED TECHNIQUE: MUSCLE DESTROYER)",
+    "name": "HOKOJUTSU: KINMETSU",
+    "japanese_name": "HOKOJUTSU: KINMETSU",
+    "english_name": "ARMED TECHNIQUE: MUSCLE DESTROYER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -900,7 +954,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HOKOJUTSU: SHIN DAIBUTSU (ARMED TECHNIQUE: AWESOME BLOW)",
+    "name": "HOKOJUTSU: SHIN DAIBUTSU",
+    "japanese_name": "HOKOJUTSU: SHIN DAIBUTSU",
+    "english_name": "ARMED TECHNIQUE: AWESOME BLOW",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -934,7 +990,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HOKOJUTSU: SHINSATSU OUGI - OWARI BUTSU (ARMED TECHNIQUE: GODSLAYER SECRET SKILL - ULTIMATE STRIKE)",
+    "name": "HOKOJUTSU: SHINSATSU OUGI - OWARI BUTSU",
+    "japanese_name": "HOKOJUTSU: SHINSATSU OUGI - OWARI BUTSU",
+    "english_name": "ARMED TECHNIQUE: GODSLAYER SECRET SKILL - ULTIMATE STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -968,7 +1026,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HOKOJUTSU HIKEN: YABUKI DACHI (ARMED SECRET TECHNIQUE: SPIRITUAL DESTROYER STANCE)",
+    "name": "HOKOJUTSU HIKEN: YABUKI DACHI",
+    "japanese_name": "HOKOJUTSU HIKEN: YABUKI DACHI",
+    "english_name": "ARMED SECRET TECHNIQUE: SPIRITUAL DESTROYER STANCE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -1002,7 +1062,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IAIJUTSU: TSUKIZUKI (QUICK DRAW TECHNIQUE: MOON CLEAVER)",
+    "name": "IAIJUTSU: TSUKIZUKI",
+    "japanese_name": "IAIJUTSU: TSUKIZUKI",
+    "english_name": "QUICK DRAW TECHNIQUE: MOON CLEAVER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1036,7 +1098,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ISSEN NO SHIDEN (THOUSAND SWORD FLICKERINGS)",
+    "name": "ISSEN NO SHIDEN",
+    "japanese_name": "ISSEN NO SHIDEN",
+    "english_name": "THOUSAND SWORD FLICKERINGS",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -1068,7 +1132,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IWAKUZU TAIGEKI (ROCK-SHATTERING STRIKE)",
+    "name": "IWAKUZU TAIGEKI",
+    "japanese_name": "IWAKUZU TAIGEKI",
+    "english_name": "ROCK-SHATTERING STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -1100,7 +1166,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JIKI-UCHI (OPPORTUNITY STRIKE)",
+    "name": "JIKI-UCHI",
+    "japanese_name": "JIKI-UCHI",
+    "english_name": "OPPORTUNITY STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -1132,7 +1200,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYU: RAIRI NETTOU (TEN-TON STYLE: LIGHTNING PLOW CLEAVER)",
+    "name": "JUURYU: RAIRI NETTOU",
+    "japanese_name": "JUURYU: RAIRI NETTOU",
+    "english_name": "TEN-TON STYLE: LIGHTNING PLOW CLEAVER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1166,7 +1236,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYU: RISAI BUTSU (TEN-TON STYLE: LARIAT)",
+    "name": "JUURYU: RISAI BUTSU",
+    "japanese_name": "JUURYU: RISAI BUTSU",
+    "english_name": "TEN-TON STYLE: LARIAT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1200,7 +1272,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYU NAGE: GANSO BAKUDAN (TEN-TON STYLE THROW: POWERBOMB)",
+    "name": "JUURYU NAGE: GANSO BAKUDAN",
+    "japanese_name": "JUURYU NAGE: GANSO BAKUDAN",
+    "english_name": "TEN-TON STYLE THROW: POWERBOMB",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1234,7 +1308,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYU NAGE: GOKUSHOU TSURIOTOSHI (TEN-TON STYLE THROW: SUPREME BODY SLAM)",
+    "name": "JUURYU NAGE: GOKUSHOU TSURIOTOSHI",
+    "japanese_name": "JUURYU NAGE: GOKUSHOU TSURIOTOSHI",
+    "english_name": "TEN-TON STYLE THROW: SUPREME BODY SLAM",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1268,7 +1344,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYU NAGE: KUBIWARI OTOSHI (TEN-TON STYLE THROW: SUPER CHOKE SLAM)",
+    "name": "JUURYU NAGE: KUBIWARI OTOSHI",
+    "japanese_name": "JUURYU NAGE: KUBIWARI OTOSHI",
+    "english_name": "TEN-TON STYLE THROW: SUPER CHOKE SLAM",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1302,7 +1380,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYU NAGE: NODOWA OTOSHI (TEN-TON STYLE THROW: CHOKE SLAM)",
+    "name": "JUURYU NAGE: NODOWA OTOSHI",
+    "japanese_name": "JUURYU NAGE: NODOWA OTOSHI",
+    "english_name": "TEN-TON STYLE THROW: CHOKE SLAM",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1336,7 +1416,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYU NAGE: RAIGA BAKUDAN (TEN-TON STYLE THROW: LIGHTNING CRASH SUPER BOMB)",
+    "name": "JUURYU NAGE: RAIGA BAKUDAN",
+    "japanese_name": "JUURYU NAGE: RAIGA BAKUDAN",
+    "english_name": "TEN-TON STYLE THROW: LIGHTNING CRASH SUPER BOMB",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1370,7 +1452,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYUGYAKU: RAIGA HANGEKI (TEN-TON STYLE COUNTER: THUNDER PLOW COUNTER)",
+    "name": "JUURYUGYAKU: RAIGA HANGEKI",
+    "japanese_name": "JUURYUGYAKU: RAIGA HANGEKI",
+    "english_name": "TEN-TON STYLE COUNTER: THUNDER PLOW COUNTER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1405,7 +1489,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURYU NAGE: TSURIOTOSHI (TEN-TON STYLE THROW: BODY SLAM)",
+    "name": "JUURYU NAGE: TSURIOTOSHI",
+    "japanese_name": "JUURYU NAGE: TSURIOTOSHI",
+    "english_name": "TEN-TON STYLE THROW: BODY SLAM",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1439,7 +1525,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAGE BUYOU (SHADOW DANCE)",
+    "name": "KAGE BUYOU",
+    "japanese_name": "KAGE BUYOU",
+    "english_name": "SHADOW DANCE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1473,7 +1561,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAKUTOU WAZA (GRAPPLING STYLE)",
+    "name": "KAKUTOU WAZA",
+    "japanese_name": "KAKUTOU WAZA",
+    "english_name": "GRAPPLING STYLE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -1507,7 +1597,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KEIKAI-UCHI (NIMBLE STRIKE)",
+    "name": "KEIKAI-UCHI",
+    "japanese_name": "KEIKAI-UCHI",
+    "english_name": "NIMBLE STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -1539,7 +1631,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: AGARI-UCHI (SWORD ART: UPWARD CUT)",
+    "name": "KENJUTSU: AGARI-UCHI",
+    "japanese_name": "KENJUTSU: AGARI-UCHI",
+    "english_name": "SWORD ART: UPWARD CUT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1573,7 +1667,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: DACHI - BATTOUJUTSU (SWORD ART: STANCE ART OF QUICKDRAW)",
+    "name": "KENJUTSU: DACHI - BATTOUJUTSU",
+    "japanese_name": "KENJUTSU: DACHI - BATTOUJUTSU",
+    "english_name": "SWORD ART: STANCE ART OF QUICKDRAW",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -1607,7 +1703,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: DACHI - JIGEN RYU (SWORD ART: STANCE - JIGEN RYU)",
+    "name": "KENJUTSU: DACHI - JIGEN RYU",
+    "japanese_name": "KENJUTSU: DACHI - JIGEN RYU",
+    "english_name": "SWORD ART: STANCE - JIGEN RYU",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -1641,7 +1739,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: DACHI - TENKEN (SWORD ART: STANCE - HEAVENLY BLADE)",
+    "name": "KENJUTSU: DACHI - TENKEN",
+    "japanese_name": "KENJUTSU: DACHI - TENKEN",
+    "english_name": "SWORD ART: STANCE - HEAVENLY BLADE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -1675,7 +1775,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: GEKISAI (SWORD ART: BLADE RUSH)",
+    "name": "KENJUTSU: GEKISAI",
+    "japanese_name": "KENJUTSU: GEKISAI",
+    "english_name": "SWORD ART: BLADE RUSH",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1709,7 +1811,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: GETSUSAI (SWORD ART: MOON SLASH)",
+    "name": "KENJUTSU: GETSUSAI",
+    "japanese_name": "KENJUTSU: GETSUSAI",
+    "english_name": "SWORD ART: MOON SLASH",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1743,7 +1847,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: IAIDO (SWORD ART: IAIDO)",
+    "name": "KENJUTSU: IAIDO",
+    "japanese_name": "KENJUTSU: IAIDO",
+    "english_name": "SWORD ART: IAIDO",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1777,7 +1883,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: IAINUKI (SWORD ART: IAINUKI)",
+    "name": "KENJUTSU: IAINUKI",
+    "japanese_name": "KENJUTSU: IAINUKI",
+    "english_name": "SWORD ART: IAINUKI",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1811,7 +1919,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: KESSEN OUGI - HIRYUUSAI (SWORD ART: ABSOLUTE FIGHTING SKILL - FLYING DRAGON SLASH)",
+    "name": "KENJUTSU: KESSEN OUGI - HIRYUUSAI",
+    "japanese_name": "KENJUTSU: KESSEN OUGI - HIRYUUSAI",
+    "english_name": "SWORD ART: ABSOLUTE FIGHTING SKILL - FLYING DRAGON SLASH",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1845,7 +1955,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: KESSEN OUGI - SENMEIKEN (SWORD ART: ABSOLUTE FIGHTING SKILL - BLURRED SWORD)",
+    "name": "KENJUTSU: KESSEN OUGI - SENMEIKEN",
+    "japanese_name": "KENJUTSU: KESSEN OUGI - SENMEIKEN",
+    "english_name": "SWORD ART: ABSOLUTE FIGHTING SKILL - BLURRED SWORD",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1879,7 +1991,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: KIRITSUKI (SWORD ART: CUT AND THRUST)",
+    "name": "KENJUTSU: KIRITSUKI",
+    "japanese_name": "KENJUTSU: KIRITSUKI",
+    "english_name": "SWORD ART: CUT AND THRUST",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1913,7 +2027,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: KODACHI NITTOURYU - GOUKU JUUJI (SWORD ART: DUAL KODACHI STYLE - BLAZING CROSS)",
+    "name": "KENJUTSU: KODACHI NITTOURYU - GOUKU JUUJI",
+    "japanese_name": "KENJUTSU: KODACHI NITTOURYU - GOUKU JUUJI",
+    "english_name": "SWORD ART: DUAL KODACHI STYLE - BLAZING CROSS",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1947,7 +2063,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: KUDARI-UCHI (SWORD ART: DOWNWARD CUT)",
+    "name": "KENJUTSU: KUDARI-UCHI",
+    "japanese_name": "KENJUTSU: KUDARI-UCHI",
+    "english_name": "SWORD ART: DOWNWARD CUT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -1981,7 +2099,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: NAGETSUKI (SWORD ART: THRUST AND THROW)",
+    "name": "KENJUTSU: NAGETSUKI",
+    "japanese_name": "KENJUTSU: NAGETSUKI",
+    "english_name": "SWORD ART: THRUST AND THROW",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2015,7 +2135,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: OUGI - MAKEN (SWORD ART: SECRET SKILL - DEMONIC SWORD)",
+    "name": "KENJUTSU: OUGI - MAKEN",
+    "japanese_name": "KENJUTSU: OUGI - MAKEN",
+    "english_name": "SWORD ART: SECRET SKILL - DEMONIC SWORD",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2049,7 +2171,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: OUGI - SHINKEN (SWORD ART: SECRET SKILL DIVINE SWORD)",
+    "name": "KENJUTSU: OUGI - SHINKEN",
+    "japanese_name": "KENJUTSU: OUGI - SHINKEN",
+    "english_name": "SWORD ART: SECRET SKILL DIVINE SWORD",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2083,7 +2207,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: OUGI - SHIRYUUGA (SWORD ART: SECRET SKILL PIERCING DRAGON FANG)",
+    "name": "KENJUTSU: OUGI - SHIRYUUGA",
+    "japanese_name": "KENJUTSU: OUGI - SHIRYUUGA",
+    "english_name": "SWORD ART: SECRET SKILL PIERCING DRAGON FANG",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2119,7 +2245,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: OUGI - ZANKENTEKI (SWORD ART: SECRET SKILL HAND CUTTER)",
+    "name": "KENJUTSU: OUGI - ZANKENTEKI",
+    "japanese_name": "KENJUTSU: OUGI - ZANKENTEKI",
+    "english_name": "SWORD ART: SECRET SKILL HAND CUTTER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2153,7 +2281,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: SHAMEN-UCHI (SWORD ART: DIAGONAL CUT)",
+    "name": "KENJUTSU: SHAMEN-UCHI",
+    "japanese_name": "KENJUTSU: SHAMEN-UCHI",
+    "english_name": "SWORD ART: DIAGONAL CUT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2187,7 +2317,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: SOUHAZAN (SWORD ART: DOUBLE SLASH)",
+    "name": "KENJUTSU: SOUHAZAN",
+    "japanese_name": "KENJUTSU: SOUHAZAN",
+    "english_name": "SWORD ART: DOUBLE SLASH",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2221,7 +2353,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: TSUKI (SWORD ART: THRUST)",
+    "name": "KENJUTSU: TSUKI",
+    "japanese_name": "KENJUTSU: TSUKI",
+    "english_name": "SWORD ART: THRUST",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2255,7 +2389,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENJUTSU: URASHAMEN-UCHI (SWORD ART: REVERSED DIAGONAL CUT)",
+    "name": "KENJUTSU: URASHAMEN-UCHI",
+    "japanese_name": "KENJUTSU: URASHAMEN-UCHI",
+    "english_name": "SWORD ART: REVERSED DIAGONAL CUT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2289,7 +2425,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENSEI NO WAZA (METHOD OF DIVERSION)",
+    "name": "KENSEI NO WAZA",
+    "japanese_name": "KENSEI NO WAZA",
+    "english_name": "METHOD OF DIVERSION",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -2321,7 +2459,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENSOKU: IAIKEN (SWIFT FISTS: UNDODGEABLE FIST)",
+    "name": "KENSOKU: IAIKEN",
+    "japanese_name": "KENSOKU: IAIKEN",
+    "english_name": "SWIFT FISTS: UNDODGEABLE FIST",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2355,7 +2495,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENSOKU: IAISOUKEN (SWIFT FISTS: TWIN UNDODGEABLE FISTS)",
+    "name": "KENSOKU: IAISOUKEN",
+    "japanese_name": "KENSOKU: IAISOUKEN",
+    "english_name": "SWIFT FISTS: TWIN UNDODGEABLE FISTS",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -2389,7 +2531,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KENSOKU: OUGI - SHUNSHIN RENDAN (SWIFT FISTS: SECRET SKILL - BODY FLICKER COMBO)",
+    "name": "KENSOKU: OUGI - SHUNSHIN RENDAN",
+    "japanese_name": "KENSOKU: OUGI - SHUNSHIN RENDAN",
+    "english_name": "SWIFT FISTS: SECRET SKILL - BODY FLICKER COMBO",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2424,7 +2568,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KIRIKAESU NO WAZA (METHOD OF COUNTER ATTACK)",
+    "name": "KIRIKAESU NO WAZA",
+    "japanese_name": "KIRIKAESU NO WAZA",
+    "english_name": "METHOD OF COUNTER ATTACK",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],
@@ -2456,7 +2602,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KOUSEN RYU (IRON WIRE STYLE)",
+    "name": "KOUSEN RYU",
+    "japanese_name": "KOUSEN RYU",
+    "english_name": "IRON WIRE STYLE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -2490,7 +2638,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KOUSEN RYU: TETSURYUUHA (IRON WIRE STYLE: STEEL DRAGON BLAST)",
+    "name": "KOUSEN RYU: TETSURYUUHA",
+    "japanese_name": "KOUSEN RYU: TETSURYUUHA",
+    "english_name": "IRON WIRE STYLE: STEEL DRAGON BLAST",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2524,7 +2674,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYUJUTSU: GOUSEN (BOW ART: POWER SHOT)",
+    "name": "KYUJUTSU: GOUSEN",
+    "japanese_name": "KYUJUTSU: GOUSEN",
+    "english_name": "BOW ART: POWER SHOT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2558,7 +2710,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYUJUTSU: KESSEN OUGI - SOUGEKI (BOW ART: ABSOLUTE FIGHTING SKILL - SNIPING SHOT)",
+    "name": "KYUJUTSU: KESSEN OUGI - SOUGEKI",
+    "japanese_name": "KYUJUTSU: KESSEN OUGI - SOUGEKI",
+    "english_name": "BOW ART: ABSOLUTE FIGHTING SKILL - SNIPING SHOT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2592,7 +2746,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYUJUTSU: KISSHI (BOW ART: BASIC SHOT)",
+    "name": "KYUJUTSU: KISSHI",
+    "japanese_name": "KYUJUTSU: KISSHI",
+    "english_name": "BOW ART: BASIC SHOT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2626,7 +2782,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYUJUTSU: RASENSHA (BOW ART: SPIRAL SHOT)",
+    "name": "KYUJUTSU: RASENSHA",
+    "japanese_name": "KYUJUTSU: RASENSHA",
+    "english_name": "BOW ART: SPIRAL SHOT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2660,7 +2818,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYUJUTSU: SASSHI (BOW ART: PIERCING SHOT)",
+    "name": "KYUJUTSU: SASSHI",
+    "japanese_name": "KYUJUTSU: SASSHI",
+    "english_name": "BOW ART: PIERCING SHOT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2694,7 +2854,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYUJUTSU: TSUKEME (BOW ART: AIMED SHOT)",
+    "name": "KYUJUTSU: TSUKEME",
+    "japanese_name": "KYUJUTSU: TSUKEME",
+    "english_name": "BOW ART: AIMED SHOT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2728,7 +2890,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KYUJUTSU: TSUKEME HAKAI (BOW ART: OBLITERATING SHOT)",
+    "name": "KYUJUTSU: TSUKEME HAKAI",
+    "japanese_name": "KYUJUTSU: TSUKEME HAKAI",
+    "english_name": "BOW ART: OBLITERATING SHOT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2762,7 +2926,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MIKAZUKI NO MAI (DANCE OF THE CRESCENT MOON)",
+    "name": "MIKAZUKI NO MAI",
+    "japanese_name": "MIKAZUKI NO MAI",
+    "english_name": "DANCE OF THE CRESCENT MOON",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2796,7 +2962,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NAGEWAZA: DORINAGE (THROW TECHNIQUE: DISARMING THROW)",
+    "name": "NAGEWAZA: DORINAGE",
+    "japanese_name": "NAGEWAZA: DORINAGE",
+    "english_name": "THROW TECHNIQUE: DISARMING THROW",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2830,7 +2998,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NAGEWAZA: OSAENAGE (THROW TECHNIQUE : PINNING THROW)",
+    "name": "NAGEWAZA: OSAENAGE",
+    "japanese_name": "NAGEWAZA: OSAENAGE",
+    "english_name": "THROW TECHNIQUE : PINNING THROW",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2864,7 +3034,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NAGEWAZA: TOBINAGE (THROW TECHNIQUE: FLYING THROW)",
+    "name": "NAGEWAZA: TOBINAGE",
+    "japanese_name": "NAGEWAZA: TOBINAGE",
+    "english_name": "THROW TECHNIQUE: FLYING THROW",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2898,7 +3070,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NITEN ICHIRYU: SHINMAI DACHI (TWO HEAVENS STYLE: BEGINNER STANCE)",
+    "name": "NITEN ICHIRYU: SHINMAI DACHI",
+    "japanese_name": "NITEN ICHIRYU: SHINMAI DACHI",
+    "english_name": "TWO HEAVENS STYLE: BEGINNER STANCE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -2932,7 +3106,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NITEN ICHIRYU: SUIHAZAN (TWO HEAVENS STYLE: FLOWING WATER STRIKE)",
+    "name": "NITEN ICHIRYU: SUIHAZAN",
+    "japanese_name": "NITEN ICHIRYU: SUIHAZAN",
+    "english_name": "TWO HEAVENS STYLE: FLOWING WATER STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -2966,7 +3142,9 @@
     "seal_slots": ""
   },
   {
-    "name": "REIKATSU (SOUL BREAKER)",
+    "name": "REIKATSU",
+    "japanese_name": "REIKATSU",
+    "english_name": "SOUL BREAKER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -2998,7 +3176,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RENSATSU ZANSHIN (REAPING STRIKE)",
+    "name": "RENSATSU ZANSHIN",
+    "japanese_name": "RENSATSU ZANSHIN",
+    "english_name": "REAPING STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3032,7 +3212,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RENZUKI (FLURRY OF BLOWS)",
+    "name": "RENZUKI",
+    "japanese_name": "RENZUKI",
+    "english_name": "FLURRY OF BLOWS",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3067,7 +3249,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RYUUSEI MASAI (METEOR DEMON SLASH)",
+    "name": "RYUUSEI MASAI",
+    "japanese_name": "RYUUSEI MASAI",
+    "english_name": "METEOR DEMON SLASH",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3102,7 +3286,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RYUUTSUKI (DRAGON THRUST)",
+    "name": "RYUUTSUKI",
+    "japanese_name": "RYUUTSUKI",
+    "english_name": "DRAGON THRUST",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -3134,7 +3320,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SANGEKI HISSATSU WAZA: IGEKI (THREE-HIT KILL TECHNIQUE: FIRST STRIKE)",
+    "name": "SANGEKI HISSATSU WAZA: IGEKI",
+    "japanese_name": "SANGEKI HISSATSU WAZA: IGEKI",
+    "english_name": "THREE-HIT KILL TECHNIQUE: FIRST STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3169,7 +3357,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SANGEKI HISSATSU WAZA: NIGEKI (THREE-HIT KILL TECHNIQUE: SECOND STRIKE)",
+    "name": "SANGEKI HISSATSU WAZA: NIGEKI",
+    "japanese_name": "SANGEKI HISSATSU WAZA: NIGEKI",
+    "english_name": "THREE-HIT KILL TECHNIQUE: SECOND STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3204,7 +3394,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SANGEKI HISSATSU WAZA: SANGEKI (THREE-HIT KILL TECHNIQUE: THIRD STRIKE)",
+    "name": "SANGEKI HISSATSU WAZA: SANGEKI",
+    "japanese_name": "SANGEKI HISSATSU WAZA: SANGEKI",
+    "english_name": "THREE-HIT KILL TECHNIQUE: THIRD STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3239,7 +3431,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHIDEN (SWORD FLICKER)",
+    "name": "SHIDEN",
+    "japanese_name": "SHIDEN",
+    "english_name": "SWORD FLICKER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3273,7 +3467,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHIME (CHOKE HOLD)",
+    "name": "SHIME",
+    "japanese_name": "SHIME",
+    "english_name": "CHOKE HOLD",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3307,7 +3503,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHISSOU (DASH)",
+    "name": "SHISSOU",
+    "japanese_name": "SHISSOU",
+    "english_name": "DASH",
     "type": "Taijutsu",
     "subtype": "Enhancement",
     "descriptors": [],
@@ -3339,7 +3537,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHISUI DACHI (STILL WATER STANCE)",
+    "name": "SHISUI DACHI",
+    "japanese_name": "SHISUI DACHI",
+    "english_name": "STILL WATER STANCE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],
@@ -3371,7 +3571,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNDOU (INSTANT DISPLACEMENT)",
+    "name": "SHUNDOU",
+    "japanese_name": "SHUNDOU",
+    "english_name": "INSTANT DISPLACEMENT",
     "type": "Taijutsu",
     "subtype": "Mobility",
     "descriptors": [],
@@ -3403,7 +3605,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNPO (FLASH STEP)",
+    "name": "SHUNPO",
+    "japanese_name": "SHUNPO",
+    "english_name": "FLASH STEP",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],
@@ -3435,7 +3639,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHURIKENJUTSU: KAGE SHURIKEN (SHURIKEN SKILL: SHADOW SHURIKEN)",
+    "name": "SHURIKENJUTSU: KAGE SHURIKEN",
+    "japanese_name": "SHURIKENJUTSU: KAGE SHURIKEN",
+    "english_name": "SHURIKEN SKILL: SHADOW SHURIKEN",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3469,7 +3675,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHURIKENJUTSU: NAGERIKI (SHURIKEN SKILL: POWER THROW)",
+    "name": "SHURIKENJUTSU: NAGERIKI",
+    "japanese_name": "SHURIKENJUTSU: NAGERIKI",
+    "english_name": "SHURIKEN SKILL: POWER THROW",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3503,7 +3711,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHURIKENJUTSU: RENKEN (SHURIKEN SKILL: BARRAGE)",
+    "name": "SHURIKENJUTSU: RENKEN",
+    "japanese_name": "SHURIKENJUTSU: RENKEN",
+    "english_name": "SHURIKEN SKILL: BARRAGE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3537,7 +3747,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHURIKENJUTSU: TARENKEN (SHURIKEN SKILL: GREATER BARRAGE)",
+    "name": "SHURIKENJUTSU: TARENKEN",
+    "japanese_name": "SHURIKENJUTSU: TARENKEN",
+    "english_name": "SHURIKEN SKILL: GREATER BARRAGE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3571,7 +3783,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUJUTSU: DAIJUUGEKI (SPEAR ART: SUPER HEAVY STRIKE)",
+    "name": "SOUJUTSU: DAIJUUGEKI",
+    "japanese_name": "SOUJUTSU: DAIJUUGEKI",
+    "english_name": "SPEAR ART: SUPER HEAVY STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3605,7 +3819,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUJUTSU: HASSUN (SPEAR ART: HASSUN)",
+    "name": "SOUJUTSU: HASSUN",
+    "japanese_name": "SOUJUTSU: HASSUN",
+    "english_name": "SPEAR ART: HASSUN",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3639,7 +3855,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUJUTSU: JUUGEKI (SPEAR ART: HEAVY STRIKE)",
+    "name": "SOUJUTSU: JUUGEKI",
+    "japanese_name": "SOUJUTSU: JUUGEKI",
+    "english_name": "SPEAR ART: HEAVY STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3673,7 +3891,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUJUTSU: KAENZAKURA (SPEAR ART: BLAZING BLOSSOMS)",
+    "name": "SOUJUTSU: KAENZAKURA",
+    "japanese_name": "SOUJUTSU: KAENZAKURA",
+    "english_name": "SPEAR ART: BLAZING BLOSSOMS",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3707,7 +3927,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUJUTSU: KESSEN OUGI - TENSHOU RANKA (SPEAR ART: ABSOLUTE FIGHTING SKILL - DIVINE STORM)",
+    "name": "SOUJUTSU: KESSEN OUGI - TENSHOU RANKA",
+    "japanese_name": "SOUJUTSU: KESSEN OUGI - TENSHOU RANKA",
+    "english_name": "SPEAR ART: ABSOLUTE FIGHTING SKILL - DIVINE STORM",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3741,7 +3963,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUJUTSU: OUGI - URA HASSUN (SPEAR ART: SECRET SKILL REVERSE HASSUN)",
+    "name": "SOUJUTSU: OUGI - URA HASSUN",
+    "japanese_name": "SOUJUTSU: OUGI - URA HASSUN",
+    "english_name": "SPEAR ART: SECRET SKILL REVERSE HASSUN",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3775,7 +3999,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUJUTSU: RETSUGEKI (SPEAR ART: RELENTLESS ASSAULT)",
+    "name": "SOUJUTSU: RETSUGEKI",
+    "japanese_name": "SOUJUTSU: RETSUGEKI",
+    "english_name": "SPEAR ART: RELENTLESS ASSAULT",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3809,7 +4035,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUJUTSU: SHUNSOU (SPEAR ART: BLURRING SPEAR)",
+    "name": "SOUJUTSU: SHUNSOU",
+    "japanese_name": "SOUJUTSU: SHUNSOU",
+    "english_name": "SPEAR ART: BLURRING SPEAR",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3843,7 +4071,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIKEN DACHI (DRUNKEN FIST STANCE)",
+    "name": "SUIKEN DACHI",
+    "japanese_name": "SUIKEN DACHI",
+    "english_name": "DRUNKEN FIST STANCE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -3877,7 +4107,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: JUUROKU RENDAN (HAND-TO-HAND: SIXTEEN HIT COMBO)",
+    "name": "TAIJUTSU: JUUROKU RENDAN",
+    "japanese_name": "TAIJUTSU: JUUROKU RENDAN",
+    "english_name": "HAND-TO-HAND: SIXTEEN HIT COMBO",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3911,7 +4143,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: KIJIN RENDAN (HAND-TO-HAND: FIERCE GOD COMBO)",
+    "name": "TAIJUTSU: KIJIN RENDAN",
+    "japanese_name": "TAIJUTSU: KIJIN RENDAN",
+    "english_name": "HAND-TO-HAND: FIERCE GOD COMBO",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3945,7 +4179,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: RETSUGEKI RENDAN (HAND-TO-HAND: FURIOUS COMBO)",
+    "name": "TAIJUTSU: RETSUGEKI RENDAN",
+    "japanese_name": "TAIJUTSU: RETSUGEKI RENDAN",
+    "english_name": "HAND-TO-HAND: FURIOUS COMBO",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -3979,7 +4215,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: SHOTEI UCHI (HAND-TO-HAND: PALM HEEL STRIKE)",
+    "name": "TAIJUTSU: SHOTEI UCHI",
+    "japanese_name": "TAIJUTSU: SHOTEI UCHI",
+    "english_name": "HAND-TO-HAND: PALM HEEL STRIKE",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -4013,7 +4251,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: SHOU RYU KEN (HAND-TO-HAND: DRAGON WAVE FIST)",
+    "name": "TAIJUTSU: SHOU RYU KEN",
+    "japanese_name": "TAIJUTSU: SHOU RYU KEN",
+    "english_name": "HAND-TO-HAND: DRAGON WAVE FIST",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -4047,7 +4287,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: SOUKETSU DACHI (HAND-TO-HAND: SERENE FIST STANCE)",
+    "name": "TAIJUTSU: SOUKETSU DACHI",
+    "japanese_name": "TAIJUTSU: SOUKETSU DACHI",
+    "english_name": "HAND-TO-HAND: SERENE FIST STANCE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -4081,7 +4323,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: TETSUHAJI (HAND-TO-HAND: IRON GRASP)",
+    "name": "TAIJUTSU: TETSUHAJI",
+    "japanese_name": "TAIJUTSU: TETSUHAJI",
+    "english_name": "HAND-TO-HAND: IRON GRASP",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -4116,7 +4360,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: YAMA-UCHI (HAND-TO-HAND: MOUNTAIN BLOW)",
+    "name": "TAIJUTSU: YAMA-UCHI",
+    "japanese_name": "TAIJUTSU: YAMA-UCHI",
+    "english_name": "HAND-TO-HAND: MOUNTAIN BLOW",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -4150,7 +4396,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: YAMAGERI RENDAN (HAND-TO-HAND: MOUNTAIN KICK COMBO)",
+    "name": "TAIJUTSU: YAMAGERI RENDAN",
+    "japanese_name": "TAIJUTSU: YAMAGERI RENDAN",
+    "english_name": "HAND-TO-HAND: MOUNTAIN KICK COMBO",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -4185,7 +4433,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU: YUUMAI GARYUU (HAND-TO-HAND: COURAGEOUS DRAGON FANG)",
+    "name": "TAIJUTSU: YUUMAI GARYUU",
+    "japanese_name": "TAIJUTSU: YUUMAI GARYUU",
+    "english_name": "HAND-TO-HAND: COURAGEOUS DRAGON FANG",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -4221,7 +4471,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU HIKEN: TAIMETSU DACHI (HAND-TO-HAND SECRET: VISCERAL DESTROYER STANCE)",
+    "name": "TAIJUTSU HIKEN: TAIMETSU DACHI",
+    "japanese_name": "TAIJUTSU HIKEN: TAIMETSU DACHI",
+    "english_name": "HAND-TO-HAND SECRET: VISCERAL DESTROYER STANCE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [
@@ -4255,7 +4507,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TAIJUTSU OUGI: RENDAN KIDOUKI (TAIJUTSU SECRET SKILL: COMBO STARTER)",
+    "name": "TAIJUTSU OUGI: RENDAN KIDOUKI",
+    "japanese_name": "TAIJUTSU OUGI: RENDAN KIDOUKI",
+    "english_name": "TAIJUTSU SECRET SKILL: COMBO STARTER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -4287,7 +4541,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TODOME (FINISHING BLOW)",
+    "name": "TODOME",
+    "japanese_name": "TODOME",
+    "english_name": "FINISHING BLOW",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -4319,7 +4575,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOUROU MANE NO JUTSU (PRAYING MANTIS IMITATION TECHNIQUE)",
+    "name": "TOUROU MANE NO JUTSU",
+    "japanese_name": "TOUROU MANE NO JUTSU",
+    "english_name": "PRAYING MANTIS IMITATION TECHNIQUE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],
@@ -4351,7 +4609,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOUROUKEN (PRAYING MANTIS STYLE)",
+    "name": "TOUROUKEN",
+    "japanese_name": "TOUROUKEN",
+    "english_name": "PRAYING MANTIS STYLE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],
@@ -4383,7 +4643,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUIJUTSU: KESSEN OUGI - METSUGEKI (HAMMER ART: ABSOLUTE FIGHTING SKILL - DOOMHAMMER)",
+    "name": "TSUIJUTSU: KESSEN OUGI - METSUGEKI",
+    "japanese_name": "TSUIJUTSU: KESSEN OUGI - METSUGEKI",
+    "english_name": "HAMMER ART: ABSOLUTE FIGHTING SKILL - DOOMHAMMER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -4417,7 +4679,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUIJUTSU: TOKURETSU (HAMMER ART: SKULLSPLITTER)",
+    "name": "TSUIJUTSU: TOKURETSU",
+    "japanese_name": "TSUIJUTSU: TOKURETSU",
+    "english_name": "HAMMER ART: SKULLSPLITTER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -4451,7 +4715,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TSUIJUTSU: YAMATOUKAI (HAMMER ART: MOUNTAIN CRUSHER)",
+    "name": "TSUIJUTSU: YAMATOUKAI",
+    "japanese_name": "TSUIJUTSU: YAMATOUKAI",
+    "english_name": "HAMMER ART: MOUNTAIN CRUSHER",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [
@@ -4485,7 +4751,9 @@
     "seal_slots": ""
   },
   {
-    "name": "UZUKAZE RENGEKI (SWIRLING WIND STRIKES)",
+    "name": "UZUKAZE RENGEKI",
+    "japanese_name": "UZUKAZE RENGEKI",
+    "english_name": "SWIRLING WIND STRIKES",
     "type": "Taijutsu",
     "subtype": "Strike",
     "descriptors": [],
@@ -4517,7 +4785,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ZETTAI BOUGYO (TOTAL DEFENSE)",
+    "name": "ZETTAI BOUGYO",
+    "japanese_name": "ZETTAI BOUGYO",
+    "english_name": "TOTAL DEFENSE",
     "type": "Taijutsu",
     "subtype": "Stance",
     "descriptors": [],

@@ -62,6 +62,8 @@ class BaseTechniqueParser(ABC):
         """
         return {
             'name': md_data['name'],
+            'japanese_name': md_data.get('japanese_name', ''),
+            'english_name': md_data.get('english_name', ''),
             'type': self.technique_type,
             'subtype': md_data.get('subtype', ''),
             'descriptors': md_data.get('descriptors', []),
@@ -294,6 +296,40 @@ class BaseTechniqueParser(ABC):
         if section_lines:
             return ' '.join(section_lines)
         return None
+
+    def parse_technique_name(self, name_line: str) -> tuple[str, str, str]:
+        """
+        Parse technique name to extract full name, Japanese name, and English name.
+
+        The format is typically: "JAPANESE NAME (ENGLISH NAME)"
+        Examples:
+        - "BUNSHIN NO JUTSU (DUPLICATION TECHNIQUE)"
+        - "ADVANCED SEAL BAKUDAN (ADVANCED SEAL: BOMB)"
+
+        Args:
+            name_line: Line containing technique name (usually from ## header)
+
+        Returns:
+            Tuple of (full_name, japanese_name, english_name)
+        """
+        # Remove markdown header markers
+        name_line = name_line.lstrip('#').strip()
+
+        # Try to match pattern: "JAPANESE NAME (ENGLISH NAME)"
+        match = re.match(r'^(.+?)\s*\((.+?)\)\s*$', name_line)
+
+        if match:
+            japanese_name = match.group(1).strip()
+            english_name = match.group(2).strip()
+            # Full name is typically the Japanese name
+            full_name = japanese_name
+        else:
+            # No parentheses found, use entire name as both
+            full_name = name_line.strip()
+            japanese_name = full_name
+            english_name = ''
+
+        return full_name, japanese_name, english_name
 
     def extract_descriptors(self, type_line: str) -> List[str]:
         """

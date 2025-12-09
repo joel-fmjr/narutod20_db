@@ -1,6 +1,8 @@
 [
   {
-    "name": "CHAKRA HANKAI NO JUTSU (CHAKRA DISRUPTION TECHNIQUE)",
+    "name": "CHAKRA HANKAI NO JUTSU",
+    "japanese_name": "CHAKRA HANKAI NO JUTSU",
+    "english_name": "CHAKRA DISRUPTION TECHNIQUE",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -34,7 +36,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRAMANE NO JUTSU (CHAKRA IMITATION TECHNIQUE)",
+    "name": "CHAKRAMANE NO JUTSU",
+    "japanese_name": "CHAKRAMANE NO JUTSU",
+    "english_name": "CHAKRA IMITATION TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [
@@ -68,7 +72,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHIKARA NO IN (ENERGY SEAL)",
+    "name": "CHIKARA NO IN",
+    "japanese_name": "CHIKARA NO IN",
+    "english_name": "ENERGY SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -102,7 +108,9 @@
     "seal_slots": "1. Scribe - DC 26, 1 minute."
   },
   {
-    "name": "ESEMONO NO JUTSU (IMPOSTOR TECHNIQUE)",
+    "name": "ESEMONO NO JUTSU",
+    "japanese_name": "ESEMONO NO JUTSU",
+    "english_name": "IMPOSTOR TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -136,7 +144,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GEKATA NO FUUKATSU (LESSER SEAL BREAKING)",
+    "name": "GEKATA NO FUUKATSU",
+    "japanese_name": "GEKATA NO FUUKATSU",
+    "english_name": "LESSER SEAL BREAKING",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -170,7 +180,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GISOU NO JUTSU (CAMOUFLAGE TECHNIQUE)",
+    "name": "GISOU NO JUTSU",
+    "japanese_name": "GISOU NO JUTSU",
+    "english_name": "CAMOUFLAGE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -204,7 +216,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HIAKAHOU (BLAZING RED CANNON)",
+    "name": "HIAKAHOU",
+    "japanese_name": "HIAKAHOU",
+    "english_name": "BLAZING RED CANNON",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -239,7 +253,9 @@
     "seal_slots": ""
   },
   {
-    "name": "IRYOU NINJUTSU: HIKEN – TAISHA NO JUTSU (MEDICAL NINJUTSU: SECRET – REGENERATION TECHNIQUE)",
+    "name": "IRYOU NINJUTSU: HIKEN – TAISHA NO JUTSU",
+    "japanese_name": "IRYOU NINJUTSU: HIKEN – TAISHA NO JUTSU",
+    "english_name": "MEDICAL NINJUTSU: SECRET – REGENERATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Medical",
     "descriptors": [
@@ -273,7 +289,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JIKUUKAN IGAMI (SPACETIME DISTORTION)",
+    "name": "JIKUUKAN IGAMI",
+    "japanese_name": "JIKUUKAN IGAMI",
+    "english_name": "SPACETIME DISTORTION",
     "type": "Ninjutsu",
     "subtype": "Spacetime",
     "descriptors": [
@@ -307,7 +325,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JOUKATA NO FUUKATSU (GREATER SEAL BREAKING)",
+    "name": "JOUKATA NO FUUKATSU",
+    "japanese_name": "JOUKATA NO FUUKATSU",
+    "english_name": "GREATER SEAL BREAKING",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -341,7 +361,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JOUSAN NO JUTSU (EVAPORATION TECHNIQUE)",
+    "name": "JOUSAN NO JUTSU",
+    "japanese_name": "JOUSAN NO JUTSU",
+    "english_name": "EVAPORATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -376,7 +398,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUUIN JUTSU (CURSED SEAL TECHNIQUE)",
+    "name": "JUUIN JUTSU",
+    "japanese_name": "JUUIN JUTSU",
+    "english_name": "CURSED SEAL TECHNIQUE",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -410,7 +434,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JUURAKUIN (BRAND OF THE BEAST)",
+    "name": "JUURAKUIN",
+    "japanese_name": "JUURAKUIN",
+    "english_name": "BRAND OF THE BEAST",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -444,7 +470,9 @@
     "seal_slots": "1."
   },
   {
-    "name": "KAGE BUNSHIN NO JUTSU (SHADOW REPLICATION TECHNIQUE)",
+    "name": "KAGE BUNSHIN NO JUTSU",
+    "japanese_name": "KAGE BUNSHIN NO JUTSU",
+    "english_name": "SHADOW REPLICATION TECHNIQUE",
     "type": "",
     "subtype": "",
     "descriptors": [],
@@ -476,7 +504,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAIYAKU FUUIN (CONTRACT CANCELLING SEAL)",
+    "name": "KAIYAKU FUUIN",
+    "japanese_name": "KAIYAKU FUUIN",
+    "english_name": "CONTRACT CANCELLING SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -510,7 +540,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KANASHIBARI NO JUTSU (BODY BINDING TECHNIQUE)",
+    "name": "KANASHIBARI NO JUTSU",
+    "japanese_name": "KANASHIBARI NO JUTSU",
+    "english_name": "BODY BINDING TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -544,7 +576,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KATOU SHIN FUUIN (LESSER SOUL SEAL)",
+    "name": "KATOU SHIN FUUIN",
+    "japanese_name": "KATOU SHIN FUUIN",
+    "english_name": "LESSER SOUL SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -578,7 +612,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KEIYAKU FUUIN (CONTRACT SEAL)",
+    "name": "KEIYAKU FUUIN",
+    "japanese_name": "KEIYAKU FUUIN",
+    "english_name": "CONTRACT SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -612,7 +648,9 @@
     "seal_slots": "1."
   },
   {
-    "name": "MAGEN: KYOUNOMEN (DEMONIC MIRAGE: VISAGE OF DEATH)",
+    "name": "MAGEN: KYOUNOMEN",
+    "japanese_name": "MAGEN: KYOUNOMEN",
+    "english_name": "DEMONIC MIRAGE: VISAGE OF DEATH",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -649,7 +687,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MAGEN: KYUUTEN JIKAICHOU (DEMONIC MIRAGE: PALACE OF TRUE ENLIGHTENMENT)",
+    "name": "MAGEN: KYUUTEN JIKAICHOU",
+    "japanese_name": "MAGEN: KYUUTEN JIKAICHOU",
+    "english_name": "DEMONIC MIRAGE: PALACE OF TRUE ENLIGHTENMENT",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -684,7 +724,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MAGEN: SHINSENJOU NO JUTSU (DEMONIC MIRAGE:  METAPHYSICAL BATTLEGROUND TECHNIQUE)",
+    "name": "MAGEN: SHINSENJOU NO JUTSU",
+    "japanese_name": "MAGEN: SHINSENJOU NO JUTSU",
+    "english_name": "DEMONIC MIRAGE:  METAPHYSICAL BATTLEGROUND TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -720,7 +762,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MAKAI KYUUDOU: HAKKYOU GYOUSHI (HELL'S ENLIGHTENMENT: INSANITY GLARE)",
+    "name": "MAKAI KYUUDOU: HAKKYOU GYOUSHI",
+    "japanese_name": "MAKAI KYUUDOU: HAKKYOU GYOUSHI",
+    "english_name": "HELL'S ENLIGHTENMENT: INSANITY GLARE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -755,7 +799,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NAN KAIZOU NO JUTSU (BODY ALTERATION TECHNIQUE)",
+    "name": "NAN KAIZOU NO JUTSU",
+    "japanese_name": "NAN KAIZOU NO JUTSU",
+    "english_name": "BODY ALTERATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -789,7 +835,9 @@
     "seal_slots": ""
   },
   {
-    "name": "NINJOUKAN (EMPATHIC CONNECTION)",
+    "name": "NINJOUKAN",
+    "japanese_name": "NINJOUKAN",
+    "english_name": "EMPATHIC CONNECTION",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -823,7 +871,9 @@
     "seal_slots": "1 on each target."
   },
   {
-    "name": "RANSOUTENGAI NO JUTSU (HEAVENLY DISPLACEMENT TECHNIQUE)",
+    "name": "RANSOUTENGAI NO JUTSU",
+    "japanese_name": "RANSOUTENGAI NO JUTSU",
+    "english_name": "HEAVENLY DISPLACEMENT TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -857,7 +907,9 @@
     "seal_slots": ""
   },
   {
-    "name": "REIKIBUTSU NO JUTSU (SOUL RECEPTACLE TECHNIQUE)",
+    "name": "REIKIBUTSU NO JUTSU",
+    "japanese_name": "REIKIBUTSU NO JUTSU",
+    "english_name": "SOUL RECEPTACLE TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -891,7 +943,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RETSU HASSAI (VIOLENT OUTBREAK)",
+    "name": "RETSU HASSAI",
+    "japanese_name": "RETSU HASSAI",
+    "english_name": "VIOLENT OUTBREAK",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -926,7 +980,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RYUUSATSU NO IN (FLOW SUPPRESSION SEAL)",
+    "name": "RYUUSATSU NO IN",
+    "japanese_name": "RYUUSATSU NO IN",
+    "english_name": "FLOW SUPPRESSION SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -960,7 +1016,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SAIMIN JUTSU: SHINTEIRYUU NO JUTSU  (HYPNOTISM TECHNIQUE: MIND BLOCK TECHNIQUE)",
+    "name": "SAIMIN JUTSU: SHINTEIRYUU NO JUTSU",
+    "japanese_name": "SAIMIN JUTSU: SHINTEIRYUU NO JUTSU",
+    "english_name": "HYPNOTISM TECHNIQUE: MIND BLOCK TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -995,7 +1053,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SEISAKU NO JUTSU (LIFE DISRUPTION TECHNIQUE)",
+    "name": "SEISAKU NO JUTSU",
+    "japanese_name": "SEISAKU NO JUTSU",
+    "english_name": "LIFE DISRUPTION TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Doujutsu",
     "descriptors": [
@@ -1030,7 +1090,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHIN KASOKU NO JUTSU (MENTAL ACCELERATION TECHNIQUE)",
+    "name": "SHIN KASOKU NO JUTSU",
+    "japanese_name": "SHIN KASOKU NO JUTSU",
+    "english_name": "MENTAL ACCELERATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -1064,7 +1126,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINBUKI NO JUTSU (MENTAL OVERRIDE TECHNIQUE)",
+    "name": "SHINBUKI NO JUTSU",
+    "japanese_name": "SHINBUKI NO JUTSU",
+    "english_name": "MENTAL OVERRIDE TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -1100,7 +1164,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINJI HENKOU NO JUTSU (MIND ALTERATION TECHNIQUE)",
+    "name": "SHINJI HENKOU NO JUTSU",
+    "japanese_name": "SHINJI HENKOU NO JUTSU",
+    "english_name": "MIND ALTERATION TECHNIQUE",
     "type": "Ninjutsu",
     "subtype": "",
     "descriptors": [
@@ -1134,7 +1200,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINKAI SATSUJIN NO JUTSU (DEEP SEA MURDER TECHNIQUE)",
+    "name": "SHINKAI SATSUJIN NO JUTSU",
+    "japanese_name": "SHINKAI SATSUJIN NO JUTSU",
+    "english_name": "DEEP SEA MURDER TECHNIQUE",
     "type": "Genjutsu",
     "subtype": "Compulsion",
     "descriptors": [
@@ -1169,7 +1237,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINSUBU NO JUTSU (SOUL BINDING TECHNIQUE)",
+    "name": "SHINSUBU NO JUTSU",
+    "japanese_name": "SHINSUBU NO JUTSU",
+    "english_name": "SOUL BINDING TECHNIQUE",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [
@@ -1203,7 +1273,9 @@
     "seal_slots": "1 on the child and 1 on the mother."
   },
   {
-    "name": "SHUUGYOU: SAIKITSUI NO WAZA (TRAINING: ABILITY IMBUING ART)",
+    "name": "SHUUGYOU: SAIKITSUI NO WAZA",
+    "japanese_name": "SHUUGYOU: SAIKITSUI NO WAZA",
+    "english_name": "TRAINING: ABILITY IMBUING ART",
     "type": "Training",
     "subtype": "*",
     "descriptors": [
@@ -1237,7 +1309,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TENMA MUKURODE (HAND OF THE DEVIL)",
+    "name": "TENMA MUKURODE",
+    "japanese_name": "TENMA MUKURODE",
+    "english_name": "HAND OF THE DEVIL",
     "type": "Ninjutsu",
     "subtype": "Katon",
     "descriptors": [
@@ -1272,7 +1346,9 @@
     "seal_slots": ""
   },
   {
-    "name": "YUUKAIFUU (FUSION SEAL)",
+    "name": "YUUKAIFUU",
+    "japanese_name": "YUUKAIFUU",
+    "english_name": "FUSION SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [

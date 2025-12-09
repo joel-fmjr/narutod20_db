@@ -1,6 +1,8 @@
 [
   {
-    "name": "AKARI (TRUE LIGHT)",
+    "name": "AKARI",
+    "japanese_name": "AKARI",
+    "english_name": "TRUE LIGHT",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],
@@ -32,7 +34,9 @@
     "seal_slots": ""
   },
   {
-    "name": "BOUENKYOU SHIKAKU NO JUTSU (TELESCOPIC VISION TECHNIQUE)",
+    "name": "BOUENKYOU SHIKAKU NO JUTSU",
+    "japanese_name": "BOUENKYOU SHIKAKU NO JUTSU",
+    "english_name": "TELESCOPIC VISION TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],
@@ -64,7 +68,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA GOMUMARI (CHAKRA SUPER BALL)",
+    "name": "CHAKRA GOMUMARI",
+    "japanese_name": "CHAKRA GOMUMARI",
+    "english_name": "CHAKRA SUPER BALL",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],
@@ -96,7 +102,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA KANSHOUKI (CHAKRA BUFFER)",
+    "name": "CHAKRA KANSHOUKI",
+    "japanese_name": "CHAKRA KANSHOUKI",
+    "english_name": "CHAKRA BUFFER",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],
@@ -128,7 +136,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA NO HIKARI (CHAKRA LIGHT)",
+    "name": "CHAKRA NO HIKARI",
+    "japanese_name": "CHAKRA NO HIKARI",
+    "english_name": "CHAKRA LIGHT",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],
@@ -160,7 +170,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA NO KOGASU (CHAKRA BURN)",
+    "name": "CHAKRA NO KOGASU",
+    "japanese_name": "CHAKRA NO KOGASU",
+    "english_name": "CHAKRA BURN",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -192,7 +204,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHAKRA UTSUSHI NO JUTSU (CHAKRA REVEALING TECHNIQUE)",
+    "name": "CHAKRA UTSUSHI NO JUTSU",
+    "japanese_name": "CHAKRA UTSUSHI NO JUTSU",
+    "english_name": "CHAKRA REVEALING TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "",
     "descriptors": [],
@@ -224,7 +238,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHIBIZUKU NO JUTSU (COMPRESSION TECHNIQUE)",
+    "name": "CHIBIZUKU NO JUTSU",
+    "japanese_name": "CHIBIZUKU NO JUTSU",
+    "english_name": "COMPRESSION TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -256,7 +272,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHOUYAKU NO JUTSU (JUMP TECHNIQUE)",
+    "name": "CHOUYAKU NO JUTSU",
+    "japanese_name": "CHOUYAKU NO JUTSU",
+    "english_name": "JUMP TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -288,7 +306,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DAI GAMIYARI (GREAT PAPER LANCE)",
+    "name": "DAI GAMIYARI",
+    "japanese_name": "DAI GAMIYARI",
+    "english_name": "GREAT PAPER LANCE",
     "type": "Chakra Control",
     "subtype": "",
     "descriptors": [],
@@ -320,7 +340,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DAICHOUYAKU NO JUTSU (GREATER LEAP TECHNIQUE)",
+    "name": "DAICHOUYAKU NO JUTSU",
+    "japanese_name": "DAICHOUYAKU NO JUTSU",
+    "english_name": "GREATER LEAP TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -352,7 +374,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DENSETSU NO REIKI (AURA OF LEGEND)",
+    "name": "DENSETSU NO REIKI",
+    "japanese_name": "DENSETSU NO REIKI",
+    "english_name": "AURA OF LEGEND",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],
@@ -384,7 +408,9 @@
     "seal_slots": ""
   },
   {
-    "name": "DOKU HAKKEN NO JUTSU (POISON DETECTION TECHNIQUE)",
+    "name": "DOKU HAKKEN NO JUTSU",
+    "japanese_name": "DOKU HAKKEN NO JUTSU",
+    "english_name": "POISON DETECTION TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "",
     "descriptors": [],
@@ -416,7 +442,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GAMIYARI (PAPER LANCE)",
+    "name": "GAMIYARI",
+    "japanese_name": "GAMIYARI",
+    "english_name": "PAPER LANCE",
     "type": "Chakra Control",
     "subtype": "",
     "descriptors": [],
@@ -448,7 +476,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GEKITAI NO JUTSU (REPULSION TECHNIQUE)",
+    "name": "GEKITAI NO JUTSU",
+    "japanese_name": "GEKITAI NO JUTSU",
+    "english_name": "REPULSION TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -480,7 +510,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GENJUTSU JOUKAI (GREATER ILLUSION DISPEL)",
+    "name": "GENJUTSU JOUKAI",
+    "japanese_name": "GENJUTSU JOUKAI",
+    "english_name": "GREATER ILLUSION DISPEL",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],
@@ -512,7 +544,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GENJUTSU KAI (ILLUSION DISPEL)",
+    "name": "GENJUTSU KAI",
+    "japanese_name": "GENJUTSU KAI",
+    "english_name": "ILLUSION DISPEL",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],
@@ -544,7 +578,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GISHI NO JUTSU (FEIGN DEATH)",
+    "name": "GISHI NO JUTSU",
+    "japanese_name": "GISHI NO JUTSU",
+    "english_name": "FEIGN DEATH",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -576,7 +612,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HAKKEN NO JUTSU (DETECTION TECHNIQUE)",
+    "name": "HAKKEN NO JUTSU",
+    "japanese_name": "HAKKEN NO JUTSU",
+    "english_name": "DETECTION TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -608,7 +646,9 @@
     "seal_slots": ""
   },
   {
-    "name": "HANTEN CHOUYAKU (LEAP TO THE SKY)",
+    "name": "HANTEN CHOUYAKU",
+    "japanese_name": "HANTEN CHOUYAKU",
+    "english_name": "LEAP TO THE SKY",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -640,7 +680,9 @@
     "seal_slots": ""
   },
   {
-    "name": "INUHANA NO JUTSU (DOG'S NOSE TECHNIQUE)",
+    "name": "INUHANA NO JUTSU",
+    "japanese_name": "INUHANA NO JUTSU",
+    "english_name": "DOG'S NOSE TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -672,7 +714,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAKUSU NIOI (CONCEAL ODOR)",
+    "name": "KAKUSU NIOI",
+    "japanese_name": "KAKUSU NIOI",
+    "english_name": "CONCEAL ODOR",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -704,7 +748,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAMEHAMEHA (TURTLE WAVE BLAST)",
+    "name": "KAMEHAMEHA",
+    "japanese_name": "KAMEHAMEHA",
+    "english_name": "TURTLE WAVE BLAST",
     "type": "Chakra Control",
     "subtype": "",
     "descriptors": [
@@ -739,7 +785,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAWA NO YOROI (SKIN ARMOR)",
+    "name": "KAWA NO YOROI",
+    "japanese_name": "KAWA NO YOROI",
+    "english_name": "SKIN ARMOR",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -771,7 +819,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAYOU YUUGYOU NO WAZA (METHOD OF RAPID SWIMMING) Chakra Control (Body)",
+    "name": "KAYOU YUUGYOU NO WAZA",
+    "japanese_name": "KAYOU YUUGYOU NO WAZA",
+    "english_name": "METHOD OF RAPID SWIMMING) Chakra Control (Body",
     "type": "Chakra Control",
     "subtype": "",
     "descriptors": [],
@@ -803,7 +853,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KINOBORI (TREE CLIMBING TECHNIQUE)",
+    "name": "KINOBORI",
+    "japanese_name": "KINOBORI",
+    "english_name": "TREE CLIMBING TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -835,7 +887,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MUGEN IBUKI NO JUTSU (AIR SUPPLY TECHNIQUE)",
+    "name": "MUGEN IBUKI NO JUTSU",
+    "japanese_name": "MUGEN IBUKI NO JUTSU",
+    "english_name": "AIR SUPPLY TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -867,7 +921,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RANSHINSOU (CHAOTIC MENTAL COLLISION)",
+    "name": "RANSHINSOU",
+    "japanese_name": "RANSHINSOU",
+    "english_name": "CHAOTIC MENTAL COLLISION",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -899,7 +955,9 @@
     "seal_slots": ""
   },
   {
-    "name": "REIKIHA (AURA WAVE)",
+    "name": "REIKIHA",
+    "japanese_name": "REIKIHA",
+    "english_name": "AURA WAVE",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [
@@ -934,7 +992,9 @@
     "seal_slots": ""
   },
   {
-    "name": "REIRETSU (SPIRITUAL FURY)",
+    "name": "REIRETSU",
+    "japanese_name": "REIRETSU",
+    "english_name": "SPIRITUAL FURY",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -966,7 +1026,9 @@
     "seal_slots": ""
   },
   {
-    "name": "RYOKUJUN NO JUTSU (ENERGY SHIELD TECHNIQUE)",
+    "name": "RYOKUJUN NO JUTSU",
+    "japanese_name": "RYOKUJUN NO JUTSU",
+    "english_name": "ENERGY SHIELD TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -998,7 +1060,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SAIHOU NO JUTSU (SEWING TECHNIQUE)",
+    "name": "SAIHOU NO JUTSU",
+    "japanese_name": "SAIHOU NO JUTSU",
+    "english_name": "SEWING TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "",
     "descriptors": [],
@@ -1030,7 +1094,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SEIREIHA (SOUL EDGE)",
+    "name": "SEIREIHA",
+    "japanese_name": "SEIREIHA",
+    "english_name": "SOUL EDGE",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],
@@ -1062,7 +1128,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SEISHOU BAKUHA (ENERGY EXPLOSION)",
+    "name": "SEISHOU BAKUHA",
+    "japanese_name": "SEISHOU BAKUHA",
+    "english_name": "ENERGY EXPLOSION",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [
@@ -1096,7 +1164,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINOBI HIKEN: CHAKRA TOUSHI (SHINOBI SECRET: CHAKRA SIGHT)",
+    "name": "SHINOBI HIKEN: CHAKRA TOUSHI",
+    "japanese_name": "SHINOBI HIKEN: CHAKRA TOUSHI",
+    "english_name": "SHINOBI SECRET: CHAKRA SIGHT",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -1128,7 +1198,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SORAPO NO JUTSU (AIR WALKING TECHNIQUE)",
+    "name": "SORAPO NO JUTSU",
+    "japanese_name": "SORAPO NO JUTSU",
+    "english_name": "AIR WALKING TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -1160,7 +1232,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUMI NAMARU NO JUTSU  (INK CONCEALMENT TECHNIQUE)",
+    "name": "SUMI NAMARU NO JUTSU",
+    "japanese_name": "SUMI NAMARU NO JUTSU",
+    "english_name": "INK CONCEALMENT TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],
@@ -1192,7 +1266,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TADAYOU (WATER STRIDER)",
+    "name": "TADAYOU",
+    "japanese_name": "TADAYOU",
+    "english_name": "WATER STRIDER",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -1224,7 +1300,9 @@
     "seal_slots": ""
   },
   {
-    "name": "UNKI TATE NO JUTSU (WARMTH SHIELD TECHNIQUE)",
+    "name": "UNKI TATE NO JUTSU",
+    "japanese_name": "UNKI TATE NO JUTSU",
+    "english_name": "WARMTH SHIELD TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "",
     "descriptors": [],
@@ -1256,7 +1334,9 @@
     "seal_slots": ""
   },
   {
-    "name": "YUKIGUTSU (SNOW WALKING)",
+    "name": "YUKIGUTSU",
+    "japanese_name": "YUKIGUTSU",
+    "english_name": "SNOW WALKING",
     "type": "Chakra Control",
     "subtype": "Body",
     "descriptors": [],
@@ -1288,7 +1368,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ZENSHIN FUZUI NO JUTSU (COMPLETE PARALYSIS TECHNIQUE)",
+    "name": "ZENSHIN FUZUI NO JUTSU",
+    "japanese_name": "ZENSHIN FUZUI NO JUTSU",
+    "english_name": "COMPLETE PARALYSIS TECHNIQUE",
     "type": "Chakra Control",
     "subtype": "Spirit",
     "descriptors": [],

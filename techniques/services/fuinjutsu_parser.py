@@ -44,11 +44,15 @@ class FuinjutsuParser(BaseTechniqueParser):
             if not lines or not lines[0].strip():
                 continue
 
-            # First line is the technique name
-            technique_name = lines[0].strip()
+            # Parse technique name to extract Japanese and English names
+            full_name, japanese_name, english_name = self.parse_technique_name(lines[0])
 
             # Initialize technique data
-            technique_data = {'name': technique_name}
+            technique_data = {
+                'name': full_name,
+                'japanese_name': japanese_name,
+                'english_name': english_name
+            }
 
             # Find the type line (contains "Fuinjutsu")
             type_line = ""
@@ -137,7 +141,7 @@ class FuinjutsuParser(BaseTechniqueParser):
                     break
 
             # Use uppercase name as key for matching
-            techniques[technique_name.upper()] = technique_data
+            techniques[full_name.upper()] = technique_data
 
         print(f"Parsed {len(techniques)} Fuinjutsu techniques from markdown")
         return techniques

@@ -1,6 +1,8 @@
 [
   {
-    "name": "ADVANCED SEAL BAKUDAN (ADVANCED SEAL: BOMB)",
+    "name": "ADVANCED SEAL BAKUDAN",
+    "japanese_name": "ADVANCED SEAL BAKUDAN",
+    "english_name": "ADVANCED SEAL: BOMB",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [
@@ -34,7 +36,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ADVANCED SEAL: HYOUHOU (ADVANCED SEAL: ICE DAGGERS)",
+    "name": "ADVANCED SEAL: HYOUHOU",
+    "japanese_name": "ADVANCED SEAL: HYOUHOU",
+    "english_name": "ADVANCED SEAL: ICE DAGGERS",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [
@@ -68,7 +72,9 @@
     "seal_slots": ""
   },
   {
-    "name": "ADVANCED SEAL: RYOKUIN (ADVANCED SEAL: ENERGY SEAL)",
+    "name": "ADVANCED SEAL: RYOKUIN",
+    "japanese_name": "ADVANCED SEAL: RYOKUIN",
+    "english_name": "ADVANCED SEAL: ENERGY SEAL",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [],
@@ -100,7 +106,9 @@
     "seal_slots": ""
   },
   {
-    "name": "CHACHA NO IN (DISRUPTION SEAL)",
+    "name": "CHACHA NO IN",
+    "japanese_name": "CHACHA NO IN",
+    "english_name": "DISRUPTION SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -132,7 +140,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "CHAKRA NO SOUIN (CHAKRA CONTAINMENT SEAL)",
+    "name": "CHAKRA NO SOUIN",
+    "japanese_name": "CHAKRA NO SOUIN",
+    "english_name": "CHAKRA CONTAINMENT SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -164,7 +174,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "CHAKRAGAKURE NO WAZA (CHAKRA CONCEALING METHOD)",
+    "name": "CHAKRAGAKURE NO WAZA",
+    "japanese_name": "CHAKRAGAKURE NO WAZA",
+    "english_name": "CHAKRA CONCEALING METHOD",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -196,7 +208,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "CHUUZOUIN (STORAGE SEAL)",
+    "name": "CHUUZOUIN",
+    "japanese_name": "CHUUZOUIN",
+    "english_name": "STORAGE SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -228,7 +242,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUKI NO IN (MOVEMENT SEAL)",
+    "name": "FUKI NO IN",
+    "japanese_name": "FUKI NO IN",
+    "english_name": "MOVEMENT SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -260,7 +276,9 @@
     "seal_slots": ""
   },
   {
-    "name": "FUUJA HOUIN (EVIL SUPPRESSOR)",
+    "name": "FUUJA HOUIN",
+    "japanese_name": "FUUJA HOUIN",
+    "english_name": "EVIL SUPPRESSOR",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -292,7 +310,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "FUUJIRU NO KOE (SEALING THE VOICE)",
+    "name": "FUUJIRU NO KOE",
+    "japanese_name": "FUUJIRU NO KOE",
+    "english_name": "SEALING THE VOICE",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -324,7 +344,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "FUUKA HOUIN (FIRE SUPPRESSOR)",
+    "name": "FUUKA HOUIN",
+    "japanese_name": "FUUKA HOUIN",
+    "english_name": "FIRE SUPPRESSOR",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -356,7 +378,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GENKAI FUUIN (LIMITER SEAL)",
+    "name": "GENKAI FUUIN",
+    "japanese_name": "GENKAI FUUIN",
+    "english_name": "LIMITER SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -388,7 +412,9 @@
     "seal_slots": "Varies"
   },
   {
-    "name": "GENZOU NO IN (ILLUSION SEAL)",
+    "name": "GENZOU NO IN",
+    "japanese_name": "GENZOU NO IN",
+    "english_name": "ILLUSION SEAL",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [],
@@ -420,7 +446,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GESOUIN (MINOR STORAGE SEAL)",
+    "name": "GESOUIN",
+    "japanese_name": "GESOUIN",
+    "english_name": "MINOR STORAGE SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -452,7 +480,9 @@
     "seal_slots": ""
   },
   {
-    "name": "GOGYOU FUUIN (FIVE ELEMENT SEAL)",
+    "name": "GOGYOU FUUIN",
+    "japanese_name": "GOGYOU FUUIN",
+    "english_name": "FIVE ELEMENT SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -484,7 +514,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "GOURIKI GENKAI (POWER LIMITER)",
+    "name": "GOURIKI GENKAI",
+    "japanese_name": "GOURIKI GENKAI",
+    "english_name": "POWER LIMITER",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -516,7 +548,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "JOU NO IN (LOCKING SEAL)",
+    "name": "JOU NO IN",
+    "japanese_name": "JOU NO IN",
+    "english_name": "LOCKING SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -548,7 +582,9 @@
     "seal_slots": ""
   },
   {
-    "name": "JOU NO IN KAI (LOCKING SEAL RELEASE)",
+    "name": "JOU NO IN KAI",
+    "japanese_name": "JOU NO IN KAI",
+    "english_name": "LOCKING SEAL RELEASE",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -580,7 +616,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAIKKEN NO IN (CANCELLATION SEAL)",
+    "name": "KAIKKEN NO IN",
+    "japanese_name": "KAIKKEN NO IN",
+    "english_name": "CANCELLATION SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -612,7 +650,9 @@
     "seal_slots": ""
   },
   {
-    "name": "KAIRAI ENGEKI: KENGAKURYOKOU (PUPPET THEATER: FIELD TRIP)",
+    "name": "KAIRAI ENGEKI: KENGAKURYOKOU",
+    "japanese_name": "KAIRAI ENGEKI: KENGAKURYOKOU",
+    "english_name": "PUPPET THEATER: FIELD TRIP",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -644,7 +684,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "KEIYAKU HOUJIN (ALLY CONTRACT)",
+    "name": "KEIYAKU HOUJIN",
+    "japanese_name": "KEIYAKU HOUJIN",
+    "english_name": "ALLY CONTRACT",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -676,7 +718,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "KEKKAI NO IN (BARRIER SEAL)",
+    "name": "KEKKAI NO IN",
+    "japanese_name": "KEKKAI NO IN",
+    "english_name": "BARRIER SEAL",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [
@@ -711,6 +755,8 @@
   },
   {
     "name": "KETSUKAI HOUJIN (JOINT SEAL SQUARE BIND) Fuinjutsu",
+    "japanese_name": "KETSUKAI HOUJIN (JOINT SEAL SQUARE BIND) Fuinjutsu",
+    "english_name": "",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -742,7 +788,9 @@
     "seal_slots": ""
   },
   {
-    "name": "MISSHI (MESSAGE CARRIER)",
+    "name": "MISSHI",
+    "japanese_name": "MISSHI",
+    "english_name": "MESSAGE CARRIER",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [],
@@ -774,7 +822,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SEIHA FUUIN (SOUL DOMINATION SEAL)",
+    "name": "SEIHA FUUIN",
+    "japanese_name": "SEIHA FUUIN",
+    "english_name": "SOUL DOMINATION SEAL",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [],
@@ -807,6 +857,8 @@
   },
   {
     "name": "SEIHOUKEN FUUIN (LIFE PRESERVATION SEAL) Fuinjutsu",
+    "japanese_name": "SEIHOUKEN FUUIN (LIFE PRESERVATION SEAL) Fuinjutsu",
+    "english_name": "",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -838,7 +890,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "SHIKETSU NO IN (MEDICAL STABILIZATION SEAL)",
+    "name": "SHIKETSU NO IN",
+    "japanese_name": "SHIKETSU NO IN",
+    "english_name": "MEDICAL STABILIZATION SEAL",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [],
@@ -870,7 +924,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHINSEI KEKKAI (LIFE BARRIER)",
+    "name": "SHINSEI KEKKAI",
+    "japanese_name": "SHINSEI KEKKAI",
+    "english_name": "LIFE BARRIER",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -902,7 +958,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SHUNTORI FUIN (INSTANT RETRIEVAL SEAL)",
+    "name": "SHUNTORI FUIN",
+    "japanese_name": "SHUNTORI FUIN",
+    "english_name": "INSTANT RETRIEVAL SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -934,7 +992,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SOUKUBAKU FUUIN (IMPRISONMENT SEAL)",
+    "name": "SOUKUBAKU FUUIN",
+    "japanese_name": "SOUKUBAKU FUUIN",
+    "english_name": "IMPRISONMENT SEAL",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [],
@@ -966,7 +1026,9 @@
     "seal_slots": ""
   },
   {
-    "name": "SUIHADO (WAY OF FLOWING WATER)",
+    "name": "SUIHADO",
+    "japanese_name": "SUIHADO",
+    "english_name": "WAY OF FLOWING WATER",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -998,7 +1060,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "TEIRYOKU NO IN (ENERGY ANCHOR SEAL)",
+    "name": "TEIRYOKU NO IN",
+    "japanese_name": "TEIRYOKU NO IN",
+    "english_name": "ENERGY ANCHOR SEAL",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -1030,7 +1094,9 @@
     "seal_slots": ""
   },
   {
-    "name": "TOBIKIRI SAISEI NO JUTSU (GREATER REBIRTH TECHNIQUE)",
+    "name": "TOBIKIRI SAISEI NO JUTSU",
+    "japanese_name": "TOBIKIRI SAISEI NO JUTSU",
+    "english_name": "GREATER REBIRTH TECHNIQUE",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -1062,7 +1128,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "TSUYOME NO IN (STRENGTHENING SEAL)",
+    "name": "TSUYOME NO IN",
+    "japanese_name": "TSUYOME NO IN",
+    "english_name": "STRENGTHENING SEAL",
     "type": "Fuinjutsu",
     "subtype": "Advanced Seal",
     "descriptors": [],
@@ -1094,7 +1162,9 @@
     "seal_slots": ""
   },
   {
-    "name": "USAGIDO (WAY OF THE RABBIT)",
+    "name": "USAGIDO",
+    "japanese_name": "USAGIDO",
+    "english_name": "WAY OF THE RABBIT",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],
@@ -1126,7 +1196,9 @@
     "seal_slots": "1"
   },
   {
-    "name": "YOUSO FUUIN NO JUTSU (ELEMENTAL SEAL TECHNIQUE)",
+    "name": "YOUSO FUUIN NO JUTSU",
+    "japanese_name": "YOUSO FUUIN NO JUTSU",
+    "english_name": "ELEMENTAL SEAL TECHNIQUE",
     "type": "Fuinjutsu",
     "subtype": "",
     "descriptors": [],

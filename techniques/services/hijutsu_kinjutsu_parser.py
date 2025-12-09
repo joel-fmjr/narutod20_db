@@ -42,8 +42,13 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
             if not lines or not lines[0].strip():
                 continue
 
-            technique_name = lines[0].strip()
-            technique_data = {'name': technique_name}
+            # Parse technique name to extract Japanese and English names
+            full_name, japanese_name, english_name = self.parse_technique_name(lines[0])
+            technique_data = {
+                'name': full_name,
+                'japanese_name': japanese_name,
+                'english_name': english_name
+            }
 
             # Find type line - first non-empty line after name
             type_line = ""
@@ -133,7 +138,7 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
                     break
 
             # Use uppercase name as key
-            techniques[technique_name.upper()] = technique_data
+            techniques[full_name.upper()] = technique_data
 
         print(f"Parsed {len(techniques)} {self.technique_type} techniques from markdown")
         return techniques
