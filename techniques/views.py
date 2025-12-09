@@ -2,7 +2,13 @@ from django.views.generic import ListView
 from django.views import View
 from django.http import JsonResponse
 from django.shortcuts import get_object_or_404
+from django_filters.rest_framework import DjangoFilterBackend
+from rest_framework import viewsets
+from rest_framework.decorators import action
+from rest_framework.response import Response
 from .models import Technique
+from .serializers import TechniqueSerializer, TechniqueListSerializer
+from .filters import TechniqueFilter, TechniqueOrderingFilter
 
 
 class TechniqueListView(ListView):
@@ -144,3 +150,59 @@ class TechniqueDetailView(View):
         }
 
         return JsonResponse(data)
+
+
+# ============================================================================
+# Django REST Framework ViewSets
+# ============================================================================
+
+
+class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
+    """
+    API ViewSet for Technique model with advanced filtering and ordering.
+
+    Supports:
+    - Filtering: name search, type, subtype, rank, complexity, cost
+    - Ordering: name, type, subtype, rank, complexity, cost, learn_dc
+    - Pagination: 100 items per page
+
+    Endpoints:
+    - GET /api/techniques/ - List all techniques (paginated, filterable, orderable)
+    - GET /api/techniques/{id}/ - Retrieve technique by ID
+    - GET /api/techniques/filter_options/ - Get filter options for dropdowns
+    """
+
+    queryset = Technique.objects.all()
+    serializer_class = TechniqueSerializer
+    filterset_class = TechniqueFilter
+    filter_backends = [DjangoFilterBackend, TechniqueOrderingFilter]
+    ordering_fields = ['name', 'type', 'subtype', 'rank', 'complexity', 'cost', 'learn_dc']
+    ordering = ['name']
+
+    def get_serializer_class(self):
+        """Use lightweight serializer for list view, full serializer for detail view"""
+        if self.action == 'list':
+            return TechniqueListSerializer
+        return TechniqueSerializer
+
+    @action(detail=False, methods=['get'])
+    def filter_options(self, request):
+        """
+        Custom endpoint to return filter options for dropdowns.
+
+        Returns:
+        - all_types: List of unique technique types
+        - all_subtypes: List of unique subtypes
+        - all_ranks: List of unique ranks
+        - all_complexities: List of unique complexities
+
+        Example: GET /api/techniques/filter_options/
+        """
+        return Response(
+            {
+                'all_types': list(Technique.objects.all_types()),
+                'all_subtypes': list(Technique.objects.all_subtypes()),
+                'all_ranks': list(Technique.objects.all_ranks()),
+                'all_complexities': list(Technique.objects.all_complexities()),
+            }
+        )
