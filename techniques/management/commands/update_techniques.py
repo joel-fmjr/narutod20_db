@@ -95,7 +95,7 @@ class Command(BaseCommand):
             # Load if requested
             if auto_load:
                 output_file = os.path.join(
-                    'data_sources/json', f'{technique_type}_updated.json'
+                    'data_sources/json', f'{technique_type}.json'
                 )
                 self.stdout.write(
                     self.style.SUCCESS(
@@ -204,10 +204,10 @@ class Command(BaseCommand):
         # Define paths
         input_file = os.path.join(
             'data_sources/extracted',
-            f'techniques_{technique_type}_extracted.md',
+            f'{technique_type}.md',
         )
         output_file = os.path.join(
-            'data_sources/json', f'{technique_type}_updated.json'
+            'data_sources/json', f'{technique_type}.json'
         )
 
         # Check input file exists

@@ -13,14 +13,14 @@ class Command(BaseCommand):
         parser.add_argument(
             'json_file',
             type=str,
-            default='training_updated.json',
+            default='training.json',
             nargs='?',
             help='Filename of the JSON file (in data_sources/json/ directory)',
         )
         parser.add_argument(
             '--all',
             action='store_true',
-            help='Load all *_updated.json files from the data_sources/json directory',
+            help='Load all *.json files from the data_sources/json directory',
         )
 
     def get_int_or_none(self, value, default=None):
@@ -160,7 +160,7 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         if options['all']:
-            # Load all *_updated.json files from data_sources/json directory
+            # Load all *.json files from data_sources/json directory
             json_dir = Path('data_sources/json')
             if not json_dir.exists():
                 self.stdout.write(
@@ -170,11 +170,11 @@ class Command(BaseCommand):
                 )
                 return
 
-            json_files = sorted(json_dir.glob('*_updated.json'))
+            json_files = sorted(json_dir.glob('*.json'))
             if not json_files:
                 self.stdout.write(
                     self.style.WARNING(
-                        f'No *_updated.json files found in {json_dir}'
+                        f'No *.json files found in {json_dir}'
                     )
                 )
                 return

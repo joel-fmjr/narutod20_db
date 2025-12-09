@@ -106,7 +106,7 @@ class PDFExtractor:
             )
 
         start_page, end_page = page_ranges[technique_type_lower]
-        output_filename = f'techniques_{technique_type_lower}_extracted.md'
+        output_filename = f'{technique_type_lower}.md'
         output_path = os.path.join(output_dir, output_filename)
 
         return self.extract_pages(pdf_path, output_path, start_page, end_page)
