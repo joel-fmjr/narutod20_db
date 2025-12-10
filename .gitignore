@@ -14,3 +14,12 @@ wheels/
 .env.local
 .claude/
 PRPs/
+
+# Database
+db.sqlite3
+*.db
+
+# Docker volumes and generated files
+staticfiles/
+mediafiles/
+postgres_data/

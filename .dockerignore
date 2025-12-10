@@ -1,0 +1,54 @@
+# Python
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Database
+db.sqlite3
+*.db
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Documentation
+*.md
+docs/
+PRPs/
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Static and media files (generated)
+staticfiles/
+mediafiles/
+
+# PostgreSQL data
+postgres_data/
+
+# OS
+.DS_Store
+Thumbs.db
