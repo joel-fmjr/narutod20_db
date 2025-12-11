@@ -76,7 +76,7 @@ The target's body attempts to expel it through their tenketsu forcefully. The at
 
 Taijutsu (Strike; Requires Hyuuga Ryu: Jyuuken Nidan Dachi (t)) [Punch, Hyuuga Clan Hijutsu]
 
-Rank: 11 (A); Learn DC: 26, 5 successes; Perform: 14 (DC 28); Time: Attack action; Components: C, Mob; Range: Melee attack;  Target: One creature; Duration: 1r/level (up to 10r); Save: Fortitude partial; Cost: 8
+Rank: 11 (A); Learn DC: 26, 5 successes; Perform: 14 (DC 28); Time: Attack action; Components: C, Mob; Range: Melee attack; Target: One creature; Duration: 1r/level (up to 10r); Save: Fortitude partial; Cost: 8
 
 You make an attack that reaches deeper within the target's Chakra pathways, targeting the Initial Gate.
 
@@ -328,7 +328,7 @@ Mastery - Each step grants a +1 bonus to the Spot check made as part of this tec
 
 Ninjutsu (Katon; Requires Mangekyou Sharingan(a)) [Fire, Uchiha Clan Kinjutsu]
 
-Rank: 10 (A); Learn DC: 25, 6 successes; Perform: 13 (DC 27); Time: attack action; Components: H, E, Mas; Range: Close; Target: One per round *; Duration: Concentration (up to 1 round/level) plus 1 round/level *; Save: Reflex half, Reflex partial *; CR: Yes *; Cost: 
+Rank: 10 (A); Learn DC: 25, 6 successes; Perform: 13 (DC 27); Time: attack action; Components: H, E, Mas; Range: Close; Target: One per round *; Duration: Concentration (up to 1 round/level) plus 1 round/level *; Save: Reflex half, Reflex partial *; CR: Yes *; Cost: 6 
 
 This technique can only be learned if selected when taking the Mangekyou Sharingan feat. Your Mangekyou Sharingan needs to be active to use this technique, but not to concentrate on it. Add your Sharingan Eye bonus to Concentration checks made to maintain this technique. You gain a +4 bonus to overcome Chakra Resistance when using this technique.
 
@@ -474,7 +474,9 @@ When the technique ends, the bone weapons return to your body.
 
 ## TESSENKA NO MAI (DANCE OF THE CLEMATIS)
 
-Ninjutsu (Requires Bone Weapon (a) and Deathless (a)) [Kaguya Clan Kinjutsu] Rank: 9 (S); Learn DC: 25, 7 successes; Perform: 13 (DC 29); Time: Attack action; Components: C, Mob, P; Range: Personal; Duration: Instant, or 1r/level; Cost: 14
+Ninjutsu (Requires Bone Weapon (a) and Deathless (a)) [Kaguya Clan Kinjutsu]
+
+Rank: 9 (S); Learn DC: 25, 7 successes; Perform: 13 (DC 29); Time: Attack action; Components: C, Mob, P; Range: Personal; Duration: Instant, or 1r/level; Cost: 14
 
 This technique is the fourth dance of the Kaguya style, and was made forbidden due to its extremely dangerous nature to the user. When using this technique, you can produce one of two highly advanced bone weapons:
 
@@ -888,7 +890,9 @@ Your animal companion and all of your equipment merges into your new form and be
 
 ## INUZUKA RYU: TSUUGA (INUZUKA STYLE: PIERCING FANG)
 
-Taijutsu (Requires Moujuu Aishou (t) and Shikakyu no Jutsu (t)) [Inuzuka Clan Hijutsu] Rank: 4 (C); Learn DC: 17, 3 successes; Perform: 5 (DC 17); Time: Full-round action; Components: Mas, Mob; Range: Charge; Target: One creature; Duration: Instant; Cost: 2
+Taijutsu (Requires Moujuu Aishou (t) and Shikakyu no Jutsu (t)) [Inuzuka Clan Hijutsu]
+
+Rank: 4 (C); Learn DC: 17, 3 successes; Perform: 5 (DC 17); Time: Full-round action; Components: Mas, Mob; Range: Charge; Target: One creature; Duration: Instant; Cost: 2
 
 You must be using either the Shikakyu no Jutsu technique or the Feral Combat class ability in order to use this technique, and there must be enough space be- tween you and the target to execute a charge attack. Make a charge attack with a claw or feral combat attack. If it hits, you may add your Strength modifier to the damage twice (instead of the normal once), and you ignore up to 5 hardness.
 
