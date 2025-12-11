@@ -3,6 +3,16 @@ from django.db import models
 from django.utils.safestring import mark_safe
 
 
+class ComplexityChoices(models.TextChoices):
+    SS = 'SS', 'SS'
+    S = 'S', 'S'
+    A = 'A', 'A'
+    B = 'B', 'B'
+    C = 'C', 'C'
+    D = 'D', 'D'
+    E = 'E', 'E'
+
+
 class TechniqueQuerySet(models.QuerySet):
     def by_type(self, technique_type):
         return self.filter(technique_type__iexact=technique_type)
@@ -95,7 +105,12 @@ class Technique(models.Model):
     descriptors = models.JSONField(default=list, blank=True)
     requirements = models.TextField(blank=True)
     rank = models.IntegerField(default=0, db_index=True)
-    complexity = models.CharField(max_length=5, blank=True, db_index=True)
+    complexity = models.CharField(
+        max_length=5,
+        choices=ComplexityChoices.choices,
+        blank=True,
+        db_index=True
+    )
     learn_dc = models.IntegerField(default=0)
     learn_successes = models.IntegerField(default=0)
     perform_requirement = models.IntegerField(default=0)
