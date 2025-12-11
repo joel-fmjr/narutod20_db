@@ -20,8 +20,9 @@ TECHNIQUE_PAGE_RANGES = {
     'special_styles_and_schools': (239, 250),
     'hijutsu_kinjutsu': (258, 265),
     'lost_hijutsu_kinjutsu': (265, 277),
-    'clan_org_hijutsu_kinjutsu': (277, 307),
+    'people_org_hijutsu_kinjutsu': (277, 307),
     'clone_techniques': (307, 310),
+    'clan_techniques': (313, 352),
 }
 
 
@@ -51,7 +52,7 @@ class Command(BaseCommand):
         parser.add_argument(
             '--output',
             type=str,
-            help='Output file path (default: data_sources/extracted/techniques_TYPE_extracted.md)',
+            help='Output file path (default: data_sources/extracted/TYPE.md)',
         )
         parser.add_argument(
             '--all', action='store_true', help='Extract all technique types'
@@ -147,7 +148,7 @@ class Command(BaseCommand):
             output_dir = 'data_sources/extracted'
             os.makedirs(output_dir, exist_ok=True)
             output_path = os.path.join(
-                output_dir, f'techniques_{technique_type.lower()}_extracted.md'
+                output_dir, f'{technique_type.lower()}.md'
             )
 
         try:

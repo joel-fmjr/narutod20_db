@@ -19,9 +19,10 @@ PARSER_MAP = {
     'training': 'techniques.services.training_parser.TrainingParser',
     'hijutsu_kinjutsu': 'techniques.services.hijutsu_kinjutsu_parser.HijutsuKinjutsuParser',
     'lost_hijutsu_kinjutsu': 'techniques.services.lost_hijutsu_kinjutsu_parser.LostHijutsuKinjutsuParser',
-    'clan_org_hijutsu_kinjutsu': 'techniques.services.hijutsu_kinjutsu_parser.HijutsuKinjutsuParser',
+    'people_org_hijutsu_kinjutsu': 'techniques.services.hijutsu_kinjutsu_parser.HijutsuKinjutsuParser',
     'special_styles_and_schools': 'techniques.services.hijutsu_kinjutsu_parser.HijutsuKinjutsuParser',
     'clone_techniques': 'techniques.services.ninjutsu_parser.NinjutsuParser',
+    'clan_techniques': 'techniques.services.hijutsu_kinjutsu_parser.HijutsuKinjutsuParser',
 }
 
 
@@ -95,7 +96,7 @@ class Command(BaseCommand):
             # Load if requested
             if auto_load:
                 output_file = os.path.join(
-                    'data_sources/json', f'{technique_type}_updated.json'
+                    'data_sources/json', f'{technique_type}.json'
                 )
                 self.stdout.write(
                     self.style.SUCCESS(
@@ -204,10 +205,10 @@ class Command(BaseCommand):
         # Define paths
         input_file = os.path.join(
             'data_sources/extracted',
-            f'techniques_{technique_type}_extracted.md',
+            f'{technique_type}.md',
         )
         output_file = os.path.join(
-            'data_sources/json', f'{technique_type}_updated.json'
+            'data_sources/json', f'{technique_type}.json'
         )
 
         # Check input file exists

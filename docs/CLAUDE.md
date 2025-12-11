@@ -6,6 +6,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Django web application for browsing and filtering Naruto D20 tabletop RPG techniques. The app displays 579 techniques extracted from the NarutoD20 Redux PDF with a single-page interface featuring real-time filtering, sorting, and AJAX-based detail views.
 
+**Database**: PostgreSQL (configured via python-decouple)
+**Environment**: Docker-based development with hot-reload support
+
 ## Development Commands
 
 ### Dependency Management
@@ -26,7 +29,7 @@ uv pip install django
 .venv/bin/python manage.py migrate
 
 # Load technique data from JSON (single file)
-.venv/bin/python manage.py load_techniques fuinjutsu_updated.json
+.venv/bin/python manage.py load_techniques fuinjutsu.json
 
 # Load all technique JSON files
 .venv/bin/python manage.py load_techniques --all
@@ -36,12 +39,91 @@ uv pip install django
 ```
 
 ### Running the Application
+
+#### Local Development (without Docker)
 ```bash
 # Start development server
 .venv/bin/python manage.py runserver
 
 # Access at http://localhost:8000
 ```
+
+#### Docker Development
+
+The project includes Docker support for easy setup and deployment.
+
+**Quick Start:**
+```bash
+# Build and start the application
+docker-compose up --build
+
+# Access at http://localhost:8000
+```
+
+**Common Docker Commands:**
+```bash
+# Start application in detached mode
+docker-compose up -d
+
+# Stop application
+docker-compose down
+
+# View logs
+docker-compose logs -f web
+
+# Run database migrations
+docker-compose run --rm web migrate
+
+# Create superuser
+docker-compose run --rm web createsuperuser
+
+# Access Django shell
+docker-compose run --rm web shell
+
+# Load all techniques
+docker-compose run --rm web load_techniques --all
+
+# Extract PDF data
+docker-compose run --rm web extract_pdf --all
+
+# Update techniques (parse and convert)
+docker-compose run --rm web update_techniques --type all --load
+
+# Access container shell
+docker-compose run --rm web bash
+
+# Rebuild containers after dependency changes
+docker-compose up --build
+```
+
+**Docker Files:**
+- `Dockerfile`: Application container definition
+- `docker-compose.yml`: Service orchestration
+- `docker-entrypoint.sh`: Container initialization script
+- `.dockerignore`: Files excluded from Docker build
+- `.env.example`: Environment variable template
+
+**Environment Variables:**
+Copy `.env.example` to `.env` and customize as needed:
+```bash
+cp .env.example .env
+```
+
+The following environment variables are used (via python-decouple):
+- `DEBUG`: Enable/disable debug mode
+- `SECRET_KEY`: Django secret key (keep secret in production)
+- `ALLOWED_HOSTS`: Comma-separated list of allowed hosts
+- `POSTGRES_DB`: PostgreSQL database name
+- `POSTGRES_USER`: PostgreSQL username
+- `POSTGRES_PASSWORD`: PostgreSQL password
+- `POSTGRES_HOST`: PostgreSQL host (use 'db' for Docker, 'localhost' for local)
+- `POSTGRES_PORT`: PostgreSQL port (default: 5432)
+
+**Database Notes:**
+- PostgreSQL 16 is used as the database (configured in `docker-compose.yml`)
+- Database data persists in a Docker volume (`postgres_data`)
+- The web service waits for PostgreSQL to be healthy before starting
+- Migrations run automatically when the container starts
 
 ### Data Pipeline
 The data pipeline uses a multi-stage architecture with management commands:
@@ -79,9 +161,9 @@ The data pipeline uses a multi-stage architecture with management commands:
 3. **Load into Database** - Import JSON data into Django database:
 ```bash
 # Load specific file
-.venv/bin/python manage.py load_techniques fuinjutsu_updated.json
+.venv/bin/python manage.py load_techniques fuinjutsu.json
 
-# Load all updated JSON files
+# Load all JSON files
 .venv/bin/python manage.py load_techniques --all
 ```
 
@@ -144,9 +226,9 @@ View supports URL parameters:
 - `data_sources/pdf/`: Source PDF files
   - `narutod20_redux.pdf`: NarutoD20 Redux PDF
 - `data_sources/extracted/`: Extracted markdown (intermediate)
-  - `techniques_fuinjutsu_extracted.md`, `techniques_taijutsu_extracted.md`, etc.
+  - `fuinjutsu.md`, `taijutsu.md`, `ninjutsu.md`, etc.
 - `data_sources/json/`: Processed JSON (final for import)
-  - `fuinjutsu_updated.json`, `taijutsu_updated.json`, etc.
+  - `fuinjutsu.json`, `taijutsu.json`, `ninjutsu.json`, etc.
 
 ### Service Layer
 - `techniques/services/`: Business logic for data processing
@@ -177,10 +259,12 @@ View supports URL parameters:
 
 ## Database Schema
 
-The SQLite database (`db.sqlite3`) contains a single `techniques` table with these indexed fields:
+The PostgreSQL database contains a single `techniques` table with these indexed fields:
 - `type` (technique_type in Python)
 - `subtype`
 - `rank`
 - `complexity`
 
 JSON fields store arrays (e.g., `tags`) using Django's JSONField.
+
+**Configuration**: Database settings are managed via python-decouple in `naruto_techniques/settings.py`, allowing environment-based configuration without code changes.
