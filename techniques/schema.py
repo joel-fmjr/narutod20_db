@@ -60,7 +60,8 @@ technique_viewset_schema = extend_schema_view(
             OpenApiParameter(
                 name='complexity',
                 type=OpenApiTypes.STR,
-                description='Filter by complexity (e.g., A, B, C, D, E)',
+                description='Filter by complexity level',
+                enum=['SS', 'S', 'A', 'B', 'C', 'D', 'E'],
             ),
             OpenApiParameter(
                 name='cost',
@@ -111,7 +112,10 @@ filter_options_schema = extend_schema(
                     },
                     'all_complexities': {
                         'type': 'array',
-                        'items': {'type': 'string'},
+                        'items': {
+                            'type': 'string',
+                            'enum': ['SS', 'S', 'A', 'B', 'C', 'D', 'E'],
+                        },
                     },
                 },
             },

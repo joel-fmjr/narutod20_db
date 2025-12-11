@@ -1,17 +1,8 @@
-from django.urls import include, path
-from rest_framework.routers import DefaultRouter, SimpleRouter
-from django.conf import settings
+from django.urls import path
 
 from . import views
 
 app_name = 'techniques'
-
-# DRF Router for new API endpoints
-router = DefaultRouter()
-if not settings.DEBUG:
-    router = SimpleRouter()
-
-router.register(r'techniques', views.TechniqueViewSet, basename='technique')
 
 urlpatterns = [
     # Legacy endpoints (backward compatibility)
