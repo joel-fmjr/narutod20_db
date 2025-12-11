@@ -20,8 +20,9 @@ TECHNIQUE_PAGE_RANGES = {
     'special_styles_and_schools': (239, 250),
     'hijutsu_kinjutsu': (258, 265),
     'lost_hijutsu_kinjutsu': (265, 277),
-    'clan_org_hijutsu_kinjutsu': (277, 307),
+    'people_org_hijutsu_kinjutsu': (277, 307),
     'clone_techniques': (307, 310),
+    'clan_techniques': (313, 352),
 }
 
 

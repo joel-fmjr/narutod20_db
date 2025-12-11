@@ -67,7 +67,7 @@ python manage.py extract_pdf --all
 python manage.py extract_pdf --pages 104-105 --output custom.md
 ```
 
-**Available types**: `fuinjutsu`, `taijutsu`, `ninjutsu`, `genjutsu`, `chakra_control`, `training`, `clan_org_hijutsu_kinjutsu`, `special_styles_and_schools`, `hijutsu_kinjutsu`, `lost_hijutsu_kinjutsu`, `clan_org_hijutsu_kinjutsu`
+**Available types**: `fuinjutsu`, `taijutsu`, `ninjutsu`, `genjutsu`, `chakra_control`, `training`, `people_org_hijutsu_kinjutsu`, `special_styles_and_schools`, `hijutsu_kinjutsu`, `lost_hijutsu_kinjutsu`, `people_org_hijutsu_kinjutsu`
 
 ### 2. Parse Markdown to JSON
 
