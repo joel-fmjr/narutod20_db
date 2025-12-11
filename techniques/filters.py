@@ -1,4 +1,5 @@
-from django.db.models import Case, IntegerField, When
+from django.db.models import Case, FloatField, IntegerField, Value, When
+from django.db.models.functions import Cast
 from django_filters import rest_framework as filters
 from rest_framework.filters import OrderingFilter
 
@@ -92,39 +93,60 @@ class TechniqueFilter(filters.FilterSet):
     def filter_cost_exact(self, queryset, name, value):
         """
         Filter cost by exact numeric value
-        Handles values like "16." by casting to REAL
+        Handles values like "16." by casting to REAL safely
         """
         try:
             cost_value = float(value)
-            return queryset.extra(
-                where=['CAST(cost AS REAL) = %s'], params=[cost_value]
-            )
+            return queryset.annotate(
+                cost_real=Case(
+                    When(
+                        cost__regex=r'^\d+(\.\d+)?$',
+                        then=Cast('cost', FloatField()),
+                    ),
+                    default=None,
+                    output_field=FloatField(),
+                )
+            ).filter(cost_real=cost_value)
         except (ValueError, TypeError):
             return queryset.none()
 
     def filter_cost_min(self, queryset, name, value):
         """
         Filter cost >= min value using numeric comparison
-        Handles values like "16." by casting to REAL
+        Handles values like "16." by casting to REAL safely
         """
         try:
             cost_value = float(value)
-            return queryset.extra(
-                where=['CAST(cost AS REAL) >= %s'], params=[cost_value]
-            )
+            return queryset.annotate(
+                cost_real=Case(
+                    When(
+                        cost__regex=r'^\d+(\.\d+)?$',
+                        then=Cast('cost', FloatField()),
+                    ),
+                    default=None,
+                    output_field=FloatField(),
+                )
+            ).filter(cost_real__gte=cost_value)
         except (ValueError, TypeError):
             return queryset.none()
 
     def filter_cost_max(self, queryset, name, value):
         """
         Filter cost <= max value using numeric comparison
-        Handles values like "16." by casting to REAL
+        Handles values like "16." by casting to REAL safely
         """
         try:
             cost_value = float(value)
-            return queryset.extra(
-                where=['CAST(cost AS REAL) <= %s'], params=[cost_value]
-            )
+            return queryset.annotate(
+                cost_real=Case(
+                    When(
+                        cost__regex=r'^\d+(\.\d+)?$',
+                        then=Cast('cost', FloatField()),
+                    ),
+                    default=None,
+                    output_field=FloatField(),
+                )
+            ).filter(cost_real__lte=cost_value)
         except (ValueError, TypeError):
             return queryset.none()
 
@@ -162,6 +184,8 @@ class TechniqueOrderingFilter(OrderingFilter):
             # Special handling for complexity ordering
             if order_by == 'complexity':
                 queryset = self._apply_complexity_ordering(queryset, direction)
+            elif order_by == 'cost':
+                queryset = self._apply_cost_ordering(queryset, direction)
             else:
                 # Standard ordering
                 if direction == 'desc':
@@ -178,6 +202,9 @@ class TechniqueOrderingFilter(OrderingFilter):
             if 'complexity' in ordering or '-complexity' in ordering:
                 direction = 'desc' if '-complexity' in ordering else 'asc'
                 queryset = self._apply_complexity_ordering(queryset, direction)
+            elif 'cost' in ordering or '-cost' in ordering:
+                direction = 'desc' if '-cost' in ordering else 'asc'
+                queryset = self._apply_cost_ordering(queryset, direction)
             else:
                 # Map 'type' to 'technique_type' if needed
                 ordering = [
@@ -207,3 +234,23 @@ class TechniqueOrderingFilter(OrderingFilter):
             return queryset.order_by('-complexity_order')
         else:
             return queryset.order_by('complexity_order')
+
+    def _apply_cost_ordering(self, queryset, direction):
+        """
+        Apply cost ordering by casting to float safely
+        """
+        queryset = queryset.annotate(
+            cost_real=Case(
+                When(
+                    cost__regex=r'^\d+(\.\d+)?$',
+                    then=Cast('cost', FloatField()),
+                ),
+                default=None,
+                output_field=FloatField(),
+            )
+        )
+
+        if direction == 'desc':
+            return queryset.order_by('-cost_real')
+        else:
+            return queryset.order_by('cost_real')
