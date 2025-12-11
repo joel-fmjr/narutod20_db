@@ -32,6 +32,7 @@ services:
   nginx:
     build: ./nginx
     volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
       - static_volume:/staticfiles:ro
       - media_volume:/mediafiles:ro
       - ./certbot/conf:/etc/letsencrypt
