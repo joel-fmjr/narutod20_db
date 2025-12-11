@@ -3,7 +3,7 @@
 from django.db import migrations, models
 
 
-class Migration(migrations.Migration):w
+class Migration(migrations.Migration):
 
     dependencies = [
         ('techniques', '0006_alter_technique_complexity'),
