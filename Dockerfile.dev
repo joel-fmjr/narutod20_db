@@ -1,0 +1,26 @@
+# Development Dockerfile - Optimized for hot-reload
+# Single-stage build for simplicity, code mounted as volume
+FROM python:3.13-slim
+
+WORKDIR /app
+
+# Install uv package manager
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
+
+# Copy only dependency files
+COPY pyproject.toml uv.lock ./
+
+# Install dependencies including dev dependencies
+RUN uv sync --frozen
+
+# CRITICAL: Do NOT copy application code here
+# Code will be mounted as volume for hot-reload capability
+
+# Add virtualenv to PATH
+ENV PATH="/app/.venv/bin:$PATH"
+
+# Expose Django development server port
+EXPOSE 8000
+
+# Default command (overridden by docker-compose)
+CMD ["python", "manage.py", "runserver", "0.0.0.0:8000"]

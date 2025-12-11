@@ -1,0 +1,42 @@
+# Development Docker Compose Configuration
+# Optimized for local development with hot-reload
+# Usage: docker-compose -f docker-compose.dev.yml up
+
+services:
+  db:
+    image: postgres:16-alpine
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    environment:
+      - POSTGRES_DB=${POSTGRES_DB}
+      - POSTGRES_USER=${POSTGRES_USER}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    command: bash /app/docker-entrypoint.dev.sh
+    volumes:
+      # CRITICAL: Mount current directory to /app for hot-reload
+      - .:/app
+    ports:
+      # CRITICAL: Expose port directly to host (no nginx in development)
+      - "8000:8000"
+    environment:
+      - DEBUG=1
+      - LOAD_DATA_ON_STARTUP=${LOAD_DATA_ON_STARTUP:-false}
+      - POSTGRES_HOST=db
+    env_file:
+      - .env
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
