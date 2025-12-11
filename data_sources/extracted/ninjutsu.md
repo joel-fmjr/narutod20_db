@@ -1759,7 +1759,7 @@ This technique's effect is identical to Kaihoudan, except it originates from a p
 
 The puppet in question must be animated with 4 HD or more, and be equipped with an Elemental Cannon loaded with a Water Scroll. The attack consumes 2 charges from the scroll. The technique consumes 2 of the puppet's Chakra, and you can have the puppet pay up to 3 of the technique's cost.
 
-## KAIRAI ENGEKI: SENKEN NO MAI (PUPPET THEATER: DANCE OF A  T HOUSAND BLADES)
+## KAIRAI ENGEKI: SENKEN NO MAI (PUPPET THEATER: DANCE OF A THOUSAND BLADES)
 
 Ninjutsu (Requires Ninpou: Chakra no Ito (4) and Puppetry (a))
 
