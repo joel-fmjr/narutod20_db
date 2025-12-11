@@ -3,7 +3,7 @@
 from django.db import migrations, models
 
 
-class Migration(migrations.Migration):
+class Migration(migrations.Migration):w
 
     dependencies = [
         ('techniques', '0006_alter_technique_complexity'),
@@ -13,6 +13,19 @@ class Migration(migrations.Migration):
         migrations.AlterField(
             model_name='technique',
             name='complexity',
-            field=models.CharField(blank=True, choices=[('SS', 'SS'), ('S', 'S'), ('A', 'A'), ('B', 'B'), ('C', 'C'), ('D', 'D'), ('E', 'E')], db_index=True, max_length=5),
+            field=models.CharField(
+                blank=True,
+                choices=[
+                    ('SS', 'SS'),
+                    ('S', 'S'),
+                    ('A', 'A'),
+                    ('B', 'B'),
+                    ('C', 'C'),
+                    ('D', 'D'),
+                    ('E', 'E'),
+                ],
+                db_index=True,
+                max_length=5,
+            ),
         ),
     ]

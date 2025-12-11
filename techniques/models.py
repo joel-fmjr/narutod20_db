@@ -109,7 +109,7 @@ class Technique(models.Model):
         max_length=5,
         choices=ComplexityChoices.choices,
         blank=True,
-        db_index=True
+        db_index=True,
     )
     learn_dc = models.IntegerField(default=0)
     learn_successes = models.IntegerField(default=0)
@@ -155,10 +155,7 @@ class Technique(models.Model):
             return ''
 
         # Use markdown library with extensions for tables and line breaks
-        html = markdown.markdown(
-            text,
-            extensions=['tables', 'nl2br']
-        )
+        html = markdown.markdown(text, extensions=['tables', 'nl2br'])
         return mark_safe(html)
 
     @property

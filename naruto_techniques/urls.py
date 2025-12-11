@@ -1,14 +1,15 @@
-from django.contrib import admin
 from django.conf import settings
+from django.contrib import admin
 from django.urls import include, path
-from rest_framework.routers import DefaultRouter, SimpleRouter
 from drf_spectacular.views import (
     SpectacularAPIView,
     SpectacularRedocView,
     SpectacularSwaggerView,
 )
-from techniques.views import TechniqueViewSet
+from rest_framework.routers import DefaultRouter, SimpleRouter
+
 from feats.views import FeatViewSet
+from techniques.views import TechniqueViewSet
 
 router = DefaultRouter()
 if not settings.DEBUG:

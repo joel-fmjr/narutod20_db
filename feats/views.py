@@ -1,12 +1,18 @@
-from rest_framework import viewsets, filters
 from django_filters.rest_framework import DjangoFilterBackend
+from rest_framework import filters, viewsets
+
 from .models import Feat
 from .serializers import FeatSerializer
+
 
 class FeatViewSet(viewsets.ReadOnlyModelViewSet):
     queryset = Feat.objects.all().order_by('name')
     serializer_class = FeatSerializer
-    filter_backends = [DjangoFilterBackend, filters.OrderingFilter, filters.SearchFilter]
+    filter_backends = [
+        DjangoFilterBackend,
+        filters.OrderingFilter,
+        filters.SearchFilter,
+    ]
     filterset_fields = ['name', 'prerequisite', 'benefit', 'special']
     ordering_fields = ['name']
     ordering = ['name']
