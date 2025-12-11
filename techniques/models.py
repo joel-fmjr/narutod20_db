@@ -1,6 +1,7 @@
 import markdown
 from django.db import models
 from django.utils.safestring import mark_safe
+from .querysets import TechniqueQuerySet
 
 
 class ComplexityChoices(models.TextChoices):
@@ -11,87 +12,6 @@ class ComplexityChoices(models.TextChoices):
     C = 'C', 'C'
     D = 'D', 'D'
     E = 'E', 'E'
-
-
-class TechniqueQuerySet(models.QuerySet):
-    def by_type(self, technique_type):
-        return self.filter(technique_type__iexact=technique_type)
-
-    def by_subtype(self, subtype):
-        return self.filter(subtype__iexact=subtype)
-
-    def by_rank(self, rank):
-        return self.filter(rank__iexact=rank)
-
-    def by_complexity(self, complexity):
-        return self.filter(complexity__iexact=complexity)
-
-    def search_name(self, search_term):
-        return self.filter(name__icontains=search_term)
-
-    def all_types(self):
-        return (
-            self.values_list('technique_type', flat=True)
-            .distinct()
-            .exclude(technique_type='')
-            .order_by('technique_type')
-        )
-
-    def all_subtypes(self):
-        return (
-            self.values_list('subtype', flat=True)
-            .distinct()
-            .exclude(subtype='')
-            .order_by('subtype')
-        )
-
-    def all_ranks(self):
-        return (
-            self.values_list('rank', flat=True)
-            .distinct()
-            .exclude(rank__isnull=True)
-            .order_by('rank')
-        )
-
-    def all_complexities(self):
-        return (
-            self.values_list('complexity', flat=True)
-            .distinct()
-            .exclude(complexity='')
-            .order_by('complexity')
-        )
-
-
-class TechniqueManager(models.Manager):
-    def get_queryset(self):
-        return TechniqueQuerySet(self.model, using=self._db)
-
-    def by_type(self, technique_type):
-        return self.get_queryset().by_type(technique_type)
-
-    def by_subtype(self, subtype):
-        return self.get_queryset().by_subtype(subtype)
-
-    def by_rank(self, rank):
-        return self.get_queryset().by_rank(rank)
-
-    def by_complexity(self, complexity):
-        return self.get_queryset().by_complexity(complexity)
-
-    def search_name(self, search_term):
-        return self.get_queryset().search_name(search_term)
-
-    def all_types(self):
-        return self.get_queryset().all_types()
-
-    def all_subtypes(self):
-        return self.get_queryset().all_subtypes()
-
-    def all_ranks(self):
-        return self.get_queryset().all_ranks()
-
-    def all_complexities(self):
-        return self.get_queryset().all_complexities()
 
 
 class Technique(models.Model):
@@ -138,7 +58,7 @@ class Technique(models.Model):
     seal_slots = models.TextField(blank=True)
     raw_text = models.TextField(blank=True)
 
-    objects = TechniqueManager()
+    objects = TechniqueQuerySet.as_manager()
 
     class Meta:
         ordering = ['name']
