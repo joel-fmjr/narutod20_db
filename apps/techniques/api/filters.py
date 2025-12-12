@@ -1,6 +1,7 @@
 from django.db.models import Case, FloatField, IntegerField, When
 from django.db.models.functions import Cast
 from django_filters import rest_framework as filters
+from django_filters.filters import BaseInFilter, CharFilter
 from rest_framework.filters import OrderingFilter
 
 from apps.techniques.models import Technique
@@ -18,6 +19,12 @@ COMPLEXITY_ORDER = {
 }
 
 
+class CharInFilter(BaseInFilter, CharFilter):
+    """Filter that accepts comma-separated values for CharFilter"""
+
+    pass
+
+
 class TechniqueFilter(filters.FilterSet):
     """Custom FilterSet with complex filtering logic"""
 
@@ -28,7 +35,13 @@ class TechniqueFilter(filters.FilterSet):
     type = filters.CharFilter(
         field_name='technique_type', lookup_expr='iexact'
     )
+    type__in = CharInFilter(
+        field_name='technique_type', lookup_expr='in'
+    )
     subtype = filters.CharFilter(field_name='subtype', lookup_expr='iexact')
+    subtype__in = CharInFilter(
+        field_name='subtype', lookup_expr='in'
+    )
 
     # Rank filters (exact, min, max)
     rank = filters.NumberFilter(field_name='rank', lookup_expr='exact')
@@ -49,7 +62,16 @@ class TechniqueFilter(filters.FilterSet):
 
     class Meta:
         model = Technique
-        fields = ['search', 'type', 'subtype', 'rank', 'complexity', 'cost']
+        fields = [
+            'search',
+            'type',
+            'type__in',
+            'subtype',
+            'subtype__in',
+            'rank',
+            'complexity',
+            'cost',
+        ]
 
     def filter_search(self, queryset, name, value):
         """Filter by name (substring, case-insensitive)"""
