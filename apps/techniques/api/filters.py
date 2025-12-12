@@ -3,7 +3,7 @@ from django.db.models.functions import Cast
 from django_filters import rest_framework as filters
 from rest_framework.filters import OrderingFilter
 
-from techniques.models import Technique
+from apps.techniques.models import Technique
 
 # Complexity mapping: E < D < C < B < A < S < SS < Epic
 COMPLEXITY_ORDER = {
