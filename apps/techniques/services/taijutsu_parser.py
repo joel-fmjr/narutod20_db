@@ -5,7 +5,7 @@ Taijutsu technique parser service.
 import re
 from typing import Dict
 
-from .parsers import BaseTechniqueParser
+from apps.core.services.parsers import BaseTechniqueParser
 
 
 class TaijutsuParser(BaseTechniqueParser):
