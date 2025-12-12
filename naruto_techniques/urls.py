@@ -1,3 +1,4 @@
+from django.conf import settings
 from django.contrib import admin
 from django.conf import settings
 from django.urls import include, path
@@ -7,8 +8,10 @@ from drf_spectacular.views import (
     SpectacularRedocView,
     SpectacularSwaggerView,
 )
-from techniques.views import TechniqueViewSet
+from rest_framework.routers import DefaultRouter, SimpleRouter
+
 from feats.views import FeatViewSet
+from techniques.views import TechniqueViewSet
 
 router = DefaultRouter()
 if not settings.DEBUG:
@@ -31,5 +34,4 @@ urlpatterns = [
         SpectacularRedocView.as_view(url_name='schema'),
         name='redoc',
     ),
-    path('', include('techniques.urls')),
 ]

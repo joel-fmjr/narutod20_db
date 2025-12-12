@@ -242,7 +242,7 @@ class BaseTechniqueParser(ABC):
                         stats['range'] = range_value + detail
                     else:
                         # Extract the suffix (e.g., " *")
-                        suffix = range_value[len(range_type):]
+                        suffix = range_value[len(range_type) :]
                         stats['range'] = range_type + detail + suffix
                     break
 
@@ -365,7 +365,7 @@ class BaseTechniqueParser(ABC):
             if normalized_line.startswith(section_prefix):
                 # Add first line without the prefix
                 # Use normalized line to extract content after prefix
-                first_line = normalized_line[len(section_prefix):].strip()
+                first_line = normalized_line[len(section_prefix) :].strip()
                 if first_line:
                     section_lines.append(first_line)
 
@@ -527,8 +527,10 @@ class BaseTechniqueParser(ABC):
         for field in important_fields:
             count = field_counts.get(field, 0)
             percentage = (count / len(techniques)) * 100
-            print(f'  {field:25s}: {count:3d}/{len(techniques)} '
-                  f'({percentage:5.1f}%)')
+            print(
+                f'  {field:25s}: {count:3d}/{len(techniques)} '
+                f'({percentage:5.1f}%)'
+            )
 
         # Sample technique
         print('\n' + '=' * 70)

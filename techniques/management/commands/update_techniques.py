@@ -116,7 +116,11 @@ class Command(BaseCommand):
             Tuple of (updated techniques list, count of resolved references)
         """
         # Find all techniques with references (descriptions starting with "See")
-        referencing = [t for t in json_techniques if t.get('description', '').startswith('See')]
+        referencing = [
+            t
+            for t in json_techniques
+            if t.get('description', '').startswith('See')
+        ]
 
         # Find all referenced "master" techniques (subtype="*", descriptors=["*"])
         referenced = {
@@ -131,7 +135,7 @@ class Command(BaseCommand):
             # Extract referenced technique name
             match = re.match(
                 r'^See ([^(]+?)(?:\s*\([^)]*\))?\s*\.?$',
-                technique['description'].strip()
+                technique['description'].strip(),
             )
 
             if not match:
@@ -140,8 +144,15 @@ class Command(BaseCommand):
             referenced_name = match.group(1).strip()
 
             # Clean up the referenced name
-            referenced_name = re.sub(r'^the\s+', '', referenced_name, flags=re.IGNORECASE)
-            referenced_name = re.sub(r'\s+(technique|jutsu)$', '', referenced_name, flags=re.IGNORECASE)
+            referenced_name = re.sub(
+                r'^the\s+', '', referenced_name, flags=re.IGNORECASE
+            )
+            referenced_name = re.sub(
+                r'\s+(technique|jutsu)$',
+                '',
+                referenced_name,
+                flags=re.IGNORECASE,
+            )
 
             # Try to find the referenced technique
             ref_technique = None
@@ -176,7 +187,12 @@ class Command(BaseCommand):
 
         return json_techniques, resolved_count
 
-    def _process_type(self, technique_type: str, show_stats: bool = False, skip_references: bool = False):
+    def _process_type(
+        self,
+        technique_type: str,
+        show_stats: bool = False,
+        skip_references: bool = False,
+    ):
         """
         Process a specific technique type.
 
@@ -229,7 +245,9 @@ class Command(BaseCommand):
         # Resolve references unless --skip-references is set
         if not skip_references:
             self.stdout.write('Resolving technique references...')
-            json_techniques, resolved_count = self._resolve_references(json_techniques)
+            json_techniques, resolved_count = self._resolve_references(
+                json_techniques
+            )
             if resolved_count > 0:
                 self.stdout.write(
                     self.style.SUCCESS(

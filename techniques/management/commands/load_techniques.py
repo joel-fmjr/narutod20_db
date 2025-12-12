@@ -173,9 +173,7 @@ class Command(BaseCommand):
             json_files = sorted(json_dir.glob('*.json'))
             if not json_files:
                 self.stdout.write(
-                    self.style.WARNING(
-                        f'No *.json files found in {json_dir}'
-                    )
+                    self.style.WARNING(f'No *.json files found in {json_dir}')
                 )
                 return
 
