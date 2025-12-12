@@ -23,3 +23,7 @@ db.sqlite3
 staticfiles/
 mediafiles/
 postgres_data/
+
+# PDF files
+*.pdf
+*.PDF
