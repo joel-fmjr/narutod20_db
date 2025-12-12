@@ -5,7 +5,7 @@ Hijutsu and Kinjutsu technique parser service.
 import re
 from typing import Dict, List
 
-from apps.core.services.parsers import BaseTechniqueParser
+from apps.core.services import BaseTechniqueParser
 
 
 class HijutsuKinjutsuParser(BaseTechniqueParser):
