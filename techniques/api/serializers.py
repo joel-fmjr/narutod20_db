@@ -1,6 +1,6 @@
 from rest_framework import serializers
 
-from .models import Technique
+from techniques.models import Technique
 
 
 class TechniqueListSerializer(serializers.ModelSerializer):

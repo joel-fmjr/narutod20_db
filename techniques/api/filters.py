@@ -1,9 +1,9 @@
-from django.db.models import Case, FloatField, IntegerField, Value, When
+from django.db.models import Case, FloatField, IntegerField, When
 from django.db.models.functions import Cast
 from django_filters import rest_framework as filters
 from rest_framework.filters import OrderingFilter
 
-from .models import Technique
+from techniques.models import Technique
 
 # Complexity mapping: E < D < C < B < A < S < SS < Epic
 COMPLEXITY_ORDER = {
