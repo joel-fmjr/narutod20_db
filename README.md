@@ -208,7 +208,7 @@ The project follows Django best practices with a dedicated service layer for bus
 Services can be used programmatically:
 
 ```python
-from techniques.services.fuinjutsu_parser import FuinjutsuParser
+from apps.techniques.services.fuinjutsu_parser import FuinjutsuParser
 
 parser = FuinjutsuParser()
 techniques = parser.parse_from_markdown('data_sources/extracted/fuinjutsu.md')
@@ -225,7 +225,7 @@ The `Technique` model uses Python attribute names that differ from database colu
 
 Example query:
 ```python
-from techniques.models import Technique
+from apps.techniques.models import Technique
 
 # Filter techniques
 ninjutsu = Technique.objects.filter(technique_type='Ninjutsu')
@@ -365,7 +365,7 @@ docker-compose exec web python manage.py shell
 
 Example session:
 ```python
-from techniques.models import Technique
+from apps.techniques.models import Technique
 
 # Count techniques by type
 for tech_type in ['Fuinjutsu', 'Taijutsu', 'Ninjutsu', 'Genjutsu',

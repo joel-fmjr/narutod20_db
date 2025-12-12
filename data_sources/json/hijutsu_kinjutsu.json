@@ -103,9 +103,9 @@
     "expendable_component": "",
     "empower": "",
     "defensive_maneuver": "",
-    "scribe": "",
+    "scribe": "DC 26, 1 minute.",
     "xp_cost": "",
-    "seal_slots": "1. Scribe - DC 26, 1 minute."
+    "seal_slots": "1"
   },
   {
     "name": "ESEMONO NO JUTSU (IMPOSTOR TECHNIQUE)",
@@ -285,7 +285,7 @@
     "empower": "",
     "defensive_maneuver": "",
     "scribe": "",
-    "xp_cost": "",
+    "xp_cost": "500 XP.",
     "seal_slots": ""
   },
   {
@@ -467,7 +467,7 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 23. 1 minute. If the technique is performed with a failed seal, the target is knocked unconscious for 1 hour.",
     "xp_cost": "",
-    "seal_slots": "1."
+    "seal_slots": "1"
   },
   {
     "name": "KAIYAKU FUUIN (CONTRACT CANCELLING SEAL)",
@@ -611,7 +611,7 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 29, 5 rounds. Requires some of your and the target's blood.",
     "xp_cost": "",
-    "seal_slots": "1."
+    "seal_slots": "1"
   },
   {
     "name": "MAGEN: KYOUNOMEN (DEMONIC MIRAGE: VISAGE OF DEATH)",
@@ -834,7 +834,7 @@
     "defensive_maneuver": "",
     "scribe": "DC 20, 5 rounds. The targets must scribe the seal on each other, using each other's blood. If either seal fails, both targets are knocked unconscious for 1 hour when the technique is performed.",
     "xp_cost": "",
-    "seal_slots": "1 on each target."
+    "seal_slots": "1 on each target"
   },
   {
     "name": "RANSOUTENGAI NO JUTSU (HEAVENLY DISPLACEMENT TECHNIQUE)",
@@ -905,7 +905,7 @@
     "empower": "",
     "defensive_maneuver": "",
     "scribe": "",
-    "xp_cost": "",
+    "xp_cost": "2,500 XP.",
     "seal_slots": ""
   },
   {
@@ -1235,8 +1235,8 @@
     "empower": "",
     "defensive_maneuver": "",
     "scribe": "",
-    "xp_cost": "",
-    "seal_slots": "1 on the child and 1 on the mother."
+    "xp_cost": "10,000 XP.",
+    "seal_slots": "1 on the child and 1 on the mother"
   },
   {
     "name": "SHUUGYOU: SAIKITSUI NO WAZA (TRAINING: ABILITY IMBUING ART)",
@@ -1340,11 +1340,11 @@
     "description": "This seal is unique in its effect, and allows you to temporarily absorb another creature into yourself, gaining some of their abilities and most of their knowledge. You have a willing participant (the subject) absorbed into your body through the fusion seal. You gain a bonus to your ability scores equal to the subject's relevant ability score modifiers, a +1 inherent bonus to attack rolls per 4 levels of the subject, a +1 inherent bonus to Defense per 5 levels of the subject, and a +1 bonus to Chakra and Chakra Reserves per 2 levels of the subject.\n\nYou gain the use of all the subject's techniques, skills, Speed Ranks, Strength Ranks, Power Units and Power Ranks, though such things do not stack with your own.\n\nYou also gain all extraordinary and supernatural abilities possessed by the subject, as well as any template and bloodline abilities it might possess, though you will use your own level to determine what abilities are available to you, and you cannot use the powers of more than one bloodline at a time.\n\nIf you fall unconscious or fail a massive damage save while fused, the fusion ends and both you and the subject are separated, the subject appearing in an adjacent square. If you die or suffer the following effects, they will also apply to the subject when the fusion ends: Chakra depletion, ability damage, ability drain, Chakra coil damage, tenketsu damage, and any spell or technique affecting you whose duration has not yet expired.\n\nWhen the transformation ends, both you and the subject are exhausted until you have a good night's rest, and lose half of your respective maximum HP, Chakra and Reserves (you cannot be reduced below 1 HP by this effect). You cannot fuse with a creature that is already fused, nor can you fuse with a creature while you are already fused.",
     "mastery": "",
     "material_focus": "",
-    "expendable_component": "",
+    "expendable_component": "Materials to scribe the seal, requiring a Fuinjutsu check (DC 39) which takes 10 minutes. A second check with the same DC can be made to confirm the seal was crafted successfully.",
     "empower": "",
     "defensive_maneuver": "",
     "scribe": "",
-    "xp_cost": "",
-    "seal_slots": "5 the target and yourself."
+    "xp_cost": "2,000 XP.",
+    "seal_slots": "5 the target and yourself"
   }
 ]
