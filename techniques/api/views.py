@@ -4,9 +4,15 @@ from rest_framework.decorators import action
 from rest_framework.response import Response
 
 from techniques.api.filters import TechniqueFilter, TechniqueOrderingFilter
+from techniques.api.schema import (
+    filter_options_schema,
+    technique_viewset_schema,
+)
+from techniques.api.serializers import (
+    TechniqueListSerializer,
+    TechniqueSerializer,
+)
 from techniques.models import Technique
-from techniques.api.schema import filter_options_schema, technique_viewset_schema
-from techniques.api.serializers import TechniqueListSerializer, TechniqueSerializer
 
 
 @technique_viewset_schema

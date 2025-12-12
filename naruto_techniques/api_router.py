@@ -1,9 +1,8 @@
 from django.conf import settings
 from rest_framework.routers import DefaultRouter, SimpleRouter
 
-from techniques.api.views import TechniqueViewSet
 from feats.api.views import FeatViewSet
-
+from techniques.api.views import TechniqueViewSet
 
 router = DefaultRouter() if settings.DEBUG else SimpleRouter()
 

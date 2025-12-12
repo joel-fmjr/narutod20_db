@@ -1,5 +1,6 @@
 from django.db import models
 
+
 class Feat(models.Model):
     name = models.CharField(max_length=255)
     prerequisite = models.TextField(blank=True, null=True)

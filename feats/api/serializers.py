@@ -2,6 +2,7 @@ from rest_framework import serializers
 
 from feats.models import Feat
 
+
 class FeatSerializer(serializers.ModelSerializer):
     class Meta:
         model = Feat

@@ -1,8 +1,8 @@
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework import filters, viewsets
 
-from feats.models import Feat
 from feats.api.serializers import FeatSerializer
+from feats.models import Feat
 
 
 class FeatViewSet(viewsets.ReadOnlyModelViewSet):

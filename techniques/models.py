@@ -1,6 +1,7 @@
 import markdown
 from django.db import models
 from django.utils.safestring import mark_safe
+
 from .querysets import TechniqueQuerySet
 
 
@@ -13,6 +14,7 @@ class ComplexityChoices(models.TextChoices):
     C = 'C', 'C'
     D = 'D', 'D'
     E = 'E', 'E'
+
 
 class Technique(models.Model):
     name = models.CharField(max_length=255, unique=True)
@@ -29,7 +31,7 @@ class Technique(models.Model):
         max_length=5,
         choices=ComplexityChoices.choices,
         blank=True,
-        db_index=True
+        db_index=True,
     )
     learn_dc = models.IntegerField(default=0)
     learn_successes = models.IntegerField(default=0)
