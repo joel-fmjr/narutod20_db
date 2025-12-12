@@ -174,7 +174,7 @@ class BaseTechniqueParser(ABC):
         stats = {}
 
         # Rank and complexity
-        rank_match = re.search(r'Rank:?\s*(\d+)\s*\(([A-E]|S+)\)', stats_text)
+        rank_match = re.search(r'Rank:?\s*(\d+)\s*\((\w+)\)', stats_text)
         if rank_match:
             stats['rank'] = int(rank_match.group(1))
             stats['complexity'] = rank_match.group(2)

@@ -4,6 +4,7 @@ from django.utils.safestring import mark_safe
 
 
 class ComplexityChoices(models.TextChoices):
+    EPIC = 'Epic', 'Epic'
     SS = 'SS', 'SS'
     S = 'S', 'S'
     A = 'A', 'A'
