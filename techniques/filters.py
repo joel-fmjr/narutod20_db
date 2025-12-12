@@ -5,7 +5,7 @@ from rest_framework.filters import OrderingFilter
 
 from .models import Technique
 
-# Complexity mapping: E < D < C < B < A < S < SS
+# Complexity mapping: E < D < C < B < A < S < SS < Epic
 COMPLEXITY_ORDER = {
     'E': 1,
     'D': 2,
@@ -14,6 +14,7 @@ COMPLEXITY_ORDER = {
     'A': 5,
     'S': 6,
     'SS': 7,
+    'Epic': 8,
 }
 
 
@@ -57,7 +58,7 @@ class TechniqueFilter(filters.FilterSet):
     def filter_complexity_min(self, queryset, name, value):
         """
         Filter complexity >= min value using letter ordering
-        Example: complexity_min=C returns [C, B, A, S, SS]
+        Example: complexity_min=C returns [C, B, A, S, SS, Epic]
         """
         value_upper = value.upper()
         if value_upper not in COMPLEXITY_ORDER:
@@ -220,7 +221,7 @@ class TechniqueOrderingFilter(OrderingFilter):
     def _apply_complexity_ordering(self, queryset, direction):
         """
         Apply complexity ordering using Case/When annotation
-        E < D < C < B < A < S < SS
+        E < D < C < B < A < S < SS < Epic
         """
         complexity_case = Case(
             *[When(complexity=k, then=v) for k, v in COMPLEXITY_ORDER.items()],
