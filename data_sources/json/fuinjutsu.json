@@ -171,7 +171,7 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 25, 1 minute.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1 (if placed on a creature)"
   },
   {
     "name": "CHAKRAGAKURE NO WAZA (CHAKRA CONCEALING METHOD)",
@@ -1055,7 +1055,7 @@
     "expendable_component": "",
     "empower": "",
     "defensive_maneuver": "",
-    "scribe": "",
+    "scribe": "Fuinjutsu DC 19, 1 minute.",
     "xp_cost": "",
     "seal_slots": "1"
   },

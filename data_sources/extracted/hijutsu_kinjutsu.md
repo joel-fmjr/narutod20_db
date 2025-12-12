@@ -28,7 +28,9 @@ Rank: 11 (A); Learn DC: 26, 6 successes; Perform: 14 (DC 28); Time: 1 minute; Co
 
 You scribe a tattoo-like seal onto your body using your blood as ink. Once complete, the seal starts draining your Chakra until it has absorbed 100 Chakra. You control the rate of absorption, and the seal cannot reduce you below 0 Chakra. Once full, you can activate the seal as a swift action to gain a +2 bonus to attack and damage rolls, Defense, saving throws and skill checks, as well as increasing your current and maximum Chakra by 5. The bonuses last for 10 minutes, after which the seal fades and you become fatigued.
 
-Seal Slots: 1. Scribe - DC 26, 1 minute.
+Seal Slots: 1.
+
+Scribe - DC 26, 1 minute.
 
 ## ESEMONO NO JUTSU (IMPOSTOR TECHNIQUE)
 

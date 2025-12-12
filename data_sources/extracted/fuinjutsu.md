@@ -370,7 +370,9 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: 5 Minutes; Com
 
 A lesser variant of Usagido, this seal is designed to conceal and contain part of a creature's strength. The target suffers a -1 penalty to Strength and Speed Ranks, Defense and weapon damage, and its maximum Chakra Pool is reduced by 5. The seal can be dispelled by its bearer by concentrating for a move action.
 
-Seal Slots: 1. Scribe - Fuinjutsu DC 19, 1 minute.
+Seal Slots: 1.
+
+Scribe - Fuinjutsu DC 19, 1 minute.
 
 ## TEIRYOKU NO IN (ENERGY ANCHOR SEAL)
 

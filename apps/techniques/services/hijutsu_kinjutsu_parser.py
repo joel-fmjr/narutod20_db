@@ -3,7 +3,7 @@ Hijutsu and Kinjutsu technique parser service.
 """
 
 import re
-from typing import Dict, List
+from typing import Dict
 
 from apps.core.services import BaseTechniqueParser
 
@@ -17,6 +17,9 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
     def parse_from_markdown(self, md_file_path: str) -> Dict[str, Dict]:
         """
         Parse Hijutsu/Kinjutsu techniques from markdown file.
+
+        Note: Unlike other parsers, Hijutsu/Kinjutsu techniques don't have a fixed type.
+        The type is extracted dynamically from each technique's type line.
 
         Args:
             md_file_path: Path to markdown file
@@ -42,7 +45,7 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
             if not lines or not lines[0].strip():
                 continue
 
-            # Parse technique name to extract Japanese and English names
+            # Parse technique name
             full_name, japanese_name, english_name = self.parse_technique_name(
                 lines[0]
             )
@@ -62,17 +65,17 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
                     type_line = line.strip()
                     type_line_idx = i
 
-                    # Check if this is a reference technique (e.g., "See Clone Techniques, p307.")
+                    # Check if this is a reference technique
                     if type_line.startswith('See '):
                         is_reference_technique = True
                         technique_data['description'] = type_line
                         technique_data['type'] = ''
                         technique_data['subtype'] = ''
                         technique_data['descriptors'] = []
-
                     break
 
             if type_line and not is_reference_technique:
+                # Parse type line (extracts dynamic type)
                 self._parse_type_line(type_line, technique_data)
                 technique_data['descriptors'] = self.extract_descriptors(
                     type_line
@@ -84,7 +87,7 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
                 stats = self.parse_stats(stats_text)
                 technique_data.update(stats)
 
-            # Extract description (skip if already set as a reference)
+            # Extract description (skip if reference technique)
             if not is_reference_technique:
                 description = self.extract_description(
                     lines, type_line_idx, stats_start_idx
@@ -92,62 +95,9 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
                 if description:
                     technique_data['description'] = description
 
-            # Extract special sections
-            stop_sections = [
-                '##',
-                'Material Focus -',
-                'Empower -',
-                'Mastery -',
-                'Defensive Maneuver',
-                'Expendable Component',
-                'Scribe -',
-                'XP Cost -',
-                'Seal Slots:',
-            ]
+            # Extract special sections using base method
+            self._extract_special_sections(lines, technique_data)
 
-            mastery = self.extract_special_section(
-                lines, 'Mastery -', stop_sections
-            )
-            if mastery:
-                technique_data['mastery'] = mastery
-
-            empower = self.extract_special_section(
-                lines, 'Empower -', stop_sections
-            )
-            if empower:
-                technique_data['empower'] = empower
-
-            defensive = self.extract_special_section(
-                lines, 'Defensive Maneuver', stop_sections
-            )
-            if defensive:
-                technique_data['defensive_maneuver'] = defensive
-
-            # Material Focus
-            for line in lines:
-                if line.strip().startswith('Material Focus -'):
-                    technique_data['material_focus'] = line.strip()[
-                        len('Material Focus -') :
-                    ].strip()
-                    break
-
-            # Scribe
-            for line in lines:
-                if line.strip().startswith('Scribe -'):
-                    technique_data['scribe'] = line.strip()[
-                        len('Scribe -') :
-                    ].strip()
-                    break
-
-            # Seal Slots
-            for line in lines:
-                if line.strip().startswith('Seal Slots:'):
-                    technique_data['seal_slots'] = line.strip()[
-                        len('Seal Slots:') :
-                    ].strip()
-                    break
-
-            # Use uppercase name as key
             techniques[full_name.upper()] = technique_data
 
         print(
@@ -159,6 +109,9 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
         """
         Parse type, subtype and requires from type line.
 
+        Unlike other parsers, this extracts the type dynamically since
+        Hijutsu/Kinjutsu can be any type (Ninjutsu, Taijutsu, Fuinjutsu, etc.).
+
         Args:
             type_line: Line containing technique type
             technique_data: Dictionary to update with parsed data
@@ -167,13 +120,12 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
         type_line_cleaned = re.sub(r'\s*\[.*?\]\s*$', '', type_line)
 
         # Extract type (first word(s) before parenthesis)
-        # This handles "Fuinjutsu (Requires...)" or "Chakra Control (Spirit)"
         type_match = re.match(r'^([^(]+)', type_line_cleaned)
         if type_match:
             technique_type = type_match.group(1).strip()
             technique_data['type'] = technique_type
 
-        # Match content in parentheses
+        # Match content in parentheses for subtype and requires
         subtype_match = re.search(r'\((.*)\)', type_line_cleaned)
         if subtype_match:
             subtype_full = subtype_match.group(1).strip()
@@ -202,7 +154,7 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
     def _create_technique_dict(self, md_data: Dict) -> Dict:
         """
         Create technique dictionary from parsed markdown data.
-        Overrides base method to use dynamic type.
+        Overrides base method to use dynamic type from parsed data.
 
         Args:
             md_data: Parsed technique data
@@ -213,7 +165,7 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
         # Get base dictionary
         technique = super()._create_technique_dict(md_data)
 
-        # Override type if present in parsed data
+        # Override type if present in parsed data (dynamic type)
         if 'type' in md_data:
             technique['type'] = md_data['type']
 

@@ -1,7 +1,7 @@
 from .parsers import BaseTechniqueParser
-from .pdf_extractor import PDFTextExtractor
+from .pdf_extractor import PDFExtractor
 
 __all__ = [
     'BaseTechniqueParser',
-    'PDFTextExtractor',
+    'PDFExtractor',
 ]
