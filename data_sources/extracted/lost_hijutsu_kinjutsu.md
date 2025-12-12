@@ -14,7 +14,9 @@ Rank: 14 (SS); Learn DC: 31, 8 successes; Perform: 19 (DC 39); Time: 4 Hours; Co
 
 This seal must be applied to a creature with a Chakra Signature identical to your own, and isn't affected by ability damage, fatigue, exhaustion or movement impairing effects. The creature ignores any aging penalties it is currently suffering from. When the seal ends, its bearer suffers 1d6 temporary Strength, Dexterity and Constitution damage and becomes nauseated for 2d6+2 hours.
 
-Seal Slots: 3. Scribe - Fuinjutsu DC 29, 10 minutes.
+Seal Slots: 3.
+
+Scribe - Fuinjutsu DC 29, 10 minutes.
 
 ## FUTAE NO KIWAMI (DOUBLE PUNCH)
 

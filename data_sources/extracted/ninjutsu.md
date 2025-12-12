@@ -890,7 +890,7 @@ Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action
 
 When used, this Snow Country technique creates a massive tiger of ice and snow, which dives upon the area and deals 4d10 cold and 3d8 slashing damage.
 
-Expendable Components - At least 100 3  ft of ice or snow nearby.
+Expendable Components - At least 100³ ft of ice or snow nearby.
 
 ## HEKIDEN NO JUTSU (ELECTRICAL SPLIT TECHNIQUE)
 
@@ -2804,7 +2804,7 @@ Rank: 10 (A); Learn DC: 25, 4 successes; Perform: 13 (DC 27); Time: Attack actio
 
 You send a pack of snow wolves tearing through the area, dealing 6d8 cold damage (Reflex halves), as well as 4d8 slashing damage. Creatures of Large or smaller size are pushed back 1d6 x 5 ft (Fortitude negates). The technique's range only limits the point where you can have the line start. The line can go in any direction you choose.
 
-Expendable Component - At least 1250 3  ft of snow or ice nearby.
+Expendable Component - At least 1250³ ft of snow or ice nearby.
 
 ## ROUSURO ONPA NO JUTSU (DEAFENING SOUND WAVE TECHNIQUE)
 
@@ -2901,7 +2901,7 @@ Range: Close; Target: One creature *; Duration: 1d/level (D); Save: Reflex negat
 
 This technique is identical to Hyourou no Jutsu (p166). The Strength check DC to break the prison is 35, and instead of suffocating the target will fall unconscious after being trapped for 1d4+1 rounds, remaining so until freed.
 
-Expendable Components - At least 250 3  ft of snow or ice nearby.
+Expendable Components - At least 250³ ft of snow or ice nearby.
 
 ## SEISHINKO NO JUTSU (CELESTIAL ARC TECHNIQUE)
 
@@ -3627,7 +3627,7 @@ The swarm can be attacked, but is immune to attacks that target only a single cr
 
 If the swarm moves out of the technique's range or is destroyed, the technique ends.
 
-Expendable Component - At least 10 ft 3  of snow or ice nearby.
+Expendable Component - At least 10³ ft  of snow or ice nearby.
 
 ## TSUCHI NO JUTSU (EARTH MALLET TECHNIQUE)
 

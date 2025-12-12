@@ -69,7 +69,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "3. Scribe - Fuinjutsu DC 29, 10 minutes."
+    "seal_slots": "3"
   },
   {
     "name": "FUTAE NO KIWAMI (DOUBLE PUNCH)",
@@ -142,7 +142,7 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 24, 5 rounds.",
     "xp_cost": "",
-    "seal_slots": "1."
+    "seal_slots": "1"
   },
   {
     "name": "GENHINA NO JUTSU (ILLUSORY DOLL TECHNIQUE)",
@@ -693,7 +693,7 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 25, 10 minutes per seal slot.",
     "xp_cost": "",
-    "seal_slots": "Varies (see text and table above)."
+    "seal_slots": "Varies (see text and table above)"
   },
   {
     "name": "KIRITE NO JUTSU (EDGED HANDS TECHNIQUE)",
@@ -1169,7 +1169,7 @@
     "description": "This ancient technique is used to infuse an advanced seal with a ninjutsu technique, setting it to unleash at a later time. You choose a technique of Rank 7 or lower as part of performing this technique, infusing it into an advanced seal. Such a technique must be able to target other creatures (i.e. not a target of 'You').\n\nIf the technique's perform time is longer than one minute, this technique's perform time becomes equal to the technique's. This technique's Cost is increased by the chosen technique's Cost, and any components the technique requires (other than Material Focus or Expendable Components) are also required for this technique.\n\nAfter being infused, the seal is set as a trap that can be found with a Search DC of 10 + your Sleight of Hand modifier. The trap cannot be disarmed (other than by you dismissing it or its duration expiring), and will trigger when a creature first moves through the area.\n\nWhen triggered, the technique contained in the seal is fired off at the target, as though performed by you, though its save DC is decreased by 2. If the technique has an area of effect, it must be determined when the trap is set. If the technique requires a Material Focus or Expendable Components, they must be nearby for the trap to go off.",
     "mastery": "",
     "material_focus": "",
-    "expendable_component": "",
+    "expendable_component": "One advanced seal.",
     "empower": "",
     "defensive_maneuver": "",
     "scribe": "",
@@ -1427,7 +1427,7 @@
     "empower": "Spend 10 Chakra to increase the number of times the immortality talisman can reconstruct its host by one (maximum 10 times total). Doing so increases the preparation time by 2 days and the XP cost by 25 per level of the intended summoned soul each time.",
     "defensive_maneuver": "",
     "scribe": "",
-    "xp_cost": "",
+    "xp_cost": "500 XP (Faux body), 1,000 XP (Prepared receptacle), plus 500 XP (Control talisman) and/or 50 XP per level of the intended summoned soul (Immortality talisman).",
     "seal_slots": ""
   },
   {
