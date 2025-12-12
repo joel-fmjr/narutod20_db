@@ -2,6 +2,7 @@
 Django management command to update technique JSON from markdown extracts.
 """
 
+import importlib
 import json
 import os
 import re
@@ -211,8 +212,9 @@ class Command(BaseCommand):
         parser_path = PARSER_MAP[technique_type]
         module_path, class_name = parser_path.rsplit('.', 1)
 
+        module_path = 'apps.' + module_path  # Adjust for apps structure
+
         # Import parser dynamically
-        import importlib
 
         module = importlib.import_module(module_path)
         parser_class = getattr(module, class_name)

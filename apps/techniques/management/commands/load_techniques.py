@@ -3,7 +3,7 @@ from pathlib import Path
 
 from django.core.management.base import BaseCommand
 
-from techniques.models import Technique
+from apps.techniques.models import Technique
 
 
 class Command(BaseCommand):

@@ -2,4 +2,4 @@ from django.apps import AppConfig
 
 
 class FeatsConfig(AppConfig):
-    name = 'feats'
+    name = 'apps.feats'

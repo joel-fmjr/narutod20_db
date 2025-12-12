@@ -6,7 +6,7 @@ import os
 
 from django.core.management.base import BaseCommand, CommandError
 
-from techniques.services.pdf_extractor import PDFExtractor
+from apps.techniques.services.pdf_extractor import PDFExtractor
 
 # Page ranges for different technique types
 TECHNIQUE_PAGE_RANGES = {

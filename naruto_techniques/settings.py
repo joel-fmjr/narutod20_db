@@ -54,8 +54,8 @@ INSTALLED_APPS = [
     'rest_framework',
     'django_filters',
     'drf_spectacular',
-    'techniques',
-    'feats',
+    'apps.techniques',
+    'apps.feats',
 ]
 
 MIDDLEWARE = [
