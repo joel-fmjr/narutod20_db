@@ -305,9 +305,10 @@ class BaseTechniqueParser(ABC):
 
                 # Stop at special sections
                 special_sections = [
-                    'Mastery -',
+                    '##',
                     'Material Focus -',
                     'Empower -',
+                    'Mastery -',
                     'Defensive Maneuver',
                     'Expendable Component',
                     'Scribe -',
