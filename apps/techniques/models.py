@@ -1,6 +1,7 @@
 import markdown
 from django.db import models
 from django.utils.safestring import mark_safe
+from apps.core.models import BaseModel
 
 from .querysets import TechniqueQuerySet
 
@@ -16,7 +17,7 @@ class ComplexityChoices(models.TextChoices):
     E = 'E', 'E'
 
 
-class Technique(models.Model):
+class Technique(BaseModel):
     name = models.CharField(max_length=255, unique=True)
     japanese_name = models.CharField(max_length=255, blank=True)
     english_name = models.CharField(max_length=255, blank=True)
