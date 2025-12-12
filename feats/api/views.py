@@ -1,8 +1,9 @@
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework import filters, viewsets
 
-from .models import Feat
-from .serializers import FeatSerializer
+from feats.models import Feat
+from feats.api.serializers import FeatSerializer
+
 
 class FeatViewSet(viewsets.ReadOnlyModelViewSet):
     queryset = Feat.objects.all().order_by('name')
