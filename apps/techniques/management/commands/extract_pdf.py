@@ -26,7 +26,7 @@ TECHNIQUE_PAGE_RANGES = {
 }
 
 FEAT_PAGE_RANGES = {
-    'feats': (55, 56),
+    'general_feats': (45, 47),
 }
 
 # combine both dictionaries
