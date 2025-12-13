@@ -25,6 +25,13 @@ TECHNIQUE_PAGE_RANGES = {
     'clan_techniques': (313, 352),
 }
 
+FEAT_PAGE_RANGES = {
+    'feats': (55, 56),
+}
+
+# combine both dictionaries
+GENERAL_PAGE_RANGES = {**TECHNIQUE_PAGE_RANGES, **FEAT_PAGE_RANGES}
+
 
 class Command(BaseCommand):
     """Extract technique data from PDF using docling."""
@@ -42,7 +49,7 @@ class Command(BaseCommand):
         parser.add_argument(
             '--type',
             type=str,
-            help=f'Extract specific technique type: {", ".join(TECHNIQUE_PAGE_RANGES.keys())}',
+            help=f'Extract specific technique type: {", ".join(GENERAL_PAGE_RANGES.keys())}',
         )
         parser.add_argument(
             '--pages',
@@ -74,7 +81,7 @@ class Command(BaseCommand):
             self.stdout.write(
                 self.style.SUCCESS('Extracting all technique types...')
             )
-            for tech_type in TECHNIQUE_PAGE_RANGES.keys():
+            for tech_type in GENERAL_PAGE_RANGES.keys():
                 if tech_type == 'types_and_subtypes':
                     continue
                 try:
@@ -137,10 +144,10 @@ class Command(BaseCommand):
             technique_type: Type of technique to extract
             output_path: Optional custom output path
         """
-        if technique_type.lower() not in TECHNIQUE_PAGE_RANGES:
+        if technique_type.lower() not in GENERAL_PAGE_RANGES:
             raise CommandError(
                 f'Unknown technique type: {technique_type}. '
-                f'Available types: {", ".join(TECHNIQUE_PAGE_RANGES.keys())}'
+                f'Available types: {", ".join(GENERAL_PAGE_RANGES.keys())}'
             )
 
         # Use default output path if not provided
@@ -156,7 +163,7 @@ class Command(BaseCommand):
                 pdf_path,
                 technique_type,
                 os.path.dirname(output_path),
-                TECHNIQUE_PAGE_RANGES,
+                GENERAL_PAGE_RANGES,
             )
             self.stdout.write(
                 self.style.SUCCESS(
