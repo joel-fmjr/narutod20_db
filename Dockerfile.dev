@@ -16,6 +16,16 @@ RUN uv sync --frozen
 # CRITICAL: Do NOT copy application code here
 # Code will be mounted as volume for hot-reload capability
 
+# Create non-root user with same UID as host user (configurable via build arg)
+ARG USER_ID=1000
+ARG GROUP_ID=1000
+RUN groupadd -g ${GROUP_ID} django && \
+    useradd -m -u ${USER_ID} -g django django && \
+    chown -R django:django /app
+
+# Switch to non-root user
+USER django
+
 # Add virtualenv to PATH
 ENV PATH="/app/.venv/bin:$PATH"
 
