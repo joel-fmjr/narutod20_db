@@ -33,6 +33,7 @@ class FeatsParser(SimpleDataParser):
         # Initialize fields
         current_field = None
         current_content = []
+        blank_line_count = 0
 
         # Process lines starting from line 1 (skip the name line)
         for i in range(1, len(lines)):
@@ -48,22 +49,32 @@ class FeatsParser(SimpleDataParser):
                 self._save_field(feat_data, current_field, current_content)
                 current_field = 'prerequisite'
                 current_content = [line[len('Prerequisite:') :].strip()]
+                blank_line_count = 0
             elif line.startswith('Benefit:'):
                 # Save previous field if any
                 self._save_field(feat_data, current_field, current_content)
                 current_field = 'benefit'
                 current_content = [line[len('Benefit:') :].strip()]
+                blank_line_count = 0
             elif line.startswith('Special:'):
                 # Save previous field if any
                 self._save_field(feat_data, current_field, current_content)
                 current_field = 'special'
                 current_content = [line[len('Special:') :].strip()]
+                blank_line_count = 0
             elif line.startswith('##'):
                 # Next feat header, stop
                 break
             elif current_field:
-                # Continue accumulating content for current field
-                if line:  # Only add non-empty lines
+                # Handle blank lines for paragraph separation
+                if not line:
+                    blank_line_count += 1
+                    # Add blank line for paragraph break (but only one)
+                    if blank_line_count == 1 and current_content:
+                        current_content.append('')
+                else:
+                    blank_line_count = 0
+                    # Preserve markdown formatting by keeping the stripped line
                     current_content.append(line)
 
         # Save the last field
@@ -80,7 +91,7 @@ class FeatsParser(SimpleDataParser):
         self, feat_data: Dict, field_name: str, content: List[str]
     ):
         """
-        Save accumulated field content to feat data.
+        Save accumulated field content to feat data, preserving markdown formatting.
 
         Args:
             feat_data: Dictionary to update
@@ -88,8 +99,13 @@ class FeatsParser(SimpleDataParser):
             content: List of content lines
         """
         if field_name and content:
-            # Join content with spaces, filter out empty strings
-            text = ' '.join(line for line in content if line)
+            # Strip trailing blank lines (empty strings represent paragraph breaks)
+            while content and not content[-1]:
+                content.pop()
+
+            # Join with newlines to preserve markdown structure
+            # Empty strings in the list will create double newlines (paragraph breaks)
+            text = '\n'.join(content)
             feat_data[field_name] = text.strip()
 
     def _create_item_dict(self, parsed_data: Dict) -> Dict:

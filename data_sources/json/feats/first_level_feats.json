@@ -26,7 +26,7 @@
   {
     "name": "DETERMINED GENIUS",
     "prerequisite": "Wis 13, can only be taken at first level.",
-    "benefit": "You are incapable of learning and performing Chakra Control, Genjutsu, Fuinjutsu and Ninjutsu techniques, though you can still identify them. You cannot Sense Chakra, but can still Suppress Chakra if you know how. Techniques gained by the Harmony and/or Innate Control feats ignore this limitation, as do the Hachimon Tonkou techniques, if you are otherwise capable of learning and using them. You gain a +4 bonus to learn Taijutsu techniques if you take one-half again the normal time to learn it (before any time reduction from beating the DC by enough), and a +4 bonus to perform and identify Taijutsu techniques. In addition, the save DC of your Taijutsu techniques increases by 2. Lastly, you gain a +2 bonus to Will saves against fear.",
+    "benefit": "You are incapable of learning and performing Chakra Control, Genjutsu, Fuinjutsu and Ninjutsu techniques, though you can still identify them. You cannot Sense Chakra, but can still Suppress Chakra if you know how. Techniques gained by the Harmony and/or Innate Control feats ignore this limitation, as do the Hachimon Tonkou techniques, if you are otherwise capable of learning and using them.\n\nYou gain a +4 bonus to learn Taijutsu techniques if you take one-half again the normal time to learn it (before any time reduction from beating the DC by enough), and a +4 bonus to perform and identify Taijutsu techniques. In addition, the save DC of your Taijutsu techniques increases by 2.\n\nLastly, you gain a +2 bonus to Will saves against fear.",
     "special": ""
   },
   {
