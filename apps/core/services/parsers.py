@@ -3,11 +3,12 @@ Base parser classes and shared parsing utilities for technique data processing.
 """
 
 import re
-from abc import ABC, abstractmethod
 from typing import Dict, List, Optional
 
+from .base_parsers import SimpleDataParser
 
-class BaseTechniqueParser(ABC):
+
+class BaseTechniqueParser(SimpleDataParser):
     """Abstract base class for technique parsers."""
 
     def __init__(self, technique_type: str):
@@ -17,6 +18,7 @@ class BaseTechniqueParser(ABC):
         Args:
             technique_type: The type of technique (e.g., 'Fuinjutsu', 'Taijutsu')
         """
+        super().__init__(technique_type)
         self.technique_type = technique_type
 
     def parse_from_markdown(self, md_file_path: str) -> Dict[str, Dict]:
@@ -101,6 +103,42 @@ class BaseTechniqueParser(ABC):
             f'Parsed {len(techniques)} {self.technique_type} techniques from markdown'
         )
         return techniques
+
+    def parse_item(self, item_name: str, lines: List[str]) -> Dict:
+        """
+        Parse a single technique from its markdown block.
+
+        Note: This method is not used by BaseTechniqueParser since we override
+        parse_from_markdown() completely. It's here to satisfy the abstract
+        method requirement from SimpleDataParser.
+
+        Args:
+            item_name: Name of the technique
+            lines: Lines of the technique's markdown block
+
+        Returns:
+            Dictionary of parsed technique data
+        """
+        # This method is not used in technique parsing
+        # Techniques use the overridden parse_from_markdown() instead
+        raise NotImplementedError(
+            'Technique parsers use parse_from_markdown() directly'
+        )
+
+    def _create_item_dict(self, parsed_data: Dict) -> Dict:
+        """
+        Create item dictionary from parsed data.
+
+        This wraps _create_technique_dict() to satisfy the SimpleDataParser
+        interface.
+
+        Args:
+            parsed_data: Parsed technique data
+
+        Returns:
+            Technique dictionary with all fields
+        """
+        return self._create_technique_dict(parsed_data)
 
     def _parse_type_line(self, type_line: str, technique_data: Dict):
         """
