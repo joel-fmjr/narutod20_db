@@ -222,11 +222,11 @@ class Command(BaseCommand):
 
         # Define paths
         input_file = os.path.join(
-            'data_sources/extracted',
+            'data_sources/extracted/techniques',
             f'{technique_type}.md',
         )
         output_file = os.path.join(
-            'data_sources/json', f'{technique_type}.json'
+            'data_sources/json/techniques', f'{technique_type}.json'
         )
 
         # Check input file exists

@@ -21,12 +21,12 @@ class Command(BaseCommand):
             type=str,
             default='feats.json',
             nargs='?',
-            help='Filename of the JSON file (in data_sources/json/ directory)',
+            help='Filename of the JSON file (in data_sources/json/feats/ directory)',
         )
         parser.add_argument(
             '--all',
             action='store_true',
-            help='Load all feats*.json files from the data_sources/json directory',
+            help='Load all *.json files from the data_sources/json/feats directory',
         )
 
     def load_file(self, json_file):
@@ -92,8 +92,8 @@ class Command(BaseCommand):
     def handle(self, *args, **options):
         """Execute the command."""
         if options['all']:
-            # Load all feats*.json files from data_sources/json directory
-            json_dir = Path('data_sources/json')
+            # Load all *.json files from data_sources/json/feats directory
+            json_dir = Path('data_sources/json/feats')
             if not json_dir.exists():
                 self.stdout.write(
                     self.style.ERROR(
@@ -102,11 +102,11 @@ class Command(BaseCommand):
                 )
                 return
 
-            json_files = sorted(json_dir.glob('feats*.json'))
+            json_files = sorted(json_dir.glob('*.json'))
             if not json_files:
                 self.stdout.write(
                     self.style.WARNING(
-                        f'No feats*.json files found in {json_dir}'
+                        f'No *.json files found in {json_dir}'
                     )
                 )
                 return
@@ -129,7 +129,7 @@ class Command(BaseCommand):
         else:
             # Load single file
             json_file = options['json_file']
-            # If it's just a filename, prepend data_sources/json/ directory
+            # If it's just a filename, prepend data_sources/json/feats/ directory
             if '/' not in json_file:
-                json_file = f'data_sources/json/{json_file}'
+                json_file = f'data_sources/json/feats/{json_file}'
             self.load_file(json_file)

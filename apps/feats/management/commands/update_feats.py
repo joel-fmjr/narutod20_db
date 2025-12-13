@@ -80,8 +80,8 @@ class Command(BaseCommand):
         parser = FeatsParser()
 
         # Define paths
-        input_file = os.path.join('data_sources/extracted', f'{feat_type}.md')
-        output_file = os.path.join('data_sources/json', f'{feat_type}.json')
+        input_file = os.path.join('data_sources/extracted/feats', f'{feat_type}.md')
+        output_file = os.path.join('data_sources/json/feats', f'{feat_type}.json')
 
         # Check input file exists
         if not os.path.exists(input_file):

@@ -155,7 +155,13 @@ class Command(BaseCommand):
 
         # Use default output path if not provided
         if not output_path:
-            output_dir = 'data_sources/extracted'
+            # Determine subdirectory based on type
+            if technique_type.lower() in FEAT_PAGE_RANGES:
+                subdir = 'feats'
+            else:
+                subdir = 'techniques'
+
+            output_dir = os.path.join('data_sources/extracted', subdir)
             os.makedirs(output_dir, exist_ok=True)
             output_path = os.path.join(
                 output_dir, f'{technique_type.lower()}.md'

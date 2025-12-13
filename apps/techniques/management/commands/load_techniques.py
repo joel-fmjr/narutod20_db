@@ -15,12 +15,12 @@ class Command(BaseCommand):
             type=str,
             default='training.json',
             nargs='?',
-            help='Filename of the JSON file (in data_sources/json/ directory)',
+            help='Filename of the JSON file (in data_sources/json/techniques/ directory)',
         )
         parser.add_argument(
             '--all',
             action='store_true',
-            help='Load all *.json files from the data_sources/json directory',
+            help='Load all *.json files from the data_sources/json/techniques directory',
         )
 
     def get_int_or_none(self, value, default=None):
@@ -160,8 +160,8 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         if options['all']:
-            # Load all *.json files from data_sources/json directory
-            json_dir = Path('data_sources/json')
+            # Load all *.json files from data_sources/json/techniques directory
+            json_dir = Path('data_sources/json/techniques')
             if not json_dir.exists():
                 self.stdout.write(
                     self.style.ERROR(
@@ -195,7 +195,7 @@ class Command(BaseCommand):
         else:
             # Load single file
             json_file = options['json_file']
-            # If it's just a filename, prepend data_sources/json/ directory
+            # If it's just a filename, prepend data_sources/json/techniques/ directory
             if '/' not in json_file:
-                json_file = f'data_sources/json/{json_file}'
+                json_file = f'data_sources/json/techniques/{json_file}'
             self.load_file(json_file)
