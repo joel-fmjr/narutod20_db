@@ -27,6 +27,9 @@ TECHNIQUE_PAGE_RANGES = {
 
 FEAT_PAGE_RANGES = {
     'general_feats': (45, 47),
+    'first_level_feats': (47, 48),
+    'weaponry_feats': (48, 50),
+    'technique_feats': (50, 53),
 }
 
 # combine both dictionaries
