@@ -6,7 +6,9 @@ Benefit: As Two-Weapon Defense, but the bonus increases to +3, or +6 when fighti
 
 ## IMPROVED POWER ATTACK
 
-Prerequisite: Str 17, Power Attack, base attack bonus +6 Benefit: When using Power Attack, increase the bonus damage by 50% (rounded down) when wielding a weapon with one hand, or by 100% when wielding a weapon with both hands.
+Prerequisite: Str 17, Power Attack, base attack bonus +6
+
+Benefit: When using Power Attack, increase the bonus damage by 50% (rounded down) when wielding a weapon with one hand, or by 100% when wielding a weapon with both hands.
 
 ## IMPROVED TWO-WEAPON DEFENSE
 
@@ -58,7 +60,9 @@ Benefit: You can wield oversized weapons as though they were their normal size. 
 
 ## OVERSIZED WEAPONS PROFICIENCY
 
-Prerequisite: Str 13, Monkey Grip, base attack bonus +1. Benefit: You no longer suffer the -4 nonproficiency penalty when wielding oversized weapons.
+Prerequisite: Str 13, Monkey Grip, base attack bonus +1.
+
+Benefit: You no longer suffer the -4 nonproficiency penalty when wielding oversized weapons.
 
 ## POWER CRITICAL
 

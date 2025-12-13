@@ -7,8 +7,8 @@
   },
   {
     "name": "IMPROVED POWER ATTACK",
-    "prerequisite": "Str 17, Power Attack, base attack bonus +6 Benefit: When using Power Attack, increase the bonus damage by 50% (rounded down) when wielding a weapon with one hand, or by 100% when wielding a weapon with both hands.",
-    "benefit": "",
+    "prerequisite": "Str 17, Power Attack, base attack bonus +6",
+    "benefit": "When using Power Attack, increase the bonus damage by 50% (rounded down) when wielding a weapon with one hand, or by 100% when wielding a weapon with both hands.",
     "special": ""
   },
   {
@@ -55,8 +55,8 @@
   },
   {
     "name": "OVERSIZED WEAPONS PROFICIENCY",
-    "prerequisite": "Str 13, Monkey Grip, base attack bonus +1. Benefit: You no longer suffer the -4 nonproficiency penalty when wielding oversized weapons.",
-    "benefit": "",
+    "prerequisite": "Str 13, Monkey Grip, base attack bonus +1.",
+    "benefit": "You no longer suffer the -4 nonproficiency penalty when wielding oversized weapons.",
     "special": ""
   },
   {

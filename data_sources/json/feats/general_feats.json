@@ -19,8 +19,8 @@
   },
   {
     "name": "EMPOWERED RESILIENCE",
-    "prerequisite": "Chakra Control 6 ranks, Chakra Pool 16. Benefit: You may spend an instant action and 1 point of Chakra to gain a +4 resistance bonus to all saves until your next turn. Must be declared before rolling a save.",
-    "benefit": "",
+    "prerequisite": "Chakra Control 6 ranks, Chakra Pool 16.",
+    "benefit": "You may spend an instant action and 1 point of Chakra to gain a +4 resistance bonus to all saves until your next turn. Must be declared before rolling a save.",
     "special": ""
   },
   {

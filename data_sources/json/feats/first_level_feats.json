@@ -61,8 +61,8 @@
   },
   {
     "name": "MOUJUU AISHOU",
-    "prerequisite": "Can only be taken at first level. Benefit: You are granted the Moujuu Aishou (p349) template.",
-    "benefit": "",
+    "prerequisite": "Can only be taken at first level.",
+    "benefit": "You are granted the Moujuu Aishou (p349) template.",
     "special": ""
   },
   {

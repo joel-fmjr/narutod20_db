@@ -68,7 +68,9 @@ Benefit: While you have both the earth and water affinities, you become able to 
 
 ## MOUJUU AISHOU
 
-Prerequisite: Can only be taken at first level. Benefit: You are granted the Moujuu Aishou (p349) template.
+Prerequisite: Can only be taken at first level.
+
+Benefit: You are granted the Moujuu Aishou (p349) template.
 
 ## SKILLED
 

@@ -64,7 +64,9 @@ Special: You may select this feat multiple times. Choose a different element eac
 
 ## EYES OF DIVINATION
 
-Prerequisite: Sense Motive 8 ranks, Attentive. Benefit: This feat is required to learn the Kaigan technique (p290).
+Prerequisite: Sense Motive 8 ranks, Attentive.
+
+Benefit: This feat is required to learn the Kaigan technique (p290).
 
 ## FUINJUTSU ADEPT
 

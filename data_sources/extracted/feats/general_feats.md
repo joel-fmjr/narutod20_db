@@ -22,7 +22,9 @@ Gaining this feat does not grant you the Chuunin title. Likewise, getting the ti
 
 ## EMPOWERED RESILIENCE
 
-Prerequisite: Chakra Control 6 ranks, Chakra Pool 16. Benefit: You may spend an instant action and 1 point of Chakra to gain a +4 resistance bonus to all saves until your next turn. Must be declared before rolling a save.
+Prerequisite: Chakra Control 6 ranks, Chakra Pool 16.
+
+Benefit: You may spend an instant action and 1 point of Chakra to gain a +4 resistance bonus to all saves until your next turn. Must be declared before rolling a save.
 
 ## FORCE OF PERSONALITY
 

@@ -37,8 +37,8 @@
   },
   {
     "name": "EYES OF DIVINATION",
-    "prerequisite": "Sense Motive 8 ranks, Attentive. Benefit: This feat is required to learn the Kaigan technique (p290).",
-    "benefit": "",
+    "prerequisite": "Sense Motive 8 ranks, Attentive.",
+    "benefit": "This feat is required to learn the Kaigan technique (p290).",
     "special": ""
   },
   {
