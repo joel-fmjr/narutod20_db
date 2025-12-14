@@ -1,5 +1,59 @@
 [
   {
+    "name": "ADEPT PUPPETEER",
+    "prerequisite": "Ninjutsu 12 ranks, Int 15, Advanced Puppetry class ability.",
+    "benefit": "As a free action, you may spend a metaChakra charge to reanimate a puppet that was deanimated due to a failed Concentration check, without the need to spend Chakra. This can be done even when it's not your turn, but must be done within 1 round of the puppet becoming deanimated.",
+    "special": ""
+  },
+  {
+    "name": "BLOOD MAGE",
+    "prerequisite": "Fuinjutsu 6 ranks, Con 13.",
+    "benefit": "You can spend a meta-Chakra charge and deal yourself up to 5 points of damage to reduce the cost of a technique by the same amount. This feat is required to learn Ketsuyoujutsu techniques (p284), and you may do so without penalty (even if they are Fuinjutsu techniques).",
+    "special": ""
+  },
+  {
+    "name": "BLURSTRIKE",
+    "prerequisite": "Quick Draw, Blinkstrike +1 class ability, Kenjutsu: Iaido (5).",
+    "benefit": "While in the Blinkstrike stance, you can sheathe a weapon as a free action, without provoking attacks of opportunity. In addition, you may spend 1 meta-Chakra charge to increase your Blinkstrike bonus by +2 for one round while making a Full Attack.\n\nCan be used three times per encounter. This bonus cannot be active at the same time as that of True Blinkstrike.",
+    "special": ""
+  },
+  {
+    "name": "CHAKRA WEAVING",
+    "prerequisite": "",
+    "benefit": "You gain an additional meta-Chakra charge. Special: You can take this feat multiple times.",
+    "special": ""
+  },
+  {
+    "name": "CONCEALED TECHNIQUE",
+    "prerequisite": "Efficient Technique, Chakra Control 12 ranks.",
+    "benefit": "When applied to a non-Taijutsu technique, the cost of the technique is completely concealed and the cost is reduced by 1 point of Chakra for every 4 ranks it has (minimum 1). The Perform Requirements increase by 6",
+    "special": ""
+  },
+  {
+    "name": "CRITICAL STARE",
+    "prerequisite": "Any 2 meta-Chakra Specializations (class ability), Spot 6 ranks.",
+    "benefit": "As a full-round action that provokes an attack of opportunity, you may spend a meta-Chakra charge and gain the ability to See Chakra for 1 minute.",
+    "special": ""
+  },
+  {
+    "name": "EFFICIENT TECHNIQUE",
+    "prerequisite": "Any 1 meta-Chakra feat, Chakra Control 9 ranks.",
+    "benefit": "When applied to a technique, you decrease its base cost by 50% or its total Chakra Cost by 25%. Its Perform Requirements increase by 4.",
+    "special": "If you apply this feat to a technique, you cannot apply other meta-Chakra feats to it."
+  },
+  {
+    "name": "ELEMENTAL MASTERY",
+    "prerequisite": "Genius Ninja, any 1 meta-Chakra feat, Ninjutsu 9 ranks.",
+    "benefit": "You gain one extra secondary elemental affinity, allowing use of another element of ninjutsu.",
+    "special": ""
+  },
+  {
+    "name": "ELEMENTAL SHAPING",
+    "prerequisite": "Any 1 meta-Chakra feat, Ninjutsu 12 ranks.",
+    "benefit": "When applied to an elemental ninjutsu technique with a cone, line, emanation or burst area of effect, you add the Shapeable (S) component to it. The Perform Requirements increase by 2, and the Chakra Cost increases by 1 for every 2 Ranks of the technique (rounded up).",
+    "special": ""
+  },
+  {
     "name": "EMPOWER SUMMONING",
     "prerequisite": "Retrieval Expert.",
     "benefit": "When applied to a technique that summons creatures, those creatures gain 1d8 HP, +1 per Level of the summon, and a +1 bonus to attack and damage rolls. The perform requirement increases by 3 and the Chakra Cost increases by 10.",
@@ -48,13 +102,13 @@
     "special": "A technique enhanced by this feat cannot be enhanced by other meta-Chakra feats."
   },
   {
-    "name": "I MPROVED  AVOIDANCE",
+    "name": "IMPROVED AVOIDANCE",
     "prerequisite": "Str or Int 13.",
     "benefit": "Up to three times per day, you can spend a meta-Chakra charge when performing a 'defensive maneuver' or 'avoiding an attack'. If you do, the action's use does not count against your daily limit or against that technique's uses per day (if any).",
     "special": "Can be selected a second time to get two additional uses per day. The prerequisite increases to Str or Int 15."
   },
   {
-    "name": "I N NATE  C ONTROL",
+    "name": "INNATE CONTROL",
     "prerequisite": "Chakra Control 15 ranks, Harmony.",
     "benefit": "Once per round as a free action, you can spend a meta-Chakra charge to automatically perform the Kinobori, Tadayou or Yukigutsu technique without needing to make a perform check, concentrate or spend any Chakra, even if you don't know the technique. This can be done even if it isn't your turn.",
     "special": ""
@@ -104,11 +158,11 @@
   {
     "name": "UNDERHANDED TECHNICIAN",
     "prerequisite": "Sneak attack +2d6.",
-    "benefit": "When applied to a Chakra Control or Ninjutsu technique that either has a single target or is shaped to target a number of creatures up to your Intelligence modifier (maximum 3), you may apply your sneak attack damage dice to the total damage dealt if you qualify for sneak attack damage. In addition, you gain a +4 bonus to checks to conceal the technique's Chakra Cost. The technique's Perform Requirements increase by 6, and the Chakra Cost increases by 3, plus 1 for every 2 Ranks of the technique (rounded up).",
+    "benefit": "When applied to a Chakra Control or Ninjutsu technique that either has a single target or is shaped to target a number of creatures up to your Intelligence modifier (maximum 3), you may apply your sneak attack damage dice to the total damage dealt if you qualify for sneak attack damage. In addition, you gain a +4 bonus to checks to conceal the technique's Chakra Cost.\n\nThe technique's Perform Requirements increase by 6, and the Chakra Cost increases by 3, plus 1 for every 2 Ranks of the technique (rounded up).",
     "special": "A technique enhanced by this feat cannot be enhanced by other meta-Chakra feats."
   },
   {
-    "name": "VILE  T ECHNIQUE",
+    "name": "VILE TECHNIQUE",
     "prerequisite": "Any 2 meta-Chakra feats, Wis 16, evil allegiance.",
     "benefit": "When applied to any Ninjutsu technique that deals direct damage, convert half of the damage it deals to negative energy damage. The technique's Perform Requirements increase by 2, and the Chakra Cost increases by 1 for every 2 Ranks of the technique (rounded up).",
     "special": "A technique enhanced by this feat cannot be enhanced by other meta-Chakra feats."

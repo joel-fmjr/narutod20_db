@@ -15,6 +15,9 @@ PARSER_MAP = {
     'first_level_feats': 'feats.services.feats_parser.FeatsParser',
     'technique_feats': 'feats.services.feats_parser.FeatsParser',
     'weaponry_feats': 'feats.services.feats_parser.FeatsParser',
+    'meta_chakra_feats': 'feats.services.feats_parser.FeatsParser',
+    'class_based_feats': 'feats.services.feats_parser.FeatsParser',
+    'item_creation_feats': 'feats.services.feats_parser.FeatsParser',
 }
 
 
