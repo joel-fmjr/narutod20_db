@@ -30,6 +30,9 @@ FEAT_PAGE_RANGES = {
     'first_level_feats': (47, 48),
     'weaponry_feats': (48, 50),
     'technique_feats': (50, 53),
+    'meta_chakra_feats': (53, 56),
+    'class_based_feats': (57, 58),
+    'item_creation_feats': (58, 59),
 }
 
 # combine both dictionaries
