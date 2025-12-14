@@ -432,7 +432,7 @@ If dispelled, any penalties suffered by the subject will remain in effect for 1d
 
 Empower - Spend 6 Chakra to bypass the first five rounds and immediately send the subject into the coma. Can be empowered only once per day.
 
-## MAGEN: SHIROMANE NO JUTSU (DEMONIC MIRAGE: CASTLE I MITATION  T ECHNIQUE)
+## MAGEN: SHIROMANE NO JUTSU (DEMONIC MIRAGE: CASTLE I MITATION  TECHNIQUE)
 
 Genjutsu (Phantasm; Requires Jougenzou no Jutsu (1)) [Mind-Affecting]
 
