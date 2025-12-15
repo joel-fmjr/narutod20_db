@@ -191,7 +191,7 @@ Your Chakra signature is disguised, making it seem like an animal's signature to
 
 ## JUUSUJI (ANIMAL FURY)
 
-Genjutsu (Compulsion; Requires Mikan Seiha no Jutsu (t))  [Mind-Affecting]
+Genjutsu (Compulsion; Requires Mikan Seiha no Jutsu (t)) [Mind-Affecting]
 
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: One round; Components: C, S; Range: 30 ft.; Target: One Medium-sized animal; Duration: 1r/level (D); Save: Will negates; CR: Yes; Cost: 8
 
@@ -432,7 +432,7 @@ If dispelled, any penalties suffered by the subject will remain in effect for 1d
 
 Empower - Spend 6 Chakra to bypass the first five rounds and immediately send the subject into the coma. Can be empowered only once per day.
 
-## MAGEN: SHIROMANE NO JUTSU (DEMONIC MIRAGE: CASTLE I MITATION  TECHNIQUE)
+## MAGEN: SHIROMANE NO JUTSU (DEMONIC MIRAGE: CASTLE IMITATION TECHNIQUE)
 
 Genjutsu (Phantasm; Requires Jougenzou no Jutsu (1)) [Mind-Affecting]
 
@@ -478,7 +478,7 @@ Mastery - The first, third and fifth steps increase the radius of the zone by 10
 
 Genjutsu (Compulsion) [Mind-Affecting]
 
-Rank: 12 (S); Learn DC: 28, 5 successes; Perform: 16 (DC 32); Time: Full-round action; Components: C, H; Range: Long;  Effect: 80 ft. tall, 100 ft. wide wall; Duration: 1r/level (D); Save: Will disbelieves *; CR: Yes; Cost: 10
+Rank: 12 (S); Learn DC: 28, 5 successes; Perform: 16 (DC 32); Time: Full-round action; Components: C, H; Range: Long; Effect: 80 ft. tall, 100 ft. wide wall; Duration: 1r/level (D); Save: Will disbelieves *; CR: Yes; Cost: 10
 
 You create an illusory barrier of trees and plant growth, which seems completely real in all ways, acting as a physical barrier that obscures vision. The wall cannot be destroyed, and prevents affected creatures from passing through or attacking a creature beyond the barrier intentionally (an area attack that aims to destroy the wall may 'accidentally' affect a creature beyond it) Creatures who make their Will save still cannot see through the barrier, but can move through without any issues. This technique can be dispelled.
 
@@ -548,7 +548,7 @@ You manipulate sound waves and send them into the target's ears, triggering a me
 
 Material Focus - A worn sound amplifier.
 
-## SAIMIN JUTSU: KAGE KIAI  (HYPNOTISM TECHNIQUE: OTHERWORLDLY SCREAM)
+## SAIMIN JUTSU: KAGE KIAI (HYPNOTISM TECHNIQUE: OTHERWORLDLY SCREAM)
 
 Genjutsu (Doujutsu) [Mind-Affecting]
 
