@@ -94,7 +94,7 @@ You release a specific pressure point on the target, granting them a +2 bonus to
 
 ## HYUUGA RYU: OUGI - HAKKE HYAKUNIJUUHACHI SHOU (HYUUGA STYLE: SECRET SKILL - 128 PALMS OF DIVINATION)
 
-Taijuutsu (Strike; Requires Byakugan Sight (f), Tenketsu Sealing (a), Hyuuga Ryu: Jyuuken - Shodan Dachi (5) and Hyuuga Ryu: Hakke Rokujuuyon Shou (t)) [Punch, Hyuuga Clan Hijutsu]
+Taijutsu (Strike; Requires Byakugan Sight (f), Tenketsu Sealing (a), Hyuuga Ryu: Jyuuken - Shodan Dachi (5) and Hyuuga Ryu: Hakke Rokujuuyon Shou (t)) [Punch, Hyuuga Clan Hijutsu]
 
 Rank: 13 (S); Learn DC: 29, 6 successes; Perform: 17 (DC 33); Time: Full-round action; Components: C, Mob; Range: Melee attack; Target: One creature; Duration: Instant *; Save: Fortitude partial *; Cost: 14
 
