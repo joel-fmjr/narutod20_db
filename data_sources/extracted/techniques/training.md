@@ -184,7 +184,9 @@ Training (Taijutsu)
 
 Rank: 6 (C); Learn DC: 19, 2 successes; Components: F, M
 
-You gain a +1 inherent bonus to your Dexterity score. Expendable Components - Nutritional supplements
+You gain a +1 inherent bonus to your Dexterity score.
+
+Expendable Components - Nutritional supplements
 
 (Purchase DC 22).
 

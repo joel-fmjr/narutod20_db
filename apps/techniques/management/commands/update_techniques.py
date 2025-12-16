@@ -97,7 +97,7 @@ class Command(BaseCommand):
             # Load if requested
             if auto_load:
                 output_file = os.path.join(
-                    'data_sources/json', f'{technique_type}.json'
+                    'data_sources/json/techniques', f'{technique_type}.json'
                 )
                 self.stdout.write(
                     self.style.SUCCESS(
