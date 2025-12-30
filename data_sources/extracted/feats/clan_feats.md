@@ -6,31 +6,31 @@ Benefit: Up to three times per day, while Byakugan is active, you can spend a sw
 
 ## BATTLE-READY (BYAKUGAN) [META-CHAKRA]
 
-Pre-requisite: Advanced Bloodline (Byakugan), Byakugan +2.
+Prerequisite: Advanced Bloodline (Byakugan), Byakugan +2.
 
 Benefit: You can spend 1 meta-chakra to activate your Byakugan as a swift action.
 
 ## BYAKUGAN SIGHT
 
-Pre-requisite: Advanced Bloodline (Byakugan), Wis 13, Spot 6 ranks, Byakugan +2, Tenketsu Sealing.
+Prerequisite: Advanced Bloodline (Byakugan), Wis 13, Spot 6 ranks, Byakugan +2, Tenketsu Sealing.
 
 Benefit: While your Byakugan is active, you can only be flanked by creatures of your level of higher. When using Telescopic Eye, you can look in any direction without needing to move your head or body. Finally, you cannot be denied your Dexterity bonus to Defense while your Byakugan is active (including while using Telescopic Sight), unless you are flat-footed, immobilized, or a technique or ability specifically denies you your Dexterity to Defense.
 
 ## FARSEEING EYE
 
-Pre-requisite: Advanced Bloodline (Byakugan), Byakugan +2, Keen Sight +2, Telescopic Eye.
+Prerequisite: Advanced Bloodline (Byakugan), Byakugan +2, Keen Sight +2, Telescopic Eye.
 
 Benefit: While your Byakugan is active, you ignore distance penalties to Spot checks for the first 50 feet. While using Telescopic Eye, you ignore Spot penalties for an additional 100 feet, and distance penalties become -1 for every 50 feet beyond that instead of their usual value.
 
 ## BATTLE-READY (DOUKAGAN) [META-CHAKRA]
 
-Pre-requisite: Advanced Bloodline (Doukagan), Doukagan +1, Osmosis.
+Prerequisite: Advanced Bloodline (Doukagan), Doukagan +1, Osmosis.
 
 Benefit: You can spend 1 meta-chakra to activate your Doukagan as a swift action.
 
 ## GREATER OSMOSIS [META-CHAKRA]
 
-Pre-requisite: Advanced Bloodline (Doukagan), Osmosis.
+Prerequisite: Advanced Bloodline (Doukagan), Osmosis.
 
 Benefit: Up to twice per day, you can spend a metachakra charge instead of an action point to use Osmosis.
 
@@ -42,13 +42,13 @@ Benefit: You can spend 2 Chakra as a free action to create 2 additional kumonosu
 
 ## BATTLE-READY (KEIRIGAN) [META-CHAKRA]
 
-Pre-requisite: Advanced Bloodline (Keirigan), Keirigan +2.
+Prerequisite: Advanced Bloodline (Keirigan), Keirigan +2.
 
 Benefit: You can spend 1 meta-chakra to activate your Keirigan as a swift action.
 
 ## DESTRUCTION MARK [META-CHAKRA]
 
-Pre-requisite: Advanced Bloodline (Keirigan), Keirigan +2, Deadly Insight +2, Executioner's Mark.
+Prerequisite: Advanced Bloodline (Keirigan), Keirigan +2, Deadly Insight +2, Executioner's Mark.
 
 Benefit: You can spend a meta-chakra charge to empower an attack made with the Executioner's Mark bonus. If the attack is a melee or ranged attack, its critical threat range increases by your Deadly Insight bonus. If the attack is a spell, ability or technique, its Save DC increases by your Deadly Insight bonus, but only for the studied target. Attacks made targeting an object or structure deal 50% extra damage.
 
@@ -60,13 +60,13 @@ Prerequisites: Kyuushou Kousei, Wis 17 Benefit: Your lifespan increases by 10d6 
 
 BATTLE-READY (SHARINGAN) [META-CHAKRA]
 
-Pre-requisite: Advanced Bloodline (Sharingan), Sharingan +2.
+Prerequisite: Advanced Bloodline (Sharingan), Sharingan +2.
 
 Benefit: You can spend 1 meta-chakra to activate your Sharingan as a swift action.
 
 ## DARKBANE SHARINGAN (EPIC)
 
-Pre-requisite: Advanced Bloodline (Sharingan), Mangekyou Sharingan, Sharingan +6, Spot 27 ranks.
+Prerequisite: Advanced Bloodline (Sharingan), Mangekyou Sharingan, Sharingan +6, Spot 27 ranks.
 
 Benefit: You can activate your Mangekyou Sharingan safely for 2 additional times per day, and you gain LowLight Vision and Darkvision with 60 feet range while the ability is active. Your eyes permanently look like Mangekyou Sharingan is active, though you do not gain its bonuses. You do not suffer Mangekyou Sharingan Blindness as a result of using a technique, and can use
 
@@ -76,7 +76,7 @@ Note: The main way to obtain this technique is to absorb someone else's pair of 
 
 ## MANGEKYOU SHARINGAN
 
-Pre-requisite: Advanced Bloodline (Sharingan), Sharingan +4.
+Prerequisite: Advanced Bloodline (Sharingan), Sharingan +4.
 
 Benefit: You gain the Mangekyou Sharingan ability (see below), and you are now able to Learn Magen Kyouten Chiten and two of the following techniques: Amaterasu, Kamui or Tsukuyomi.
 
@@ -103,7 +103,7 @@ Mangekyou Sharingan Blindness: Relying too much on the power of the Mangekyou Sh
 
 ## NINJA'S MIMICRY
 
-Pre-requisite: Advanced Bloodline (Sharingan), Sharingan +2.
+Prerequisite: Advanced Bloodline (Sharingan), Sharingan +2.
 
 Benefit: The bonus gained from Sharingan to checks to remember things you have seen is doubled.
 
@@ -115,41 +115,41 @@ You can ready an action to copy the next technique you see performed within 50 f
 
 ## EPIC SHARINGAN [EPIC]
 
-Pre-requisite: Advanced Bloodline (Sharingan), Sharingan +4, Genjutsu, Ninjutsu and Taijutsu 18 ranks.
+Prerequisite: Advanced Bloodline (Sharingan), Sharingan +4, Genjutsu, Ninjutsu and Taijutsu 18 ranks.
 
 Benefit: You can partially activate your Sharingan, reducing its cost to 1 Chakra per 10 minutes. While partially active, you only benefit from half the normal Sharingan bonuses (rounded down, maximum +3), and do not benefit from Offensive Foresight, Glare or High Speed Sight. You can still use techniques requiring an active Sharingan, use Ninja's Mimicry, concentrate to See Chakra and activate the  Mangekyou Sharingan (which increases the Sharingan bonus by +1, up to +4 maximum in this state).
 
 ## BLACK DEATH
 
-Pre-requisite: Symbiote, Hivemind, Greater Hivemind. Benefit: Every Hive Mother born inside your body has a poison added to her bite attack, which does not apply when she merges with a swarm. The poison deals 1d4 Dexterity damage as both primary and secondary damage, and has a Fortitude save DC of 10 + 1/3 level + Hive Mother's Constitution modifier.
+Prerequisite: Symbiote, Hivemind, Greater Hivemind. Benefit: Every Hive Mother born inside your body has a poison added to her bite attack, which does not apply when she merges with a swarm. The poison deals 1d4 Dexterity damage as both primary and secondary damage, and has a Fortitude save DC of 10 + 1/3 level + Hive Mother's Constitution modifier.
 
 ## BUG RESERVE
 
-Pre-requisite: Symbiote, Reserve.
+Prerequisite: Symbiote, Reserve.
 
 Benefit: The maximum amount of swarms you can carry and/or control increases by one.
 
 ## DESTRUCTION BUGS
 
-Pre-requisite: Symbiote.
+Prerequisite: Symbiote.
 
 Benefit: Your swarms gain 1 hp per Hit Die, and the DC of their distractions increases by 2.
 
 ## EMERGENCE
 
-Pre-requisite: Symbiote, Schism +2, Symbiosis +4, Base Will Save +10.
+Prerequisite: Symbiote, Schism +2, Symbiosis +4, Base Will Save +10.
 
 Benefit: You can carry, control and create an extra type of insect swarm (as the Symbiote ability).
 
 ## GREATER HIVEMIND
 
-Pre-requisite: Hivemind, Symbiote, ability to Sense Chakra without assistance.
+Prerequisite: Hivemind, Symbiote, ability to Sense Chakra without assistance.
 
 Benefit: Hive Mothers gain 5 energy resistance against cold, earth, electricity, fire, wind and water damage, and confer this bonus onto any swarm with which they merge, for as long as they remain merged.
 
 ## HIVEMIND
 
-Pre-requisite: Symbiote, one or more Symbiote bloodline levels.
+Prerequisite: Symbiote, one or more Symbiote bloodline levels.
 
 Benefit: In addition to your insect swarms, your body produces 1 Hive Mother per day, and you can carry up to one Hive Mother per 5 levels (maximum 4). A Hive Mother can Sense Chakra passively, at a range of 20 feet. By concentrating (as the Sense Chakra ability), you can Sense Chakra through the Hive Mother, as normal.
 
@@ -157,25 +157,25 @@ A Hive Mother can merge with an insect swarm that does not yet have one, increas
 
 ## HEART OF THE BLADE [META-CHAKRA]
 
-Pre-requisite: Wis 15, Blade Affinity +1, DR 1/Bludgeoning or Piercing, Satori (20 feet).
+Prerequisite: Wis 15, Blade Affinity +1, DR 1/Bludgeoning or Piercing, Satori (20 feet).
 
 Benefit: You can spend a meta-chakra charge as a free action to increase the Defense bonus granted by Blade Affinity by 2, as well as increase your DR/Bludgeoning or Piercing value by 2, for 1 round.
 
 ## SUCCESSOR OF THE MURYOU SAIKYOU RYU
 
-Pre-requisite: Any meta-chakra feat, Chakra Pool 30+, Base Attack Bonus +3.
+Prerequisite: Any meta-chakra feat, Chakra Pool 30+, Base Attack Bonus +3.
 
 Benefit: You can perform the Muryou Saikyou Ryu Ninjutsu techniques as an attack action, instead of as a full-round action.
 
 ## TRUE RED EYES
 
-Pre-requisite: Can only be taken as a 1 st level Heroic character, Intimidate 4 ranks, Strength, Dexterity or Constitution 16.
+Prerequisite: Can only be taken as a 1 st level Heroic character, Intimidate 4 ranks, Strength, Dexterity or Constitution 16.
 
 Benefit: You gain the Red Eyes bloodline, and your ECL increases by 1. Your Red Eyes ability becomes active permanently and cannot be turned off, and it no longer costs any Chakra to maintain. The bonuses it grants become sacred bonuses (rather than enhancement bonuses), and you are able to use skills and techniques normally.
 
 ## MARK OF THE RED KING [META-CHAKRA]
 
-Pre-requisite: True Red Eyes, Intimidate 15 ranks, Strong Mind, Strong Body +2.
+Prerequisite: True Red Eyes, Intimidate 15 ranks, Strong Mind, Strong Body +2.
 
 Benefit: As a swift action up to twice a day, you can spend a meta-chakra charge to gain a +2 bonus to your Red Eyes and Strong Mind, Strong Body abilities, a 10 foot increase to your Swiftness ability and gain the ability to Sense Chakra as a free action each round without requiring concentration. While active, a glowing red cross appears on your back, and your eye turns blood red, with a white pupil.
 
@@ -187,13 +187,13 @@ Benefit: See the same feat under the Satori bloodline, above (p335).
 
 ## CURSED TOUGHNESS
 
-Pre-requisite: Toughness, Cursed Strike 2/day class ability.
+Prerequisite: Toughness, Cursed Strike 2/day class ability.
 
 Benefit: At the end of each day, your CSP decreases by 3.
 
 ## TRUE ORIGIN
 
-Pre-requisite: Heroic character, can only be taken at 1 st level.
+Prerequisite: Heroic character, can only be taken at 1 st level.
 
 Benefit: You were born with the Cursed Seal template, and have the Cursed Seal Level 1 ability. Your Cursed Seal has no origin, though you still decide whether you are a willing or unwilling bearer. You can activate and deactivate your Cursed Seal freely, without the need for Control Cursed Seal skill checks, and you do not gain CSP for using the cursed seal, though you still suffer Constitution damage from overuse.
 
