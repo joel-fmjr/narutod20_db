@@ -18,6 +18,7 @@ PARSER_MAP = {
     'meta_chakra_feats': 'feats.services.feats_parser.FeatsParser',
     'class_based_feats': 'feats.services.feats_parser.FeatsParser',
     'item_creation_feats': 'feats.services.feats_parser.FeatsParser',
+    'clan_feats': 'feats.services.feats_parser.FeatsParser',
 }
 
 

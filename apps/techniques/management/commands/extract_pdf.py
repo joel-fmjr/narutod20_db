@@ -33,6 +33,7 @@ FEAT_PAGE_RANGES = {
     'meta_chakra_feats': (53, 56),
     'class_based_feats': (57, 58),
     'item_creation_feats': (58, 59),
+    'clan_feats': (312, 350),
 }
 
 # combine both dictionaries
