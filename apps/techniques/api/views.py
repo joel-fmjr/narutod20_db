@@ -15,7 +15,11 @@ from apps.techniques.api.serializers import (
 from apps.techniques.models import Technique
 
 
+from django.utils.decorators import method_decorator
+from django.views.decorators.cache import cache_page
+
 @technique_viewset_schema
+@method_decorator(cache_page(60 * 15), name='dispatch')
 class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
     """
     API ViewSet for Technique model with advanced filtering and ordering.
@@ -36,6 +40,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
     filterset_class = TechniqueFilter
     filter_backends = [DjangoFilterBackend, TechniqueOrderingFilter]
     ordering_fields = [
+        'id',
         'name',
         'type',
         'subtype',
