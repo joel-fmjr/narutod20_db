@@ -40,6 +40,24 @@ CSRF_TRUSTED_ORIGINS = config(
     'CSRF_TRUSTED_ORIGINS', default='https://timebeing.space', cast=Csv()
 )
 
+# Production security settings (only active when DEBUG=False)
+# These work in tandem with nginx's HTTPS/HSTS configuration.
+if not DEBUG:
+    # Tell Django the real protocol forwarded by nginx
+    SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+    # Redirect plain HTTP requests to HTTPS at Django level (belt-and-suspenders)
+    SECURE_SSL_REDIRECT = True
+    # HSTS — tell browsers to only use HTTPS for 1 year
+    SECURE_HSTS_SECONDS = 31536000
+    SECURE_HSTS_INCLUDE_SUBDOMAINS = True
+    SECURE_HSTS_PRELOAD = True
+    # Secure cookies — never sent over plain HTTP
+    SESSION_COOKIE_SECURE = True
+    CSRF_COOKIE_SECURE = True
+    SESSION_COOKIE_HTTPONLY = True
+    # Prevent MIME-type sniffing
+    SECURE_CONTENT_TYPE_NOSNIFF = True
+
 
 # Application definition
 
@@ -104,6 +122,9 @@ DATABASES = {
         # Reuse persistent connections for up to 60 s instead of opening a new
         # connection per request.  Set to 0 to disable.  (P4)
         'CONN_MAX_AGE': config('CONN_MAX_AGE', default=60, cast=int),
+        # Validate persistent connections before reuse to avoid OperationalError
+        # after network blips when CONN_MAX_AGE > 0.
+        'CONN_HEALTH_CHECKS': True,
     }
 }
 

@@ -21,6 +21,12 @@ services:
 
   redis:
     image: redis:7-alpine
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
     ports:
       - "6379:6379"
 
@@ -31,6 +37,7 @@ services:
       args:
         USER_ID: ${USER_ID:-1000}
         GROUP_ID: ${GROUP_ID:-1000}
+    restart: unless-stopped
     command: bash /app/docker-entrypoint.dev.sh
     volumes:
       # CRITICAL: Mount current directory to /app for hot-reload
@@ -41,18 +48,13 @@ services:
     ports:
       # CRITICAL: Expose port directly to host (no nginx in development)
       - "8000:8000"
-    environment:
-      - DEBUG=1
-      - LOAD_DATA_ON_STARTUP=${LOAD_DATA_ON_STARTUP:-false}
-      - POSTGRES_HOST=db
-      - REDIS_URL=redis://redis:6379/1
     env_file:
       - .env
     depends_on:
       db:
         condition: service_healthy
       redis:
-        condition: service_started
+        condition: service_healthy
 
 volumes:
   postgres_data:

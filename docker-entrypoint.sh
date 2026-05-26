@@ -25,16 +25,18 @@ echo "PostgreSQL started"
 echo "Running migrations..."
 python manage.py migrate --noinput
 
-echo "Update database..."
-python manage.py update_techniques --type all --load
+echo "Checking technique data..."
+if [ "${LOAD_DATA_ON_STARTUP:-false}" = "true" ]; then
+    echo "Loading technique data (LOAD_DATA_ON_STARTUP=true)..."
+    python manage.py update_techniques --type all --load
+else
+    echo "Skipping data load (LOAD_DATA_ON_STARTUP=false)."
+    echo "To load manually: docker-compose run --rm web python manage.py update_techniques --type all --load"
+fi
 
 echo "Collecting static files..."
 python manage.py collectstatic --noinput --clear
 
 echo "Starting Gunicorn..."
 exec gunicorn naruto_techniques.wsgi:application \
-  --bind 0.0.0.0:8000 \
-  --workers 3 \
-  --timeout 120 \
-  --access-logfile - \
-  --error-logfile -
+  --config /app/gunicorn.conf.py
