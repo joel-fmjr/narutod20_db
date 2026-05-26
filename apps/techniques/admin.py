@@ -1,3 +1,19 @@
 from django.contrib import admin
 
-# Register your models here.
+from .models import Technique
+
+
+@admin.register(Technique)
+class TechniqueAdmin(admin.ModelAdmin):
+    list_display = (
+        'name',
+        'technique_type',
+        'subtype',
+        'rank',
+        'complexity',
+        'cost',
+    )
+    list_filter = ('technique_type', 'subtype', 'complexity')
+    search_fields = ('name', 'japanese_name', 'english_name', 'description')
+    readonly_fields = ('created_at', 'updated_at')
+    ordering = ('name',)

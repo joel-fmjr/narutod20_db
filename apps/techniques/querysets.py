@@ -1,4 +1,7 @@
 from django.db import models
+from django.db.models import Case, IntegerField, When
+
+from apps.techniques.constants import COMPLEXITY_ORDER
 
 
 class TechniqueQuerySet(models.QuerySet):
@@ -9,7 +12,8 @@ class TechniqueQuerySet(models.QuerySet):
         return self.filter(subtype__iexact=subtype)
 
     def by_rank(self, rank):
-        return self.filter(rank__iexact=rank)
+        # rank is an IntegerField — use exact lookup, not iexact (B1 fix)
+        return self.filter(rank=rank)
 
     def by_complexity(self, complexity):
         return self.filter(complexity__iexact=complexity)
@@ -42,9 +46,19 @@ class TechniqueQuerySet(models.QuerySet):
         )
 
     def all_complexities(self):
+        """
+        Return distinct complexities ordered by game progression:
+        E < D < C < B < A < S < SS < Epic  (P3 fix — was alphabetical)
+        """
+        complexity_case = Case(
+            *[When(complexity=k, then=v) for k, v in COMPLEXITY_ORDER.items()],
+            default=0,
+            output_field=IntegerField(),
+        )
         return (
             self.values_list('complexity', flat=True)
             .distinct()
             .exclude(complexity='')
-            .order_by('complexity')
+            .annotate(complexity_order=complexity_case)
+            .order_by('complexity_order')
         )

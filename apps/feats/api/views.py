@@ -1,3 +1,5 @@
+from django.utils.decorators import method_decorator
+from django.views.decorators.cache import cache_page
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework import filters, viewsets
 
@@ -5,19 +7,30 @@ from apps.feats.api.serializers import FeatSerializer
 from apps.feats.models import Feat
 
 
-from django.utils.decorators import method_decorator
-from django.views.decorators.cache import cache_page
-
 @method_decorator(cache_page(60 * 15), name='dispatch')
 class FeatViewSet(viewsets.ReadOnlyModelViewSet):
-    queryset = Feat.objects.all().order_by('name')
+    """
+    API ViewSet for Feat model.
+
+    Supports:
+    - Full-text search across name, prerequisite, benefit and special (?search=)
+    - Ordering by name (?ordering=name)
+    - Pagination: 25 items per page by default (max 100 via ?page_size=)
+
+    Endpoints:
+    - GET /api/feats/ - List all feats (paginated, searchable, orderable)
+    - GET /api/feats/{id}/ - Retrieve feat by ID
+    """
+
+    queryset = Feat.objects.all()
     serializer_class = FeatSerializer
     filter_backends = [
         DjangoFilterBackend,
         filters.OrderingFilter,
         filters.SearchFilter,
     ]
-    filterset_fields = ['name', 'prerequisite', 'benefit', 'special']
+    # Q4 fix: removed filterset_fields (exact match on TextFields is almost never useful).
+    # SearchFilter already handles full-text search via ?search=.
+    search_fields = ['name', 'prerequisite', 'benefit', 'special']
     ordering_fields = ['name']
     ordering = ['name']
-    search_fields = ['name', 'prerequisite', 'benefit', 'special']

@@ -4,10 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Django web application for browsing and filtering Naruto D20 tabletop RPG techniques. The app displays 579 techniques extracted from the NarutoD20 Redux PDF with a single-page interface featuring real-time filtering, sorting, and AJAX-based detail views.
+Django REST API for browsing and filtering Naruto D20 tabletop RPG techniques. The API serves 579+ techniques extracted from the NarutoD20 Redux PDF with advanced filtering, sorting, pagination and Redis caching. A separate frontend (Vercel/React) consumes this API.
 
-**Database**: PostgreSQL (configured via python-decouple)
+**Stack**: Django 6 + Django REST Framework + PostgreSQL + Redis
 **Environment**: Docker-based development with hot-reload support
+**API Docs**: `/api/docs/` (Swagger) · `/api/redoc/` (ReDoc) · `/api/schema/` (OpenAPI JSON)
 
 ## Development Commands
 
@@ -185,19 +186,21 @@ This is accomplished using the `db_column` parameter in model field definitions.
 
 ### Data Flow
 1. **PDF Source** (`data_sources/pdf/narutod20_redux.pdf`): Source PDF with technique data
-2. **Extraction Service** (`techniques/services/pdf_extractor.py`): Extracts pages to markdown using docling
-3. **Parser Services** (`techniques/services/*_parser.py`): Parse markdown and convert to JSON
+2. **Extraction Service** (`apps/core/services/pdf_extractor.py`): Extracts pages to markdown using docling
+3. **Parser Services** (`apps/techniques/services/*_parser.py`): Parse markdown and convert to JSON
    - `fuinjutsu_parser.py`, `taijutsu_parser.py`, `ninjutsu_parser.py`, etc.
-   - Base parser class with shared parsing logic
-4. **Management Commands** (`techniques/management/commands/`):
+   - Base parser class in `apps/core/services/parsers.py` with shared parsing logic
+4. **Management Commands** (`apps/techniques/management/commands/`):
    - `extract_pdf.py`: Extract PDF pages to markdown
    - `update_techniques.py`: Parse markdown, generate JSON (with automatic reference resolution), and optionally load into database
    - `load_techniques.py`: Load JSON into Django ORM
-5. **Model** (`techniques/models.py`): Technique model with indexed fields for filtering
-6. **Views** (`techniques/views.py`):
-   - `technique_list`: Renders main page with filtered/sorted/paginated techniques
-   - `technique_detail`: JSON API endpoint for AJAX detail requests
-7. **Template** (`techniques/templates/techniques/technique_list.html`): Single-page app with split-pane UI
+5. **Model** (`apps/techniques/models.py`): Technique model with indexed fields for filtering
+6. **REST API** (`apps/techniques/api/`):
+   - `views.py`: `TechniqueViewSet` (ReadOnly) with 15-min Redis caching
+   - `serializers.py`: `TechniqueListSerializer` (lightweight) + `TechniqueSerializer` (full)
+   - `filters.py`: Advanced filtering (complexity ordering, cost numeric cast, type/subtype in)
+   - `schema.py`: OpenAPI schema decorators
+7. **External Frontend**: Separate React/Next.js app on Vercel consumes the REST API
 
 ### Referenced Techniques
 Many techniques in the source data only reference another technique (e.g., "See Godai Taigeki: Shodan Jutsu"). During JSON processing, `update_techniques` automatically:
@@ -208,17 +211,23 @@ Many techniques in the source data only reference another technique (e.g., "See 
 
 This resolution happens at the JSON level during `update_techniques`, so the JSON files contain complete stats. Use `--skip-references` to disable this behavior if needed.
 
-### Frontend Interaction
-The template uses vanilla JavaScript to fetch technique details via AJAX when a technique is clicked. Details are displayed in the right pane without page reload. The `loadTechnique(id)` function calls `/api/technique/<id>/` and populates the detail panel.
-
-### Filtering and Ordering
-View supports URL parameters:
-- `?type=<type>` - Filter by technique type
+### API Filtering and Ordering
+The REST API supports URL query parameters:
+- `?search=<name>` - Case-insensitive partial name match
+- `?type=<type>` - Filter by technique type (e.g. Ninjutsu)
+- `?type__in=Ninjutsu,Taijutsu` - Multi-value type filter (case-insensitive)
 - `?subtype=<subtype>` - Filter by subtype
-- `?rank=<letter>` - Filter by rank letter
-- `?search=<name>` - Search by technique name
-- `?order_by=<field>` - Sort field (name, type, subtype, rank, complexity)
-- `?direction=<asc|desc>` - Sort direction
+- `?rank=<n>` / `?rank_min=<n>` / `?rank_max=<n>` - Integer rank filters
+- `?complexity=<level>` - Exact complexity (E/D/C/B/A/S/SS/Epic)
+- `?complexity_min=<level>` / `?complexity_max=<level>` - Complexity range (game order)
+- `?cost=<n>` / `?cost_min=<n>` / `?cost_max=<n>` - Numeric cost filters
+- `?order_by=<field>&direction=asc|desc` - Legacy ordering format
+- `?ordering=<field>` or `?ordering=-<field>` - DRF ordering format
+- `?page=<n>&page_size=<n>` - Pagination (default 25, max 100)
+
+### Complexity Ordering
+Complexity follows game progression order: **E < D < C < B < A < S < SS < Epic**
+(not alphabetical). This is enforced in `apps/techniques/constants.py::COMPLEXITY_ORDER`.
 
 ## File Locations
 
@@ -242,29 +251,70 @@ View supports URL parameters:
   - `update_techniques.py`: Parse markdown to JSON
   - `load_techniques.py`: Load JSON into database
 
-### Django App
-- `techniques/models.py`: Technique data model
-- `techniques/views.py`: List and detail views
-- `techniques/urls.py`: URL routing for the techniques app
-- `techniques/templates/techniques/technique_list.html`: Main UI template
+### Django Apps
+- `apps/core/models.py`: `BaseModel` (created_at, updated_at)
+- `apps/core/pagination.py`: `StandardResultsSetPagination` (25 items, max 100)
+- `apps/techniques/models.py`: `Technique` model with indexed fields
+- `apps/techniques/querysets.py`: `TechniqueQuerySet` custom manager
+- `apps/techniques/constants.py`: `COMPLEXITY_ORDER` shared constant
+- `apps/techniques/admin.py`: `TechniqueAdmin` registration
+- `apps/techniques/api/views.py`: `TechniqueViewSet` (ReadOnly, cached)
+- `apps/techniques/api/serializers.py`: List + Detail serializers
+- `apps/techniques/api/filters.py`: `TechniqueFilter` + `TechniqueOrderingFilter`
+- `apps/techniques/api/schema.py`: OpenAPI schema decorators
+- `apps/feats/models.py`: `Feat` model
+- `apps/feats/api/views.py`: `FeatViewSet` (ReadOnly, cached)
 
 ### Django Configuration
-- `naruto_techniques/settings.py`: Django settings
+- `naruto_techniques/settings.py`: Django settings (DB, Redis, DRF, logging)
+- `naruto_techniques/settings_test.py`: Test settings (SQLite in-memory, DummyCache)
 - `naruto_techniques/urls.py`: Root URL configuration
+- `naruto_techniques/api_router.py`: DRF router (techniques + feats)
 - `manage.py`: Django management script
+
+### Tests
+- `apps/techniques/tests/test_models.py`: Model unit tests
+- `apps/techniques/tests/test_filters.py`: Filter logic tests (complexity, cost)
+- `apps/techniques/tests/test_api.py`: API integration tests
+- `apps/feats/tests/test_api.py`: Feats API tests
 
 ### Documentation
 - `docs/CLAUDE.md`: This file - project documentation for Claude Code
 - `REORGANIZATION_PLAN.md`: Detailed plan for project restructuring
 
+## Testing
+
+```bash
+# Run all tests locally (no Docker required — uses SQLite in-memory)
+DJANGO_SETTINGS_MODULE=naruto_techniques.settings_test \
+  .venv/bin/python manage.py test \
+    apps.techniques.tests.test_models \
+    apps.techniques.tests.test_filters \
+    apps.techniques.tests.test_api \
+    apps.feats.tests.test_api \
+    --verbosity=2
+
+# Run tests via Docker (uses PostgreSQL)
+docker-compose run --rm web python manage.py test \
+  apps.techniques.tests.test_models \
+  apps.techniques.tests.test_filters \
+  apps.techniques.tests.test_api \
+  apps.feats.tests.test_api
+```
+
 ## Database Schema
 
-The PostgreSQL database contains a single `techniques` table with these indexed fields:
-- `type` (technique_type in Python)
-- `subtype`
-- `rank`
-- `complexity`
+The PostgreSQL database contains:
 
-JSON fields store arrays (e.g., `tags`) using Django's JSONField.
+**`techniques_technique`** table — indexed fields:
+- `type` (technique_type in Python) — single + composite index
+- `subtype` — single + composite index
+- `rank` — single + composite index
+- `complexity` — single + composite index
+- Composite: `(technique_type, rank)`, `(technique_type, complexity)`
 
-**Configuration**: Database settings are managed via python-decouple in `naruto_techniques/settings.py`, allowing environment-based configuration without code changes.
+**`feats_feat`** table — `name` index
+
+JSON fields store arrays (e.g., `descriptors`) using Django's `JSONField`.
+
+**Configuration**: All settings use python-decouple for environment-based configuration (`POSTGRES_*`, `REDIS_URL`, `SECRET_KEY`, `DEBUG`, `ALLOWED_HOSTS`, `CONN_MAX_AGE`, `LOG_LEVEL`).

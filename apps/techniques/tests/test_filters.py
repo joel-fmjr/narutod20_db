@@ -1,0 +1,154 @@
+"""
+Tests for TechniqueFilter — complexity, cost and search filtering logic.
+"""
+
+from django.test import TestCase
+
+from apps.techniques.api.filters import TechniqueFilter
+from apps.techniques.models import ComplexityChoices, Technique
+from apps.techniques.tests.factories import make_technique
+
+
+def _apply_filter(data: dict):
+    """Helper: run TechniqueFilter over all techniques with the given params."""
+    qs = Technique.objects.all()
+    f = TechniqueFilter(data=data, queryset=qs)
+    return list(f.qs)
+
+
+class ComplexityMinMaxFilterTest(TestCase):
+    def setUp(self):
+        self.e = make_technique(name='T-E', complexity=ComplexityChoices.E)
+        self.d = make_technique(name='T-D', complexity=ComplexityChoices.D)
+        self.c = make_technique(name='T-C', complexity=ComplexityChoices.C)
+        self.b = make_technique(name='T-B', complexity=ComplexityChoices.B)
+        self.a = make_technique(name='T-A', complexity=ComplexityChoices.A)
+        self.s = make_technique(name='T-S', complexity=ComplexityChoices.S)
+        self.ss = make_technique(name='T-SS', complexity=ComplexityChoices.SS)
+        self.epic = make_technique(name='T-Epic', complexity=ComplexityChoices.EPIC)
+
+    # ── complexity_min ────────────────────────────────────────────────────────
+
+    def test_complexity_min_a_excludes_lower(self):
+        results = _apply_filter({'complexity_min': 'A'})
+        names = [t.name for t in results]
+        self.assertIn('T-A', names)
+        self.assertIn('T-S', names)
+        self.assertIn('T-SS', names)
+        self.assertIn('T-Epic', names)
+        self.assertNotIn('T-E', names)
+        self.assertNotIn('T-D', names)
+        self.assertNotIn('T-C', names)
+        self.assertNotIn('T-B', names)
+
+    def test_complexity_min_epic_returns_only_epic(self):
+        """B2 fix: 'epic' (lower-case) should match the 'Epic' canonical value."""
+        results = _apply_filter({'complexity_min': 'epic'})
+        names = [t.name for t in results]
+        self.assertEqual(names, ['T-Epic'])
+
+    def test_complexity_min_epic_uppercase_returns_only_epic(self):
+        """B2 fix: 'EPIC' should also match 'Epic'."""
+        results = _apply_filter({'complexity_min': 'EPIC'})
+        names = [t.name for t in results]
+        self.assertEqual(names, ['T-Epic'])
+
+    def test_complexity_min_invalid_returns_empty(self):
+        results = _apply_filter({'complexity_min': 'XYZ'})
+        self.assertEqual(results, [])
+
+    # ── complexity_max ────────────────────────────────────────────────────────
+
+    def test_complexity_max_c_excludes_higher(self):
+        results = _apply_filter({'complexity_max': 'C'})
+        names = [t.name for t in results]
+        self.assertIn('T-E', names)
+        self.assertIn('T-D', names)
+        self.assertIn('T-C', names)
+        self.assertNotIn('T-B', names)
+
+    def test_complexity_max_epic_returns_all(self):
+        """B2 fix: 'Epic' max should return all complexities."""
+        results = _apply_filter({'complexity_max': 'Epic'})
+        self.assertEqual(len(results), 8)
+
+    def test_complexity_max_ss_returns_all_except_epic(self):
+        results = _apply_filter({'complexity_max': 'SS'})
+        names = [t.name for t in results]
+        self.assertNotIn('T-Epic', names)
+        self.assertIn('T-SS', names)
+
+
+class CostFilterTest(TestCase):
+    def setUp(self):
+        self.t4 = make_technique(name='Cost-4', cost='4')
+        self.t8 = make_technique(name='Cost-8', cost='8')
+        self.t16 = make_technique(name='Cost-16', cost='16')
+        self.t_text = make_technique(name='Cost-text', cost='varies')
+
+    def test_cost_exact(self):
+        results = _apply_filter({'cost': '8'})
+        names = [t.name for t in results]
+        self.assertIn('Cost-8', names)
+        self.assertNotIn('Cost-4', names)
+        self.assertNotIn('Cost-16', names)
+        self.assertNotIn('Cost-text', names)
+
+    def test_cost_min(self):
+        results = _apply_filter({'cost_min': '8'})
+        names = [t.name for t in results]
+        self.assertIn('Cost-8', names)
+        self.assertIn('Cost-16', names)
+        self.assertNotIn('Cost-4', names)
+        self.assertNotIn('Cost-text', names)
+
+    def test_cost_max(self):
+        results = _apply_filter({'cost_max': '8'})
+        names = [t.name for t in results]
+        self.assertIn('Cost-4', names)
+        self.assertIn('Cost-8', names)
+        self.assertNotIn('Cost-16', names)
+        self.assertNotIn('Cost-text', names)
+
+    def test_cost_invalid_returns_empty(self):
+        results = _apply_filter({'cost': 'abc'})
+        self.assertEqual(results, [])
+
+
+class SearchFilterTest(TestCase):
+    def setUp(self):
+        make_technique(name='Rasengan')
+        make_technique(name='Chidori')
+        make_technique(name='Shadow Clone')
+
+    def test_search_partial_case_insensitive(self):
+        results = _apply_filter({'search': 'rasen'})
+        names = [t.name for t in results]
+        self.assertEqual(names, ['Rasengan'])
+
+    def test_search_no_results(self):
+        results = _apply_filter({'search': 'nonexistent'})
+        self.assertEqual(results, [])
+
+
+class TypeInFilterTest(TestCase):
+    """B4 fix: type__in should be case-insensitive."""
+
+    def setUp(self):
+        self.t1 = make_technique(name='Nin-1', technique_type='Ninjutsu')
+        self.t2 = make_technique(name='Tai-1', technique_type='Taijutsu')
+        self.t3 = make_technique(name='Gen-1', technique_type='Genjutsu')
+
+    def test_type_in_comma_separated(self):
+        results = _apply_filter({'type__in': 'Ninjutsu,Taijutsu'})
+        names = {t.name for t in results}
+        self.assertIn('Nin-1', names)
+        self.assertIn('Tai-1', names)
+        self.assertNotIn('Gen-1', names)
+
+    def test_type_in_case_insensitive(self):
+        """B4 fix: should match regardless of casing."""
+        results = _apply_filter({'type__in': 'ninjutsu,TAIJUTSU'})
+        names = {t.name for t in results}
+        self.assertIn('Nin-1', names)
+        self.assertIn('Tai-1', names)

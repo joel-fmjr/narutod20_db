@@ -60,8 +60,8 @@ technique_viewset_schema = extend_schema_view(
             OpenApiParameter(
                 name='complexity',
                 type=OpenApiTypes.STR,
-                description='Filter by complexity level',
-                enum=['SS', 'S', 'A', 'B', 'C', 'D', 'E'],
+                description='Filter by complexity level (game order: E < D < C < B < A < S < SS < Epic)',
+                enum=['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'Epic'],
             ),
             OpenApiParameter(
                 name='cost',
@@ -112,9 +112,10 @@ filter_options_schema = extend_schema(
                     },
                     'all_complexities': {
                         'type': 'array',
+                        'description': 'Complexities in game order: E < D < C < B < A < S < SS < Epic',
                         'items': {
                             'type': 'string',
-                            'enum': ['SS', 'S', 'A', 'B', 'C', 'D', 'E'],
+                            'enum': ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'Epic'],
                         },
                     },
                 },

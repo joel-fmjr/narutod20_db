@@ -4,25 +4,36 @@ from django_filters import rest_framework as filters
 from django_filters.filters import BaseInFilter, CharFilter
 from rest_framework.filters import OrderingFilter
 
+from apps.techniques.constants import COMPLEXITY_ORDER, normalize_complexity
 from apps.techniques.models import Technique
-
-# Complexity mapping: E < D < C < B < A < S < SS < Epic
-COMPLEXITY_ORDER = {
-    'E': 1,
-    'D': 2,
-    'C': 3,
-    'B': 4,
-    'A': 5,
-    'S': 6,
-    'SS': 7,
-    'Epic': 8,
-}
 
 
 class CharInFilter(BaseInFilter, CharFilter):
-    """Filter that accepts comma-separated values for CharFilter"""
+    """Filter that accepts comma-separated values for CharFilter (case-sensitive)."""
 
     pass
+
+
+class CharInFilterCI(CharFilter):
+    """
+    Filter that accepts comma-separated values with case-insensitive matching.
+    Replaces CharInFilter for type__in and subtype__in to be consistent with
+    the single-value iexact filters. (B4 fix)
+    """
+
+    def filter(self, qs, value):
+        if not value:
+            return qs
+        values = [v.strip() for v in value.split(',') if v.strip()]
+        if not values:
+            return qs
+        # Build OR of iexact lookups
+        from django.db.models import Q
+
+        query = Q()
+        for v in values:
+            query |= Q(**{f'{self.field_name}__iexact': v})
+        return qs.filter(query)
 
 
 class TechniqueFilter(filters.FilterSet):
@@ -32,16 +43,10 @@ class TechniqueFilter(filters.FilterSet):
     search = filters.CharFilter(method='filter_search')
 
     # Type and subtype (exact, case-insensitive)
-    type = filters.CharFilter(
-        field_name='technique_type', lookup_expr='iexact'
-    )
-    type__in = CharInFilter(
-        field_name='technique_type', lookup_expr='in'
-    )
+    type = filters.CharFilter(field_name='technique_type', lookup_expr='iexact')
+    type__in = CharInFilterCI(field_name='technique_type')  # B4 fix: was case-sensitive
     subtype = filters.CharFilter(field_name='subtype', lookup_expr='iexact')
-    subtype__in = CharInFilter(
-        field_name='subtype', lookup_expr='in'
-    )
+    subtype__in = CharInFilterCI(field_name='subtype')  # B4 fix: was case-sensitive
 
     # Rank filters (exact, min, max)
     rank = filters.NumberFilter(field_name='rank', lookup_expr='exact')
@@ -49,9 +54,7 @@ class TechniqueFilter(filters.FilterSet):
     rank_max = filters.NumberFilter(field_name='rank', lookup_expr='lte')
 
     # Complexity filters (exact, min, max) - custom logic for letter ordering
-    complexity = filters.CharFilter(
-        field_name='complexity', lookup_expr='iexact'
-    )
+    complexity = filters.CharFilter(field_name='complexity', lookup_expr='iexact')
     complexity_min = filters.CharFilter(method='filter_complexity_min')
     complexity_max = filters.CharFilter(method='filter_complexity_max')
 
@@ -73,21 +76,42 @@ class TechniqueFilter(filters.FilterSet):
             'cost',
         ]
 
+    # ── helpers ──────────────────────────────────────────────────────────────
+
+    def _annotate_cost_real(self, queryset):
+        """
+        Annotate queryset with cost_real (FloatField) for numeric cost comparisons.
+        Rows whose cost column is not a plain number get NULL.  (P2 fix — was duplicated 3×)
+        """
+        return queryset.annotate(
+            cost_real=Case(
+                When(
+                    cost__regex=r'^\d+(\.\d+)?$',
+                    then=Cast('cost', FloatField()),
+                ),
+                default=None,
+                output_field=FloatField(),
+            )
+        )
+
+    # ── filter methods ────────────────────────────────────────────────────────
+
     def filter_search(self, queryset, name, value):
         """Filter by name (substring, case-insensitive)"""
         return queryset.filter(name__icontains=value)
 
     def filter_complexity_min(self, queryset, name, value):
         """
-        Filter complexity >= min value using letter ordering
+        Filter complexity >= min value using game ordering.
         Example: complexity_min=C returns [C, B, A, S, SS, Epic]
+
+        B2 fix: handles "Epic"/"epic"/"EPIC" correctly via normalize_complexity().
         """
-        value_upper = value.upper()
-        if value_upper not in COMPLEXITY_ORDER:
+        canonical = normalize_complexity(value)
+        if canonical is None or canonical not in COMPLEXITY_ORDER:
             return queryset.none()
 
-        min_order = COMPLEXITY_ORDER[value_upper]
-        # Get all complexities >= min_order
+        min_order = COMPLEXITY_ORDER[canonical]
         valid_complexities = [
             complexity
             for complexity, order in COMPLEXITY_ORDER.items()
@@ -97,15 +121,16 @@ class TechniqueFilter(filters.FilterSet):
 
     def filter_complexity_max(self, queryset, name, value):
         """
-        Filter complexity <= max value using letter ordering
+        Filter complexity <= max value using game ordering.
         Example: complexity_max=C returns [E, D, C]
+
+        B2 fix: handles "Epic"/"epic"/"EPIC" correctly via normalize_complexity().
         """
-        value_upper = value.upper()
-        if value_upper not in COMPLEXITY_ORDER:
+        canonical = normalize_complexity(value)
+        if canonical is None or canonical not in COMPLEXITY_ORDER:
             return queryset.none()
 
-        max_order = COMPLEXITY_ORDER[value_upper]
-        # Get all complexities <= max_order
+        max_order = COMPLEXITY_ORDER[canonical]
         valid_complexities = [
             complexity
             for complexity, order in COMPLEXITY_ORDER.items()
@@ -114,62 +139,30 @@ class TechniqueFilter(filters.FilterSet):
         return queryset.filter(complexity__in=valid_complexities)
 
     def filter_cost_exact(self, queryset, name, value):
-        """
-        Filter cost by exact numeric value
-        Handles values like "16." by casting to REAL safely
-        """
+        """Filter cost by exact numeric value."""
         try:
             cost_value = float(value)
-            return queryset.annotate(
-                cost_real=Case(
-                    When(
-                        cost__regex=r'^\d+(\.\d+)?$',
-                        then=Cast('cost', FloatField()),
-                    ),
-                    default=None,
-                    output_field=FloatField(),
-                )
-            ).filter(cost_real=cost_value)
+            return self._annotate_cost_real(queryset).filter(cost_real=cost_value)
         except (ValueError, TypeError):
             return queryset.none()
 
     def filter_cost_min(self, queryset, name, value):
-        """
-        Filter cost >= min value using numeric comparison
-        Handles values like "16." by casting to REAL safely
-        """
+        """Filter cost >= min value using numeric comparison."""
         try:
             cost_value = float(value)
-            return queryset.annotate(
-                cost_real=Case(
-                    When(
-                        cost__regex=r'^\d+(\.\d+)?$',
-                        then=Cast('cost', FloatField()),
-                    ),
-                    default=None,
-                    output_field=FloatField(),
-                )
-            ).filter(cost_real__gte=cost_value)
+            return self._annotate_cost_real(queryset).filter(
+                cost_real__gte=cost_value
+            )
         except (ValueError, TypeError):
             return queryset.none()
 
     def filter_cost_max(self, queryset, name, value):
-        """
-        Filter cost <= max value using numeric comparison
-        Handles values like "16." by casting to REAL safely
-        """
+        """Filter cost <= max value using numeric comparison."""
         try:
             cost_value = float(value)
-            return queryset.annotate(
-                cost_real=Case(
-                    When(
-                        cost__regex=r'^\d+(\.\d+)?$',
-                        then=Cast('cost', FloatField()),
-                    ),
-                    default=None,
-                    output_field=FloatField(),
-                )
-            ).filter(cost_real__lte=cost_value)
+            return self._annotate_cost_real(queryset).filter(
+                cost_real__lte=cost_value
+            )
         except (ValueError, TypeError):
             return queryset.none()
 
@@ -187,7 +180,6 @@ class TechniqueOrderingFilter(OrderingFilter):
         direction = request.query_params.get('direction', 'asc')
 
         if order_by:
-            # Legacy format: ?order_by=name&direction=asc
             valid_order_fields = [
                 'name',
                 'type',
@@ -204,13 +196,11 @@ class TechniqueOrderingFilter(OrderingFilter):
             # Map 'type' to 'technique_type' for ordering
             order_field = 'technique_type' if order_by == 'type' else order_by
 
-            # Special handling for complexity ordering
             if order_by == 'complexity':
                 queryset = self._apply_complexity_ordering(queryset, direction)
             elif order_by == 'cost':
                 queryset = self._apply_cost_ordering(queryset, direction)
             else:
-                # Standard ordering
                 if direction == 'desc':
                     queryset = queryset.order_by(f'-{order_field}')
                 else:
@@ -221,7 +211,6 @@ class TechniqueOrderingFilter(OrderingFilter):
         # DRF format: ?ordering=name or ?ordering=-name
         ordering = self.get_ordering(request, queryset, view)
         if ordering:
-            # Check if complexity is in the ordering
             if 'complexity' in ordering or '-complexity' in ordering:
                 direction = 'desc' if '-complexity' in ordering else 'asc'
                 queryset = self._apply_complexity_ordering(queryset, direction)
@@ -229,7 +218,6 @@ class TechniqueOrderingFilter(OrderingFilter):
                 direction = 'desc' if '-cost' in ordering else 'asc'
                 queryset = self._apply_cost_ordering(queryset, direction)
             else:
-                # Map 'type' to 'technique_type' if needed
                 ordering = [
                     f"{'-' if o.startswith('-') else ''}technique_type"
                     if o.lstrip('-') == 'type'
@@ -242,7 +230,7 @@ class TechniqueOrderingFilter(OrderingFilter):
 
     def _apply_complexity_ordering(self, queryset, direction):
         """
-        Apply complexity ordering using Case/When annotation
+        Apply complexity ordering using Case/When annotation.
         E < D < C < B < A < S < SS < Epic
         """
         complexity_case = Case(
@@ -250,18 +238,13 @@ class TechniqueOrderingFilter(OrderingFilter):
             default=0,
             output_field=IntegerField(),
         )
-
         queryset = queryset.annotate(complexity_order=complexity_case)
-
         if direction == 'desc':
             return queryset.order_by('-complexity_order')
-        else:
-            return queryset.order_by('complexity_order')
+        return queryset.order_by('complexity_order')
 
     def _apply_cost_ordering(self, queryset, direction):
-        """
-        Apply cost ordering by casting to float safely
-        """
+        """Apply cost ordering by casting to float safely."""
         queryset = queryset.annotate(
             cost_real=Case(
                 When(
@@ -272,8 +255,6 @@ class TechniqueOrderingFilter(OrderingFilter):
                 output_field=FloatField(),
             )
         )
-
         if direction == 'desc':
             return queryset.order_by('-cost_real')
-        else:
-            return queryset.order_by('cost_real')
+        return queryset.order_by('cost_real')

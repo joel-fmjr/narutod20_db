@@ -1,0 +1,111 @@
+"""
+Tests for the Technique model: fields, properties, QuerySet methods.
+"""
+
+from django.test import TestCase
+
+from apps.techniques.models import ComplexityChoices, Technique
+from apps.techniques.tests.factories import make_technique
+
+
+class TechniqueStrTest(TestCase):
+    def test_str_returns_name(self):
+        t = make_technique(name='Rasengan')
+        self.assertEqual(str(t), 'Rasengan')
+
+
+class TechniqueMarkdownTest(TestCase):
+    """cached_property _html fields render markdown correctly (P1)."""
+
+    def test_description_html_renders_markdown(self):
+        t = make_technique(description='**bold** text')
+        self.assertIn('<strong>bold</strong>', t.description_html)
+
+    def test_empty_description_returns_empty_string(self):
+        t = make_technique(description='')
+        self.assertEqual(t.description_html, '')
+
+    def test_requirements_html_renders_markdown(self):
+        t = make_technique(requirements='_italic_')
+        self.assertIn('<em>italic</em>', t.requirements_html)
+
+    def test_cached_property_is_idempotent(self):
+        """Accessing the same property twice returns the same value."""
+        t = make_technique(description='# Title')
+        first = t.description_html
+        second = t.description_html
+        self.assertEqual(first, second)
+
+
+class TechniqueQuerySetTest(TestCase):
+    def setUp(self):
+        self.t1 = make_technique(
+            name='Katon: Gokakyu',
+            technique_type='Ninjutsu',
+            subtype='Katon',
+            rank=3,
+            complexity=ComplexityChoices.A,
+            cost='8',
+        )
+        self.t2 = make_technique(
+            name='Taijutsu Basic Strike',
+            technique_type='Taijutsu',
+            subtype='Strike',
+            rank=1,
+            complexity=ComplexityChoices.D,
+            cost='2',
+        )
+        self.t3 = make_technique(
+            name='Epic Seal',
+            technique_type='Fuinjutsu',
+            subtype='',
+            rank=10,
+            complexity=ComplexityChoices.EPIC,
+            cost='20',
+        )
+
+    # ── by_type ──────────────────────────────────────────────────────────────
+
+    def test_by_type_exact(self):
+        qs = Technique.objects.by_type('Ninjutsu')
+        self.assertIn(self.t1, qs)
+        self.assertNotIn(self.t2, qs)
+
+    def test_by_type_case_insensitive(self):
+        qs = Technique.objects.by_type('ninjutsu')
+        self.assertIn(self.t1, qs)
+
+    # ── by_rank ──────────────────────────────────────────────────────────────
+
+    def test_by_rank_returns_correct_technique(self):
+        """B1 fix: by_rank() must work on IntegerField without iexact."""
+        qs = Technique.objects.by_rank(1)
+        self.assertIn(self.t2, qs)
+        self.assertNotIn(self.t1, qs)
+
+    # ── search_name ──────────────────────────────────────────────────────────
+
+    def test_search_name_partial_match(self):
+        qs = Technique.objects.search_name('katon')
+        self.assertIn(self.t1, qs)
+        self.assertNotIn(self.t2, qs)
+
+    # ── all_types ────────────────────────────────────────────────────────────
+
+    def test_all_types_distinct_and_sorted(self):
+        types = list(Technique.objects.all_types())
+        self.assertEqual(sorted(types), types)
+        self.assertEqual(len(types), len(set(types)))
+
+    # ── all_complexities ─────────────────────────────────────────────────────
+
+    def test_all_complexities_game_order(self):
+        """P3 fix: complexities must be returned in game order, not alphabetical."""
+        complexities = list(Technique.objects.all_complexities())
+        # t2=D, t1=A, t3=Epic — game order: D < A < Epic
+        self.assertEqual(complexities, ['D', 'A', 'Epic'])
+
+    def test_all_complexities_excludes_blank(self):
+        make_technique(name='No Complexity', complexity='')
+        complexities = list(Technique.objects.all_complexities())
+        self.assertNotIn('', complexities)

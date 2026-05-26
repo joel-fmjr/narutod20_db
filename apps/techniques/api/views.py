@@ -1,3 +1,5 @@
+from django.utils.decorators import method_decorator
+from django.views.decorators.cache import cache_page
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework import viewsets
 from rest_framework.decorators import action
@@ -15,9 +17,6 @@ from apps.techniques.api.serializers import (
 from apps.techniques.models import Technique
 
 
-from django.utils.decorators import method_decorator
-from django.views.decorators.cache import cache_page
-
 @technique_viewset_schema
 @method_decorator(cache_page(60 * 15), name='dispatch')
 class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
@@ -27,7 +26,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
     Supports:
     - Filtering: name search, type, subtype, rank, complexity, cost
     - Ordering: name, type, subtype, rank, complexity, cost, learn_dc
-    - Pagination: 100 items per page
+    - Pagination: 25 items per page by default (max 100 via ?page_size=)
 
     Endpoints:
     - GET /api/techniques/ - List all techniques (paginated, filterable, orderable)
@@ -52,7 +51,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
     ordering = ['name']
 
     def get_serializer_class(self):
-        """Use lightweight serializer for list view, full serializer for detail view"""
+        """Use lightweight serializer for list view, full serializer for detail view."""
         if self.action == 'list':
             return TechniqueListSerializer
         return TechniqueSerializer
@@ -67,7 +66,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
         - all_types: List of unique technique types
         - all_subtypes: List of unique subtypes
         - all_ranks: List of unique ranks
-        - all_complexities: List of unique complexities
+        - all_complexities: List of unique complexities in game order (E → Epic)
 
         Example: GET /api/techniques/filter_options/
         """

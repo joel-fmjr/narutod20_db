@@ -1,0 +1,88 @@
+"""
+Integration tests for the Feats REST API endpoints.
+"""
+
+from django.test import TestCase
+from rest_framework import status
+from rest_framework.test import APIClient
+
+from apps.feats.models import Feat
+
+
+def make_feat(**kwargs) -> Feat:
+    defaults = {
+        'name': 'Test Feat',
+        'prerequisite': 'None',
+        'benefit': 'You gain a bonus.',
+        'special': '',
+    }
+    defaults.update(kwargs)
+    return Feat.objects.create(**defaults)
+
+
+class FeatListAPITest(TestCase):
+    def setUp(self):
+        self.client = APIClient()
+        self.f1 = make_feat(name='Great Fortitude', benefit='Gain +2 Fort.')
+        self.f2 = make_feat(name='Lightning Reflexes', benefit='Gain +2 Reflex.')
+
+    def test_list_returns_200(self):
+        response = self.client.get('/api/feats/')
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+
+    def test_list_is_paginated(self):
+        response = self.client.get('/api/feats/')
+        data = response.json()
+        self.assertIn('results', data)
+        self.assertIn('count', data)
+
+    def test_search_by_name(self):
+        response = self.client.get('/api/feats/?search=fortitude')
+        names = [f['name'] for f in response.json()['results']]
+        self.assertIn('Great Fortitude', names)
+        self.assertNotIn('Lightning Reflexes', names)
+
+    def test_search_in_benefit(self):
+        """SearchFilter should look in benefit field as well."""
+        response = self.client.get('/api/feats/?search=Reflex')
+        names = [f['name'] for f in response.json()['results']]
+        self.assertIn('Lightning Reflexes', names)
+
+
+class FeatDetailAPITest(TestCase):
+    def setUp(self):
+        self.client = APIClient()
+        self.feat = make_feat(
+            name='Iron Will',
+            prerequisite='None',
+            benefit='You gain +2 on Will saves.',
+        )
+
+    def test_detail_returns_200(self):
+        response = self.client.get(f'/api/feats/{self.feat.id}/')
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+
+    def test_detail_fields(self):
+        response = self.client.get(f'/api/feats/{self.feat.id}/')
+        data = response.json()
+        self.assertIn('name', data)
+        self.assertIn('prerequisite', data)
+        self.assertIn('benefit', data)
+        self.assertIn('special', data)
+
+    def test_detail_not_found(self):
+        response = self.client.get('/api/feats/999999/')
+        self.assertEqual(response.status_code, status.HTTP_404_NOT_FOUND)
+
+
+class FeatModelTest(TestCase):
+    """B3 regression: TextField fields should not be NULL in the database."""
+
+    def test_blank_fields_default_to_empty_string(self):
+        feat = Feat.objects.create(name='Minimal Feat')
+        self.assertIsNotNone(feat.prerequisite)
+        self.assertIsNotNone(feat.benefit)
+        self.assertIsNotNone(feat.special)
+        self.assertEqual(feat.prerequisite, '')
+        self.assertEqual(feat.benefit, '')
+        self.assertEqual(feat.special, '')
