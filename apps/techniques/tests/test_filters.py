@@ -152,3 +152,59 @@ class TypeInFilterTest(TestCase):
         names = {t.name for t in results}
         self.assertIn('Nin-1', names)
         self.assertIn('Tai-1', names)
+
+
+class HasMasteryFilterTest(TestCase):
+    """has_mastery filter: true returns techniques with mastery, false without."""
+
+    def setUp(self):
+        self.with_mastery = make_technique(
+            name='With-Mastery', mastery='Deals extra damage.'
+        )
+        self.without_mastery = make_technique(name='No-Mastery', mastery='')
+
+    def test_has_mastery_true_returns_only_filled(self):
+        results = _apply_filter({'has_mastery': 'true'})
+        names = {t.name for t in results}
+        self.assertIn('With-Mastery', names)
+        self.assertNotIn('No-Mastery', names)
+
+    def test_has_mastery_false_returns_only_empty(self):
+        results = _apply_filter({'has_mastery': 'false'})
+        names = {t.name for t in results}
+        self.assertIn('No-Mastery', names)
+        self.assertNotIn('With-Mastery', names)
+
+    def test_has_mastery_unset_returns_all(self):
+        results = _apply_filter({})
+        names = {t.name for t in results}
+        self.assertIn('With-Mastery', names)
+        self.assertIn('No-Mastery', names)
+
+
+class HasEmpowerFilterTest(TestCase):
+    """has_empower filter: true returns techniques with empower, false without."""
+
+    def setUp(self):
+        self.with_empower = make_technique(
+            name='With-Empower', empower='Increases range by 10 ft.'
+        )
+        self.without_empower = make_technique(name='No-Empower', empower='')
+
+    def test_has_empower_true_returns_only_filled(self):
+        results = _apply_filter({'has_empower': 'true'})
+        names = {t.name for t in results}
+        self.assertIn('With-Empower', names)
+        self.assertNotIn('No-Empower', names)
+
+    def test_has_empower_false_returns_only_empty(self):
+        results = _apply_filter({'has_empower': 'false'})
+        names = {t.name for t in results}
+        self.assertIn('No-Empower', names)
+        self.assertNotIn('With-Empower', names)
+
+    def test_has_empower_unset_returns_all(self):
+        results = _apply_filter({})
+        names = {t.name for t in results}
+        self.assertIn('With-Empower', names)
+        self.assertIn('No-Empower', names)

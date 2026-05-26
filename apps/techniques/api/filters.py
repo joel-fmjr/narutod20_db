@@ -63,6 +63,10 @@ class TechniqueFilter(filters.FilterSet):
     cost_min = filters.CharFilter(method='filter_cost_min')
     cost_max = filters.CharFilter(method='filter_cost_max')
 
+    # Presence filters - check if field has content (true) or is empty (false)
+    has_mastery = filters.BooleanFilter(method='filter_has_mastery')
+    has_empower = filters.BooleanFilter(method='filter_has_empower')
+
     class Meta:
         model = Technique
         fields = [
@@ -74,6 +78,8 @@ class TechniqueFilter(filters.FilterSet):
             'rank',
             'complexity',
             'cost',
+            'has_mastery',
+            'has_empower',
         ]
 
     # ── helpers ──────────────────────────────────────────────────────────────
@@ -165,6 +171,26 @@ class TechniqueFilter(filters.FilterSet):
             )
         except (ValueError, TypeError):
             return queryset.none()
+
+    def filter_has_mastery(self, queryset, name, value):
+        """
+        Filter by mastery field presence.
+        has_mastery=true  → techniques with mastery content
+        has_mastery=false → techniques without mastery content
+        """
+        if value:
+            return queryset.exclude(mastery='')
+        return queryset.filter(mastery='')
+
+    def filter_has_empower(self, queryset, name, value):
+        """
+        Filter by empower field presence.
+        has_empower=true  → techniques with empower content
+        has_empower=false → techniques without empower content
+        """
+        if value:
+            return queryset.exclude(empower='')
+        return queryset.filter(empower='')
 
 
 class TechniqueOrderingFilter(OrderingFilter):
