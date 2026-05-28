@@ -1,6 +1,6 @@
 ## ADVANCED TWO-WEAPON DEFENSE
 
-Prerequisite: Improved Two-Weapon Defense, TwoWeapon Defense, Two-Weapon Fighting.
+Prerequisite: Improved Two-Weapon Defense, Two-Weapon Defense, Two-Weapon Fighting.
 
 Benefit: As Two-Weapon Defense, but the bonus increases to +3, or +6 when fighting defensively or using the total defense action.
 
