@@ -111,6 +111,16 @@ class FeatPrerequisiteFilterAPITest(TestCase):
         self.assertIn('Cleave', names)
         self.assertNotIn('Improved Trip', names)
 
+    def test_filter_by_required_feat_ids_in(self):
+        names = self._names_for(
+            'required_feat_id__in='
+            f'{self.power_attack.id},{self.combat_expertise.id}'
+        )
+
+        self.assertIn('Cleave', names)
+        self.assertIn('Improved Trip', names)
+        self.assertNotIn('Dual Ability', names)
+
     def test_filter_by_required_feat_name_case_insensitive(self):
         names = self._names_for('required_feat_name=power attack')
 
@@ -125,8 +135,26 @@ class FeatPrerequisiteFilterAPITest(TestCase):
         self.assertIn('Mixed Requirement', names)
         self.assertNotIn('Dual Ability', names)
 
+    def test_filter_by_requirement_types_in(self):
+        names = self._names_for(
+            'requirement_type__in=ability_score,skill_rank'
+        )
+
+        self.assertIn('Cleave', names)
+        self.assertIn('Improved Trip', names)
+        self.assertIn('Mixed Requirement', names)
+        self.assertIn('Dual Ability', names)
+
     def test_filter_by_requirement_name_case_insensitive(self):
         names = self._names_for('requirement_name=strength')
+
+        self.assertIn('Cleave', names)
+        self.assertIn('Mixed Requirement', names)
+        self.assertIn('Dual Ability', names)
+        self.assertNotIn('Improved Trip', names)
+
+    def test_filter_by_requirement_names_in_case_insensitive(self):
+        names = self._names_for('requirement_name__in=strength,DEXTERITY')
 
         self.assertIn('Cleave', names)
         self.assertIn('Mixed Requirement', names)
@@ -154,6 +182,18 @@ class FeatPrerequisiteFilterAPITest(TestCase):
         self.assertIn('Cleave', names)
         self.assertIn('Dual Ability', names)
         self.assertIn('Improved Trip', names)
+        self.assertNotIn('Mixed Requirement', names)
+
+    def test_combined_requirement_in_filters_match_same_requirement(self):
+        names = self._names_for(
+            'requirement_type__in=ability_score,skill_rank'
+            '&requirement_name__in=strength,dexterity'
+            '&requirement_value=13'
+        )
+
+        self.assertIn('Cleave', names)
+        self.assertIn('Dual Ability', names)
+        self.assertNotIn('Improved Trip', names)
         self.assertNotIn('Mixed Requirement', names)
 
     def test_filter_results_are_distinct(self):
