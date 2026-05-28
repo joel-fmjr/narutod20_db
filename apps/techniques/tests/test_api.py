@@ -154,18 +154,21 @@ class FilterOptionsAPITest(TestCase):
             technique_type='Ninjutsu',
             complexity=ComplexityChoices.A,
             rank=1,
+            components=['C', 'E'],
         )
         make_technique(
             name='T2',
             technique_type='Taijutsu',
             complexity=ComplexityChoices.E,
             rank=3,
+            components=['C', 'F', 'H'],
         )
         make_technique(
             name='T3',
             technique_type='Ninjutsu',
             complexity=ComplexityChoices.EPIC,
             rank=2,
+            components=['Mas'],
         )
 
     def test_filter_options_returns_200(self):
@@ -181,10 +184,26 @@ class FilterOptionsAPITest(TestCase):
         self.assertIn('all_complexities', data)
         self.assertIn('all_components', data)
 
-    def test_filter_options_components_sorted(self):
+    def test_filter_options_components_are_individual_codes(self):
         response = self.client.get('/api/techniques/filter_options/')
         components = response.json()['all_components']
+        # Must return individual codes, not combinations
+        for c in components:
+            self.assertNotIn(',', c)
         self.assertEqual(components, sorted(components))
+
+    def test_filter_by_component(self):
+        from django.db import connection
+        if connection.vendor != 'postgresql':
+            self.skipTest('JSONField __contains requires PostgreSQL')
+        response = self.client.get('/api/techniques/?components=C')
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+        results = response.json()['results']
+        # T1 and T2 have C; T3 (Mas only) should be excluded
+        names = {r['name'] for r in results}
+        self.assertIn('T1', names)
+        self.assertIn('T2', names)
+        self.assertNotIn('T3', names)
 
     def test_filter_options_complexities_game_order(self):
         """P3 regression: all_complexities must be in game order, not alphabetical."""

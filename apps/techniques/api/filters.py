@@ -67,6 +67,9 @@ class TechniqueFilter(filters.FilterSet):
     has_mastery = filters.BooleanFilter(method='filter_has_mastery')
     has_empower = filters.BooleanFilter(method='filter_has_empower')
 
+    # Component filter - match techniques that include a given component code
+    components = filters.CharFilter(method='filter_components')
+
     class Meta:
         model = Technique
         fields = [
@@ -80,6 +83,7 @@ class TechniqueFilter(filters.FilterSet):
             'cost',
             'has_mastery',
             'has_empower',
+            'components',
         ]
 
     # ── helpers ──────────────────────────────────────────────────────────────
@@ -171,6 +175,13 @@ class TechniqueFilter(filters.FilterSet):
             )
         except (ValueError, TypeError):
             return queryset.none()
+
+    def filter_components(self, queryset, name, value):
+        from django.db.models import Q
+        return queryset.filter(
+            Q(components__contains=[value]) |
+            Q(components__contains=[f'{value} *'])
+        )
 
     def filter_has_mastery(self, queryset, name, value):
         """

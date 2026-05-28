@@ -46,12 +46,16 @@ class TechniqueQuerySet(models.QuerySet):
         )
 
     def all_components(self):
-        return (
-            self.values_list('components', flat=True)
-            .distinct()
-            .exclude(components='')
-            .order_by('components')
-        )
+        all_vals = self.exclude(components=[]).values_list('components', flat=True)
+        seen = set()
+        result = []
+        for combo in all_vals:
+            for comp in (combo or []):
+                clean = comp.strip().rstrip('*').strip()
+                if clean and clean not in seen:
+                    seen.add(clean)
+                    result.append(clean)
+        return sorted(result)
 
     def all_complexities(self):
         """

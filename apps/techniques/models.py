@@ -41,7 +41,7 @@ class Technique(BaseModel):
     perform_requirement = models.IntegerField(default=0)
     perform_dc = models.IntegerField(default=0)
     time = models.CharField(max_length=100, blank=True)
-    components = models.CharField(max_length=100, blank=True)
+    components = models.JSONField(default=list, blank=True)
     range_value = models.CharField(
         max_length=100, blank=True, db_column='range'
     )

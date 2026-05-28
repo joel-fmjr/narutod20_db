@@ -91,7 +91,11 @@ class Command(BaseCommand):
                                 tech_data.get('perform_dc'), 0
                             ),
                             'time': tech_data.get('time', ''),
-                            'components': tech_data.get('components', ''),
+                            'components': (
+                                tech_data['components']
+                                if isinstance(tech_data.get('components'), list)
+                                else [c.strip() for c in (tech_data.get('components') or '').split(',') if c.strip()]
+                            ),
                             'range_value': tech_data.get('range', ''),
                             'target': tech_data.get('target', ''),
                             'area': tech_data.get('area', ''),
