@@ -31,6 +31,6 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
     ]
     # Q4 fix: removed filterset_fields (exact match on TextFields is almost never useful).
     # SearchFilter already handles full-text search via ?search=.
-    search_fields = ['name', 'prerequisite', 'benefit', 'special']
+    search_fields = ['name', 'prerequisite', 'benefit', 'special', 'normal']
     ordering_fields = ['name']
     ordering = ['name']

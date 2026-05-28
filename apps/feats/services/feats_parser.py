@@ -62,6 +62,12 @@ class FeatsParser(SimpleDataParser):
                 current_field = 'special'
                 current_content = [line[len('Special:') :].strip()]
                 blank_line_count = 0
+            elif line.startswith('Normal:'):
+                # Save previous field if any
+                self._save_field(feat_data, current_field, current_content)
+                current_field = 'normal'
+                current_content = [line[len('Normal:') :].strip()]
+                blank_line_count = 0
             elif line.startswith('##'):
                 # Next feat header, stop
                 break
@@ -84,6 +90,7 @@ class FeatsParser(SimpleDataParser):
         feat_data.setdefault('prerequisite', '')
         feat_data.setdefault('benefit', '')
         feat_data.setdefault('special', '')
+        feat_data.setdefault('normal', '')
 
         return feat_data
 
@@ -123,4 +130,5 @@ class FeatsParser(SimpleDataParser):
             'prerequisite': parsed_data.get('prerequisite', ''),
             'benefit': parsed_data.get('benefit', ''),
             'special': parsed_data.get('special', ''),
+            'normal': parsed_data.get('normal', ''),
         }

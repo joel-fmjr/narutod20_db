@@ -12,4 +12,5 @@ class FeatSerializer(serializers.ModelSerializer):
             'prerequisite',
             'benefit',
             'special',
+            'normal',
         ]

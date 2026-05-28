@@ -15,6 +15,7 @@ def make_feat(**kwargs) -> Feat:
         'prerequisite': 'None',
         'benefit': 'You gain a bonus.',
         'special': '',
+        'normal': '',
     }
     defaults.update(kwargs)
     return Feat.objects.create(**defaults)
@@ -24,7 +25,9 @@ class FeatListAPITest(TestCase):
     def setUp(self):
         self.client = APIClient()
         self.f1 = make_feat(name='Great Fortitude', benefit='Gain +2 Fort.')
-        self.f2 = make_feat(name='Lightning Reflexes', benefit='Gain +2 Reflex.')
+        self.f2 = make_feat(
+            name='Lightning Reflexes', benefit='Gain +2 Reflex.'
+        )
 
     def test_list_returns_200(self):
         response = self.client.get('/api/feats/')
@@ -48,6 +51,16 @@ class FeatListAPITest(TestCase):
         names = [f['name'] for f in response.json()['results']]
         self.assertIn('Lightning Reflexes', names)
 
+    def test_search_in_normal(self):
+        """SearchFilter should look in normal field as well."""
+        make_feat(
+            name='Quick Reload',
+            normal='Reloading a firearm is usually a move action.',
+        )
+        response = self.client.get('/api/feats/?search=Reloading')
+        names = [f['name'] for f in response.json()['results']]
+        self.assertIn('Quick Reload', names)
+
 
 class FeatDetailAPITest(TestCase):
     def setUp(self):
@@ -69,6 +82,7 @@ class FeatDetailAPITest(TestCase):
         self.assertIn('prerequisite', data)
         self.assertIn('benefit', data)
         self.assertIn('special', data)
+        self.assertIn('normal', data)
 
     def test_detail_not_found(self):
         response = self.client.get('/api/feats/999999/')
@@ -83,6 +97,8 @@ class FeatModelTest(TestCase):
         self.assertIsNotNone(feat.prerequisite)
         self.assertIsNotNone(feat.benefit)
         self.assertIsNotNone(feat.special)
+        self.assertIsNotNone(feat.normal)
         self.assertEqual(feat.prerequisite, '')
         self.assertEqual(feat.benefit, '')
         self.assertEqual(feat.special, '')
+        self.assertEqual(feat.normal, '')

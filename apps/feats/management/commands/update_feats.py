@@ -19,6 +19,7 @@ PARSER_MAP = {
     'class_based_feats': 'feats.services.feats_parser.FeatsParser',
     'item_creation_feats': 'feats.services.feats_parser.FeatsParser',
     'clan_feats': 'feats.services.feats_parser.FeatsParser',
+    'd20_modern': 'feats.services.feats_parser.FeatsParser',
 }
 
 
@@ -84,8 +85,12 @@ class Command(BaseCommand):
         parser = FeatsParser()
 
         # Define paths
-        input_file = os.path.join('data_sources/extracted/feats', f'{feat_type}.md')
-        output_file = os.path.join('data_sources/json/feats', f'{feat_type}.json')
+        input_file = os.path.join(
+            'data_sources/extracted/feats', f'{feat_type}.md'
+        )
+        output_file = os.path.join(
+            'data_sources/json/feats', f'{feat_type}.json'
+        )
 
         # Check input file exists
         if not os.path.exists(input_file):

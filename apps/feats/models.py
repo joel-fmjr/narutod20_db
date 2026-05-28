@@ -10,6 +10,7 @@ class Feat(BaseModel):
     prerequisite = models.TextField(blank=True, default='')
     benefit = models.TextField(blank=True, default='')
     special = models.TextField(blank=True, default='')
+    normal = models.TextField(blank=True, default='')
 
     class Meta:
         ordering = ['name']
