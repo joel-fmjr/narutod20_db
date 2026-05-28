@@ -72,6 +72,12 @@ Prerequisite: Can only be taken at first level.
 
 Benefit: You are granted the Moujuu Aishou (p349) template.
 
+## MUTATION
+
+Prerequisite: Monstrous human only, can only be taken at 1st level.
+
+Benefit: You gain an additional deformity.
+
 ## SKILLED
 
 Prerequisite: Can only be taken at first level.

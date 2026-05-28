@@ -46,6 +46,16 @@ Benefit: You get a 'Licensed' license in your Ninja village, a +1 Wealth bonus a
 
 Gaining this feat does not grant you the Genin title, and getting the title does not grant you this feat.
 
+## HEROIC SURGE
+
+Prerequisite: Heroic character only.
+
+Benefit: The character gains a quickened move or attack action during his turn. The character may use Heroic Surge once per day at 1st level, twice per day at 5th level, three times per day at 9th level, four times per day at 13th level, and five times per day at 17th level.
+
+The character can only gain one quickened action per round, no matter what type (see Basic Game Mechanics for rules on Quickened Actions).
+
+Special: This feat replaces the standard d20 Modern version of the feat of the same name.
+
 ## IMPROVED CHAKRA POOL
 
 Benefit: Your Chakra Pool increases by 3, and your Chakra Reserves increase by 1.
@@ -115,3 +125,9 @@ Benefit: When Averting One's Eyes (D20 Modern, p227, Gaze (Su)) to defend agains
 ## TALENTED SHINOBI
 
 Benefit: Gain (5 + your Intelligence modifier) skill points (minimum 4). Spend these points only on class skills and/or the following: Balance, Chakra Control, Concentration, Craft (calligraphy, chemical, mechanical), Fuinjutsu, Genjutsu, Hide, Jump, Knowledge (ninja lore, tactics), Listen, Move Silently, Ninjutsu, Search, Sign Language, Sleight of Hand, Spot, Survival, Taijutsu and Tumble.
+
+## UNBALANCE OPPONENT
+
+Prerequisite: Dex 15, Combat Throw, Defensive Martial Arts, base attack bonus +6.
+
+Benefit: You can designate an opponent no more than one size category larger than you as a free action. That opponent doesn't get to add its Strength modifier to attack rolls when targeting you with a melee attack, but the opponent's Strength modifier applies to damage as usual. If the opponent has a Strength penalty, it still takes this penalty. An opponent is always aware that it is the target of this feat after it makes an attack against you.
