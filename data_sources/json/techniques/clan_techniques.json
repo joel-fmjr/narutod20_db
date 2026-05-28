@@ -495,7 +495,7 @@
     "perform": 3,
     "perform_dc": 15,
     "time": "Attack action",
-    "components": "M,S",
+    "components": "M, S",
     "range": "Medium (20 ft. + 10 ft./2 levels)",
     "target": "One creature per projectile",
     "effect": "",

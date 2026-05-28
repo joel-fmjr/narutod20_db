@@ -146,7 +146,7 @@ Expendable Components - One kumonosu per web.
 
 Ninjutsu (Requires Gumokeitou (a)) [Gumoshin Clan Hijutsu]
 
-Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: M,S; Range: Medium; Target: One creature per projectile; Duration: Instant; Cost: 2 per projectile
+Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: M, S; Range: Medium; Target: One creature per projectile; Duration: Instant; Cost: 2 per projectile
 
 You create projectiles of hardened, golden spider silk, up to 1 per 2 levels. Each projectile is immediately fired, requiring a ranged attack roll. The projectiles have a critical of (19-20, x2) and deal 1d4+1 piercing damage.
 

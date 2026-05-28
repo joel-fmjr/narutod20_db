@@ -525,7 +525,7 @@ Material Focus - Your sword.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: E, F, Mas Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 3
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: E, F, Mas, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 3
 
 Make a single attack with your held weapon. If the attack hits, it deals 1d6 bonus damage. A Samurai with at least 6 class levels may substitute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Kenjutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
 
@@ -561,7 +561,7 @@ Taijutsu (Strike; Requires Supreme Path (Kenjutsu) (a)) [Armed]
 
 Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC
 
-26); Time: Attack action; Components: F, Mas Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 10
+26); Time: Attack action; Components: F, Mas, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 10
 
 Make one attack per 5 levels (maximum 4), each at your highest attack bonus. Each attack deals half your normal weapon damage on hit, as well as 2 temporary Strength damage, but they cannot score critical hits, nor can you apply sneak attack damage to them. The Strength damage is cumulative from multiple hits, but not from multiple uses of this technique against the same target.
 
@@ -813,7 +813,7 @@ Material Focus - A greatbow and one arrow.
 
 Taijutsu (Strike; Requires Supreme Path (Kyujutsu) (a)) [Armed]
 
-Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: F, Mas Mob;
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: F, Mas, Mob;
 
 Range: Projectile Weapon; Target: One creature; Duration: Instant; Cost: 10
 
@@ -1219,7 +1219,7 @@ Material Focus - A held polearm (spear, naginata, etc).
 
 Taijutsu (Strike; Requires Supreme Path (Soujutsu) (a)) [Armed]
 
-Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: F, Mas Mob Range: Melee attack; Target: One creature; Duration: Instant; Cost: 10
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: F, Mas, Mob; Range: Melee attack; Target: One creature; Duration: Instant; Cost: 10
 
 Make one attack per 4 levels (maximum 5), each at your highest attack bonus. Each attack deals half your normal weapon damage on hit, but they cannot score critical hits, nor can you apply sneak attack damage to them. For the next three rounds, you deal 1 damage to the target at the start of your turn for each of these attacks that hit.
 
@@ -1235,7 +1235,7 @@ Material Focus - A polearm or quarterstaff.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 11 (S); Learn DC: 27, 5 successes; Perform: 15 (DC 31); Time: Full-round action; Components: F, Mob Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 10
+Rank: 11 (S); Learn DC: 27, 5 successes; Perform: 15 (DC 31); Time: Full-round action; Components: F, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 10
 
 You make a single attack against the target. On hit, the attack deals double damage, and the target must save or fall to -1 HP and start dying. This technique cannot be used more than once per day.
 
@@ -1257,7 +1257,7 @@ Material Focus - A polearm or quarterstaff.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: E, F, Mob Range: Projectile weapon; Target: One creature; Duration: Instant; Cost: 3
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: E, F, Mob; Range: Projectile weapon; Target: One creature; Duration: Instant; Cost: 3
 
 Make a single attack with your held projectile weapon. If the attack hits, it deals 1d6 bonus damage. A Samurai with at least 6 class levels may substitute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Soujutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
 
@@ -1354,7 +1354,7 @@ You strike with a powerful blow to the head. The target must be your size catego
 
 Taijutsu (Strike; Requires Base Attack Bonus +6, Todome (2) and Taijutsu: Yama-uchi (1)) [Combination, Kick]
 
-Rank: 4 (C); Learn DC: 22, 1 successes; Perform: 5 (DC 17); Time: Full-round action; Components: Mob Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 3
+Rank: 4 (C); Learn DC: 22, 1 successes; Perform: 5 (DC 17); Time: Full-round action; Components: Mob; Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 3
 
 You strike with a powerful blow to the head, following it up with a potent finisher. Make an unarmed attack that functions as Taijutsu: Yama-uchi. If the attack hits and the target fails its save, you may make a second attack at a -5 penalty, which functions as Todome.
 
@@ -1416,7 +1416,7 @@ You gain a +2 bonus to Balance and Tumble checks, and can make 1 additional atta
 
 Taijutsu (Strike; Requires Supreme Path (Tsuijutsu) (a)) [Armed]
 
-Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: F, Mas Mob; Range: Melee attack; Target: One creature; Duration: Instant; Cost: 10
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: F, Mas, Mob; Range: Melee attack; Target: One creature; Duration: Instant; Cost: 10
 
 Make a single attack against the target, which gains a +4 bonus to its critical threat range. If the attack hits, it deals normal damage which ignores all hardness and
 
@@ -1434,7 +1434,7 @@ Material Focus - An axe, mace, hammer or club of your size category or larger.
 
 Taijutsu (Strike) [Armed]
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: E, F, Mob Range: Melee attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 2
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: E, F, Mob; Range: Melee attack; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 2
 
 Make a single attack with your held weapon. If the attack hits, it deals normal damage, and the target is stunned for 1 round (Fortitude negates). A Samurai with at least 2 class levels may substitute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Soujutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
 
