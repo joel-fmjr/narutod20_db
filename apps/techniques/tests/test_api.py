@@ -179,6 +179,12 @@ class FilterOptionsAPITest(TestCase):
         self.assertIn('all_subtypes', data)
         self.assertIn('all_ranks', data)
         self.assertIn('all_complexities', data)
+        self.assertIn('all_components', data)
+
+    def test_filter_options_components_sorted(self):
+        response = self.client.get('/api/techniques/filter_options/')
+        components = response.json()['all_components']
+        self.assertEqual(components, sorted(components))
 
     def test_filter_options_complexities_game_order(self):
         """P3 regression: all_complexities must be in game order, not alphabetical."""

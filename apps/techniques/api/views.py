@@ -76,5 +76,6 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
                 'all_subtypes': list(Technique.objects.all_subtypes()),
                 'all_ranks': list(Technique.objects.all_ranks()),
                 'all_complexities': list(Technique.objects.all_complexities()),
+                'all_components': list(Technique.objects.all_components()),
             }
         )

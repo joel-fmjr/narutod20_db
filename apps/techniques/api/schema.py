@@ -90,7 +90,7 @@ filter_options_schema = extend_schema(
     summary='Get filter options',
     description=(
         'Returns all available filter options for building '
-        'dynamic filter dropdowns.'
+        'dynamic filter dropdowns (types, subtypes, ranks, complexities, components).'
     ),
     responses={
         200: OpenApiResponse(
@@ -117,6 +117,10 @@ filter_options_schema = extend_schema(
                             'type': 'string',
                             'enum': ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'Epic'],
                         },
+                    },
+                    'all_components': {
+                        'type': 'array',
+                        'items': {'type': 'string'},
                     },
                 },
             },

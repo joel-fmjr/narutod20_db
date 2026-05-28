@@ -45,6 +45,14 @@ class TechniqueQuerySet(models.QuerySet):
             .order_by('rank')
         )
 
+    def all_components(self):
+        return (
+            self.values_list('components', flat=True)
+            .distinct()
+            .exclude(components='')
+            .order_by('components')
+        )
+
     def all_complexities(self):
         """
         Return distinct complexities ordered by game progression:
