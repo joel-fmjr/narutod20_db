@@ -90,6 +90,12 @@ docker-compose run --rm web extract_pdf --all
 # Update techniques (parse and convert)
 docker-compose run --rm web update_techniques --type all --load
 
+# Update feats (parse markdown to JSON)
+docker-compose run --rm web update_feats --type all
+
+# Load all feats (also rebuilds structured prerequisites)
+docker-compose run --rm web load_feats --all
+
 # Access container shell
 docker-compose run --rm web bash
 
@@ -170,6 +176,17 @@ The data pipeline uses a multi-stage architecture with management commands:
 
 **Note**: Reference resolution happens during step 2 (update_techniques), not during database loading. The JSON files contain complete stats after processing.
 
+#### Feats Pipeline
+```bash
+# Parse feat markdown to JSON (types: general_feats, weaponry_feats, d20_modern, etc.)
+.venv/bin/python manage.py update_feats --type general_feats
+.venv/bin/python manage.py update_feats --type all
+
+# Load feat JSON into database (also rebuilds structured prerequisites)
+.venv/bin/python manage.py load_feats feats.json
+.venv/bin/python manage.py load_feats --all
+```
+
 ## Architecture
 
 ### Model Field Name Conflicts
@@ -235,9 +252,11 @@ Complexity follows game progression order: **E < D < C < B < A < S < SS < Epic**
 - `data_sources/pdf/`: Source PDF files
   - `narutod20_redux.pdf`: NarutoD20 Redux PDF
 - `data_sources/extracted/`: Extracted markdown (intermediate)
-  - `fuinjutsu.md`, `taijutsu.md`, `ninjutsu.md`, etc.
+  - `techniques/`: `fuinjutsu.md`, `taijutsu.md`, `ninjutsu.md`, etc.
+  - `feats/`: `general_feats.md`, `weaponry_feats.md`, `d20_modern.md`, etc.
 - `data_sources/json/`: Processed JSON (final for import)
-  - `fuinjutsu.json`, `taijutsu.json`, `ninjutsu.json`, etc.
+  - `techniques/`: `fuinjutsu.json`, `taijutsu.json`, `ninjutsu.json`, etc.
+  - `feats/`: `general_feats.json`, `weaponry_feats.json`, `d20_modern.json`, etc.
 
 ### Service Layer
 - `techniques/services/`: Business logic for data processing
@@ -262,7 +281,12 @@ Complexity follows game progression order: **E < D < C < B < A < S < SS < Epic**
 - `apps/techniques/api/serializers.py`: List + Detail serializers
 - `apps/techniques/api/filters.py`: `TechniqueFilter` + `TechniqueOrderingFilter`
 - `apps/techniques/api/schema.py`: OpenAPI schema decorators
-- `apps/feats/models.py`: `Feat` model
+- `apps/feats/models.py`: `Feat`, `FeatPrerequisite`, `FeatRequirement` models
+- `apps/feats/services/feats_parser.py`: `FeatsParser` — parses feat markdown to JSON
+- `apps/feats/services/prerequisites.py`: `sync_feat_prerequisites` — rebuilds structured prerequisite rows from source text
+- `apps/feats/management/commands/update_feats.py`: Parse feat markdown to JSON
+- `apps/feats/management/commands/load_feats.py`: Load feat JSON into database (also calls `sync_feat_prerequisites`)
+- `apps/feats/api/serializers.py`: `FeatSerializer` + `FeatPrerequisiteSerializer` + `FeatRequirementSerializer`
 - `apps/feats/api/views.py`: `FeatViewSet` (ReadOnly, cached)
 
 ### Django Configuration
@@ -277,6 +301,8 @@ Complexity follows game progression order: **E < D < C < B < A < S < SS < Epic**
 - `apps/techniques/tests/test_filters.py`: Filter logic tests (complexity, cost)
 - `apps/techniques/tests/test_api.py`: API integration tests
 - `apps/feats/tests/test_api.py`: Feats API tests
+- `apps/feats/tests/test_parser.py`: Feats parser unit tests
+- `apps/feats/tests/test_prerequisites.py`: Structured prerequisite parser/sync tests
 
 ### Documentation
 - `docs/CLAUDE.md`: This file - project documentation for Claude Code
@@ -292,6 +318,8 @@ DJANGO_SETTINGS_MODULE=naruto_techniques.settings_test \
     apps.techniques.tests.test_filters \
     apps.techniques.tests.test_api \
     apps.feats.tests.test_api \
+    apps.feats.tests.test_parser \
+    apps.feats.tests.test_prerequisites \
     --verbosity=2
 
 # Run tests via Docker (uses PostgreSQL)
@@ -299,7 +327,9 @@ docker-compose run --rm web python manage.py test \
   apps.techniques.tests.test_models \
   apps.techniques.tests.test_filters \
   apps.techniques.tests.test_api \
-  apps.feats.tests.test_api
+  apps.feats.tests.test_api \
+  apps.feats.tests.test_parser \
+  apps.feats.tests.test_prerequisites
 ```
 
 ## Database Schema
@@ -313,7 +343,11 @@ The PostgreSQL database contains:
 - `complexity` — single + composite index
 - Composite: `(technique_type, rank)`, `(technique_type, complexity)`
 
-**`feats_feat`** table — `name` index
+**`feats_feat`** table — `name` index; fields: `name`, `prerequisite`, `benefit`, `special`, `normal`
+
+**`feats_featprerequisite`** table — links a feat to another feat it requires; fields: `feat_id`, `required_feat_id`, `raw_text`, `order`; unique constraint on `(feat, required_feat)`
+
+**`feats_featrequirement`** table — non-feat prerequisites (ability scores, BAB, skill ranks, etc.); fields: `feat_id`, `type` (skill_rank/ability_score/base_attack_bonus/chakra_pool/class_ability/class_level/character_level/bloodline/technique/feat_group/free_text), `name`, `value`, `raw_text`, `order`
 
 JSON fields store arrays (e.g., `descriptors`) using Django's `JSONField`.
 

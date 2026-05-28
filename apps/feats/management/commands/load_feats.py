@@ -8,6 +8,10 @@ from pathlib import Path
 from django.core.management.base import BaseCommand
 
 from apps.feats.models import Feat
+from apps.feats.services.prerequisites import (
+    normalize_name,
+    sync_feat_prerequisites,
+)
 
 
 class Command(BaseCommand):
@@ -90,6 +94,20 @@ class Command(BaseCommand):
             self.stdout.write(self.style.ERROR(f'Error loading feats: {e}'))
             return 0, 0
 
+    def sync_structured_prerequisites(self):
+        """Rebuild structured prerequisite rows after feat records exist."""
+        feats = list(Feat.objects.all())
+        feat_lookup = {normalize_name(feat.name): feat for feat in feats}
+
+        for feat in feats:
+            sync_feat_prerequisites(feat, feat_lookup=feat_lookup)
+
+        self.stdout.write(
+            self.style.SUCCESS(
+                f'Synchronized structured prerequisites for {len(feats)} feats.'
+            )
+        )
+
     def handle(self, *args, **options):
         """Execute the command."""
         if options['all']:
@@ -125,6 +143,7 @@ class Command(BaseCommand):
                     f'\n=== TOTAL: Successfully loaded {total_created} new feats and updated {total_updated} existing feats from {len(json_files)} files. ==='
                 )
             )
+            self.sync_structured_prerequisites()
         else:
             # Load single file
             json_file = options['json_file']
@@ -132,3 +151,4 @@ class Command(BaseCommand):
             if '/' not in json_file:
                 json_file = f'data_sources/json/feats/{json_file}'
             self.load_file(json_file)
+            self.sync_structured_prerequisites()

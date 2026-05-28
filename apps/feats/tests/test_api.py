@@ -7,6 +7,7 @@ from rest_framework import status
 from rest_framework.test import APIClient
 
 from apps.feats.models import Feat
+from apps.feats.services.prerequisites import sync_feat_prerequisites
 
 
 def make_feat(**kwargs) -> Feat:
@@ -80,9 +81,41 @@ class FeatDetailAPITest(TestCase):
         data = response.json()
         self.assertIn('name', data)
         self.assertIn('prerequisite', data)
+        self.assertIn('prerequisite_feats', data)
+        self.assertIn('requirements', data)
         self.assertIn('benefit', data)
         self.assertIn('special', data)
         self.assertIn('normal', data)
+
+    def test_detail_includes_structured_prerequisites(self):
+        required = make_feat(name='Power Attack')
+        self.feat.prerequisite = 'Str 13, Power Attack, base attack bonus +1.'
+        self.feat.save()
+        sync_feat_prerequisites(
+            self.feat,
+            feat_lookup={required.name.casefold(): required},
+        )
+
+        response = self.client.get(f'/api/feats/{self.feat.id}/')
+        data = response.json()
+
+        self.assertEqual(
+            data['prerequisite_feats'],
+            [
+                {
+                    'id': self.feat.feat_prerequisite_links.get().id,
+                    'required_feat': {
+                        'id': required.id,
+                        'name': 'Power Attack',
+                    },
+                    'raw_text': 'Power Attack',
+                    'order': 1,
+                }
+            ],
+        )
+        self.assertEqual(len(data['requirements']), 2)
+        self.assertEqual(data['requirements'][0]['type'], 'ability_score')
+        self.assertEqual(data['requirements'][1]['type'], 'base_attack_bonus')
 
     def test_detail_not_found(self):
         response = self.client.get('/api/feats/999999/')

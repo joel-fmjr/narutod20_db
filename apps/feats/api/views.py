@@ -13,7 +13,7 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
     API ViewSet for Feat model.
 
     Supports:
-    - Full-text search across name, prerequisite, benefit and special (?search=)
+    - Full-text search across name, prerequisite, benefit, special and structured requirements (?search=)
     - Ordering by name (?ordering=name)
     - Pagination: 25 items per page by default (max 100 via ?page_size=)
 
@@ -22,7 +22,10 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
     - GET /api/feats/{id}/ - Retrieve feat by ID
     """
 
-    queryset = Feat.objects.all()
+    queryset = Feat.objects.prefetch_related(
+        'requirements',
+        'feat_prerequisite_links__required_feat',
+    )
     serializer_class = FeatSerializer
     filter_backends = [
         DjangoFilterBackend,
@@ -31,6 +34,15 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
     ]
     # Q4 fix: removed filterset_fields (exact match on TextFields is almost never useful).
     # SearchFilter already handles full-text search via ?search=.
-    search_fields = ['name', 'prerequisite', 'benefit', 'special', 'normal']
+    search_fields = [
+        'name',
+        'prerequisite',
+        'benefit',
+        'special',
+        'normal',
+        'requirements__name',
+        'requirements__raw_text',
+        'prerequisite_feats__name',
+    ]
     ordering_fields = ['name']
     ordering = ['name']
