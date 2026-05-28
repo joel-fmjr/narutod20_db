@@ -63,6 +63,158 @@ class FeatListAPITest(TestCase):
         self.assertIn('Quick Reload', names)
 
 
+class FeatPrerequisiteFilterAPITest(TestCase):
+    def setUp(self):
+        self.client = APIClient()
+        self.power_attack = make_feat(name='Power Attack')
+        self.combat_expertise = make_feat(name='Combat Expertise')
+        self.cleave = make_feat(
+            name='Cleave',
+            prerequisite=(
+                'Str 13, Power Attack, base attack bonus +1, '
+                'Chakra Control 4 ranks'
+            ),
+        )
+        self.improved_trip = make_feat(
+            name='Improved Trip',
+            prerequisite='Int 13, Combat Expertise, base attack bonus +6',
+        )
+        self.mixed_requirement = make_feat(
+            name='Mixed Requirement',
+            prerequisite='Str 10, base attack bonus +13',
+        )
+        self.dual_ability = make_feat(
+            name='Dual Ability',
+            prerequisite='Str 13, Dex 13',
+        )
+
+        feat_lookup = {
+            self.power_attack.name.casefold(): self.power_attack,
+            self.combat_expertise.name.casefold(): self.combat_expertise,
+        }
+        for feat in [
+            self.cleave,
+            self.improved_trip,
+            self.mixed_requirement,
+            self.dual_ability,
+        ]:
+            sync_feat_prerequisites(feat, feat_lookup=feat_lookup)
+
+    def _names_for(self, query_string):
+        response = self.client.get(f'/api/feats/?{query_string}')
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+        return [feat['name'] for feat in response.json()['results']]
+
+    def test_filter_by_required_feat_id(self):
+        names = self._names_for(f'required_feat_id={self.power_attack.id}')
+
+        self.assertIn('Cleave', names)
+        self.assertNotIn('Improved Trip', names)
+
+    def test_filter_by_required_feat_name_case_insensitive(self):
+        names = self._names_for('required_feat_name=power attack')
+
+        self.assertIn('Cleave', names)
+        self.assertNotIn('Improved Trip', names)
+
+    def test_filter_by_requirement_type(self):
+        names = self._names_for('requirement_type=base_attack_bonus')
+
+        self.assertIn('Cleave', names)
+        self.assertIn('Improved Trip', names)
+        self.assertIn('Mixed Requirement', names)
+        self.assertNotIn('Dual Ability', names)
+
+    def test_filter_by_requirement_name_case_insensitive(self):
+        names = self._names_for('requirement_name=strength')
+
+        self.assertIn('Cleave', names)
+        self.assertIn('Mixed Requirement', names)
+        self.assertIn('Dual Ability', names)
+        self.assertNotIn('Improved Trip', names)
+
+    def test_filter_by_requirement_value_exact(self):
+        names = self._names_for('requirement_value=6')
+
+        self.assertEqual(names, ['Improved Trip'])
+
+    def test_filter_by_requirement_value_range(self):
+        names = self._names_for(
+            'requirement_type=base_attack_bonus&requirement_value_min=6'
+            '&requirement_value_max=12'
+        )
+
+        self.assertEqual(names, ['Improved Trip'])
+
+    def test_combined_requirement_filters_match_same_requirement(self):
+        names = self._names_for(
+            'requirement_type=ability_score&requirement_value_min=13'
+        )
+
+        self.assertIn('Cleave', names)
+        self.assertIn('Dual Ability', names)
+        self.assertIn('Improved Trip', names)
+        self.assertNotIn('Mixed Requirement', names)
+
+    def test_filter_results_are_distinct(self):
+        names = self._names_for(
+            'requirement_type=ability_score&requirement_value=13'
+        )
+
+        self.assertEqual(names.count('Dual Ability'), 1)
+
+
+class FeatFilterOptionsAPITest(TestCase):
+    def setUp(self):
+        self.client = APIClient()
+        self.power_attack = make_feat(name='Power Attack')
+        self.unused_feat = make_feat(name='Unused Feat')
+        self.cleave = make_feat(
+            name='Cleave',
+            prerequisite=(
+                'Str 13, Power Attack, base attack bonus +1, '
+                'Chakra Control 4 ranks'
+            ),
+        )
+        sync_feat_prerequisites(
+            self.cleave,
+            feat_lookup={self.power_attack.name.casefold(): self.power_attack},
+        )
+
+    def test_filter_options_returns_available_prerequisite_options(self):
+        response = self.client.get('/api/feats/filter_options/')
+
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+        self.assertEqual(
+            response.json(),
+            {
+                'all_required_feats': [
+                    {
+                        'id': self.power_attack.id,
+                        'name': 'Power Attack',
+                    }
+                ],
+                'all_requirement_types': [
+                    'ability_score',
+                    'base_attack_bonus',
+                    'skill_rank',
+                ],
+                'all_requirement_names': [
+                    'Base attack bonus',
+                    'Chakra Control',
+                    'Strength',
+                ],
+                'all_requirement_values': [1, 4, 13],
+            },
+        )
+
+    def test_browsable_api_includes_filter_options_extra_action(self):
+        response = self.client.get('/api/feats/', HTTP_ACCEPT='text/html')
+
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+        self.assertContains(response, '/api/feats/filter_options/')
+
+
 class FeatDetailAPITest(TestCase):
     def setUp(self):
         self.client = APIClient()
