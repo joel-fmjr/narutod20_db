@@ -1,5 +1,3 @@
-from django.utils.decorators import method_decorator
-from django.views.decorators.cache import cache_page
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework import filters, viewsets
 from rest_framework.decorators import action
@@ -10,7 +8,6 @@ from apps.feats.api.serializers import FeatSerializer
 from apps.feats.models import Feat, FeatRequirement
 
 
-@method_decorator(cache_page(60 * 15), name='dispatch')
 class FeatViewSet(viewsets.ReadOnlyModelViewSet):
     """
     API ViewSet for Feat model.

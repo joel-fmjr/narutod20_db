@@ -1,5 +1,5 @@
 """
-Test settings: override database and cache to use in-memory backends.
+Test settings: override database to use an in-memory backend.
 This allows running tests locally without Docker.
 
 Usage:
@@ -15,16 +15,6 @@ DATABASES = {
         'NAME': ':memory:',
     }
 }
-
-# Use in-memory dummy cache to avoid Redis dependency during tests
-CACHES = {
-    'default': {
-        'BACKEND': 'django.core.cache.backends.dummy.DummyCache',
-    }
-}
-
-# Disable the cache_page decorator side-effects in tests
-# (DummyCache simply doesn't cache anything, which is fine for tests)
 
 # Speed up password hashing during tests
 PASSWORD_HASHERS = [

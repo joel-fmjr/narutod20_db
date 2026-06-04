@@ -4,9 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Django REST API for browsing and filtering Naruto D20 tabletop RPG techniques. The API serves 579+ techniques extracted from the NarutoD20 Redux PDF with advanced filtering, sorting, pagination and Redis caching. A separate frontend (Vercel/React) consumes this API.
+Django REST API for browsing and filtering Naruto D20 tabletop RPG techniques. The API serves 579+ techniques extracted from the NarutoD20 Redux PDF with advanced filtering, sorting, and pagination. A separate frontend (Vercel/React) consumes this API.
 
-**Stack**: Django 6 + Django REST Framework + PostgreSQL + Redis
+**Stack**: Django 6 + Django REST Framework + PostgreSQL
 **Environment**: Docker-based development with hot-reload support
 **API Docs**: `/api/docs/` (Swagger) · `/api/redoc/` (ReDoc) · `/api/schema/` (OpenAPI JSON)
 
@@ -213,7 +213,7 @@ This is accomplished using the `db_column` parameter in model field definitions.
    - `load_techniques.py`: Load JSON into Django ORM
 5. **Model** (`apps/techniques/models.py`): Technique model with indexed fields for filtering
 6. **REST API** (`apps/techniques/api/`):
-   - `views.py`: `TechniqueViewSet` (ReadOnly) with 15-min Redis caching
+   - `views.py`: `TechniqueViewSet` (ReadOnly)
    - `serializers.py`: `TechniqueListSerializer` (lightweight) + `TechniqueSerializer` (full)
    - `filters.py`: Advanced filtering (complexity ordering, cost numeric cast, type/subtype in)
    - `schema.py`: OpenAPI schema decorators
@@ -277,7 +277,7 @@ Complexity follows game progression order: **E < D < C < B < A < S < SS < Epic**
 - `apps/techniques/querysets.py`: `TechniqueQuerySet` custom manager
 - `apps/techniques/constants.py`: `COMPLEXITY_ORDER` shared constant
 - `apps/techniques/admin.py`: `TechniqueAdmin` registration
-- `apps/techniques/api/views.py`: `TechniqueViewSet` (ReadOnly, cached)
+- `apps/techniques/api/views.py`: `TechniqueViewSet` (ReadOnly)
 - `apps/techniques/api/serializers.py`: List + Detail serializers
 - `apps/techniques/api/filters.py`: `TechniqueFilter` + `TechniqueOrderingFilter`
 - `apps/techniques/api/schema.py`: OpenAPI schema decorators
@@ -287,11 +287,11 @@ Complexity follows game progression order: **E < D < C < B < A < S < SS < Epic**
 - `apps/feats/management/commands/update_feats.py`: Parse feat markdown to JSON
 - `apps/feats/management/commands/load_feats.py`: Load feat JSON into database (also calls `sync_feat_prerequisites`)
 - `apps/feats/api/serializers.py`: `FeatSerializer` + `FeatPrerequisiteSerializer` + `FeatRequirementSerializer`
-- `apps/feats/api/views.py`: `FeatViewSet` (ReadOnly, cached)
+- `apps/feats/api/views.py`: `FeatViewSet` (ReadOnly)
 
 ### Django Configuration
-- `naruto_techniques/settings.py`: Django settings (DB, Redis, DRF, logging)
-- `naruto_techniques/settings_test.py`: Test settings (SQLite in-memory, DummyCache)
+- `naruto_techniques/settings.py`: Django settings (DB, DRF, logging)
+- `naruto_techniques/settings_test.py`: Test settings (SQLite in-memory)
 - `naruto_techniques/urls.py`: Root URL configuration
 - `naruto_techniques/api_router.py`: DRF router (techniques + feats)
 - `manage.py`: Django management script
@@ -351,4 +351,4 @@ The PostgreSQL database contains:
 
 JSON fields store arrays (e.g., `descriptors`) using Django's `JSONField`.
 
-**Configuration**: All settings use python-decouple for environment-based configuration (`POSTGRES_*`, `REDIS_URL`, `SECRET_KEY`, `DEBUG`, `ALLOWED_HOSTS`, `CONN_MAX_AGE`, `LOG_LEVEL`).
+**Configuration**: All settings use python-decouple for environment-based configuration (`POSTGRES_*`, `SECRET_KEY`, `DEBUG`, `ALLOWED_HOSTS`, `CONN_MAX_AGE`, `LOG_LEVEL`).

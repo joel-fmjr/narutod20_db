@@ -1,5 +1,3 @@
-from django.utils.decorators import method_decorator
-from django.views.decorators.cache import cache_page
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework import viewsets
 from rest_framework.decorators import action
@@ -18,7 +16,6 @@ from apps.techniques.models import Technique
 
 
 @technique_viewset_schema
-@method_decorator(cache_page(60 * 15), name='dispatch')
 class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
     """
     API ViewSet for Technique model with advanced filtering and ordering.

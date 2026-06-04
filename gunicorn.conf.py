@@ -18,7 +18,7 @@ bind = "0.0.0.0:8000"
 # ---------------------------------------------------------------------------
 # Worker processes
 # Gunicorn recommends (2 * CPU cores) + 1 for sync workers with I/O-bound
-# workloads (DB queries, Redis). Configurable via env for VPS tuning.
+# workloads such as DB queries. Configurable via env for VPS tuning.
 # ---------------------------------------------------------------------------
 workers = int(os.environ.get("GUNICORN_WORKERS", multiprocessing.cpu_count() * 2 + 1))
 worker_class = "sync"
