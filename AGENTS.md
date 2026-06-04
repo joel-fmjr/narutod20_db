@@ -12,7 +12,7 @@ This is a Django REST API for Naruto D20 data. Project settings, URL routing, AS
 - `docker-compose -f docker-compose.dev.yml up --build`: start the hot-reload development stack with PostgreSQL.
 - `.venv/bin/python manage.py load_techniques --all`: load all technique JSON data.
 - `.venv/bin/python manage.py update_techniques --type all --load`: parse extracted markdown, regenerate JSON, and load it.
-- `DJANGO_SETTINGS_MODULE=naruto_techniques.settings_test .venv/bin/python manage.py test`: run tests without PostgreSQL or Redis.
+- `DJANGO_SETTINGS_MODULE=naruto_techniques.settings_test .venv/bin/python manage.py test`: run tests without PostgreSQL.
 
 ## Coding Style & Naming Conventions
 
@@ -28,4 +28,4 @@ Git history uses concise Conventional Commit-style prefixes, including `feat:`, 
 
 ## Security & Configuration Tips
 
-Copy `.env.example` to `.env` for local configuration. Do not commit `.env`, secrets, database dumps, or generated private media. Use `settings_test.py` for local tests to avoid depending on Redis or PostgreSQL.
+Copy `.env.example` to `.env` for local configuration. Do not commit `.env`, secrets, database dumps, or generated private media. Use `settings_test.py` for local tests to avoid depending on PostgreSQL.
