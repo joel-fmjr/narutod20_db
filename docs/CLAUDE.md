@@ -174,6 +174,16 @@ The data pipeline uses a multi-stage architecture with management commands:
 .venv/bin/python manage.py load_techniques --all
 ```
 
+#### Technique source books
+
+- Existing technique rows are seeded to `Naruto d20 Redux v1.3`.
+- Community Compendium source markdown lives at
+  `data_sources/extracted/techniques/community_compendium/chapter-08-techniques.md`.
+- Generate Compendium JSON with:
+  `DJANGO_SETTINGS_MODULE=naruto_techniques.settings_test .venv/bin/python manage.py update_techniques --type community_compendium`
+- Load all technique JSON with:
+  `DJANGO_SETTINGS_MODULE=naruto_techniques.settings_test .venv/bin/python manage.py load_techniques --all`
+
 **Note**: Reference resolution happens during step 2 (update_techniques), not during database loading. The JSON files contain complete stats after processing.
 
 #### Page Backfill
