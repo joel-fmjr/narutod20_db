@@ -176,7 +176,7 @@
     "scribe": "Fuinjutsu DC 25, 1 minute.",
     "xp_cost": "",
     "seal_slots": "1 (if placed on a creature)",
-    "page": 121
+    "page": 122
   },
   {
     "name": "CHAKRAGAKURE NO WAZA (CHAKRA CONCEALING METHOD)",
@@ -281,7 +281,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 121
+    "page": 122
   },
   {
     "name": "FUUJA HOUIN (EVIL SUPPRESSOR)",
@@ -316,7 +316,7 @@
     "scribe": "Fuinjutsu DC 22, 10 minutes.",
     "xp_cost": "100 XP.",
     "seal_slots": "1",
-    "page": 120
+    "page": 122
   },
   {
     "name": "FUUJIRU NO KOE (SEALING THE VOICE)",
@@ -351,7 +351,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "1",
-    "page": 120
+    "page": 122
   },
   {
     "name": "FUUKA HOUIN (FIRE SUPPRESSOR)",
@@ -386,7 +386,7 @@
     "scribe": "Fuinjutsu DC 25, 5 rounds.",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 121
+    "page": 123
   },
   {
     "name": "GENKAI FUUIN (LIMITER SEAL)",
@@ -561,7 +561,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "1",
-    "page": 120
+    "page": 124
   },
   {
     "name": "JOU NO IN (LOCKING SEAL)",
@@ -701,7 +701,7 @@
     "scribe": "Fuinjutsu DC 21, 5 minutes.",
     "xp_cost": "",
     "seal_slots": "1",
-    "page": 120
+    "page": 124
   },
   {
     "name": "KEIYAKU HOUJIN (ALLY CONTRACT)",
@@ -808,7 +808,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 120
+    "page": 125
   },
   {
     "name": "MISSHI (MESSAGE CARRIER)",
@@ -843,7 +843,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 120
+    "page": 125
   },
   {
     "name": "SEIHA FUUIN (SOUL DOMINATION SEAL)",
@@ -913,7 +913,7 @@
     "scribe": "Fuinjutsu DC 20, 1 round.",
     "xp_cost": "",
     "seal_slots": "1",
-    "page": 120
+    "page": 125
   },
   {
     "name": "SHIKETSU NO IN (MEDICAL STABILIZATION SEAL)",
@@ -1053,7 +1053,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 121
+    "page": 126
   },
   {
     "name": "SUIHADO (WAY OF FLOWING WATER)",
@@ -1088,7 +1088,7 @@
     "scribe": "Fuinjutsu DC 19, 1 minute.",
     "xp_cost": "",
     "seal_slots": "1",
-    "page": 120
+    "page": 126
   },
   {
     "name": "TEIRYOKU NO IN (ENERGY ANCHOR SEAL)",
@@ -1158,7 +1158,7 @@
     "scribe": "Fuinjutsu DC 29, 15 minutes.",
     "xp_cost": "",
     "seal_slots": "1",
-    "page": 121
+    "page": 127
   },
   {
     "name": "TSUYOME NO IN (STRENGTHENING SEAL)",
@@ -1263,6 +1263,6 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 120
+    "page": 127
   }
 ]

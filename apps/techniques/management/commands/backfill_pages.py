@@ -78,6 +78,8 @@ def build_page_map(path):
             continue
         if page is None or '(' not in line:
             continue
+        if line.lstrip().startswith('|'):  # skip index table rows
+            continue
         text = HEADING_PREFIX.sub('', line)
         key = normalize(text.split('(')[0])
         if 3 <= len(key) <= 60:
