@@ -5,7 +5,7 @@ from django.utils.safestring import mark_safe
 
 from apps.core.models import BaseModel
 
-from .querysets import TechniqueQuerySet as BaseTechniqueQuerySet
+from .querysets import TechniqueQuerySet
 
 
 class ComplexityChoices(models.TextChoices):
@@ -28,15 +28,6 @@ class SourceBook(BaseModel):
 
     def __str__(self):
         return self.name
-
-
-class TechniqueQuerySet(BaseTechniqueQuerySet):
-    def all_source_books(self):
-        return (
-            self.values_list('source_book__name', flat=True)
-            .distinct()
-            .order_by('source_book__name')
-        )
 
 
 class Technique(BaseModel):

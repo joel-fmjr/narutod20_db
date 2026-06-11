@@ -6,8 +6,8 @@ from django.apps import apps
 from django.db import IntegrityError, transaction
 from django.test import TestCase
 
-from apps.techniques.models import ComplexityChoices, Technique
-from apps.techniques.tests.factories import make_technique
+from apps.techniques.models import ComplexityChoices, SourceBook, Technique
+from apps.techniques.tests.factories import make_source_book, make_technique
 
 
 class TechniqueStrTest(TestCase):
@@ -137,6 +137,20 @@ class TechniqueSourceBookIdentityTest(TestCase):
         self.assertEqual(
             source_books,
             ['Community Compendium 2022', 'Naruto d20 Redux v1.3'],
+        )
+
+    def test_factory_does_not_create_redux_book_when_source_book_is_explicit(self):
+        SourceBook.objects.all().delete()
+        custom_book = make_source_book(
+            slug='shinobi-field-manual',
+            name='Shinobi Field Manual',
+        )
+
+        make_technique(name='Body Flicker', source_book=custom_book)
+
+        self.assertEqual(
+            list(SourceBook.objects.values_list('slug', flat=True)),
+            ['shinobi-field-manual'],
         )
 
 

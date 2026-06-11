@@ -74,3 +74,10 @@ class TechniqueQuerySet(models.QuerySet):
             .annotate(complexity_order=complexity_case)
             .order_by('complexity_order')
         )
+
+    def all_source_books(self):
+        return (
+            self.values_list('source_book__name', flat=True)
+            .distinct()
+            .order_by('source_book__name')
+        )

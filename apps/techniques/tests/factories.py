@@ -29,8 +29,9 @@ def make_technique(**kwargs) -> Technique:
     Create and save a Technique with sensible defaults.
     Pass keyword arguments to override any field.
     """
+    source_book = kwargs.pop('source_book', None) or make_source_book()
     defaults = {
-        'source_book': make_source_book(),
+        'source_book': source_book,
         'name': 'Test Technique',
         'japanese_name': 'テスト',
         'english_name': 'Test',
