@@ -3,8 +3,10 @@ import tempfile
 from pathlib import Path
 
 from django.core.management import call_command
+from django.core.management.base import CommandError
 from django.test import TestCase
 
+from apps.techniques.management.commands.load_techniques import Command
 from apps.techniques.models import Technique
 from apps.techniques.tests.factories import make_source_book, make_technique
 
@@ -52,40 +54,58 @@ class LoadTechniquesCommandTest(TestCase):
             technique.source_book.slug,
             'community-compendium-2022',
         )
-        self.assertEqual(technique.description, 'Compendium Rasengan description')
+        self.assertEqual(
+            technique.description,
+            'Compendium Rasengan description',
+        )
         self.assertEqual(technique.page, 327)
 
     def test_load_updates_by_name_and_source_book(self):
-        redux_rasengan = make_technique(
+        compendium_rasengan = make_technique(
             name='Rasengan',
-            source_book=self.redux,
-            description='Redux Rasengan description',
+            source_book=self.compendium,
+            description='Old Compendium Rasengan description',
+            page=120,
         )
         json_file = self._write_json_fixture(
             'community_compendium.json',
             [
                 {
                     'name': 'Rasengan',
-                    'description': 'Compendium Rasengan description',
+                    'description': 'Updated Compendium Rasengan description',
+                    'page': '327',
                 }
             ],
         )
 
         call_command('load_techniques', str(json_file))
 
-        techniques = list(Technique.objects.filter(name='Rasengan').order_by('source_book__name'))
+        compendium_rasengan.refresh_from_db()
 
-        self.assertEqual(len(techniques), 2)
         self.assertEqual(
-            techniques[0].source_book.slug,
-            'community-compendium-2022',
+            Technique.objects.filter(
+                name='Rasengan',
+                source_book=self.compendium,
+            ).count(),
+            1,
         )
-        self.assertEqual(techniques[0].description, 'Compendium Rasengan description')
-        self.assertEqual(techniques[1].source_book.slug, 'naruto-d20-redux-v1-3')
-        self.assertEqual(techniques[1].description, 'Redux Rasengan description')
+        self.assertEqual(Technique.objects.count(), 1)
+        self.assertEqual(
+            compendium_rasengan.description,
+            'Updated Compendium Rasengan description',
+        )
+        self.assertEqual(compendium_rasengan.page, 327)
 
-        redux_rasengan.refresh_from_db()
-        self.assertEqual(redux_rasengan.description, 'Redux Rasengan description')
+    def test_resolve_source_book_defaults_unmapped_filename_to_redux(self):
+        source_book = Command().resolve_source_book('/tmp/ninjutsu.json')
+
+        self.assertEqual(source_book.slug, 'naruto-d20-redux-v1-3')
+
+    def test_resolve_source_book_raises_when_seed_is_missing(self):
+        self.compendium.delete()
+
+        with self.assertRaises(CommandError):
+            Command().resolve_source_book('/tmp/community_compendium.json')
 
 
 class TechniqueQuerySetSourceBookTest(TestCase):
