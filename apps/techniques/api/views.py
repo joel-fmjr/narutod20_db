@@ -31,7 +31,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
     - GET /api/techniques/filter_options/ - Get filter options for dropdowns
     """
 
-    queryset = Technique.objects.all()
+    queryset = Technique.objects.select_related('source_book')
     serializer_class = TechniqueSerializer
     filterset_class = TechniqueFilter
     filter_backends = [DjangoFilterBackend, TechniqueOrderingFilter]

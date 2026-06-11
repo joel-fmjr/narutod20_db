@@ -286,6 +286,14 @@ class TechniqueSourceBookAPITest(TestCase):
             },
         )
 
+    def test_detail_uses_joined_source_book_query(self):
+        with self.assertNumQueries(1):
+            response = self.client.get(
+                f'/api/techniques/{self.redux_rasengan.id}/'
+            )
+
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+
     def test_unfiltered_list_returns_both_books(self):
         response = self.client.get('/api/techniques/?search=Rasengan')
         results = response.json()['results']
