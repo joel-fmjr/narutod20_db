@@ -31,7 +31,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 239
   },
   {
     "name": "KYU-MON KAI (HEAL GATE RELEASE)",
@@ -65,7 +66,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 239
   },
   {
     "name": "SEI-MON KAI (LIFE GATE RELEASE)",
@@ -99,7 +101,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 240
   },
   {
     "name": "SHOU-MON KAI (HARM GATE RELEASE)",
@@ -133,7 +136,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 240
   },
   {
     "name": "TO-MON KAI (LIMIT GATE RELEASE)",
@@ -167,7 +171,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 240
   },
   {
     "name": "KEI-MON KAI (VIEW GATE RELEASE)",
@@ -201,7 +206,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 240
   },
   {
     "name": "KYO-MON KAI (WONDER GATE RELEASE)",
@@ -235,7 +241,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 241
   },
   {
     "name": "SHUUGYOU: RENGE HENSHOU (TRAINING: THE LOTUS BLOOMS TWICE)",
@@ -269,7 +276,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 241
   },
   {
     "name": "DO RYU SEN (EARTH DRAGON FLASH)",
@@ -306,7 +314,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 241
   },
   {
     "name": "HI RYU SEN (FLYING DRAGON FLASH)",
@@ -342,7 +351,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 241
   },
   {
     "name": "HITEN MITSURUGI RYU: HIKEN - KUZU RYU SEN (HITEN MITSURUGI STYLE: SECRET TECHNIQUE - NINE-HEADED DRAGON FLASH)",
@@ -378,7 +388,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 242
   },
   {
     "name": "HITEN MITSURUGI RYU NO HIKEN: AMA KAKERU RYU NO HIRAMEKI (HITEN MITSURUGI STYLE SUCCESSION TECHNIQUE: HEAVEN'S SOARING DRAGON FLASH)",
@@ -414,7 +425,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 242
   },
   {
     "name": "RYU KAN SEN (COILING DRAGON FLASH)",
@@ -450,7 +462,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 243
   },
   {
     "name": "RYU KAN SEN KOGARASHI (WITHERING COILING DRAGON FLASH)",
@@ -486,7 +499,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 243
   },
   {
     "name": "RYU KAN SEN TSUMUJI (COILING DRAGON SPINNING FLASH)",
@@ -522,7 +536,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 243
   },
   {
     "name": "RYU MEI SEN (DEAFENING DRAGON FLASH)",
@@ -558,7 +573,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 243
   },
   {
     "name": "RYU SHOU SEN (RISING DRAGON FLASH)",
@@ -594,7 +610,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 243
   },
   {
     "name": "RYU SOU SEN (DOUBLE DRAGON FLASH)",
@@ -630,7 +647,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 244
   },
   {
     "name": "RYU SOU SEN GARAMI (DEADLY DOUBLE DRAGON FLASH)",
@@ -666,7 +684,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 244
   },
   {
     "name": "RYU TSUI SEN (DRAGON HAMMER FLASH)",
@@ -702,7 +721,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 244
   },
   {
     "name": "RYU TSUI SEN ZAN (SLAYING DRAGON HAMMER FLASH)",
@@ -738,7 +758,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 244
   },
   {
     "name": "RYU TSUI SHOU SEN (RISING DRAGON HAMMER FLASH)",
@@ -775,7 +796,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 244
   },
   {
     "name": "SHI RYU SEN (PIERCING DRAGON FLASH)",
@@ -811,7 +833,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 244
   },
   {
     "name": "SOU RYU SEN (TWIN DRAGON FLASH)",
@@ -847,7 +870,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 245
   },
   {
     "name": "SOU RYU SEN IKAZUCHI (TWIN DRAGON THUNDER FLASH)",
@@ -883,7 +907,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 245
   },
   {
     "name": "KAGEHOUYOU NO JUTSU (SHADOW EMBRACE TECHNIQUE)",
@@ -917,7 +942,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 245
   },
   {
     "name": "NINPOU: KAGE NUI (NINJA ART: SHADOW NEEDLES)",
@@ -951,7 +977,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 245
   },
   {
     "name": "ONIBUYOU (DEMON'S DANCE)",
@@ -985,7 +1012,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 245
   },
   {
     "name": "HI: FUUJIN RANBU (RANGED: DUST DANCE)",
@@ -1021,7 +1049,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 246
   },
   {
     "name": "KEN: GURENKEN (FIST: RED LOTUS FIST)",
@@ -1057,7 +1086,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 246
   },
   {
     "name": "KEN: RAIMEIKEN (SWORD: LIGHTNING CUTTER)",
@@ -1094,7 +1124,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 246
   },
   {
     "name": "KEN: RAIMEIKEN NI NO TACHI (SWORD: LIGHTNING CUTTER SECOND STRIKE)",
@@ -1131,7 +1162,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 246
   },
   {
     "name": "KEN: ZANGANKEN (SWORD: STONE CUTTER)",
@@ -1167,7 +1199,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 246
   },
   {
     "name": "KEN: ZANGANKEN NI NO TACHI (SWORD: STONE CUTTER SECOND STRIKE)",
@@ -1203,7 +1236,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 247
   },
   {
     "name": "KEN: ZANMAKEN (SWORD: DEMON SLAYING SWORD)",
@@ -1240,7 +1274,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 247
   },
   {
     "name": "KEN: ZANMAKEN NI NO TACHI (SWORD: DEMON SLAYING SWORD SECOND STRIKE)",
@@ -1277,7 +1312,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 247
   },
   {
     "name": "NAGEWAZA: UKIGUMO TSUMUJIISEN (GRAPPLE: FLOATING CLOUD TWISTING FLASH)",
@@ -1313,7 +1349,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 247
   },
   {
     "name": "SEN: HYAKKARYOURAN (FLASH: HUNDRED WARRING FLOWERS)",
@@ -1349,7 +1386,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 247
   },
   {
     "name": "SEN: JAKUZANKUUSEN (FLASH: WEAK SEVERING AIR FLASH)",
@@ -1385,7 +1423,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 247
   },
   {
     "name": "SEN: KAKUSAN ZANKOUSEN (FLASH: SCATTERED SEVERING LIGHT FLASH)",
@@ -1422,7 +1461,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 248
   },
   {
     "name": "SEN: ZANKOUSEN (FLASH: SEVERING LIGHT FLASH)",
@@ -1459,7 +1499,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 248
   },
   {
     "name": "SEN: ZANKUUSEN (FLASH: SEVERING AIR FLASH)",
@@ -1495,7 +1536,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 248
   },
   {
     "name": "SEN: ZANKUUSEN KAI (FLASH: REVISED SEVERING AIR FLASH)",
@@ -1531,7 +1573,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 248
   },
   {
     "name": "SEN: ZANKUUSEN NI NO TACHI (FLASH: SEVERING AIR FLASH SECOND STRIKE)",
@@ -1567,7 +1610,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 248
   },
   {
     "name": "SEN: ZANMAKEN NI NO TACHI ISSEN (FLASH: THOUSAND DEMON SLAYING SWORD SECOND STRIKE)",
@@ -1604,7 +1648,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 248
   },
   {
     "name": "SEN: ZANTETSUSEN (FLASH: SEVERING STEEL FLASH)",
@@ -1638,7 +1683,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 248
   },
   {
     "name": "SHINMEI RYU KESSEN OUGI: SHIN RAIKOUKEN (VOICE OF HEAVEN STYLE ABSOLUTE FIGHTING SKILL: TRUE LIGHTNING SLASH)",
@@ -1675,7 +1721,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 249
   },
   {
     "name": "SHINMEI RYU OUGI: SEN - MESSETSU ZANKUU ZANMASEN (VOICE OF HEAVEN STYLE SECRET SKILL: FLASH - DEMON CRUSHING AIR VOID FLASH)",
@@ -1713,7 +1760,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 249
   },
   {
     "name": "SHOU: ZANKUUSHOU (PALM: CRUSHING AIR PALM)",
@@ -1750,7 +1798,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 249
   },
   {
     "name": "SHOU: ZANKUUSHOU SAN (PALM: SCATTERED CRUSHING AIR PALM)",
@@ -1787,7 +1836,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 249
   },
   {
     "name": "SHOU: ZANMASHOU NI NO TACHI (PALM: DEMON CRUSHING PALM SECOND STRIKE)",
@@ -1821,7 +1871,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 250
   },
   {
     "name": "ZAN: HIENBATTOU KASUMIKIRI (SLASH: FLYING SPARROW MIST CUT)",
@@ -1857,7 +1908,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 250
   },
   {
     "name": "ZAN: HYAKURETSU OUKAZAN (SLASH: HUNDRED RAGING CHERRY BLOSSOMS STRIKE)",
@@ -1893,7 +1945,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 250
   },
   {
     "name": "ZAN: RYUUHAZAN (SLASH: DRAGON WAVE SLASH)",
@@ -1929,7 +1982,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 250
   },
   {
     "name": "ZAN: SAMIDAREKIRI (SLASH: MAY RAIN STRIKE)",
@@ -1965,6 +2019,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 250
   }
 ]

@@ -14,6 +14,17 @@ class TechniqueStrTest(TestCase):
         self.assertEqual(str(t), 'Rasengan')
 
 
+class TechniquePageTest(TestCase):
+    def test_page_defaults_to_none(self):
+        t = make_technique(name='No Page')
+        self.assertIsNone(t.page)
+
+    def test_page_stores_book_page(self):
+        t = make_technique(name='Akari', page=113)
+        t.refresh_from_db()
+        self.assertEqual(t.page, 113)
+
+
 class TechniqueMarkdownTest(TestCase):
     """cached_property _html fields render markdown correctly (P1)."""
 

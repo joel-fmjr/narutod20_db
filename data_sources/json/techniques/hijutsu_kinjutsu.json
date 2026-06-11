@@ -33,7 +33,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 258
   },
   {
     "name": "CHAKRAMANE NO JUTSU (CHAKRA IMITATION TECHNIQUE)",
@@ -69,7 +70,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 258
   },
   {
     "name": "CHIKARA NO IN (ENERGY SEAL)",
@@ -105,7 +107,8 @@
     "defensive_maneuver": "",
     "scribe": "DC 26, 1 minute.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 258
   },
   {
     "name": "ESEMONO NO JUTSU (IMPOSTOR TECHNIQUE)",
@@ -141,7 +144,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 258
   },
   {
     "name": "GEKATA NO FUUKATSU (LESSER SEAL BREAKING)",
@@ -177,7 +181,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 258
   },
   {
     "name": "GISOU NO JUTSU (CAMOUFLAGE TECHNIQUE)",
@@ -213,7 +218,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 259
   },
   {
     "name": "HIAKAHOU (BLAZING RED CANNON)",
@@ -250,7 +256,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 259
   },
   {
     "name": "IRYOU NINJUTSU: HIKEN – TAISHA NO JUTSU (MEDICAL NINJUTSU: SECRET – REGENERATION TECHNIQUE)",
@@ -286,7 +293,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "500 XP.",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 259
   },
   {
     "name": "JIKUUKAN IGAMI (SPACETIME DISTORTION)",
@@ -322,7 +330,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 259
   },
   {
     "name": "JOUKATA NO FUUKATSU (GREATER SEAL BREAKING)",
@@ -358,7 +367,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 259
   },
   {
     "name": "JOUSAN NO JUTSU (EVAPORATION TECHNIQUE)",
@@ -395,7 +405,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 259
   },
   {
     "name": "JUUIN JUTSU (CURSED SEAL TECHNIQUE)",
@@ -431,7 +442,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 260
   },
   {
     "name": "JUURAKUIN (BRAND OF THE BEAST)",
@@ -467,7 +479,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 23. 1 minute. If the technique is performed with a failed seal, the target is knocked unconscious for 1 hour.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 260
   },
   {
     "name": "KAIYAKU FUUIN (CONTRACT CANCELLING SEAL)",
@@ -503,7 +516,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 260
   },
   {
     "name": "KANASHIBARI NO JUTSU (BODY BINDING TECHNIQUE)",
@@ -539,7 +553,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 260
   },
   {
     "name": "KATOU SHIN FUUIN (LESSER SOUL SEAL)",
@@ -575,7 +590,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 261
   },
   {
     "name": "KEIYAKU FUUIN (CONTRACT SEAL)",
@@ -611,7 +627,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 29, 5 rounds. Requires some of your and the target's blood.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 261
   },
   {
     "name": "MAGEN: KYOUNOMEN (DEMONIC MIRAGE: VISAGE OF DEATH)",
@@ -650,7 +667,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 261
   },
   {
     "name": "MAGEN: KYUUTEN JIKAICHOU (DEMONIC MIRAGE: PALACE OF TRUE ENLIGHTENMENT)",
@@ -687,7 +705,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 261
   },
   {
     "name": "MAGEN: SHINSENJOU NO JUTSU (DEMONIC MIRAGE:  METAPHYSICAL BATTLEGROUND TECHNIQUE)",
@@ -725,7 +744,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 261
   },
   {
     "name": "MAKAI KYUUDOU: HAKKYOU GYOUSHI (HELL'S ENLIGHTENMENT: INSANITY GLARE)",
@@ -762,7 +782,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 261
   },
   {
     "name": "NAN KAIZOU NO JUTSU (BODY ALTERATION TECHNIQUE)",
@@ -798,7 +819,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 262
   },
   {
     "name": "NINJOUKAN (EMPATHIC CONNECTION)",
@@ -834,7 +856,8 @@
     "defensive_maneuver": "",
     "scribe": "DC 20, 5 rounds. The targets must scribe the seal on each other, using each other's blood. If either seal fails, both targets are knocked unconscious for 1 hour when the technique is performed.",
     "xp_cost": "",
-    "seal_slots": "1 on each target"
+    "seal_slots": "1 on each target",
+    "page": 262
   },
   {
     "name": "RANSOUTENGAI NO JUTSU (HEAVENLY DISPLACEMENT TECHNIQUE)",
@@ -870,7 +893,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 262
   },
   {
     "name": "REIKIBUTSU NO JUTSU (SOUL RECEPTACLE TECHNIQUE)",
@@ -906,7 +930,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "2,500 XP.",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 262
   },
   {
     "name": "RETSU HASSAI (VIOLENT OUTBREAK)",
@@ -943,7 +968,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 262
   },
   {
     "name": "RYUUSATSU NO IN (FLOW SUPPRESSION SEAL)",
@@ -979,7 +1005,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 25, 2 minutes. If the technique is performed with an unsuccessfully scribed seal, the target takes 2d8 damage.",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 262
   },
   {
     "name": "SAIMIN JUTSU: SHINTEIRYUU NO JUTSU  (HYPNOTISM TECHNIQUE: MIND BLOCK TECHNIQUE)",
@@ -1016,7 +1043,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 263
   },
   {
     "name": "SEISAKU NO JUTSU (LIFE DISRUPTION TECHNIQUE)",
@@ -1053,7 +1081,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 263
   },
   {
     "name": "SHIN KASOKU NO JUTSU (MENTAL ACCELERATION TECHNIQUE)",
@@ -1089,7 +1118,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 263
   },
   {
     "name": "SHINBUKI NO JUTSU (MENTAL OVERRIDE TECHNIQUE)",
@@ -1127,7 +1157,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 263
   },
   {
     "name": "SHINJI HENKOU NO JUTSU (MIND ALTERATION TECHNIQUE)",
@@ -1163,7 +1194,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 263
   },
   {
     "name": "SHINKAI SATSUJIN NO JUTSU (DEEP SEA MURDER TECHNIQUE)",
@@ -1200,7 +1232,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 264
   },
   {
     "name": "SHINSUBU NO JUTSU (SOUL BINDING TECHNIQUE)",
@@ -1236,7 +1269,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "10,000 XP.",
-    "seal_slots": "1 on the child and 1 on the mother"
+    "seal_slots": "1 on the child and 1 on the mother",
+    "page": 264
   },
   {
     "name": "SHUUGYOU: SAIKITSUI NO WAZA (TRAINING: ABILITY IMBUING ART)",
@@ -1272,7 +1306,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 264
   },
   {
     "name": "TENMA MUKURODE (HAND OF THE DEVIL)",
@@ -1309,7 +1344,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 264
   },
   {
     "name": "YUUKAIFUU (FUSION SEAL)",
@@ -1345,6 +1381,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "2,000 XP.",
-    "seal_slots": "5 the target and yourself"
+    "seal_slots": "5 the target and yourself",
+    "page": 264
   }
 ]

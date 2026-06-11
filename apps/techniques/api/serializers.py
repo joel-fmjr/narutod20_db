@@ -19,6 +19,7 @@ class TechniqueListSerializer(serializers.ModelSerializer):
             'complexity',
             'cost',
             'learn_dc',
+            'page',
         ]
 
 
@@ -42,6 +43,7 @@ class TechniqueSerializer(serializers.ModelSerializer):
             'requirements',
             'rank',
             'complexity',
+            'page',
             'learn_dc',
             'learn_successes',
             'perform_requirement',

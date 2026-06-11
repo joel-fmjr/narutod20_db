@@ -78,6 +78,9 @@ class Command(BaseCommand):
                                 tech_data.get('rank'), 0
                             ),
                             'complexity': tech_data.get('complexity', ''),
+                            'page': self.get_int_or_none(
+                                tech_data.get('page')
+                            ),
                             'learn_dc': self.get_int_or_none(
                                 tech_data.get('learn_dc'), 0
                             ),

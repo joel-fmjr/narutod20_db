@@ -12,6 +12,7 @@ class TechniqueAdmin(admin.ModelAdmin):
         'rank',
         'complexity',
         'cost',
+        'page',
     )
     list_filter = ('technique_type', 'subtype', 'complexity')
     search_fields = ('name', 'japanese_name', 'english_name', 'description')

@@ -33,7 +33,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 211
   },
   {
     "name": "BAKUHATSURYOKU (EXPLOSIVE SPEED)",
@@ -67,7 +68,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 211
   },
   {
     "name": "BOUGYOWARU (DEFENSE BREAKER)",
@@ -101,7 +103,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 211
   },
   {
     "name": "BUNKAI SABAKI NO JUTSU (MOVEMENT ANALYSIS TECHNIQUE)",
@@ -135,7 +138,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 211
   },
   {
     "name": "BUTSUKARI (CHARGE BREAKER)",
@@ -169,7 +173,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 211
   },
   {
     "name": "GATOTSU: ISSHIKI (PIERCING FANG: FIRST FORM)",
@@ -205,7 +210,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 211
   },
   {
     "name": "GATOTSU: NISHIKI (PIERCING FANG: SECOND FORM)",
@@ -241,7 +247,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "GATOTSU: SANSHIKI (PIERCING FANG: THIRD FORM)",
@@ -277,7 +284,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 212
   },
   {
     "name": "GATOTSUGYAKU (PIERCING FANG REVERSAL)",
@@ -313,7 +321,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "GOUKEN (IRON FIST)",
@@ -349,7 +358,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 212
   },
   {
     "name": "GOUKEN: KONOHA DAISENPUU (IRON FIST: LEAF'S GREAT SPINNING WIND)",
@@ -385,7 +395,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "GOUKEN: KONOHA GOURIKI SENPUU (IRON FIST: LEAF'S HERCULEAN SPINNING WIND)",
@@ -421,7 +432,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 212
   },
   {
     "name": "GOUKEN: KONOHA KAIGANSHOU (IRON FIST: LEAF'S BOULDER BUSTER)",
@@ -457,7 +469,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 212
   },
   {
     "name": "GOUKEN: KONOHA REPPUU (IRON FIST: LEAF'S VIOLENT WIND)",
@@ -493,7 +506,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 213
   },
   {
     "name": "GOUKEN: KONOHA SENPUU (IRON FIST: LEAF'S SPINNING WIND)",
@@ -529,7 +543,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "GOUKEN: KONOHA SHOUFUU (IRON FIST: LEAF'S RISING GUST)",
@@ -565,7 +580,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "GOUKEN: SHIN TAIHOUKEN (IRON FIST: TRUE FIST ROCKET)",
@@ -601,7 +617,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "GOUKEN: TAIHOUKEN (IRON FIST: FIST ROCKET)",
@@ -637,7 +654,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "HIKEN DACHI: BANKYOU HEBI (SECRET STANCE: COILED SERPENT)",
@@ -671,7 +689,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 213
   },
   {
     "name": "HIKEN DACHI: HACHIDORI NO YARI (SECRET STANCE: LANCE OF THE HUMMINGBIRD)",
@@ -705,7 +724,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "HIKEN DACHI: SHOUJA (SECRET STANCE: SMALL SERPENT)",
@@ -739,7 +759,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 214
   },
   {
     "name": "HIKEN DACHI: TORAGEKI (SECRET STANCE: STRIKING TIGER)",
@@ -773,7 +794,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "HIKEN DACHI: YASEI KUMA (SECRET STANCE: WILD BEAR)",
@@ -807,7 +829,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "HOKOJUTSU: DAIBUTSU (ARMED TECHNIQUE: POWERFUL BLOW)",
@@ -843,7 +866,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "HOKOJUTSU: HOROKUTSU (ARMED TECHNIQUE: BONE SHATTER)",
@@ -879,7 +903,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "HOKOJUTSU: KABUTO-KAKUSHI DACHI (ARMED TECHNIQUE: HELM SPLITTER STANCE)",
@@ -915,7 +940,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "HOKOJUTSU: KINMETSU (ARMED TECHNIQUE: MUSCLE DESTROYER)",
@@ -951,7 +977,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "HOKOJUTSU: SHIN DAIBUTSU (ARMED TECHNIQUE: AWESOME BLOW)",
@@ -987,7 +1014,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "HOKOJUTSU: SHINSATSU OUGI - OWARI BUTSU (ARMED TECHNIQUE: GODSLAYER SECRET SKILL - ULTIMATE STRIKE)",
@@ -1023,7 +1051,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 215
   },
   {
     "name": "HOKOJUTSU HIKEN: YABUKI DACHI (ARMED SECRET TECHNIQUE: SPIRITUAL DESTROYER STANCE)",
@@ -1059,7 +1088,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 215
   },
   {
     "name": "IAIJUTSU: TSUKIZUKI (QUICK DRAW TECHNIQUE: MOON CLEAVER)",
@@ -1095,7 +1125,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "ISSEN NO SHIDEN (THOUSAND SWORD FLICKERINGS)",
@@ -1129,7 +1160,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 215
   },
   {
     "name": "IWAKUZU TAIGEKI (ROCK-SHATTERING STRIKE)",
@@ -1163,7 +1195,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "JIKI-UCHI (OPPORTUNITY STRIKE)",
@@ -1197,7 +1230,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "JUURYU: RAIRI NETTOU (TEN-TON STYLE: LIGHTNING PLOW CLEAVER)",
@@ -1233,7 +1267,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 215
   },
   {
     "name": "JUURYU: RISAI BUTSU (TEN-TON STYLE: LARIAT)",
@@ -1269,7 +1304,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "JUURYU NAGE: GANSO BAKUDAN (TEN-TON STYLE THROW: POWERBOMB)",
@@ -1305,7 +1341,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "JUURYU NAGE: GOKUSHOU TSURIOTOSHI (TEN-TON STYLE THROW: SUPREME BODY SLAM)",
@@ -1341,7 +1378,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "JUURYU NAGE: KUBIWARI OTOSHI (TEN-TON STYLE THROW: SUPER CHOKE SLAM)",
@@ -1377,7 +1415,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "JUURYU NAGE: NODOWA OTOSHI (TEN-TON STYLE THROW: CHOKE SLAM)",
@@ -1413,7 +1452,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "JUURYU NAGE: RAIGA BAKUDAN (TEN-TON STYLE THROW: LIGHTNING CRASH SUPER BOMB)",
@@ -1449,7 +1489,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 211
   },
   {
     "name": "JUURYUGYAKU: RAIGA HANGEKI (TEN-TON STYLE COUNTER: THUNDER PLOW COUNTER)",
@@ -1486,7 +1527,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 211
   },
   {
     "name": "JUURYU NAGE: TSURIOTOSHI (TEN-TON STYLE THROW: BODY SLAM)",
@@ -1522,7 +1564,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "KAGE BUYOU (SHADOW DANCE)",
@@ -1558,7 +1601,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KAKUTOU WAZA (GRAPPLING STYLE)",
@@ -1594,7 +1638,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KEIKAI-UCHI (NIMBLE STRIKE)",
@@ -1628,7 +1673,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KENJUTSU: AGARI-UCHI (SWORD ART: UPWARD CUT)",
@@ -1664,7 +1710,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KENJUTSU: DACHI - BATTOUJUTSU (SWORD ART: STANCE ART OF QUICKDRAW)",
@@ -1700,7 +1747,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 218
   },
   {
     "name": "KENJUTSU: DACHI - JIGEN RYU (SWORD ART: STANCE - JIGEN RYU)",
@@ -1736,7 +1784,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 218
   },
   {
     "name": "KENJUTSU: DACHI - TENKEN (SWORD ART: STANCE - HEAVENLY BLADE)",
@@ -1772,7 +1821,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "KENJUTSU: GEKISAI (SWORD ART: BLADE RUSH)",
@@ -1808,7 +1858,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KENJUTSU: GETSUSAI (SWORD ART: MOON SLASH)",
@@ -1844,7 +1895,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "KENJUTSU: IAIDO (SWORD ART: IAIDO)",
@@ -1880,7 +1932,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KENJUTSU: IAINUKI (SWORD ART: IAINUKI)",
@@ -1916,7 +1969,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KENJUTSU: KESSEN OUGI - HIRYUUSAI (SWORD ART: ABSOLUTE FIGHTING SKILL - FLYING DRAGON SLASH)",
@@ -1952,7 +2006,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "KENJUTSU: KESSEN OUGI - SENMEIKEN (SWORD ART: ABSOLUTE FIGHTING SKILL - BLURRED SWORD)",
@@ -1988,7 +2043,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 219
   },
   {
     "name": "KENJUTSU: KIRITSUKI (SWORD ART: CUT AND THRUST)",
@@ -2024,7 +2080,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KENJUTSU: KODACHI NITTOURYU - GOUKU JUUJI (SWORD ART: DUAL KODACHI STYLE - BLAZING CROSS)",
@@ -2060,7 +2117,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "KENJUTSU: KUDARI-UCHI (SWORD ART: DOWNWARD CUT)",
@@ -2096,7 +2154,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KENJUTSU: NAGETSUKI (SWORD ART: THRUST AND THROW)",
@@ -2132,7 +2191,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "KENJUTSU: OUGI - MAKEN (SWORD ART: SECRET SKILL - DEMONIC SWORD)",
@@ -2168,7 +2228,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "KENJUTSU: OUGI - SHINKEN (SWORD ART: SECRET SKILL DIVINE SWORD)",
@@ -2204,7 +2265,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "KENJUTSU: OUGI - SHIRYUUGA (SWORD ART: SECRET SKILL PIERCING DRAGON FANG)",
@@ -2242,7 +2304,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "KENJUTSU: OUGI - ZANKENTEKI (SWORD ART: SECRET SKILL HAND CUTTER)",
@@ -2278,7 +2341,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "KENJUTSU: SHAMEN-UCHI (SWORD ART: DIAGONAL CUT)",
@@ -2314,7 +2378,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KENJUTSU: SOUHAZAN (SWORD ART: DOUBLE SLASH)",
@@ -2350,7 +2415,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "KENJUTSU: TSUKI (SWORD ART: THRUST)",
@@ -2386,7 +2452,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KENJUTSU: URASHAMEN-UCHI (SWORD ART: REVERSED DIAGONAL CUT)",
@@ -2422,7 +2489,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KENSEI NO WAZA (METHOD OF DIVERSION)",
@@ -2456,7 +2524,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "KENSOKU: IAIKEN (SWIFT FISTS: UNDODGEABLE FIST)",
@@ -2492,7 +2561,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "KENSOKU: IAISOUKEN (SWIFT FISTS: TWIN UNDODGEABLE FISTS)",
@@ -2528,7 +2598,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 222
   },
   {
     "name": "KENSOKU: OUGI - SHUNSHIN RENDAN (SWIFT FISTS: SECRET SKILL - BODY FLICKER COMBO)",
@@ -2565,7 +2636,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "KIRIKAESU NO WAZA (METHOD OF COUNTER ATTACK)",
@@ -2599,7 +2671,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 222
   },
   {
     "name": "KOUSEN RYU (IRON WIRE STYLE)",
@@ -2635,7 +2708,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KOUSEN RYU: TETSURYUUHA (IRON WIRE STYLE: STEEL DRAGON BLAST)",
@@ -2671,7 +2745,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "KYUJUTSU: GOUSEN (BOW ART: POWER SHOT)",
@@ -2707,7 +2782,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "KYUJUTSU: KESSEN OUGI - SOUGEKI (BOW ART: ABSOLUTE FIGHTING SKILL - SNIPING SHOT)",
@@ -2743,7 +2819,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "KYUJUTSU: KISSHI (BOW ART: BASIC SHOT)",
@@ -2779,7 +2856,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KYUJUTSU: RASENSHA (BOW ART: SPIRAL SHOT)",
@@ -2815,7 +2893,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "KYUJUTSU: SASSHI (BOW ART: PIERCING SHOT)",
@@ -2851,7 +2930,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "KYUJUTSU: TSUKEME (BOW ART: AIMED SHOT)",
@@ -2887,7 +2967,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "KYUJUTSU: TSUKEME HAKAI (BOW ART: OBLITERATING SHOT)",
@@ -2923,7 +3004,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "MIKAZUKI NO MAI (DANCE OF THE CRESCENT MOON)",
@@ -2959,7 +3041,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "NAGEWAZA: DORINAGE (THROW TECHNIQUE: DISARMING THROW)",
@@ -2995,7 +3078,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "NAGEWAZA: OSAENAGE (THROW TECHNIQUE : PINNING THROW)",
@@ -3031,7 +3115,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "NAGEWAZA: TOBINAGE (THROW TECHNIQUE: FLYING THROW)",
@@ -3067,7 +3152,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "NITEN ICHIRYU: SHINMAI DACHI (TWO HEAVENS STYLE: BEGINNER STANCE)",
@@ -3103,7 +3189,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "NITEN ICHIRYU: SUIHAZAN (TWO HEAVENS STYLE: FLOWING WATER STRIKE)",
@@ -3139,7 +3226,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "REIKATSU (SOUL BREAKER)",
@@ -3173,7 +3261,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "RENSATSU ZANSHIN (REAPING STRIKE)",
@@ -3209,7 +3298,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 225
   },
   {
     "name": "RENZUKI (FLURRY OF BLOWS)",
@@ -3246,7 +3336,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "RYUUSEI MASAI (METEOR DEMON SLASH)",
@@ -3283,7 +3374,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "RYUUTSUKI (DRAGON THRUST)",
@@ -3317,7 +3409,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "SANGEKI HISSATSU WAZA: IGEKI (THREE-HIT KILL TECHNIQUE: FIRST STRIKE)",
@@ -3354,7 +3447,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "SANGEKI HISSATSU WAZA: NIGEKI (THREE-HIT KILL TECHNIQUE: SECOND STRIKE)",
@@ -3391,7 +3485,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "SANGEKI HISSATSU WAZA: SANGEKI (THREE-HIT KILL TECHNIQUE: THIRD STRIKE)",
@@ -3428,7 +3523,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "SHIDEN (SWORD FLICKER)",
@@ -3464,7 +3560,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "SHIME (CHOKE HOLD)",
@@ -3500,7 +3597,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "SHISSOU (DASH)",
@@ -3534,7 +3632,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 226
   },
   {
     "name": "SHISUI DACHI (STILL WATER STANCE)",
@@ -3568,7 +3667,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 226
   },
   {
     "name": "SHUNDOU (INSTANT DISPLACEMENT)",
@@ -3602,7 +3702,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 227
   },
   {
     "name": "SHUNPO (FLASH STEP)",
@@ -3636,7 +3737,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "SHURIKENJUTSU: KAGE SHURIKEN (SHURIKEN SKILL: SHADOW SHURIKEN)",
@@ -3672,7 +3774,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "SHURIKENJUTSU: NAGERIKI (SHURIKEN SKILL: POWER THROW)",
@@ -3708,7 +3811,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "SHURIKENJUTSU: RENKEN (SHURIKEN SKILL: BARRAGE)",
@@ -3744,7 +3848,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "SHURIKENJUTSU: TARENKEN (SHURIKEN SKILL: GREATER BARRAGE)",
@@ -3780,7 +3885,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "SOUJUTSU: DAIJUUGEKI (SPEAR ART: SUPER HEAVY STRIKE)",
@@ -3816,7 +3922,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "SOUJUTSU: HASSUN (SPEAR ART: HASSUN)",
@@ -3852,7 +3959,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "SOUJUTSU: JUUGEKI (SPEAR ART: HEAVY STRIKE)",
@@ -3888,7 +3996,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "SOUJUTSU: KAENZAKURA (SPEAR ART: BLAZING BLOSSOMS)",
@@ -3924,7 +4033,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "SOUJUTSU: KESSEN OUGI - TENSHOU RANKA (SPEAR ART: ABSOLUTE FIGHTING SKILL - DIVINE STORM)",
@@ -3960,7 +4070,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "SOUJUTSU: OUGI - URA HASSUN (SPEAR ART: SECRET SKILL REVERSE HASSUN)",
@@ -3996,7 +4107,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "SOUJUTSU: RETSUGEKI (SPEAR ART: RELENTLESS ASSAULT)",
@@ -4032,7 +4144,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 229
   },
   {
     "name": "SOUJUTSU: SHUNSOU (SPEAR ART: BLURRING SPEAR)",
@@ -4068,7 +4181,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "SUIKEN DACHI (DRUNKEN FIST STANCE)",
@@ -4104,7 +4218,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "TAIJUTSU: JUUROKU RENDAN (HAND-TO-HAND: SIXTEEN HIT COMBO)",
@@ -4140,7 +4255,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "TAIJUTSU: KIJIN RENDAN (HAND-TO-HAND: FIERCE GOD COMBO)",
@@ -4176,7 +4292,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "TAIJUTSU: RETSUGEKI RENDAN (HAND-TO-HAND: FURIOUS COMBO)",
@@ -4212,7 +4329,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "TAIJUTSU: SHOTEI UCHI (HAND-TO-HAND: PALM HEEL STRIKE)",
@@ -4248,7 +4366,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "TAIJUTSU: SHOU RYU KEN (HAND-TO-HAND: DRAGON WAVE FIST)",
@@ -4284,7 +4403,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "TAIJUTSU: SOUKETSU DACHI (HAND-TO-HAND: SERENE FIST STANCE)",
@@ -4320,7 +4440,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "TAIJUTSU: TETSUHAJI (HAND-TO-HAND: IRON GRASP)",
@@ -4357,7 +4478,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "TAIJUTSU: YAMA-UCHI (HAND-TO-HAND: MOUNTAIN BLOW)",
@@ -4393,7 +4515,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "TAIJUTSU: YAMAGERI RENDAN (HAND-TO-HAND: MOUNTAIN KICK COMBO)",
@@ -4430,7 +4553,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "TAIJUTSU: YUUMAI GARYUU (HAND-TO-HAND: COURAGEOUS DRAGON FANG)",
@@ -4468,7 +4592,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "TAIJUTSU HIKEN: TAIMETSU DACHI (HAND-TO-HAND SECRET: VISCERAL DESTROYER STANCE)",
@@ -4504,7 +4629,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "TAIJUTSU OUGI: RENDAN KIDOUKI (TAIJUTSU SECRET SKILL: COMBO STARTER)",
@@ -4538,7 +4664,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "TODOME (FINISHING BLOW)",
@@ -4572,7 +4699,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "TOUROU MANE NO JUTSU (PRAYING MANTIS IMITATION TECHNIQUE)",
@@ -4606,7 +4734,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 231
   },
   {
     "name": "TOUROUKEN (PRAYING MANTIS STYLE)",
@@ -4640,7 +4769,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   },
   {
     "name": "TSUIJUTSU: KESSEN OUGI - METSUGEKI (HAMMER ART: ABSOLUTE FIGHTING SKILL - DOOMHAMMER)",
@@ -4676,7 +4806,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 210
   },
   {
     "name": "TSUIJUTSU: TOKURETSU (HAMMER ART: SKULLSPLITTER)",
@@ -4712,7 +4843,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "TSUIJUTSU: YAMATOUKAI (HAMMER ART: MOUNTAIN CRUSHER)",
@@ -4748,7 +4880,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "UZUKAZE RENGEKI (SWIRLING WIND STRIKES)",
@@ -4782,7 +4915,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 209
   },
   {
     "name": "ZETTAI BOUGYO (TOTAL DEFENSE)",
@@ -4816,6 +4950,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 208
   }
 ]
