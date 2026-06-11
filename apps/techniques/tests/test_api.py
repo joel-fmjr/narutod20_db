@@ -8,7 +8,7 @@ from rest_framework import status
 from rest_framework.test import APIClient
 
 from apps.techniques.models import ComplexityChoices, Technique
-from apps.techniques.tests.factories import make_technique
+from apps.techniques.tests.factories import make_source_book, make_technique
 
 
 class TechniqueListAPITest(TestCase):
@@ -240,3 +240,91 @@ class FilterOptionsAPITest(TestCase):
         response = self.client.get('/api/techniques/filter_options/')
         ranks = response.json()['all_ranks']
         self.assertEqual(ranks, sorted(ranks))
+
+
+class TechniqueSourceBookAPITest(TestCase):
+    def setUp(self):
+        self.client = APIClient()
+        self.redux = make_source_book(
+            slug='naruto-d20-redux-v1-3',
+            name='Naruto d20 Redux v1.3',
+        )
+        self.compendium = make_source_book(
+            slug='community-compendium-2022',
+            name='Community Compendium 2022',
+        )
+        self.redux_rasengan = make_technique(
+            name='Rasengan',
+            source_book=self.redux,
+        )
+        self.compendium_rasengan = make_technique(
+            name='Rasengan',
+            source_book=self.compendium,
+        )
+
+    def test_list_includes_source_book_object(self):
+        response = self.client.get('/api/techniques/')
+        result = response.json()['results'][0]
+
+        self.assertIn('source_book', result)
+        self.assertEqual(
+            set(result['source_book'].keys()),
+            {'slug', 'name'},
+        )
+
+    def test_detail_includes_source_book_object(self):
+        response = self.client.get(
+            f'/api/techniques/{self.redux_rasengan.id}/'
+        )
+        data = response.json()
+
+        self.assertEqual(
+            data['source_book'],
+            {
+                'slug': 'naruto-d20-redux-v1-3',
+                'name': 'Naruto d20 Redux v1.3',
+            },
+        )
+
+    def test_unfiltered_list_returns_both_books(self):
+        response = self.client.get('/api/techniques/?search=Rasengan')
+        results = response.json()['results']
+
+        self.assertEqual(len(results), 2)
+        self.assertCountEqual(
+            [row['source_book']['slug'] for row in results],
+            [
+                'naruto-d20-redux-v1-3',
+                'community-compendium-2022',
+            ],
+        )
+
+    def test_source_book_filter_uses_slug(self):
+        response = self.client.get(
+            '/api/techniques/?source_book=community-compendium-2022'
+            '&search=Rasengan'
+        )
+        results = response.json()['results']
+
+        self.assertEqual(len(results), 1)
+        self.assertEqual(
+            results[0]['source_book']['slug'],
+            'community-compendium-2022',
+        )
+
+    def test_filter_options_include_source_books(self):
+        response = self.client.get('/api/techniques/filter_options/')
+
+        self.assertEqual(
+            response.json()['all_source_books'],
+            [
+                {
+                    'slug': 'community-compendium-2022',
+                    'name': 'Community Compendium 2022',
+                },
+                {
+                    'slug': 'naruto-d20-redux-v1-3',
+                    'name': 'Naruto d20 Redux v1.3',
+                },
+            ],
+        )

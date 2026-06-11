@@ -1,18 +1,26 @@
 from rest_framework import serializers
 
-from apps.techniques.models import Technique
+from apps.techniques.models import SourceBook, Technique
+
+
+class SourceBookSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = SourceBook
+        fields = ['slug', 'name']
 
 
 class TechniqueListSerializer(serializers.ModelSerializer):
     """Lightweight serializer for list view with only table fields"""
 
     type = serializers.CharField(source='technique_type', read_only=True)
+    source_book = SourceBookSerializer(read_only=True)
 
     class Meta:
         model = Technique
         fields = [
             'id',
             'name',
+            'source_book',
             'type',
             'subtype',
             'rank',
@@ -29,6 +37,7 @@ class TechniqueSerializer(serializers.ModelSerializer):
     type = serializers.CharField(source='technique_type', read_only=True)
     range = serializers.CharField(source='range_value', read_only=True)
     save = serializers.CharField(source='save_value', read_only=True)
+    source_book = SourceBookSerializer(read_only=True)
 
     class Meta:
         model = Technique
@@ -37,6 +46,7 @@ class TechniqueSerializer(serializers.ModelSerializer):
             'name',
             'japanese_name',
             'english_name',
+            'source_book',
             'type',
             'subtype',
             'descriptors',

@@ -47,6 +47,10 @@ class TechniqueFilter(filters.FilterSet):
     type__in = CharInFilterCI(field_name='technique_type')  # B4 fix: was case-sensitive
     subtype = filters.CharFilter(field_name='subtype', lookup_expr='iexact')
     subtype__in = CharInFilterCI(field_name='subtype')  # B4 fix: was case-sensitive
+    source_book = filters.CharFilter(
+        field_name='source_book__slug', lookup_expr='iexact'
+    )
+    source_book__in = CharInFilterCI(field_name='source_book__slug')
 
     # Rank filters (exact, min, max)
     rank = filters.NumberFilter(field_name='rank', lookup_expr='exact')
@@ -78,6 +82,8 @@ class TechniqueFilter(filters.FilterSet):
             'type__in',
             'subtype',
             'subtype__in',
+            'source_book',
+            'source_book__in',
             'rank',
             'complexity',
             'cost',

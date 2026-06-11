@@ -43,6 +43,16 @@ technique_viewset_schema = extend_schema_view(
                 description='Filter by technique subtype',
             ),
             OpenApiParameter(
+                name='source_book',
+                type=OpenApiTypes.STR,
+                description='Filter by source book slug',
+            ),
+            OpenApiParameter(
+                name='source_book__in',
+                type=OpenApiTypes.STR,
+                description='Filter by comma-separated source book slugs',
+            ),
+            OpenApiParameter(
                 name='rank',
                 type=OpenApiTypes.INT,
                 description='Filter by rank (exact match)',
@@ -121,6 +131,17 @@ filter_options_schema = extend_schema(
                     'all_components': {
                         'type': 'array',
                         'items': {'type': 'string'},
+                    },
+                    'all_source_books': {
+                        'type': 'array',
+                        'items': {
+                            'type': 'object',
+                            'properties': {
+                                'slug': {'type': 'string'},
+                                'name': {'type': 'string'},
+                            },
+                            'required': ['slug', 'name'],
+                        },
                     },
                 },
             },
