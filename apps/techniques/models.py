@@ -5,7 +5,7 @@ from django.utils.safestring import mark_safe
 
 from apps.core.models import BaseModel
 
-from .querysets import TechniqueQuerySet
+from .querysets import TechniqueQuerySet as BaseTechniqueQuerySet
 
 
 class ComplexityChoices(models.TextChoices):
@@ -19,8 +19,34 @@ class ComplexityChoices(models.TextChoices):
     E = 'E', 'E'
 
 
-class Technique(BaseModel):
+class SourceBook(BaseModel):
+    slug = models.SlugField(max_length=255, unique=True)
     name = models.CharField(max_length=255, unique=True)
+
+    class Meta:
+        ordering = ['name']
+
+    def __str__(self):
+        return self.name
+
+
+class TechniqueQuerySet(BaseTechniqueQuerySet):
+    def all_source_books(self):
+        return (
+            self.values_list('source_book__name', flat=True)
+            .distinct()
+            .order_by('source_book__name')
+        )
+
+
+class Technique(BaseModel):
+    source_book = models.ForeignKey(
+        SourceBook,
+        on_delete=models.PROTECT,
+        related_name='techniques',
+        db_index=True,
+    )
+    name = models.CharField(max_length=255)
     japanese_name = models.CharField(max_length=255, blank=True)
     english_name = models.CharField(max_length=255, blank=True)
     technique_type = models.CharField(
@@ -79,6 +105,12 @@ class Technique(BaseModel):
             models.Index(
                 fields=['technique_type', 'complexity'],
                 name='idx_technique_type_complexity',
+            ),
+        ]
+        constraints = [
+            models.UniqueConstraint(
+                fields=['name', 'source_book'],
+                name='uniq_technique_name_source_book',
             ),
         ]
 
