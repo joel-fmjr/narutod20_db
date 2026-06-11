@@ -40,6 +40,15 @@ OUTPUT_FILE_MAP = {
     ),
 }
 
+INPUT_REMEDIATION_MAP = {
+    'community_compendium': (
+        'Community Compendium source markdown is maintained in-repo. '
+        'Provide or restore '
+        'data_sources/extracted/techniques/community_compendium/'
+        'chapter-08-techniques.md'
+    ),
+}
+
 
 class Command(BaseCommand):
     """Update technique JSON files from markdown extracts."""
@@ -255,9 +264,12 @@ class Command(BaseCommand):
 
         # Check input file exists
         if not os.path.exists(input_file):
+            remediation = INPUT_REMEDIATION_MAP.get(
+                technique_type,
+                f'Run: python manage.py extract_pdf --type {technique_type}',
+            )
             raise CommandError(
-                f'Input file not found: {input_file}\n'
-                f'Run: python manage.py extract_pdf --type {technique_type}'
+                f'Input file not found: {input_file}\n{remediation}'
             )
 
         # Parse markdown
