@@ -101,6 +101,16 @@ class CommunityCompendiumParser(BaseTechniqueParser):
                 f'"{full_name}" on page {page_label}.'
             )
 
+        # Split merged "TypeLine Rank: ..." into separate lines so that
+        # _parse_type_line doesn't consume stats as subtype and extract_stats
+        # can find the Rank: token.
+        rank_pos = re.search(r'\s+Rank[: ]', type_line)
+        if rank_pos:
+            stats_inline = type_line[rank_pos.start():].strip()
+            type_line = type_line[: rank_pos.start()]
+            lines = list(lines)
+            lines.insert(type_line_idx + 1, stats_inline)
+
         self._parse_type_line(type_line, technique_data)
         technique_data['descriptors'] = self.extract_descriptors(type_line)
 
@@ -125,7 +135,8 @@ class CommunityCompendiumParser(BaseTechniqueParser):
     def _parse_type_line(self, type_line: str, technique_data: Dict):
         """Parse dynamic type, subtype, and requires from the type line."""
         type_line = re.sub(r'  +', ' ', type_line)
-        type_line_cleaned = re.sub(r'\s*\[.*?\]\s*$', '', type_line)
+        # Remove all [...] descriptor blocks before parsing groups
+        type_line_cleaned = re.sub(r'\s*\[.*?\]\s*', ' ', type_line).strip()
         type_pattern = '|'.join(
             re.escape(prefix) for prefix in self.TYPE_PREFIXES
         )
@@ -134,25 +145,47 @@ class CommunityCompendiumParser(BaseTechniqueParser):
         if type_match:
             technique_data['type'] = type_match.group(1).strip()
 
-        subtype_match = re.search(r'\((.*)\)', type_line_cleaned)
-        if subtype_match:
-            subtype_full = subtype_match.group(1).strip()
-            parts = re.split(r'[;:](?=\s*Requires)', subtype_full)
-            parts = [part.strip() for part in parts]
+        groups = self._extract_paren_groups(type_line_cleaned)
+        if not groups:
+            return
 
-            if parts[0].startswith('Requires'):
-                technique_data['subtype'] = ''
-                technique_data['requires'] = (
-                    parts[0].replace('Requires', '').strip()
-                )
-            else:
-                technique_data['subtype'] = parts[0]
+        # First group: subtype (may contain semicolon-separated requires)
+        first = groups[0].strip()
+        parts = re.split(r'[;,](?=\s*Requires)', first)
+        parts = [p.strip() for p in parts]
 
-                for part in parts[1:]:
-                    if part.startswith('Requires'):
-                        technique_data['requires'] = part.replace(
-                            'Requires', ''
-                        ).strip()
+        if parts[0].startswith('Requires'):
+            technique_data['subtype'] = ''
+            technique_data['requires'] = parts[0].replace('Requires', '').strip()
+        else:
+            technique_data['subtype'] = parts[0]
+            for part in parts[1:]:
+                if part.startswith('Requires'):
+                    technique_data['requires'] = part.replace('Requires', '').strip()
+
+        # Additional groups are always requirements (explicit or implicit)
+        for group in groups[1:]:
+            group = group.strip()
+            req = group.removeprefix('Requires').strip()
+            existing = technique_data.get('requires', '')
+            technique_data['requires'] = f'{existing}; {req}'.strip('; ') if existing else req
+
+    def _extract_paren_groups(self, text: str) -> list[str]:
+        """Return contents of each top-level parenthetical group in text."""
+        groups = []
+        depth = 0
+        start = -1
+        for i, c in enumerate(text):
+            if c == '(':
+                depth += 1
+                if depth == 1:
+                    start = i + 1
+            elif c == ')':
+                depth -= 1
+                if depth == 0 and start != -1:
+                    groups.append(text[start:i])
+                    start = -1
+        return groups
 
     def _create_technique_dict(self, md_data: Dict) -> Dict:
         """Create JSON-ready technique data with dynamic type and page."""
