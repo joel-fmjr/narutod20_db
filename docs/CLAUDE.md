@@ -188,11 +188,11 @@ The data pipeline uses a multi-stage architecture with management commands:
 
 #### Page Backfill
 
-The source book page of each technique comes from the page-marked markdown in
-the sibling `naruto-rag` repo (not from this project's PDF extraction). The
+Redux source book pages come from the page-marked markdown in the sibling
+`naruto-rag` repo (not from this project's PDF extraction). The
 `backfill_pages` command reads `chapter-09-techniques.md` and
 `chapter-10-bloodlines-templates.md`, matches each technique by its normalized
-Japanese name, and writes a `"page"` field into the technique JSON files:
+Japanese name, and writes a `"page"` field into the Redux technique JSON files:
 
 ```bash
 # Backfill the "page" field into data_sources/json/techniques/*.json
@@ -205,11 +205,14 @@ Japanese name, and writes a `"page"` field into the technique JSON files:
 .venv/bin/python manage.py backfill_pages --source-dir /path/to/naruto-rag/markdown/redux
 ```
 
-It is idempotent. Because `update_techniques` regenerates the JSON from the PDF
-(and would drop `page`), **re-run `backfill_pages` after any
-`update_techniques` run**, then reload with `load_techniques`. The 8 techniques
-the source markdown mangles are covered by a hand-verified override map inside
-the command.
+It is idempotent. Because Redux `update_techniques` regenerates JSON from the
+PDF (and would drop `page`), **re-run `backfill_pages` after Redux
+`update_techniques` runs**, then reload with `load_techniques`. Community
+Compendium pages are versioned directly in
+`data_sources/extracted/techniques/community_compendium/chapter-08-techniques.md`
+and are preserved during `update_techniques --type community_compendium`. The 8
+techniques the Redux source markdown mangles are covered by a hand-verified
+override map inside the command.
 
 #### Feats Pipeline
 ```bash

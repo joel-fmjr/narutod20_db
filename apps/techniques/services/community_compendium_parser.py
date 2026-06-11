@@ -94,9 +94,15 @@ class CommunityCompendiumParser(BaseTechniqueParser):
                 type_line_idx = idx
                 break
 
-        if type_line:
-            self._parse_type_line(type_line, technique_data)
-            technique_data['descriptors'] = self.extract_descriptors(type_line)
+        if not type_line:
+            page_label = page if page is not None else 'unknown'
+            raise ValueError(
+                'Unsupported or missing technique type for '
+                f'"{full_name}" on page {page_label}.'
+            )
+
+        self._parse_type_line(type_line, technique_data)
+        technique_data['descriptors'] = self.extract_descriptors(type_line)
 
         stats_text, stats_start_idx = self.extract_stats(lines)
         if stats_text:

@@ -299,11 +299,11 @@ class TechniqueSourceBookAPITest(TestCase):
         results = response.json()['results']
 
         self.assertEqual(len(results), 2)
-        self.assertCountEqual(
+        self.assertEqual(
             [row['source_book']['slug'] for row in results],
             [
-                'naruto-d20-redux-v1-3',
                 'community-compendium-2022',
+                'naruto-d20-redux-v1-3',
             ],
         )
 

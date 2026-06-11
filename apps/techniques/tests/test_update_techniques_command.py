@@ -69,3 +69,35 @@ class UpdateTechniquesCommandTest(SimpleTestCase):
         self.assertIn(str(missing_input), str(raised.exception))
         self.assertIn('chapter-08-techniques.md', str(raised.exception))
         self.assertNotIn('extract_pdf --type community_compendium', str(raised.exception))
+
+    def test_update_techniques_rejects_unsupported_compendium_type_line(self):
+        markdown = """# Techniques
+
+<!-- page: 126 -->
+
+## BROKEN TECHNIQUE
+Mystery Art (Medical) [Healing]
+Rank: 1 (C); Learn DC: 15, 1 success; Perform: 12 (DC 15); Time: 1 standard action; Components: H; Range: Touch; Target: One living creature; Duration: Instantaneous; Save: Will negates (harmless); Cost: 2
+"""
+        with TemporaryDirectory() as temp_dir:
+            temp_path = Path(temp_dir)
+            input_file = temp_path / 'chapter-08-techniques.md'
+            output_file = temp_path / 'community_compendium.json'
+            input_file.write_text(markdown, encoding='utf-8')
+
+            with patch.dict(
+                'apps.techniques.management.commands.update_techniques.INPUT_FILE_MAP',
+                {'community_compendium': str(input_file)},
+                clear=False,
+            ), patch.dict(
+                'apps.techniques.management.commands.update_techniques.OUTPUT_FILE_MAP',
+                {'community_compendium': str(output_file)},
+                clear=False,
+            ):
+                with self.assertRaisesMessage(
+                    ValueError,
+                    'Unsupported or missing technique type for "BROKEN TECHNIQUE" on page 126.',
+                ):
+                    call_command(
+                        'update_techniques', '--type', 'community_compendium'
+                    )

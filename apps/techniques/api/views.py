@@ -45,7 +45,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
         'cost',
         'learn_dc',
     ]
-    ordering = ['name']
+    ordering = ['name', 'source_book__name', 'id']
 
     def get_serializer_class(self):
         """Use lightweight serializer for list view, full serializer for detail view."""
