@@ -2,10 +2,12 @@
 Tests for the Technique model: fields, properties, QuerySet methods.
 """
 
+from django.apps import apps
+from django.db import IntegrityError, transaction
 from django.test import TestCase
 
-from apps.techniques.models import ComplexityChoices, Technique
-from apps.techniques.tests.factories import make_technique
+from apps.techniques.models import ComplexityChoices, SourceBook, Technique
+from apps.techniques.tests.factories import make_source_book, make_technique
 
 
 class TechniqueStrTest(TestCase):
@@ -46,6 +48,110 @@ class TechniqueMarkdownTest(TestCase):
         first = t.description_html
         second = t.description_html
         self.assertEqual(first, second)
+
+
+class SourceBookModelTest(TestCase):
+    def _get_source_book_model(self):
+        try:
+            return apps.get_model('techniques', 'SourceBook')
+        except LookupError as exc:
+            self.fail(f'SourceBook model missing: {exc}')
+
+    def test_source_book_str_returns_name(self):
+        SourceBook = self._get_source_book_model()
+
+        source_book, _ = SourceBook.objects.get_or_create(
+            slug='naruto-d20-redux-v1-3',
+            defaults={'name': 'Naruto d20 Redux v1.3'},
+        )
+
+        self.assertEqual(str(source_book), 'Naruto d20 Redux v1.3')
+
+
+class TechniqueSourceBookIdentityTest(TestCase):
+    def _get_source_book_model(self):
+        try:
+            return apps.get_model('techniques', 'SourceBook')
+        except LookupError as exc:
+            self.fail(f'SourceBook model missing: {exc}')
+
+    def _make_source_book(self, *, slug, name):
+        SourceBook = self._get_source_book_model()
+        source_book, _ = SourceBook.objects.get_or_create(
+            slug=slug,
+            defaults={'name': name},
+        )
+        return source_book
+
+    def _make_technique(self, *, name, source_book, **kwargs):
+        try:
+            Technique._meta.get_field('source_book')
+        except Exception as exc:  # pragma: no cover - exercised only in red state
+            self.fail(f'Technique.source_book field missing: {exc}')
+
+        return make_technique(name=name, source_book=source_book, **kwargs)
+
+    def test_same_name_is_allowed_across_different_books(self):
+        redux = self._make_source_book(
+            slug='naruto-d20-redux-v1-3',
+            name='Naruto d20 Redux v1.3',
+        )
+        compendium = self._make_source_book(
+            slug='community-compendium-2022',
+            name='Community Compendium 2022',
+        )
+
+        self._make_technique(name='Rasengan', source_book=redux)
+        technique = self._make_technique(name='Rasengan', source_book=compendium)
+
+        self.assertEqual(technique.source_book, compendium)
+
+    def test_same_name_is_rejected_within_same_book(self):
+        redux = self._make_source_book(
+            slug='naruto-d20-redux-v1-3',
+            name='Naruto d20 Redux v1.3',
+        )
+        self._make_technique(name='Rasengan', source_book=redux)
+
+        with self.assertRaises(IntegrityError):
+            with transaction.atomic():
+                self._make_technique(name='Rasengan', source_book=redux)
+
+    def test_queryset_returns_source_books_sorted(self):
+        redux = self._make_source_book(
+            slug='naruto-d20-redux-v1-3',
+            name='Naruto d20 Redux v1.3',
+        )
+        compendium = self._make_source_book(
+            slug='community-compendium-2022',
+            name='Community Compendium 2022',
+        )
+        self._make_technique(name='Shadow Clone Technique', source_book=redux)
+        self._make_technique(name='Chakra Scalpel', source_book=compendium)
+
+        if not hasattr(Technique.objects, 'all_source_books'):
+            self.fail('Technique.objects.all_source_books() is missing')
+
+        source_books = list(Technique.objects.all_source_books())
+
+        self.assertEqual(
+            source_books,
+            ['Community Compendium 2022', 'Naruto d20 Redux v1.3'],
+        )
+
+    def test_factory_does_not_create_redux_book_when_source_book_is_explicit(self):
+        SourceBook.objects.all().delete()
+        custom_book = make_source_book(
+            slug='shinobi-field-manual',
+            name='Shinobi Field Manual',
+        )
+
+        make_technique(name='Body Flicker', source_book=custom_book)
+
+        self.assertEqual(
+            list(SourceBook.objects.values_list('slug', flat=True)),
+            ['shinobi-field-manual'],
+        )
 
 
 class TechniqueQuerySetTest(TestCase):

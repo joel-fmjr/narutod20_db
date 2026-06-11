@@ -4,7 +4,24 @@ Using plain Django TestCase helpers instead of factory_boy to avoid adding
 extra dev dependencies.
 """
 
-from apps.techniques.models import ComplexityChoices, Technique
+from apps.techniques.models import ComplexityChoices, SourceBook, Technique
+
+REDUX_SOURCE_BOOK_SLUG = 'naruto-d20-redux-v1-3'
+REDUX_SOURCE_BOOK_NAME = 'Naruto d20 Redux v1.3'
+
+
+def make_source_book(**kwargs) -> SourceBook:
+    """Create or reuse a SourceBook with sensible defaults."""
+    defaults = {
+        'slug': REDUX_SOURCE_BOOK_SLUG,
+        'name': REDUX_SOURCE_BOOK_NAME,
+    }
+    defaults.update(kwargs)
+    source_book, _ = SourceBook.objects.get_or_create(
+        slug=defaults['slug'],
+        defaults={'name': defaults['name']},
+    )
+    return source_book
 
 
 def make_technique(**kwargs) -> Technique:
@@ -12,7 +29,9 @@ def make_technique(**kwargs) -> Technique:
     Create and save a Technique with sensible defaults.
     Pass keyword arguments to override any field.
     """
+    source_book = kwargs.pop('source_book', None) or make_source_book()
     defaults = {
+        'source_book': source_book,
         'name': 'Test Technique',
         'japanese_name': 'テスト',
         'english_name': 'Test',

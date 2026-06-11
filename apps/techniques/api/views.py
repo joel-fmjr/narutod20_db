@@ -31,7 +31,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
     - GET /api/techniques/filter_options/ - Get filter options for dropdowns
     """
 
-    queryset = Technique.objects.all()
+    queryset = Technique.objects.select_related('source_book')
     serializer_class = TechniqueSerializer
     filterset_class = TechniqueFilter
     filter_backends = [DjangoFilterBackend, TechniqueOrderingFilter]
@@ -45,7 +45,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
         'cost',
         'learn_dc',
     ]
-    ordering = ['name']
+    ordering = ['name', 'source_book__name', 'id']
 
     def get_serializer_class(self):
         """Use lightweight serializer for list view, full serializer for detail view."""
@@ -67,6 +67,12 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
 
         Example: GET /api/techniques/filter_options/
         """
+        source_books = (
+            Technique.objects.values('source_book__slug', 'source_book__name')
+            .distinct()
+            .order_by('source_book__name')
+        )
+
         return Response(
             {
                 'all_types': list(Technique.objects.all_types()),
@@ -74,5 +80,12 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
                 'all_ranks': list(Technique.objects.all_ranks()),
                 'all_complexities': list(Technique.objects.all_complexities()),
                 'all_components': list(Technique.objects.all_components()),
+                'all_source_books': [
+                    {
+                        'slug': row['source_book__slug'],
+                        'name': row['source_book__name'],
+                    }
+                    for row in source_books
+                ],
             }
         )

@@ -1,9 +1,13 @@
 import json
 from pathlib import Path
 
-from django.core.management.base import BaseCommand
+from django.core.management.base import BaseCommand, CommandError
 
-from apps.techniques.models import Technique
+from apps.techniques.models import SourceBook, Technique
+
+SOURCE_BOOK_BY_FILENAME = {
+    'community_compendium.json': 'community-compendium-2022',
+}
 
 
 class Command(BaseCommand):
@@ -32,9 +36,23 @@ class Command(BaseCommand):
         except (ValueError, TypeError):
             return default
 
+    def resolve_source_book(self, json_file):
+        filename = Path(json_file).name
+        slug = SOURCE_BOOK_BY_FILENAME.get(
+            filename, 'naruto-d20-redux-v1-3'
+        )
+
+        try:
+            return SourceBook.objects.get(slug=slug)
+        except SourceBook.DoesNotExist as exc:
+            raise CommandError(
+                f'Source book "{slug}" is not seeded for {filename}.'
+            ) from exc
+
     def load_file(self, json_file):
         """Load techniques from a single JSON file"""
         self.stdout.write(f'Loading techniques from {json_file}...')
+        source_book = self.resolve_source_book(json_file)
 
         try:
             with open(json_file, 'r') as f:
@@ -65,6 +83,7 @@ class Command(BaseCommand):
                     # Create or update technique
                     technique, created = Technique.objects.update_or_create(
                         name=tech_data['name'],
+                        source_book=source_book,
                         defaults={
                             'japanese_name': tech_data.get(
                                 'japanese_name', ''

@@ -6,7 +6,7 @@ from django.test import TestCase
 
 from apps.techniques.api.filters import TechniqueFilter
 from apps.techniques.models import ComplexityChoices, Technique
-from apps.techniques.tests.factories import make_technique
+from apps.techniques.tests.factories import make_source_book, make_technique
 
 
 def _apply_filter(data: dict):
@@ -208,3 +208,44 @@ class HasEmpowerFilterTest(TestCase):
         names = {t.name for t in results}
         self.assertIn('With-Empower', names)
         self.assertIn('No-Empower', names)
+
+
+class SourceBookFilterTest(TestCase):
+    def setUp(self):
+        self.redux = make_source_book(
+            slug='naruto-d20-redux-v1-3',
+            name='Naruto d20 Redux v1.3',
+        )
+        self.compendium = make_source_book(
+            slug='community-compendium-2022',
+            name='Community Compendium 2022',
+        )
+        self.redux_technique = make_technique(
+            name='Redux Technique',
+            source_book=self.redux,
+        )
+        self.compendium_technique = make_technique(
+            name='Compendium Technique',
+            source_book=self.compendium,
+        )
+
+    def test_source_book_slug_filters_exact(self):
+        results = _apply_filter(
+            {'source_book': 'community-compendium-2022'}
+        )
+
+        self.assertEqual(results, [self.compendium_technique])
+
+    def test_source_book_in_filters_multiple_books(self):
+        results = _apply_filter(
+            {
+                'source_book__in': (
+                    'naruto-d20-redux-v1-3,community-compendium-2022'
+                )
+            }
+        )
+
+        self.assertCountEqual(
+            results,
+            [self.redux_technique, self.compendium_technique],
+        )
