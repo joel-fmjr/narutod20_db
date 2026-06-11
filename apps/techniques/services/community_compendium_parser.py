@@ -119,10 +119,12 @@ class CommunityCompendiumParser(BaseTechniqueParser):
 
     def _is_type_line(self, line: str) -> bool:
         """Return True when the line starts with a supported technique type."""
-        return any(line.startswith(prefix) for prefix in self.TYPE_PREFIXES)
+        normalized = re.sub(r'  +', ' ', line)
+        return any(normalized.startswith(prefix) for prefix in self.TYPE_PREFIXES)
 
     def _parse_type_line(self, type_line: str, technique_data: Dict):
         """Parse dynamic type, subtype, and requires from the type line."""
+        type_line = re.sub(r'  +', ' ', type_line)
         type_line_cleaned = re.sub(r'\s*\[.*?\]\s*$', '', type_line)
         type_pattern = '|'.join(
             re.escape(prefix) for prefix in self.TYPE_PREFIXES
