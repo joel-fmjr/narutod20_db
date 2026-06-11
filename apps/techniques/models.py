@@ -36,6 +36,7 @@ class Technique(BaseModel):
         blank=True,
         db_index=True,
     )
+    page = models.IntegerField(null=True, blank=True, db_index=True)
     learn_dc = models.IntegerField(default=0)
     learn_successes = models.IntegerField(default=0)
     perform_requirement = models.IntegerField(default=0)

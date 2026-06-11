@@ -33,7 +33,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 121
   },
   {
     "name": "ADVANCED SEAL: HYOUHOU (ADVANCED SEAL: ICE DAGGERS)",
@@ -69,7 +70,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 121
   },
   {
     "name": "ADVANCED SEAL: RYOKUIN (ADVANCED SEAL: ENERGY SEAL)",
@@ -103,7 +105,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 121
   },
   {
     "name": "CHACHA NO IN (DISRUPTION SEAL)",
@@ -137,7 +140,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 122
   },
   {
     "name": "CHAKRA NO SOUIN (CHAKRA CONTAINMENT SEAL)",
@@ -171,7 +175,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 25, 1 minute.",
     "xp_cost": "",
-    "seal_slots": "1 (if placed on a creature)"
+    "seal_slots": "1 (if placed on a creature)",
+    "page": 121
   },
   {
     "name": "CHAKRAGAKURE NO WAZA (CHAKRA CONCEALING METHOD)",
@@ -205,7 +210,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 22, 5 rounds.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 122
   },
   {
     "name": "CHUUZOUIN (STORAGE SEAL)",
@@ -239,7 +245,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 24, 1 minute.",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 122
   },
   {
     "name": "FUKI NO IN (MOVEMENT SEAL)",
@@ -273,7 +280,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 121
   },
   {
     "name": "FUUJA HOUIN (EVIL SUPPRESSOR)",
@@ -307,7 +315,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 22, 10 minutes.",
     "xp_cost": "100 XP.",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 120
   },
   {
     "name": "FUUJIRU NO KOE (SEALING THE VOICE)",
@@ -341,7 +350,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 120
   },
   {
     "name": "FUUKA HOUIN (FIRE SUPPRESSOR)",
@@ -375,7 +385,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 25, 5 rounds.",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 121
   },
   {
     "name": "GENKAI FUUIN (LIMITER SEAL)",
@@ -409,7 +420,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 21, 1 round.",
     "xp_cost": "",
-    "seal_slots": "Varies"
+    "seal_slots": "Varies",
+    "page": 123
   },
   {
     "name": "GENZOU NO IN (ILLUSION SEAL)",
@@ -443,7 +455,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 123
   },
   {
     "name": "GESOUIN (MINOR STORAGE SEAL)",
@@ -477,7 +490,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 20, 5 rounds.",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 123
   },
   {
     "name": "GOGYOU FUUIN (FIVE ELEMENT SEAL)",
@@ -511,7 +525,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 124
   },
   {
     "name": "GOURIKI GENKAI (POWER LIMITER)",
@@ -545,7 +560,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 120
   },
   {
     "name": "JOU NO IN (LOCKING SEAL)",
@@ -579,7 +595,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 16, 1 round.",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 124
   },
   {
     "name": "JOU NO IN KAI (LOCKING SEAL RELEASE)",
@@ -613,7 +630,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 124
   },
   {
     "name": "KAIKKEN NO IN (CANCELLATION SEAL)",
@@ -647,7 +665,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 124
   },
   {
     "name": "KAIRAI ENGEKI: KENGAKURYOKOU (PUPPET THEATER: FIELD TRIP)",
@@ -681,7 +700,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 21, 5 minutes.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 120
   },
   {
     "name": "KEIYAKU HOUJIN (ALLY CONTRACT)",
@@ -715,7 +735,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 23, 5 minutes. Requires some of the target's blood.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 124
   },
   {
     "name": "KEKKAI NO IN (BARRIER SEAL)",
@@ -751,7 +772,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 125
   },
   {
     "name": "KETSUKAI HOUJIN (JOINT SEAL SQUARE BIND)",
@@ -785,7 +807,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 120
   },
   {
     "name": "MISSHI (MESSAGE CARRIER)",
@@ -819,7 +842,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 120
   },
   {
     "name": "SEIHA FUUIN (SOUL DOMINATION SEAL)",
@@ -853,7 +877,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 125
   },
   {
     "name": "SEIHOUKEN FUUIN (LIFE PRESERVATION SEAL)",
@@ -887,7 +912,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 20, 1 round.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 120
   },
   {
     "name": "SHIKETSU NO IN (MEDICAL STABILIZATION SEAL)",
@@ -921,7 +947,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 126
   },
   {
     "name": "SHINSEI KEKKAI (LIFE BARRIER)",
@@ -955,7 +982,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 126
   },
   {
     "name": "SHUNTORI FUIN (INSTANT RETRIEVAL SEAL)",
@@ -989,7 +1017,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 25, 5 minutes.",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 126
   },
   {
     "name": "SOUKUBAKU FUUIN (IMPRISONMENT SEAL)",
@@ -1023,7 +1052,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 121
   },
   {
     "name": "SUIHADO (WAY OF FLOWING WATER)",
@@ -1057,7 +1087,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 19, 1 minute.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 120
   },
   {
     "name": "TEIRYOKU NO IN (ENERGY ANCHOR SEAL)",
@@ -1091,7 +1122,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 126
   },
   {
     "name": "TOBIKIRI SAISEI NO JUTSU (GREATER REBIRTH TECHNIQUE)",
@@ -1125,7 +1157,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 29, 15 minutes.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 121
   },
   {
     "name": "TSUYOME NO IN (STRENGTHENING SEAL)",
@@ -1159,7 +1192,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 127
   },
   {
     "name": "USAGIDO (WAY OF THE RABBIT)",
@@ -1193,7 +1227,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 22, 1 minute.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 127
   },
   {
     "name": "YOUSO FUUIN NO JUTSU (ELEMENTAL SEAL TECHNIQUE)",
@@ -1227,6 +1262,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 120
   }
 ]

@@ -52,6 +52,7 @@ class TechniqueListAPITest(TestCase):
         self.assertIn('id', first)
         self.assertIn('name', first)
         self.assertIn('type', first)
+        self.assertIn('page', first)
         self.assertNotIn('description', first)
         self.assertNotIn('mastery', first)
 
@@ -144,6 +145,20 @@ class TechniqueDetailAPITest(TestCase):
     def test_detail_not_found_returns_404(self):
         response = self.client.get('/api/techniques/999999/')
         self.assertEqual(response.status_code, status.HTTP_404_NOT_FOUND)
+
+    def test_detail_includes_page(self):
+        """Detail endpoint should expose the source book page."""
+        technique = make_technique(name='Akari', page=113)
+        response = self.client.get(f'/api/techniques/{technique.id}/')
+        data = response.json()
+        self.assertEqual(data['page'], 113)
+
+    def test_page_is_nullable_in_api(self):
+        """Techniques without a known page return null, not an error."""
+        response = self.client.get(f'/api/techniques/{self.technique.id}/')
+        data = response.json()
+        self.assertIn('page', data)
+        self.assertIsNone(data['page'])
 
 
 class FilterOptionsAPITest(TestCase):

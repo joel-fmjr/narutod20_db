@@ -33,7 +33,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 265
   },
   {
     "name": "FUSHI NO IN (SEAL OF IMMORTALITY)",
@@ -69,7 +70,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 29, 10 minutes.",
     "xp_cost": "",
-    "seal_slots": "3"
+    "seal_slots": "3",
+    "page": 265
   },
   {
     "name": "FUTAE NO KIWAMI (DOUBLE PUNCH)",
@@ -106,7 +108,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 265
   },
   {
     "name": "FUZEN SHINRUI FUUIN (MINOR BLOOD BOND SEAL)",
@@ -142,7 +145,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 24, 5 rounds.",
     "xp_cost": "",
-    "seal_slots": "1"
+    "seal_slots": "1",
+    "page": 266
   },
   {
     "name": "GENHINA NO JUTSU (ILLUSORY DOLL TECHNIQUE)",
@@ -179,7 +183,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 266
   },
   {
     "name": "GENRYUUDAN (ILLUSORY DRAGON BLAST)",
@@ -216,7 +221,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 266
   },
   {
     "name": "HARADOU: AKU NO SOUSHIKI (WAY OF PURIFICATION:  FUNERAL FOR THE WICKED)",
@@ -254,7 +260,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 266
   },
   {
     "name": "HARADOU: BAKU NO MOUKIN (WAY OF PURIFICATION:  SHACKLES OF THE PREDATOR)",
@@ -291,7 +298,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 266
   },
   {
     "name": "HARADOU: HAKUTOU (WAY OF PURIFICATION: WHITE SWORD)",
@@ -328,7 +336,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 266
   },
   {
     "name": "HARADOU: SEIKOUJIN (WAY OF PURIFICATION: SACRED LIFE BARRIER)",
@@ -365,7 +374,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 267
   },
   {
     "name": "HIRAMEKU (FLICKER)",
@@ -401,7 +411,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 267
   },
   {
     "name": "HIRYUUSEN (SOARING DRAGON FLASH)",
@@ -437,7 +448,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 267
   },
   {
     "name": "HOMURA DAMA (BLAZING SPHERE)",
@@ -474,7 +486,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 267
   },
   {
     "name": "IRYOU NINJUTSU: HIKEN – KYOUI CHUUSHI (MEDICAL NINJUTSU: SECRETS – MIRACLE STASIS)",
@@ -510,7 +523,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 267
   },
   {
     "name": "KAGE ANSATSU NO JUTSU (SHADOW ASSASSINATION TECHNIQUE)",
@@ -546,7 +560,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 268
   },
   {
     "name": "KAGEBAKU SHURIKEN NO JUTSU (SHADOW BINDING SHURIKEN TECHNIQUE)",
@@ -582,7 +597,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 268
   },
   {
     "name": "KAIZAN SHINJUTSU: ENMA NO KESSHIN (WORLD ENDING SUPREME TECHNIQUE: AVATAR OF THE KING OF HELL)",
@@ -620,7 +636,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 268
   },
   {
     "name": "KENSOKU: OUGI - SHIN IAIKEN (SWIFT FISTS: SECRET SKILL TRUE UNDODGEABLE FIST)",
@@ -657,7 +674,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 268
   },
   {
     "name": "KETSUMEI NO TSURUGI (BLADE BLOOD OATH)",
@@ -693,7 +711,8 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 25, 10 minutes per seal slot.",
     "xp_cost": "",
-    "seal_slots": "Varies (see text and table above)"
+    "seal_slots": "Varies (see text and table above)",
+    "page": 269
   },
   {
     "name": "KIRITE NO JUTSU (EDGED HANDS TECHNIQUE)",
@@ -729,7 +748,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 269
   },
   {
     "name": "KODACHI NITTOURYU: KAITEN KENBU ROKUREN (DUAL KODACHI STYLE: SIX SWIRLING SWORD DANCES)",
@@ -766,7 +786,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 269
   },
   {
     "name": "KODACHI NITTOURYU: ONMYOU HASSHI (DUAL KODACHI STYLE: DUAL HAIR KILLER)",
@@ -803,7 +824,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 269
   },
   {
     "name": "KODACHI NITTOURYU: ONMYOU KOUSA (DUAL KODACHI STYLE: DUAL CROSS)",
@@ -840,7 +862,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 270
   },
   {
     "name": "KODACHI RYU: KAITEN KENBU (KODACHI STYLE: SWIRLING SWORD DANCE)",
@@ -877,7 +900,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 270
   },
   {
     "name": "KUURYUUSAN NO JUTSU (AIRFLOW MANIPULATION TECHNIQUE)",
@@ -914,7 +938,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 270
   },
   {
     "name": "KYOUSHITSU NO JUTSU (DREADFUL REALITY TECHNIQUE)",
@@ -952,7 +977,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 271
   },
   {
     "name": "MAGEN: GOUKYOU GENMU NO JUTSU (DEMONIC MIRAGE: PHANTASMAL TORTURE TECHNIQUE)",
@@ -990,7 +1016,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 271
   },
   {
     "name": "MAGEN: MUGEN ONSA (DEMONIC MIRAGE: THRALL OF INFINITE  MELODIES)",
@@ -1028,7 +1055,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 271
   },
   {
     "name": "MAJUTSU: BAKUHATSU (MYSTICAL ART: EXPLOSION)",
@@ -1065,7 +1093,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 271
   },
   {
     "name": "MAJUTSU: KAIBAKU (MYSTICAL ARTS: MYSTICAL BIND)",
@@ -1102,7 +1131,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 271
   },
   {
     "name": "NAIJIN OUKA NO JUTSU (INNER SELF ABSORPTION TECHNIQUE)",
@@ -1138,7 +1168,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 272
   },
   {
     "name": "NINJUTSU NO WANA (NINJA ART TRAP)",
@@ -1174,7 +1205,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 272
   },
   {
     "name": "REIKI (LAY ON HANDS)",
@@ -1210,7 +1242,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 272
   },
   {
     "name": "RYUUSUI NO UGOKI (DECEITFUL WATER MOVEMENT)",
@@ -1246,7 +1279,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 272
   },
   {
     "name": "SAIMIN JUTSU: KAGE GUGEN NO JUTSU (HYPNOTISM TECHNIQUE: SHADOW INCARNATION TECHNIQUE)",
@@ -1283,7 +1317,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 273
   },
   {
     "name": "SANDANGAMAE TENSHI (ELEMENTAL TRINITY)",
@@ -1320,7 +1355,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 273
   },
   {
     "name": "SANMAI NO JUTSU (ABSORPTION TECHNIQUE)",
@@ -1356,7 +1392,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 273
   },
   {
     "name": "SEIGAE NO WAZA (METHOD OF LIFE EXCHANGE)",
@@ -1392,7 +1429,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 273
   },
   {
     "name": "SEISHINKUGI (IMMORTAL SOUL SACRIFICE)",
@@ -1428,7 +1466,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "500 XP (Faux body), 1,000 XP (Prepared receptacle), plus 500 XP (Control talisman) and/or 50 XP per level of the intended summoned soul (Immortality talisman).",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 273
   },
   {
     "name": "SEKITAI NO JUTSU (ASTRAL BODY TECHNIQUE)",
@@ -1464,7 +1503,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 274
   },
   {
     "name": "SHIKON NO JUTSU (DEAD SOUL TECHNIQUE)",
@@ -1500,7 +1540,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 274
   },
   {
     "name": "SHIN GENRYUUDAN (TRUE ILLUSORY DRAGON BLAST)",
@@ -1537,7 +1578,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 275
   },
   {
     "name": "SHINOBI HIKEN: IKUSA - DENRAISEI (SHINOBI SECRET: WAR ANCESTRAL SPIRIT)",
@@ -1573,7 +1615,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 275
   },
   {
     "name": "SHINOBI HIKEN: SAKKI JUTSU (SHINOBI SECRET: KILLING INTENT)",
@@ -1609,7 +1652,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 275
   },
   {
     "name": "SHUKUCHI HIGI: SHUNTENSATSU (WORLD BELITTLING SECRET TECHNIQUE: FATAL HEAVEN FLASH)",
@@ -1646,7 +1690,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 275
   },
   {
     "name": "SOUGOUKI NO JUTSU (MIND SYNTHESIS TECHNIQUE)",
@@ -1683,7 +1728,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 275
   },
   {
     "name": "TENNOIZOU: HAKUSHOUKA (HEAVEN'S LEGACY: SEARING WHITE FLAME)",
@@ -1720,7 +1766,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 276
   },
   {
     "name": "TETSUKAWA NO JUTSU (IRON SKIN TECHNIQUE)",
@@ -1757,7 +1804,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 276
   },
   {
     "name": "TETSUSHIN NO JUTSU (HEART OF STEEL TECHNIQUE)",
@@ -1793,7 +1841,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 276
   },
   {
     "name": "TSUI NO HIKEN: KAGUZUCHI (SUCCESSION SECRET TECHNIQUE: GOD OF FIRE)",
@@ -1830,7 +1879,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 276
   },
   {
     "name": "YOUTON: IBARA NO KANMURI (DEMONIC RELEASE: CROWN OF THORNS)",
@@ -1867,7 +1917,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 277
   },
   {
     "name": "YOUTON: KUSA JUUJI (DEMONIC RELEASE: CHAIN CROSS)",
@@ -1904,7 +1955,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 277
   },
   {
     "name": "YOUTON: OU NO ME (DEMONIC RELEASE: EYE OF THE EMPEROR)",
@@ -1941,6 +1993,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 277
   }
 ]

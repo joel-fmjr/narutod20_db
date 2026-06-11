@@ -33,7 +33,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "BIFUU NO JUTSU (ZEPHYR TECHNIQUE)",
@@ -69,7 +70,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 150
   },
   {
     "name": "BUNSHIN NO JUTSU (DUPLICATION TECHNIQUE)",
@@ -103,7 +105,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 150
   },
   {
     "name": "CHAKRA JIRAI NO JUTSU (CHAKRA LANDMINE TECHNIQUE)",
@@ -140,7 +143,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "CHAKRA NO BAKUDAN (CHAKRA BOMB)",
@@ -176,7 +180,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 150
   },
   {
     "name": "CHAKRA SHORI NO WAZA (METHOD OF CHAKRA READING)",
@@ -210,7 +215,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 150
   },
   {
     "name": "CHI HAKAIHA NO JUTSU (EARTH DESTRUCTION WAVE TECHNIQUE)",
@@ -246,7 +252,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 150
   },
   {
     "name": "CHI KATAME NO JUTSU (HARDEN EARTH TECHNIQUE)",
@@ -282,7 +289,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 151
   },
   {
     "name": "CHIHOU NO JUTSU (EARTH COMPASS TECHNIQUE)",
@@ -318,7 +326,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 151
   },
   {
     "name": "CHIJIMU NO JUTSU (SHRINKING TECHNIQUE)",
@@ -352,7 +361,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 151
   },
   {
     "name": "CHIMETSU DAIGEKI (EARTH-SHATTERING BLAST)",
@@ -388,7 +398,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 151
   },
   {
     "name": "CHIROU NO JUTSU (EARTH PRISON TECHNIQUE)",
@@ -424,7 +435,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 151
   },
   {
     "name": "CHITENKYOU NO JUTSU (BRIDGE OF HEAVEN AND EARTH TECHNIQUE)",
@@ -460,7 +472,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 151
   },
   {
     "name": "CHITENRAISOU (THOUSAND HEAVENLY SPEARS)",
@@ -496,7 +509,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 152
   },
   {
     "name": "CHOUMETSU NO JUTSU (PITCH DESTRUCTION TECHNIQUE)",
@@ -532,7 +546,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "DAI KAMAITACHI NO JUTSU (GREAT SICKLING WIND BLAST TECHNIQUE)",
@@ -568,7 +583,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 152
   },
   {
     "name": "DAI TATSUMAKI NO JUTSU (GREAT TORNADO TECHNIQUE)",
@@ -604,7 +620,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 152
   },
   {
     "name": "DAI TSUCHIRYUU NO JUTSU (GREAT EARTH DRAGON TECHNIQUE)",
@@ -640,7 +657,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "DAIBAKUFU NO JUTSU (GREAT WATERFALL TECHNIQUE)",
@@ -676,7 +694,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 152
   },
   {
     "name": "DAIKODAN NO JUTSU (GREAT TIGER PROJECTILE)",
@@ -712,7 +731,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 153
   },
   {
     "name": "DAIRYUUDAN NO JUTSU (GREAT DRAGON PROJECTILE)",
@@ -748,7 +768,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 153
   },
   {
     "name": "DAMASHIUCHI NO JUTSU (SNEAK ATTACK TECHNIQUE)",
@@ -782,7 +803,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 153
   },
   {
     "name": "DEISHOUHA NO JUTSU (CRUSHING MUD WAVE TECHNIQUE)",
@@ -818,7 +840,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 153
   },
   {
     "name": "DENDOUSOKU NO JUTSU (CONDUCTOR SHOCK TECHNIQUE)",
@@ -854,7 +877,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 153
   },
   {
     "name": "DENGAN NO JUTSU (STUNGUN TECHNIQUE)",
@@ -890,7 +914,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 153
   },
   {
     "name": "DENHA NO JUTSU (STATIC BURST TECHNIQUE)",
@@ -926,7 +951,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 153
   },
   {
     "name": "DENKAI NO JUTSU (ELECTROLYSIS TECHNIQUE)",
@@ -962,7 +988,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 153
   },
   {
     "name": "DENPO NO JUTSU (STATIC BULLET TECHNIQUE)",
@@ -998,7 +1025,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 153
   },
   {
     "name": "DENSHINDOU NO JUTSU (STATIC SHOCK TECHNIQUE)",
@@ -1034,7 +1062,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 154
   },
   {
     "name": "DOCHUU ENGYOU NO JUTSU (UNDERGROUND DISPLACEMENT TECHNIQUE)",
@@ -1070,7 +1099,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 154
   },
   {
     "name": "DOKUKIRI NO JUTSU (POISON MIST TECHNIQUE)",
@@ -1106,7 +1136,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "DOKUTSUME NO JUTSU (POISON CLAW TECHNIQUE)",
@@ -1142,7 +1173,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "DORODAN NO JUTSU (MUD BLAST TECHNIQUE)",
@@ -1178,7 +1210,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "DOROGA NO JUTSU (MUD FANG TECHNIQUE)",
@@ -1214,7 +1247,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 154
   },
   {
     "name": "DORONAMI NO JUTSU (MUD WAVE TECHNIQUE)",
@@ -1250,7 +1284,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "DOROKU GAESHI (LAND WALL FLIP)",
@@ -1286,7 +1321,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 154
   },
   {
     "name": "DORYOU DANGO (OVERSIZED ROCK DUMPLING)",
@@ -1322,7 +1358,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 154
   },
   {
     "name": "DORYUU TAIGA NO JUTSU (MUD RIVER TECHNIQUE)",
@@ -1358,7 +1395,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "DORYUUDAN (MUD DRAGON CANNON)",
@@ -1394,7 +1432,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "DORYUUGA SOUGAKARI (FOCUSED EARTH DRAGON FANG)",
@@ -1430,7 +1469,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 155
   },
   {
     "name": "DORYUUHEKI (MUDSLIDE BARRIER)",
@@ -1466,7 +1506,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "DOTON: TOURIKI (EARTH RELEASE: TOWER OF MIGHT)",
@@ -1502,7 +1543,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "DOTON: TSUIGA NO JUTSU (EARTH RELEASE: TRACKING FANG TECHNIQUE)",
@@ -1538,7 +1580,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 155
   },
   {
     "name": "DOUHEKI NO JUTSU (EARTH SPLIT TECHNIQUE)",
@@ -1574,7 +1617,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 156
   },
   {
     "name": "DOUKA DORODOMU NO JUTSU (VAMPIRE MUD DOME TECHNIQUE)",
@@ -1610,7 +1654,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "ENBUARASHI NO JUTSU (FIRESTORM TECHNIQUE)",
@@ -1644,7 +1689,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 156
   },
   {
     "name": "ENGA NO JUTSU (FIRE FANGS TECHNIQUE)",
@@ -1680,7 +1726,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "ENKOUDATE NO JUTSU (BLAZING SHIELD TECHNIQUE)",
@@ -1717,7 +1764,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "ENKOUNEBAI NO JUTSU (STICKY FIRE TECHNIQUE)",
@@ -1753,7 +1801,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 156
   },
   {
     "name": "ENKOUU NO JUTSU (FIERY RAIN TECHNIQUE)",
@@ -1789,7 +1838,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "ENMA IBUKI NO JUTSU (HADES' BREATH TECHNIQUE)",
@@ -1826,7 +1876,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 156
   },
   {
     "name": "ENTOU NO JUTSU (FLAME SWORD TECHNIQUE)",
@@ -1862,7 +1913,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "FUBUKI NO JUTSU (BLIZZARD TECHNIQUE)",
@@ -1898,7 +1950,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "FUKE NO JUTSU (AGING TECHNIQUE)",
@@ -1932,7 +1985,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "FUKUMIHARI (HIDDEN NEEDLES)",
@@ -1966,7 +2020,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 157
   },
   {
     "name": "FUKUROUGAN (OWL'S EYES)",
@@ -2000,7 +2055,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "FUROUFUSHI NO JUTSU (PERPETUAL YOUTH TECHNIQUE)",
@@ -2034,7 +2090,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 157
   },
   {
     "name": "FUUCHOUDAN NO JUTSU (WIND BIRD MISSILE TECHNIQUE)",
@@ -2070,7 +2127,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 157
   },
   {
     "name": "FUUDOU NO JUTSU (WIND TUNNEL TECHNIQUE)",
@@ -2106,7 +2164,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 157
   },
   {
     "name": "FUUKADAN NO JUTSU (WIND FLOWER MISSILE TECHNIQUE)",
@@ -2142,7 +2201,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "FUUKAKOI NO JUTSU (WIND ENCLOSURE TECHNIQUE)",
@@ -2178,7 +2238,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "FUURENSETSU NO JUTSU (REAPING WINDS TECHNIQUE)",
@@ -2214,7 +2275,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 158
   },
   {
     "name": "GAMAYU ENDAN (TOAD OIL BLAST)",
@@ -2250,7 +2312,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "GEHIDAMA NO JUTSU (MINOR FIREBALL TECHNIQUE)",
@@ -2286,7 +2349,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "GEKIROU NO JUTSU (RAGING SEA TECHNIQUE)",
@@ -2322,7 +2386,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 158
   },
   {
     "name": "GENWAKUDORO NO JUTSU (BLINDING MUD TECHNIQUE)",
@@ -2358,7 +2423,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "GODAI RANSATSU: NIDAN JUTSU (ELEMENTAL DESTRUCTION: RANK TWO TECHNIQUE)",
@@ -2394,7 +2460,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 158
   },
   {
     "name": "GODAI RANSATSU: SANDAN JUTSU (ELEMENTAL DESTRUCTION: RANK THREE TECHNIQUE)",
@@ -2430,7 +2497,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 159
   },
   {
     "name": "GODAI RANSATSU: SHODAN JUTSU (ELEMENTAL DESTRUCTION: RANK ONE TECHNIQUE)",
@@ -2466,7 +2534,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 159
   },
   {
     "name": "GODAI RANSATSU: YONDAN JUTSU (ELEMENTAL DESTRUCTION: RANK FOUR TECHNIQUE)",
@@ -2502,7 +2571,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "GODAI TAIGEKI: NIDAN JUTSU (ELEMENTAL BEATDOWN: RANK TWO TECHNIQUE)",
@@ -2538,7 +2608,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 160
   },
   {
     "name": "GODAI TAIGEKI: SANDAN JUTSU (ELEMENTAL BEATDOWN: RANK THREE TECHNIQUE)",
@@ -2574,7 +2645,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 160
   },
   {
     "name": "GODAI TAIGEKI: SHODAN JUTSU (ELEMENTAL BEATDOWN: RANK ONE TECHNIQUE)",
@@ -2610,7 +2682,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 160
   },
   {
     "name": "GOKAN RANCHOU NO JUTSU (SENSES CONFUSION TECHNIQUE)",
@@ -2644,7 +2717,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 161
   },
   {
     "name": "GOSHOKUZAME (FIVE HUNGRY SHARKS)",
@@ -2680,7 +2754,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 161
   },
   {
     "name": "GOUKAKYUU NO JUTSU (GRAND FIREBALL TECHNIQUE)",
@@ -2716,7 +2791,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 160
   },
   {
     "name": "GOUKA KASUI NO JUTSU (HELLFIRE SPIKE TECHNIQUE)",
@@ -2752,7 +2828,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 161
   },
   {
     "name": "GOUKA NO JUTSU (HELLFIRE TECHNIQUE)",
@@ -2788,7 +2865,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 161
   },
   {
     "name": "GUFUUDAN NO JUTSU (TORNADO BLAST TECHNIQUE)",
@@ -2824,7 +2902,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 160
   },
   {
     "name": "GUFUUKEN NO JUTSU (TORNADO SLASH TECHNIQUE)",
@@ -2860,7 +2939,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "GUFUURAN NO JUTSU (TORNADO SLICER TECHNIQUE)",
@@ -2896,7 +2976,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "GUGENJUU NO JUTSU (BEASTLY MANIFESTATION TECHNIQUE)",
@@ -2930,7 +3011,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 161
   },
   {
     "name": "GYOUKOU (GOOD FORTUNE)",
@@ -2964,7 +3046,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "HAISEKISHOU (BURNING ASH CLOUD)",
@@ -3000,7 +3083,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "HAKISUITOGE NO JUTSU (SPITTING WATER SPINES TECHNIQUE)",
@@ -3036,7 +3120,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 162
   },
   {
     "name": "HARYUU MUUKOU (DEVASTATING ICE TIGER)",
@@ -3072,7 +3157,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 162
   },
   {
     "name": "HEKIDEN NO JUTSU (ELECTRICAL SPLIT TECHNIQUE)",
@@ -3108,7 +3194,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 162
   },
   {
     "name": "HENGE NO JUTSU (TRANSFORMATION TECHNIQUE)",
@@ -3142,7 +3229,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "HIDAMA NO JUTSU (FIREBALL TECHNIQUE)",
@@ -3178,7 +3266,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 163
   },
   {
     "name": "HIJOU KAWARIMI NO JUTSU (HEARTLESS BODY SUBSTITUTION TECHNIQUE)",
@@ -3212,7 +3301,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 163
   },
   {
     "name": "HIKIRO RENKEN (FLYING DEMON STRIKE)",
@@ -3246,7 +3336,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "HIRYUU (SOARING DRAGON)",
@@ -3282,7 +3373,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 163
   },
   {
     "name": "HISAJI NO MAI (DANCE OF THE FLYING SPOONS)",
@@ -3316,7 +3408,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "HISEN NO JUTSU (RAY OF FIRE TECHNIQUE)",
@@ -3352,7 +3445,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "HITO NINGYOUGEKI NO JUTSU (LIVING HUMAN PUPPETRY TECHNIQUE)",
@@ -3386,7 +3480,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 164
   },
   {
     "name": "HOUDEN NO JUTSU (ELECTRICAL DISCHARGE TECHNIQUE)",
@@ -3422,7 +3517,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "HOUSEKI BAKUDAN (GEM BOMB)",
@@ -3459,7 +3555,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "HOUSENKA NO JUTSU (MYTHICAL PHOENIX FIRE TECHNIQUE)",
@@ -3495,7 +3592,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "HYOUHEKI NO JUTSU (ICE WALL TECHNIQUE)",
@@ -3531,7 +3629,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "HYOUKAIMEN NO JUTSU (ICE CRUSHER TECHNIQUE)",
@@ -3567,7 +3666,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 160
   },
   {
     "name": "HYOUKI NO JUTSU (ICE AGE TECHNIQUE)",
@@ -3603,7 +3703,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "HYOUKODAN (ICE TIGER MISSILE)",
@@ -3639,7 +3740,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 165
   },
   {
     "name": "HYOUKORETSU NO JUTSU (VIOLENT ICE TIGER TECHNIQUE)",
@@ -3675,7 +3777,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "HYOUMETSUDAN (ICE RUIN BURST)",
@@ -3711,7 +3814,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 159
   },
   {
     "name": "HYOUNOMI NO JUTSU (SWALLOWING ICE TECHNIQUE)",
@@ -3747,7 +3851,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 165
   },
   {
     "name": "HYOURAN NO JUTSU (HAILSTORM TECHNIQUE)",
@@ -3783,7 +3888,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "HYOURENTO (FIERCE ICE DAGGERS)",
@@ -3819,7 +3925,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "HYOURINDAN NO JUTSU (ICE RING BLAST TECHNIQUE)",
@@ -3855,7 +3962,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 160
   },
   {
     "name": "HYOUROU NO JUTSU (ICE PRISON TECHNIQUE)",
@@ -3891,7 +3999,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "HYOUSEIDAN NO JUTSU (ICE NOVA TECHNIQUE)",
@@ -3927,7 +4036,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 159
   },
   {
     "name": "HYOUSOU NO JUTSU (ICE CLAWS TECHNIQUE)",
@@ -3963,7 +4073,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 166
   },
   {
     "name": "HYOUTAN NO JUTSU (ICE POINT TECHNIQUE)",
@@ -3999,7 +4110,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "ICHIJIN NO JUTSU (GUST OF WIND TECHNIQUE)",
@@ -4035,7 +4147,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "IKAKU HAKUGEI NO JUTSU (ONE-HORNED SNOW WHALE TECHNIQUE)",
@@ -4071,7 +4184,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "IKKETSU NO JUTSU (HEMORRHAGE TECHNIQUE)",
@@ -4105,7 +4219,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 167
   },
   {
     "name": "IRYOU NINJUTSU: CHIYU – NIDAN JUTSU (MEDICAL NINJUTSU: HEALING – SECOND RANK)",
@@ -4139,7 +4254,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 167
   },
   {
     "name": "IRYOU NINJUTSU: CHIYU – SANDAN JUTSU (MEDICAL NINJUTSU: HEALING – THIRD RANK)",
@@ -4173,7 +4289,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 167
   },
   {
     "name": "IRYOU NINJUTSU: CHIYU – SHODAN JUTSU (MEDICAL NINJUTSU: HEALING – FIRST RANK)",
@@ -4207,7 +4324,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 167
   },
   {
     "name": "IRYOU NINJUTSU: CHIYU – YONDAN JUTSU (MEDICAL NINJUTSU: HEALING – FOURTH RANK)",
@@ -4241,7 +4359,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 168
   },
   {
     "name": "IRYOU NINJUTSU: HIKEN – FUJIMI (MEDICAL NINJUTSU: SECRETS – PAIN NUMBING)",
@@ -4275,7 +4394,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 168
   },
   {
     "name": "IRYOU NINJUTSU: HIKEN – IDENSHI TAISHA NO JUTSU (MEDICAL NINJUTSU: SECRET – GENETIC RECONSTRUCTION)",
@@ -4309,7 +4429,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 168
   },
   {
     "name": "IRYOU NINJUTSU: HIKEN – KATAWA JUUSHOU (MEDICAL NINJUTSU: SECRETS – CRIPPLING INJURY)",
@@ -4343,7 +4464,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "IRYOU NINJUTSU: HIKEN – KATOU SAISEI (MEDICAL NINJUTSU: SECRETS – MINOR REBIRTH)",
@@ -4377,7 +4499,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "IRYOU NINJUTSU: HIKEN – KYOUI SAISEI (MEDICAL NINJUTSU: SECRETS – MIRACLE REBIRTH)",
@@ -4411,7 +4534,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "1,000 XP, paid only by you.",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 168
   },
   {
     "name": "IRYOU NINJUTSU: HIKEN – NIKUTEKI TAISHA (MEDICAL NINJUTSU: SECRETS – PHYSICAL RECONSTRUCTION)",
@@ -4445,7 +4569,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "IRYOU NINJUTSU: IJI – MASHUJUTSU (MEDICAL NINJUTSU: PRACTICE – MYSTICAL SURGERY)",
@@ -4479,7 +4604,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 169
   },
   {
     "name": "IRYOU NINJUTSU: IJI – SHIKETSU (MEDICAL NINJUTSU: PRACTICE – HEMOSTASIS)",
@@ -4513,7 +4639,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "RYOU NINJUTSU: IJI – SHINRYOU JUTSU (MEDICAL NINJUTSU: PRACTICE – DIAGNOSIS TECHNIQUE)",
@@ -4547,7 +4674,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 169
   },
   {
     "name": "IRYOU NINJUTSU: IJI – SHOUSEN JUTSU (MEDICAL NINJUTSU: PRACTICE – MYSTICAL PALM TECHNIQUE)",
@@ -4581,7 +4709,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "IRYOU NINJUTSU: RYOJI – DOKUKESHI (MEDICAL NINJUTSU: TREATMENT – POISON PURGE)",
@@ -4615,7 +4744,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 170
   },
   {
     "name": "IRYOU NINJUTSU: RYOJI – DOKUYOKE (MEDICAL NINJUTSU: TREATMENT – POISON WARD)",
@@ -4649,7 +4779,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "IRYOU NINJUTSU: RYOJI – JUUKI (MEDICAL NINJUTSU: TREATMENT – PARALYSIS)",
@@ -4683,7 +4814,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "IRYOU NINJUTSU: RYOJI – KEKKI (MEDICAL NINJUTSU: TREATMENT – VIGOR)",
@@ -4717,7 +4849,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 170
   },
   {
     "name": "IRYOU NINJUTSU: RYOJI – KENTAI (MEDICAL NINJUTSU: TREATMENT – FATIGUE)",
@@ -4751,7 +4884,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "IRYOU NINJUTSU: RYOJI – MANNOUYAKU (MEDICAL NINJUTSU: TREATMENT – PANACEA)",
@@ -4785,7 +4919,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 170
   },
   {
     "name": "IRYOU NINJUTSU: RYOJI – NANROUME (MEDICAL NINJUTSU: TREATMENT – EYE AND EAR DISORDER)",
@@ -4819,7 +4954,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "IRYOU NINJUTSU: RYOJI – RYOUKUDOU (MEDICAL NINJUTSU: TREATMENT – CHAKRA PATHWAYS)",
@@ -4853,7 +4989,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "ISHI NANKA NO JUTSU (SOFTEN STONE TECHNIQUE)",
@@ -4889,7 +5026,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "ISHI SHURIKEN NO JUTSU (STONE SHURIKEN TECHNIQUE)",
@@ -4925,7 +5063,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "ISSUI SUBERI NO JUTSU (CURRENTS SLIDING TECHNIQUE)",
@@ -4961,7 +5100,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 171
   },
   {
     "name": "IWA BAKUHA NO JUTSU (ROCK EXPLOSION TECHNIQUE)",
@@ -4997,7 +5137,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "IWA NI FUBATSU (STEADY AS A ROCK)",
@@ -5033,7 +5174,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "IWA NO SHO (ROCKBITE)",
@@ -5069,7 +5211,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "IWAGAKURE NO JUTSU (ROCK CONCEALMENT TECHNIQUE)",
@@ -5105,7 +5248,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "IWAYADO KUZUSHI (CAVE-IN CRUSHER)",
@@ -5141,7 +5285,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "JAKUDEN (MINOR ELECTRIC CURRENT)",
@@ -5177,7 +5322,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "JIGEN UGOKU NO JUTSU (DIMENSIONAL SHIFT TECHNIQUE)",
@@ -5213,7 +5359,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 172
   },
   {
     "name": "JIGENSUU NO JUTSU (DIMENSIONAL DOOR TECHNIQUE)",
@@ -5249,7 +5396,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 172
   },
   {
     "name": "JIKUUKAN ROKEN (SPACETIME DETECTION)",
@@ -5283,7 +5431,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "JIKUUKAN ROSHUTSUSHOU (SPACETIME DISCLOSURE)",
@@ -5317,7 +5466,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "JIKUUKAN SHOUSATSU (SPACETIME OBSERVATION)",
@@ -5351,7 +5501,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "JIMON NO JUTSU (TIME GATE TECHNIQUE)",
@@ -5387,7 +5538,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 173
   },
   {
     "name": "JINRAI NO JUTSU (THUNDERCLAP TECHNIQUE)",
@@ -5423,7 +5575,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "JISATSU NO JUTSU (SUICIDE TECHNIQUE)",
@@ -5457,7 +5610,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "JISHIN NO JUTSU (EARTHQUAKE TECHNIQUE)",
@@ -5493,7 +5647,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 173
   },
   {
     "name": "JITOUSHA NO JUTSU (EAR PROJECTION TECHNIQUE)",
@@ -5527,7 +5682,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "JOU RAKUMUGAI NO JUTSU (GREATER HARMLESS FALL TECHNIQUE)",
@@ -5561,7 +5717,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "JOUSHOU HYOUKOUKEN (RISING ICE GUARDIANS)",
@@ -5597,7 +5754,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "JOUSHOU OOTORI NO JUTSU (RISING PHOENIX BLAST TECHNIQUE)",
@@ -5633,7 +5791,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 174
   },
   {
     "name": "JUNKAZE NO JUTSU (SHIELDING WINDS TECHNIQUE)",
@@ -5670,7 +5829,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "JUURYOKU GACHAN (GRAVITY SLAM)",
@@ -5706,7 +5866,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "JUURYOKU KIHAN (GRAVITY SHACKLES)",
@@ -5742,7 +5903,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "JUURYOKU MYAKU (GRAVITY PULSE)",
@@ -5778,7 +5940,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "JUURYOKU ZANCHUU (GRAVITY PILLAR)",
@@ -5814,7 +5977,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "KAEN HOUDAN NO JUTSU (BLAZING CANNONBALL TECHNIQUE)",
@@ -5850,7 +6014,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 159
   },
   {
     "name": "KAEN SHURIKEN (BLAZING SHURIKEN)",
@@ -5886,7 +6051,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 175
   },
   {
     "name": "KAENGIRI (BLAZING SLASH)",
@@ -5922,7 +6088,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 175
   },
   {
     "name": "KAGE BUNSHIN NO TATE (SHADOW REPLICATION SHIELD)",
@@ -5956,7 +6123,8 @@
     "defensive_maneuver": "(1/day): Minimum DC 19. If successful, a (Tajuu) Kage Bunshin within range steps in, taking the damage instead of you. If the damage does not destroy the clone, it immediately returns to its previous location.",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "KAIGEKI CHITE NO JUTSU (LARGE CRUSHING EARTH HAND TECHNIQUE)",
@@ -5992,7 +6160,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 175
   },
   {
     "name": "KAIHOUDAN (PRESSURE CANNON)",
@@ -6028,7 +6197,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "KAIRAI ENGEKI: KAMIDETERU (PUPPET THEATER: EXIT STAGE LEFT)",
@@ -6064,7 +6234,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 176
   },
   {
     "name": "KAIRAI ENGEKI: SENKEN NO MAI (PUPPET THEATER: DANCE OF A THOUSAND BLADES)",
@@ -6098,7 +6269,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "KAIRAI ENGEKI: SHICHIHENGE (PUPPET THEATER: COSTUME CHANGE)",
@@ -6132,7 +6304,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "KAISOKU NO JUTSU (NIMBLE-FOOTED TECHNIQUE)",
@@ -6166,7 +6339,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "KAKUREIMINO NO JUTSU (MYTHICAL INVISIBILITY CLOAKING TECHNIQUE)",
@@ -6200,7 +6374,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "KAMAITACHI (SICKLING WIND BLAST)",
@@ -6236,7 +6411,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "KAN RAKUMUGAI NO JUTSU (PERFECT HARMLESS FALL TECHNIQUE)",
@@ -6270,7 +6446,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 177
   },
   {
     "name": "KARYUU ENDAN (FIRE DRAGON BLAST)",
@@ -6306,7 +6483,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "KARYUU ENTOU NO JUTSU (BLAZING VENGEANCE TECHNIQUE)",
@@ -6342,7 +6520,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "KARYUUDAN (FIRE DRAGON PROJECTILE)",
@@ -6378,7 +6557,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "KARYUUGA NO JUTSU (FIRE DRAGON FANG TECHNIQUE)",
@@ -6414,7 +6594,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 159
   },
   {
     "name": "KASUMI ENBU NO JUTSU (BLAZING MIST TECHNIQUE)",
@@ -6450,7 +6631,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "KATAWA HAIJIN NO JUTSU (CRIPPLING FROSTBITE TECHNIQUE)",
@@ -6486,7 +6668,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "KATSUTAI NO JUTSU (SLIPPERY BODY TECHNIQUE)",
@@ -6522,7 +6705,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 177
   },
   {
     "name": "KAWARIMI NO JUTSU (BODY SUBSTITUTION TECHNIQUE)",
@@ -6556,7 +6740,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "KAZE NO KOGOE (WHISPERING WIND)",
@@ -6592,7 +6777,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "KAZE NO YAIBA (BLADE OF THE WIND)",
@@ -6628,7 +6814,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "KAZEBOE (HOWLING WINDS)",
@@ -6664,7 +6851,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "KAZEGAMA NO JUTSU (WIND SCYTHE TECHNIQUE)",
@@ -6700,7 +6888,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 179
   },
   {
     "name": "KEIREN NO JUTSU (CRAMP TECHNIQUE)",
@@ -6736,7 +6925,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "KINFUKU NO JUTSU (METAL MENDING TECHNIQUE)",
@@ -6772,7 +6962,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "KIRIGAKURE NO JUTSU (CONCEALING MIST TECHNIQUE)",
@@ -6808,7 +6999,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "KIRIGAKURE SHURIKEN NO JUTSU (SHURIKEN HIDDEN IN THE MIST TECHNIQUE)",
@@ -6844,7 +7036,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "KIRITAI NO JUTSU (MIST BODY TECHNIQUE)",
@@ -6880,7 +7073,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "KOORI TANJOU NO JUTSU (ICE FORMATION TECHNIQUE)",
@@ -6916,7 +7110,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 179
   },
   {
     "name": "KOUHEKI NO JUTSU (ROARING THUNDER TECHNIQUE)",
@@ -6952,7 +7147,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "KOUDENISHOKU NO JUTSU (HIGH VOLTAGE TOUCH TECHNIQUE)",
@@ -6988,7 +7184,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "KOUSEN JIZAN RENDAN (IRON WIRE KILLER MAGNET COMBO)",
@@ -7024,7 +7221,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 180
   },
   {
     "name": "KOUSEN SHIBARI NO JUTSU (IRON WIRE BIND TECHNIQUE)",
@@ -7058,7 +7256,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "KUCHIYOSE: KIRIKIRI MAI (SUMMONING: SPINNING WHIRL)",
@@ -7094,7 +7293,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 180
   },
   {
     "name": "KUCHIYOSE: SHUNKOKU KASEI (SUMMONING: INSTANT REINFORCEMENTS)",
@@ -7130,7 +7330,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "KUCHIYOSE NO JUTSU (SUMMONING TECHNIQUE)",
@@ -7166,7 +7367,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "KUGUTSU TEISHI NO JUTSU (PUPPET DEANIMATION TECHNIQUE)",
@@ -7200,7 +7402,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "KUUDEN MYAKU NO JUTSU (STATIC PULSE TECHNIQUE)",
@@ -7236,7 +7439,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "KUUHA BUKIGAKURE NO JUTSU (AIR CURRENT WEAPON CONCEALMENT TECHNIQUE)",
@@ -7272,7 +7476,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "KUUHA TOURAN NO JUTSU (AIR WAVE BLADE STORM TECHNIQUE)",
@@ -7308,7 +7513,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "KUUHAZAN (AIR WAVE SLASH)",
@@ -7344,7 +7550,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "KUUKIHEKI NO JUTSU (AIR WALL TECHNIQUE)",
@@ -7380,7 +7587,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "KUURYUUKEN NO JUTSU (AIR CURRENT DETECTION TECHNIQUE)",
@@ -7416,7 +7624,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "KUUSETSUME NO JUTSU (REAPING AIR TALONS TECHNIQUE)",
@@ -7452,7 +7661,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 182
   },
   {
     "name": "KYOUGETSU NO JUTSU (WAILING MOON TECHNIQUE)",
@@ -7488,7 +7698,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "KYUUDEN NO JUTSU (LIGHTNING BALL TECHNIQUE)",
@@ -7524,7 +7735,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "KYUUSHIN NO JUTSU (MESSAGE CARRIER TECHNIQUE)",
@@ -7560,7 +7772,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 182
   },
   {
     "name": "KYUUTEN NO RAIKIRI (HEAVENLY LIGHTNING CUTTER)",
@@ -7596,7 +7809,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "MASHOUHEKI (DEVIL'S BARRIER)",
@@ -7633,7 +7847,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "MEISAIGAKURE NO JUTSU (CONCEALING CAMOUFLAGE TECHNIQUE)",
@@ -7667,7 +7882,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "MIKAN SEIHA NO JUTSU (LESSER DOMINATION TECHNIQUE)",
@@ -7701,7 +7917,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "MIMISEN NO JUTSU (EARPLUG TECHNIQUE)",
@@ -7735,7 +7952,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "MIZU NO MUCHI (WATER WHIP)",
@@ -7771,7 +7989,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "MIZUAME NABARA (SYRUP CAPTURE FIELD)",
@@ -7807,7 +8026,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "MIZUDAMA NO JUTSU (WATER SPHERE TECHNIQUE)",
@@ -7843,7 +8063,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "MIZUDAN NO JUTSU (WATER BLAST TECHNIQUE)",
@@ -7879,7 +8100,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 160
   },
   {
     "name": "MIZURAPPA (CRUSHING WATER WAVE)",
@@ -7915,7 +8137,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "MIZUTEPPO (WATER BULLETS)",
@@ -7951,7 +8174,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "MUGEN KUUHAZAN (INFINITE AIR WAVE SLASH)",
@@ -7987,7 +8211,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "MUGEN SAJIN DAITOPPA (INFINITE SANDSTORM)",
@@ -8023,7 +8248,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "MUGEN UGOKU NO JUTSU (INFINITE SHIFT TECHNIQUE)",
@@ -8059,7 +8285,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 184
   },
   {
     "name": "MUKIDOU SANPO NO JUTSU (TRACKLESS STEP TECHNIQUE)",
@@ -8093,7 +8320,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "MUTSUTENSHI NO SHURIKEN (ELEMENTAL PRISM)",
@@ -8129,7 +8357,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "NAGAREI NO JUTSU  (COLD SPELL TECHNIQUE)",
@@ -8165,7 +8394,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 184
   },
   {
     "name": "NAWANUKE NO JUTSU (ESCAPING TECHNIQUE)",
@@ -8199,7 +8429,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "NEKO NO ME (CAT'S EYES)",
@@ -8233,7 +8464,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "NINJOURYOKU NO JUTSU (EMPATHY POWER TECHNIQUE)",
@@ -8267,7 +8499,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "NINJUTSU HIKEN: JIKUUKAN INGOKU (NINJUTSU SECRET: SPACETIME SECLUSION)",
@@ -8303,7 +8536,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "NINPOU: CHAKRA NAGASHI (NINJA ART: CHAKRA FLOW)",
@@ -8339,7 +8573,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "NINPOU: CHAKRA NO ITO (NINJA ART: CHAKRA THREADS)",
@@ -8373,7 +8608,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "NINPOU: CHISENDOU TANCHI (NINJA ART: TREMORSENSE)",
@@ -8409,7 +8645,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "NINPOU: KIBAKU FUUDA NO WANA (NINJA ART: PAPER BOMB TRAP)",
@@ -8445,7 +8682,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "NINPOU: KUNAI JOUWANA (NINJA ART: GREATER KUNAI TRAP)",
@@ -8479,7 +8717,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "NINPOU: KUNAI KANWANA (NINJA ART: PERFECT KUNAI TRAP)",
@@ -8513,7 +8752,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "NINPOU: KUNAI SHOUWANA (NINJA ART: MINOR KUNAI TRAP)",
@@ -8547,7 +8787,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "NINPOU: KUNAI WANA (NINJA ART: KUNAI TRAP)",
@@ -8581,7 +8822,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "NINPOU: MAKIBISHI NO JUTSU (NINJA ART: EARTH CALTROPS TECHNIQUE)",
@@ -8617,7 +8859,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "NINPOU: NOUSEI KOUYOU (NINJA ART: MEMORY ENHANCER)",
@@ -8651,7 +8894,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 188
   },
   {
     "name": "NINSHOUKAN NO JUTSU (EMPATHY BOND SUMMON TECHNIQUE)",
@@ -8688,7 +8932,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "ONMYOU HYOUKA TENCHI (PRINCIPLES OF DUALITY)",
@@ -8726,7 +8971,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "RAIDATE NO JUTSU (LIGHTNING SHIELD TECHNIQUE)",
@@ -8763,7 +9009,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "RAIDOU NO JUTSU (LIGHTNING DISPLACEMENT TECHNIQUE)",
@@ -8800,7 +9047,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 188
   },
   {
     "name": "RAIKODAN (LIGHTNING TIGER MISSILE)",
@@ -8836,7 +9084,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "RAIKOU NO TSURUGI (THUNDER SWORD)",
@@ -8872,7 +9121,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "RAIKOUDAN NO JUTSU (LIGHTNING PROJECTILES TECHNIQUE)",
@@ -8908,7 +9158,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "RAIKOUSEN NO JUTSU (RAY OF LIGHTNING TECHNIQUE)",
@@ -8944,7 +9195,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "RAIKOUONO (THUNDERSTRIKE AXE)",
@@ -8980,7 +9232,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "RAIKUISHA NO JUTSU (LIGHTNING DEVOURER TECHNIQUE)",
@@ -9016,7 +9269,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 189
   },
   {
     "name": "RAIRYUUDAN NO JUTSU (LIGHTNING DRAGON BLAST TECHNIQUE)",
@@ -9052,7 +9306,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "RAIRYUURETSU NO JUTSU (VIOLENT LIGHTNING DRAGON TECHNIQUE)",
@@ -9088,7 +9343,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "RAISEIDAN NO JUTSU (LIGHTNING NOVA TECHNIQUE)",
@@ -9124,7 +9380,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "RAISHURIKEN NO JUTSU (LIGHTNING SHURIKEN TECHNIQUE)",
@@ -9160,7 +9417,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "RAISOKU (LIGHTNING SPEED)",
@@ -9196,7 +9454,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "RAITE NO JUTSU (HANDS OF THUNDER TECHNIQUE)",
@@ -9232,7 +9491,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "RAITSUME NO JUTSU (LIGHTNING CLAW TECHNIQUE)",
@@ -9268,7 +9528,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 159
   },
   {
     "name": "RAKUNUMA NO JUTSU (DECAYING SWAMP TECHNIQUE)",
@@ -9304,7 +9565,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "RAKURAI NO JUTSU (LIGHTNING BOLT TECHNIQUE)",
@@ -9340,7 +9602,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "RENKU DAN (COMPRESSED AIR BLAST)",
@@ -9376,7 +9639,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "REPPUUTSUKI NO JUTSU (VIOLENT WIND THRUST TECHNIQUE)",
@@ -9412,7 +9676,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "REPPUSHOU (GALE CRUSHER)",
@@ -9448,7 +9713,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 191
   },
   {
     "name": "RETSUDO TENSHOU (EARTH SPLITTING FORCE)",
@@ -9484,7 +9750,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "ROUGA NADARE NO JUTSU (WOLF FANG AVALANCHE TECHNIQUE)",
@@ -9520,7 +9787,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "ROUSURO ONPA NO JUTSU (DEAFENING SOUND WAVE TECHNIQUE)",
@@ -9556,7 +9824,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "RYOUTOU SUIRYUUDAN NO JUTSU (TWO-HEADED WATER DRAGON BLAST TECHNIQUE)",
@@ -9592,7 +9861,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 192
   },
   {
     "name": "RYUUKA NO JUTSU (DRAGON FIRE TECHNIQUE)",
@@ -9628,7 +9898,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "RYUUSA NO JUTSU (QUICKSAND TECHNIQUE)",
@@ -9662,7 +9933,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "SAN IBUKI NO JUTSU (ACIDIC BREATH TECHNIQUE)",
@@ -9696,7 +9968,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "SARUBOU NO MAI (DANCE OF THE WILD MONKEY)",
@@ -9732,7 +10005,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "SARUTOBI NO JUTSU (FLYING MONKEY TECHNIQUE)",
@@ -9768,7 +10042,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "SEIDENKI REIKI NO JUTSU (STATIC ELECTRICITY AURA TECHNIQUE)",
@@ -9804,7 +10079,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 193
   },
   {
     "name": "SEIHYOUROU NO JUTSU (ETERNAL ICE PRISON TECHNIQUE)",
@@ -9840,7 +10116,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 193
   },
   {
     "name": "SEISHINKO NO JUTSU (CELESTIAL ARC TECHNIQUE)",
@@ -9876,7 +10153,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 193
   },
   {
     "name": "SEKIJUN HAYASHI NO JUTSU (STALAGMITE FOREST TECHNIQUE)",
@@ -9912,7 +10190,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "SENSATSU SUISHOU NO JUTSU (FLYING WATER NEEDLES TECHNIQUE)",
@@ -9948,7 +10227,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "SHIGARASUGAN (DEATH IN THE EYE OF A CROW)",
@@ -9984,7 +10264,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 194
   },
   {
     "name": "SHINDO NO JUTSU (QUAKING EARTH TECHNIQUE)",
@@ -10020,7 +10301,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "SHINGEN NO JUTSU (LOCALIZED EARTHQUAKE TECHNIQUE)",
@@ -10056,7 +10338,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "SHINHYOUKODAN NO JUTSU (ULTIMATE ICE TIGER BLAST TECHNIQUE)",
@@ -10092,7 +10375,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 159
   },
   {
     "name": "SHINJUU ZANSHU NO JUTSU (INNER DECAPITATION TECHNIQUE)",
@@ -10128,7 +10412,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "SHINKUUDAN NO JUTSU (AIR VOID BURST TECHNIQUE)",
@@ -10164,7 +10449,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 159
   },
   {
     "name": "SHINOBI HIKEN: KAMIKAKUSHI (SHINOBI SECRET: SPIRITED AWAY)",
@@ -10198,7 +10484,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "SHINOBI NO JUTSU (INFILTRATION TECHNIQUE)",
@@ -10232,7 +10519,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "SHINRYUUDAN NO JUTSU (ULTIMATE DRAGON BLAST TECHNIQUE)",
@@ -10268,7 +10556,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "SHISHIKU NO JUTSU (LION'S ROAR TECHNIQUE)",
@@ -10304,7 +10593,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "SHIPPUKEN (HURRICANE SWORD)",
@@ -10340,7 +10630,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "SHIROIYARI NO JUTSU (WHITE ICE SPEAR TECHNIQUE)",
@@ -10376,7 +10667,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "SHOU RAKUMUGAI NO JUTSU (MINOR HARMLESS FALL TECHNIQUE)",
@@ -10410,7 +10702,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "SHOUCHIHOU NO JUTSU (FLYING EARTH SPIKES TECHNIQUE)",
@@ -10446,7 +10739,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "SHOUCHITE NO JUTSU (RISING EARTH HAND TECHNIQUE)",
@@ -10482,7 +10776,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "SHOUKAKYUU NO JUTSU (MINOR FIREBALL TECHNIQUE)",
@@ -10518,7 +10813,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "SHOUNADARE NO JUTSU (AVALANCHE WAVE TECHNIQUE)",
@@ -10554,7 +10850,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "SHUKKETSUSHI NO JUTSU (PROFUSE BLEEDING TECHNIQUE)",
@@ -10588,7 +10885,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "SHUNDA (BLINK ATTACK)",
@@ -10624,7 +10922,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 196
   },
   {
     "name": "SHUNKOKU MEIHOUJIN: BUSHI (MOMENTANEOUS ALLY FORMATION: SOLDIER)",
@@ -10660,7 +10959,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 196
   },
   {
     "name": "SHUNKOKU MEIHOUJIN: HOGOSHA (MOMENTANEOUS ALLY FORMATION: PROTECTOR)",
@@ -10696,7 +10996,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "SHUNKOKU MEIHOUJIN: SEIHEI (MOMENTANEOUS ALLY FORMATION: NOBLE)",
@@ -10732,7 +11033,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "SHUNKOKU MEIHOUJIN: SHINGEN (MOMENTANEOUS ALLY FORMATION: CHAMPION)",
@@ -10768,7 +11070,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "SHUNKOKU MEIHOUJIN: SHUGOREI (MOMENTANEOUS ALLY FORMATION: GUARDIAN)",
@@ -10804,7 +11107,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "SHUNSHIN NO JUTSU (BODY FLICKER TECHNIQUE)",
@@ -10838,7 +11142,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "SHUNTEN KAIHOU (INSTANT RELEASE)",
@@ -10874,7 +11179,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "SHUNTOU NO JUTSU (INSTANT ESCAPE TECHNIQUE)",
@@ -10910,7 +11216,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 197
   },
   {
     "name": "SHUNZEKI (BLINK GATE)",
@@ -10946,7 +11253,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "SHURIKENJUTSU: REPPURENSHOU (SHURIKEN SKILL: FIERCE GALE CRUSHER)",
@@ -10984,7 +11292,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "SHURIKENJUTSU: SHIPPURENSHOU (SHURIKEN SKILL: HURRICANE CRUSHER)",
@@ -11021,7 +11330,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "SHUSEN: CHIBOUNUSHI (DEFENSIVE TECHNIQUE: RISING MUD GUARDIAN)",
@@ -11057,7 +11367,8 @@
     "defensive_maneuver": "(1/day): Minimum DC 16. Can be used against techniques allowing for a save. Using the technique this way costs 4 Chakra.\n\nSuccess creates the barrier to defend against the attack or effect, as above. Failure by less than 10 allows you to create the barrier, but at one-half again the cost. Failure by more than 10 means the Chakra is wasted and the technique is not performed.\n\nYou can only use this technique as a defensive maneuver against effects whose source are up to CR 1.",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "SHUURAI NO JUTSU (LIGHTNING STRIKE TECHNIQUE)",
@@ -11093,7 +11404,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "SOUKOU NO JUTSU (FROST ARMOR TECHNIQUE)",
@@ -11129,7 +11441,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "SOUREI SAIJI NO JUTSU (RITE OF TWIN SOULS TECHNIQUE)",
@@ -11165,7 +11478,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 198
   },
   {
     "name": "SOUSHUUHA (ADVANCED BLADE MANIPULATION)",
@@ -11201,7 +11515,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "SUIBAKU NO JUTSU (WATER EXPLOSION TECHNIQUE)",
@@ -11237,7 +11552,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 198
   },
   {
     "name": "SUIBOUHEKI NO JUTSU (WATER SHIELD TECHNIQUE)",
@@ -11274,7 +11590,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "SUIDOUTAI NO JUTSU (WATER JET TECHNIQUE)",
@@ -11310,7 +11627,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 198
   },
   {
     "name": "SUIGADAN NO JUTSU (WATER FANG BLAST TECHNIQUE)",
@@ -11344,7 +11662,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "SUIJINHEKI NO JUTSU (WATER WALL TECHNIQUE)",
@@ -11380,7 +11699,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "SUIKOUDAN NO JUTSU (SHARK WATER BLAST TECHNIQUE)",
@@ -11416,7 +11736,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "SUIROU NO JUTSU (WATER PRISON TECHNIQUE)",
@@ -11452,7 +11773,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "SUIRYUUDAN NO JUTSU (WATER DRAGON BLAST TECHNIQUE)",
@@ -11488,7 +11810,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "SUIRYUUGA SOUGARAKI (FOCUSED WATER DRAGON FANG)",
@@ -11524,7 +11847,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "SUIRYUURETSU NO JUTSU (VIOLENT WATER DRAGON TECHNIQUE)",
@@ -11560,7 +11884,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "SUISEIDAN NO JUTSU (WATER NOVA TECHNIQUE)",
@@ -11596,7 +11921,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "SUISENDAN NO JUTSU (DRILLING WATER BULLET TECHNIQUE)",
@@ -11632,7 +11958,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 199
   },
   {
     "name": "SUISHOUHA NO JUTSU (GREAT WATER WAVE TECHNIQUE)",
@@ -11668,7 +11995,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 200
   },
   {
     "name": "SUITAI NO JUTSU (WEAKENING TECHNIQUE)",
@@ -11702,7 +12030,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "SUIZOU NO JUTSU (WATER FORMING TECHNIQUE)",
@@ -11738,7 +12067,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "TAI'INTOKU NO JUTSU (BODY CONCEALMENT TECHNIQUE)",
@@ -11772,7 +12102,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "TAIFUUGAN (EYE OF THE STORM)",
@@ -11808,7 +12139,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "TAKITSUKE (FIRE IGNITER)",
@@ -11844,7 +12176,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "TANCHI NO SHIKAI (DETECTION FIELD)",
@@ -11878,7 +12211,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "TEICHOU NO JUTSU (SLOWING TECHNIQUE)",
@@ -11912,7 +12246,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "TENGUKAZE (SUDDEN GUST OF WIND)",
@@ -11948,7 +12283,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "TENKOU BUNSHIN NO JUTSU (CLONE SHIFT TECHNIQUE)",
@@ -11982,7 +12318,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "TEPPOUDAMA NO JUTSU (WATER BULLET TECHNIQUE)",
@@ -12018,7 +12355,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "TOBI KUNAI (FLYING KUNAI)",
@@ -12054,7 +12392,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "TOBIENDAN NO JUTSU (SOARING BLAST TECHNIQUE)",
@@ -12090,7 +12429,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "TOBIGETSU (FLYING MOON)",
@@ -12126,7 +12466,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "TOBIKIRI KAWARIMI NO JUTSU (GREATER BODY REPLACEMENT TECHNIQUE)",
@@ -12160,7 +12501,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "TOBIKOMI NO JUTSU (DIVING TECHNIQUE)",
@@ -12196,7 +12538,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "TOKAGE NO KAWA (LIZARD'S SKIN)",
@@ -12230,7 +12573,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "TORIHANE NO JUTSU (BIRD'S WINGS TECHNIQUE)",
@@ -12266,7 +12610,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "TOUJUN NO JUTSU (EARTH SHIELD TECHNIQUE)",
@@ -12303,7 +12648,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "TOUDO NO JUTSU (FROZEN GROUND TECHNIQUE)",
@@ -12339,7 +12685,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "TOUKETSU KOUSHOU NO JUTSU (FROZEN ARSENAL TECHNIQUE)",
@@ -12375,7 +12722,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "TOUSHOU (FROSTBITE)",
@@ -12411,7 +12759,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "TSUBAME FUBUKI (SWALLOW STORM)",
@@ -12447,7 +12796,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "TSUCHI NO JUTSU (EARTH MALLET TECHNIQUE)",
@@ -12483,7 +12833,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "TSUCHI NO YOROI (EARTHEN ARMOR)",
@@ -12520,7 +12871,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 145
   },
   {
     "name": "TSUCHI YADORI NO JUTSU (EARTH HAVEN TECHNIQUE)",
@@ -12556,7 +12908,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 204
   },
   {
     "name": "TSUCHIHOUDAN (EARTH DESTRUCTION BLAST)",
@@ -12592,7 +12945,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "TSUCHIRYUU NO JUTSU (EARTH DRAGON TECHNIQUE)",
@@ -12628,7 +12982,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "TSUIHOU NO JUTSU (BANISHMENT TECHNIQUE)",
@@ -12662,7 +13017,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 146
   },
   {
     "name": "TSUIRAIMOU NO JUTSU (TRACKING THUNDER WEB TECHNIQUE)",
@@ -12698,7 +13054,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "TSUKIGAKURE TOUKAI NO JUTSU (HIDDEN MOON CONCEALMENT TECHNIQUE)",
@@ -12732,7 +13089,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "TSUKU NO JUTSU (VOMIT TECHNIQUE)",
@@ -12766,7 +13124,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "TSUNAMI NO JUTSU (TIDAL WAVE TECHNIQUE)",
@@ -12802,7 +13161,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 149
   },
   {
     "name": "TSUUFUUKA NO JUTSU (GOUT OF FIRE TECHNIQUE)",
@@ -12838,7 +13198,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 142
   },
   {
     "name": "TSUUSHIN NO JUTSU  (INFORMATION RELAY TECHNIQUE)",
@@ -12872,7 +13233,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "UNAGITSUME NO JUTSU (EEL TALON TECHNIQUE)",
@@ -12908,7 +13270,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "UTSUSEMI NO JUTSU (PROJECTION TECHNIQUE)",
@@ -12942,7 +13305,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "YAIBAKI NO KUCHIYOSE (BLADE SPIRIT SUMMONING)",
@@ -12978,7 +13342,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 206
   },
   {
     "name": "YOMI NUMA (HELL SWAMP)",
@@ -13014,7 +13379,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 147
   },
   {
     "name": "YUKINOMORI (SNOW FOREST)",
@@ -13050,7 +13416,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 148
   },
   {
     "name": "YUTSUBA NO JUTSU (OILY SPIT TECHNIQUE)",
@@ -13086,7 +13453,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 143
   },
   {
     "name": "ZANKIDAN (SLICING DEMON BLAST)",
@@ -13122,7 +13490,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   },
   {
     "name": "ZENTENKOU NO WAZA (WEATHER-PROOF TECHNIQUE)",
@@ -13156,6 +13525,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 144
   }
 ]

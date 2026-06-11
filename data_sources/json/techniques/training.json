@@ -31,7 +31,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "CRAFT GREATER CHAKRA STORING GEM",
@@ -67,7 +68,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "CRAFT LEAST CHAKRA STORING GEM",
@@ -103,7 +105,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "CRAFT LESSER CHAKRA STORING GEM",
@@ -139,7 +142,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "DANKOJI (UNWAVERING SPIRIT)",
@@ -173,7 +177,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "GEINAGE (COUNTER THROW)",
@@ -209,7 +214,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "GODAN JOURYOKU (RANK FIVE STRENGTH)",
@@ -243,7 +249,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "GODAN KOUSOKU (RANK FIVE SPEED)",
@@ -277,7 +284,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "JIKUURYOKU (STAMINA)",
@@ -311,7 +319,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "JUTSU TAI (TECHNIQUE COUNTER)",
@@ -345,7 +354,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "KINOBORI NO WAZA (METHOD OF TREE CLIMBING)",
@@ -379,7 +389,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 235
   },
   {
     "name": "KIBAKU FUUDA KOIUKA NO WAZA (METHOD OF PAPER BOMB REFINEMENT)",
@@ -413,7 +424,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 235
   },
   {
     "name": "KIRIHEI NO ENGI NO WAZA (METHOD OF MIST FIGHTING ADAPTATION)",
@@ -447,7 +459,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 235
   },
   {
     "name": "KOEMANE NO JUTSU (VOICE MIMICRY TECHNIQUE)",
@@ -481,7 +494,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 235
   },
   {
     "name": "KUMA NO DAIRIKI (BEAR'S EXCEPTIONAL STRENGTH)",
@@ -515,7 +529,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 235
   },
   {
     "name": "KYOUDO: NIDAN (INTENSITY: SECOND RANK)",
@@ -549,7 +564,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "KYOUDO: SANDAN (INTENSITY: THIRD RANK)",
@@ -583,7 +599,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 235
   },
   {
     "name": "KYOUDO: SHODAN (INTENSITY: FIRST RANK)",
@@ -617,7 +634,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 235
   },
   {
     "name": "MUGEN SHUNPO (INFINITE FLASH STEP)",
@@ -651,7 +669,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 235
   },
   {
     "name": "NAKIMANE NO JUTSU (ANIMAL CRY IMITATION TECHNIQUE)",
@@ -685,7 +704,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 235
   },
   {
     "name": "NEKO NO BINSOKU (CAT'S GRACEFUL ELEGANCE)",
@@ -719,7 +739,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "NIDAN JOURYOKU (RANK TWO STRENGTH)",
@@ -753,7 +774,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 236
   },
   {
     "name": "NIDAN KOUSOKU (RANK TWO SPEED)",
@@ -787,7 +809,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "NINJUTSU KENKYUU (NINJUTSU RESEARCH)",
@@ -821,7 +844,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "NINKIDO: NIDAN (ENDURANCE: SECOND RANK)",
@@ -855,7 +879,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "NINKIDO: SANDAN (ENDURANCE: THIRD RANK)",
@@ -889,7 +914,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 234
   },
   {
     "name": "NINKIDO: SHODAN (ENDURANCE: FIRST RANK)",
@@ -923,7 +949,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "SANDAN JOURYOKU (RANK THREE STRENGTH)",
@@ -957,7 +984,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "SANDAN KOUSOKU (RANK THREE SPEED)",
@@ -991,7 +1019,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "SHODAN JOURYOKU (RANK ONE STRENGTH)",
@@ -1025,7 +1054,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 236
   },
   {
     "name": "SHODAN KOUSOKU (RANK ONE SPEED)",
@@ -1059,7 +1089,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "SUIMEN HOKOU NO WAZA (METHOD OF WATER WALKING)",
@@ -1093,7 +1124,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "YONDAN JOURYOKU (RANK FOUR STRENGTH)",
@@ -1127,7 +1159,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "YONDAN KOUSOKU (RANK FOUR SPEED)",
@@ -1161,7 +1194,8 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 233
   },
   {
     "name": "YUKINADARE NO WAZA (METHOD OF SNOW STRIDING)",
@@ -1195,6 +1229,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": ""
+    "seal_slots": "",
+    "page": 237
   }
 ]
