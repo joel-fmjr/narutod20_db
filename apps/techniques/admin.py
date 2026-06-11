@@ -1,6 +1,19 @@
 from django.contrib import admin
 
-from .models import Technique
+from .models import SourceBook, Technique
+
+
+@admin.register(SourceBook)
+class SourceBookAdmin(admin.ModelAdmin):
+    list_display = ('name', 'slug', 'technique_count', 'created_at')
+    search_fields = ('name', 'slug')
+    readonly_fields = ('created_at', 'updated_at')
+    prepopulated_fields = {'slug': ('name',)}
+
+    def technique_count(self, obj):
+        return obj.techniques.count()
+
+    technique_count.short_description = 'Techniques'
 
 
 @admin.register(Technique)
