@@ -1,0 +1,39 @@
+[
+  {
+    "name": "REITETE (LAY ON HANDS)",
+    "japanese_name": "REITETE",
+    "english_name": "LAY ON HANDS",
+    "type": "Ninjutsu",
+    "subtype": "Medical",
+    "descriptors": [
+      "Healing"
+    ],
+    "requires": "",
+    "rank": 1,
+    "complexity": "C",
+    "learn_dc": 15,
+    "learn_successes": 1,
+    "perform": 12,
+    "perform_dc": 15,
+    "time": "1 standard action",
+    "components": "H",
+    "range": "Touch",
+    "target": "One living creature",
+    "effect": "",
+    "area": "",
+    "duration": "Instantaneous",
+    "save": "Will negates (harmless)",
+    "cr": "",
+    "cost": 2,
+    "description": "You channel restorative chakra through your hands to knit flesh and stabilize\ninjuries. This technique restores minor vitality to a willing target.",
+    "mastery": "",
+    "material_focus": "",
+    "expendable_component": "",
+    "empower": "",
+    "defensive_maneuver": "",
+    "scribe": "",
+    "xp_cost": "",
+    "seal_slots": "",
+    "page": 126
+  }
+]

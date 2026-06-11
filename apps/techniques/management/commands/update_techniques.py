@@ -24,6 +24,20 @@ PARSER_MAP = {
     'special_styles_and_schools': 'techniques.services.hijutsu_kinjutsu_parser.HijutsuKinjutsuParser',
     'clone_techniques': 'techniques.services.ninjutsu_parser.NinjutsuParser',
     'clan_techniques': 'techniques.services.hijutsu_kinjutsu_parser.HijutsuKinjutsuParser',
+    'community_compendium': 'techniques.services.community_compendium_parser.CommunityCompendiumParser',
+}
+
+INPUT_FILE_MAP = {
+    'community_compendium': os.path.join(
+        'data_sources/extracted/techniques/community_compendium',
+        'chapter-08-techniques.md',
+    ),
+}
+
+OUTPUT_FILE_MAP = {
+    'community_compendium': os.path.join(
+        'data_sources/json/techniques', 'community_compendium.json'
+    ),
 }
 
 
@@ -96,8 +110,12 @@ class Command(BaseCommand):
 
             # Load if requested
             if auto_load:
-                output_file = os.path.join(
-                    'data_sources/json/techniques', f'{technique_type}.json'
+                output_file = OUTPUT_FILE_MAP.get(
+                    technique_type,
+                    os.path.join(
+                        'data_sources/json/techniques',
+                        f'{technique_type}.json',
+                    ),
                 )
                 self.stdout.write(
                     self.style.SUCCESS(
@@ -221,12 +239,18 @@ class Command(BaseCommand):
         parser = parser_class()
 
         # Define paths
-        input_file = os.path.join(
-            'data_sources/extracted/techniques',
-            f'{technique_type}.md',
+        input_file = INPUT_FILE_MAP.get(
+            technique_type,
+            os.path.join(
+                'data_sources/extracted/techniques',
+                f'{technique_type}.md',
+            ),
         )
-        output_file = os.path.join(
-            'data_sources/json/techniques', f'{technique_type}.json'
+        output_file = OUTPUT_FILE_MAP.get(
+            technique_type,
+            os.path.join(
+                'data_sources/json/techniques', f'{technique_type}.json'
+            ),
         )
 
         # Check input file exists
