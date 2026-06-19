@@ -5,8 +5,8 @@ from django.db import migrations, models
 
 REDUX_SOURCE_BOOK_SLUG = 'naruto-d20-redux-v1-3'
 REDUX_SOURCE_BOOK_NAME = 'Naruto d20 Redux v1.3'
-COMMUNITY_SOURCE_BOOK_SLUG = 'community-compendium-2022'
-COMMUNITY_SOURCE_BOOK_NAME = 'Community Compendium 2022'
+COMMUNITY_SOURCE_BOOK_SLUG = 'community-compendium'
+COMMUNITY_SOURCE_BOOK_NAME = 'Community Compendium'
 
 
 def seed_source_books_and_backfill(apps, schema_editor):

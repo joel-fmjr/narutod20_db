@@ -50,7 +50,7 @@ Myugan Sutansu: Chakra Hen'I (Myugan Stance: Chakra Displacement)
 
 Chakra Control (Requires Shitatchi (a)) [Myugan Hijutsu]
 
-Rank: 14 (Super S); Learn DC: 31, 8 successes; Perform: 20 (DC 38); Time: 1 full-round action; Components: C, S,  M;  Range:  Close/Melee;  Target:  one  creature  (See Text); Duration: Instant; Save: Fortitude partial; CR: Yes; Cost: 15.
+Rank: 14 (SS); Learn DC: 31, 8 successes; Perform: 20 (DC 38); Time: 1 full-round action; Components: C, S,  M;  Range:  Close/Melee;  Target:  one  creature  (See Text); Duration: Instant; Save: Fortitude partial; CR: Yes; Cost: 15.
 
 The  user  must  have  the  Shitatchi  bloodline  ability activated in order to perform this technique.
 
@@ -1248,7 +1248,7 @@ On the user's next turn, while he's concentrating on the technique, he can spend
 
 Ninjutsu  (Jokaton; Requires  Purification  Release  (f)) [Good, Kinjutsu]
 
-Rank: 14 (Super S); Learn DC: 32, 8 successes; Perform: 19 (DC 39); Time: 1 full-attack action; Components: C, H,  E;  Area:  30-foot  burst  radius  centered  on  the  user; Duration: Instant; Save: Fort half; CR: Yes; Cost: 25.
+Rank: 14 (SS); Learn DC: 32, 8 successes; Perform: 19 (DC 39); Time: 1 full-attack action; Components: C, H,  E;  Area:  30-foot  burst  radius  centered  on  the  user; Duration: Instant; Save: Fort half; CR: Yes; Cost: 25.
 
 To  begin  this  technique,  the  user  must  designate which creatures in a 30-foot radius will be considered purified  allies.  Afterwards  the  user  forms  the  proper hand seals, upon which the user's body glows brightly with purification chakra. In a sudden eruption of bright energy, the chakra bursts from the user in all directions, dealing 25d8 holy damage to all undesignated creatures within the burst radius, of which can be halved with a successful  Fortitude  save.  Demonic  or  evil  creatures suffer an additional 5d8 damage.
 
@@ -1330,7 +1330,7 @@ Empower -The user may spend an additional 2 points of chakra to create additiona
 
 Ninjutsu (Hyouton) [Ice]
 
-Rank: 6, B; Learn DC: 18, 4 successes; Perform: 9 (DC 21); Time: 1 attack action; Components: H, F, E; Range: Close;  Effect:  Freezes  water;  Duration:  1  minute/level (D); Save: None; Cost: (see text).
+Rank: 6 (B); Learn DC: 18, 4 successes; Perform: 9 (DC 21); Time: 1 attack action; Components: H, F, E; Range: Close;  Effect:  Freezes  water;  Duration:  1  minute/level (D); Save: None; Cost: (see text).
 
 Using this technique, the user is able to freeze large quantities  of  water  to  create  an  advantage  on  the battlefield for the cost of 1 chakra per 10 liters frozen. This technique can be used for the purpose of freezing another character in place by targeting the water on its body. The opponent is allowed a Break check as soon as the technique effects it. If used in this manner the chakra cost  increases  to  2  chakra  per  10  liters  in  order  to strengthen the ice formed to adequately hold up against the  opponent.  When  strengthened,  the  ice  effectively has 10 hit points, a hardness of 4 and Break DC of 20 to avoid  being  shattered  like  glass.  The  ice  cannot  be melted by normal means, using Katon techniques will not  decrease  the  duration.  The  amounts  listed  below figure  for  a  Medium  sized  creature,  to  factor  larger creatures,  multiple  the  amount  by  4  for  each  size category  larger  than  Medium.  For  smaller  creatures divide by 4.
 
@@ -1782,7 +1782,7 @@ Empower -You may spend extra chakra to increase the duration of the technique by
 
 Ninjutsu [Iwagakure Kinjutsu]
 
-Rank: 5 (Super S); Learn DC: 31, 8 successes; Perform: 19 (DC 39); Time: 10 minutes; Components: C, H; Range: Touch or Personal; Target: One living humanoid creature (You); Effect: Manifests mouth components on the creature's body; Duration: Permanent; Save: None; CR: Yes; Cost: (See Text).
+Rank: 5 (SS); Learn DC: 31, 8 successes; Perform: 19 (DC 39); Time: 10 minutes; Components: C, H; Range: Touch or Personal; Target: One living humanoid creature (You); Effect: Manifests mouth components on the creature's body; Duration: Permanent; Save: None; CR: Yes; Cost: (See Text).
 
 This  advanced  ninjutsu  allows  the  user  to  apply  a permanent set of special mouths on his hands and chest. This technique is highly dangerous to both the user and the  subject,  and  as  such  has  been  deemed  a  forbidden jutsu.
 
@@ -1992,7 +1992,7 @@ See Godai Taigeki: Yondan Jutsu technique.
 
 Ninjutsu (Mokuton; Requires Jukai Koutan (t))  [Wood, Hashirama Senju Hijutsu]
 
-Rank: 14 (Super S); Learn DC: 32; Perform: 17 (DC 39); Time: 1 full attack action; Components: C, H, M; Range: Long;  Target:  Area  affected  by  Jukai  Koutan;  Area: Special (See text); Duration: Instant; Save: Reflex halves (See text); Cost: 40.
+Rank: 14 (SS); Learn DC: 32; Perform: 17 (DC 39); Time: 1 full attack action; Components: C, H, M; Range: Long;  Target:  Area  affected  by  Jukai  Koutan;  Area: Special (See text); Duration: Instant; Save: Reflex halves (See text); Cost: 40.
 
 This technique is one of the strongest and most feared mass destruction techniques ever created. This Mokuton technique concentrates a huge amount of chakra on a giant  tree  created  by  the Jukai  Koutan technique, and ignites it on a massive explosion. The explosion covers the entire area affected by the Jukai Koutan technique is equal to the distance of the tree's roots, and deals 25d6 points of fire damage to any creature caught on the area of  effect,  which  can  be  halved  by  a  successful  reflex saving  throw.  A  creature  immobilized  by  the Jukai Koutan is not allowed a Reflex save to halve the damage dealt by the explosion.
 
@@ -2292,7 +2292,7 @@ The technique works the same as Hari Senbon except that the user strengthens it 
 
 Ninjutsu  (Raiton,  Suiton; Requires  Chakra  Control  18 ranks, Electric, Water Affinity) [Electric, Water, Combination]
 
-Rank: 14 (Super S); Learn DC: 33, 8 successes; Perform: 20 (DC 35); Time: 1 full-round action; Components: C, H, E, Mas; Range: 0 feet; Effect: Creates 1 rasen arashi; Duration: Instant; Save: Fortitude partial; CR: Yes; Cost: 20.
+Rank: 14 (SS); Learn DC: 33, 8 successes; Perform: 20 (DC 35); Time: 1 full-round action; Components: C, H, E, Mas; Range: 0 feet; Effect: Creates 1 rasen arashi; Duration: Instant; Save: Fortitude partial; CR: Yes; Cost: 20.
 
 Similar to the Rasengan technique, the user is required to form a ball of whirling chakra in his hand and thrust it  towards  the  enemy.  However,  unlike the Rasengan, this whirling mass of chakra will appear watery with a pulsing electric nucleus. The user makes a melee touch attack with the Rasen Arashi that, if it connects, deals 8d8  force  damage,  4d6  water  damage,  4d4  electricity damage and it will push the target backwards a number of feet equal to half the damage, rounded to the nearest 5-foot unit. The target must succeed a Fortitude save or else fall prone and become stunned for one round.
 
@@ -2378,7 +2378,7 @@ Empower -The user may spend 4 points of chakra to create  an  additional  fire  
 
 Ninjutsu (Fuuton, Katon) (Requires Rasengan (5)) [Fire, Wind and Force, Combination]
 
-Rank: 14 (Super S); Learn DC: 32, 6 successes; Perform: 19 (DC 39); Time: 1 full-round action; Components: C, H, E, Mas (See Text);  Range: 0 feet (See Text);  Effect: Creates 1 Rasen no Bakuhatsu; Duration: Instant; Save: None (See Text); CR: Yes; Cost: 20.
+Rank: 14 (SS); Learn DC: 32, 6 successes; Perform: 19 (DC 39); Time: 1 full-round action; Components: C, H, E, Mas (See Text);  Range: 0 feet (See Text);  Effect: Creates 1 Rasen no Bakuhatsu; Duration: Instant; Save: None (See Text); CR: Yes; Cost: 20.
 
 The Dairasen  no  Bakuhatsu  Kyu  utilizes  advanced chakra manipulation in conjunction with the Rasengan to  create  an  explosive,  multi-elemental  version  of  the normal Rasengan technique. This technique requires the user to form a whirling ball of chakra imbued with fire and wind in his hand, and thrust it towards an enemy. The user makes a melee touch attack with the technique that,  if  it  connects,  deals  7d8  force  damage  plus  5d6 damage, half of which is fire and the other half wind. The target will be pushed backwards a number of feet equal to half the force damage, rounded to the nearest 5foot unit. Then the target must succeed a Reflex save (as per the technique) or else be caught in a 20-foot radius vortex  of  wind  and  fire  that  deals  an  additional  2d6 slashing  damage  and  ends  in  an  explosion  within  the same proximity that deals 2d6 fire damage. Any creature in the affected area must also make a Reflex save to avoid being caught in the vortex and explosion.
 
@@ -2802,7 +2802,7 @@ See Godai Taigeki: Yondan Jutsu technique.
 
 Ninjutsu (Suiton) [Water]
 
-Rank: 5, C; Learn DC: 20, 3 successes; Perform: 8 (DC 20);  Time:  1  attack  action;  Components:  C,  H,  Mas; Range: Close; Effect: Ray, creates 5 liters of water/level; Duration: 3 rounds (D); Save: Fortitude Partial; Cost: 6.
+Rank: 5 (C); Learn DC: 20, 3 successes; Perform: 8 (DC 20);  Time:  1  attack  action;  Components:  C,  H,  Mas; Range: Close; Effect: Ray, creates 5 liters of water/level; Duration: 3 rounds (D); Save: Fortitude Partial; Cost: 6.
 
 This  technique  allows  the  user  to  spew  out  a  large quantity  of  water  and  shoot  it  out  at  his  opponent, effectively drenching him in it. The ray, if it hits, deals 1d4  points  of  water  damage  per  5  liters  created  and forces the target to make a Fortitude save or be knocked back 1d4x5 feet and fall prone. The water only last for 3 rounds,  and  cannot  be  used  to  quench  thirst,  but  is otherwise pure and drinkable.
 
@@ -3460,7 +3460,7 @@ Mastery -At the 3rd and 5th stage of mastery, the user may  increase  the  penal
 
 Taijutsu (Requires Kousen Ryu)
 
-Rank: 3, (C); Learn DC: 17, 2 successes; Perform: 5 ranks (16);  Time:  1  Attack  Action;  Components:  M,  S,  Mas; Range: 20 ft.; Duration: Instant; Save: none; Cost: 1.
+Rank: 3 (C); Learn DC: 17, 2 successes; Perform: 5 ranks (16);  Time:  1  Attack  Action;  Components:  M,  S,  Mas; Range: 20 ft.; Duration: Instant; Save: none; Cost: 1.
 
 This technique allows the user to make a trip attack as a ranged touch attack using the battle wire at +2 to the attack roll, the user may not be tripped if the attack fails this attack. The technique provokes an attack of opportunity, even if you are not within the opponent's range, this attack is provoked even if one is using the 3rd level  of  mastery  for Kousen Ryu and is used as if the enemy was attacking with the battle wire and may use his Strength modifier to deal the damage.
 
@@ -3722,7 +3722,7 @@ Material Focus -A tessen of one size category below the user.
 
 Taijutsu (Strike) (Requires: Chouyaku no Jutsu (t)) [Lost Hijutsu]
 
-Rank: 4,  C;  Learn  DC: 18,  2  successes; Perform: 7  (DC 17);  Time: 1  attack  action;  Components: M,  F,  Mas; Range: Melee; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost:4.
+Rank: 4 (C); Learn  DC: 18,  2  successes; Perform: 7  (DC 17);  Time: 1  attack  action;  Components: M,  F,  Mas; Range: Melee; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost:4.
 
 This basic Wato technique is performed by planting the  tip  of  the  sword  in  the  ground  and  using  it  as  a stepping  stone,  pulling  it  up  with  a  sharp  tug  on  the tassel.
 
@@ -3740,7 +3740,7 @@ Material  Focus -The  user's  Wato,  katana,  double katana or hansori.
 
 Taijutsu (Strike) [Lost Hijutsu]
 
-Rank: 8, B; Learn DC: 24, 4 successes; Perform: 11 (DC 23); Time: 1 full attack action; Components: M, F; Range: Melee; Target: One creature; Duration: Instant; Save: Reflex partial; Cost: 6.
+Rank: 8 (B); Learn DC: 24, 4 successes; Perform: 11 (DC 23); Time: 1 full attack action; Components: M, F; Range: Melee; Target: One creature; Duration: Instant; Save: Reflex partial; Cost: 6.
 
 This technique consists of the user impaling the target on his sword and then throwing him. The user makes a single melee attack with critical range increased by 2. If the  attack  hits  the  user  throws  his  opponent  5  ft.  per point  of  strength  bonus  he  has  in  any  direction  he desires,  and  the  target  must  make  a  reflex  save  or  be knocked prone.
 
@@ -3750,7 +3750,7 @@ Material  Focus -The  user's  Wato,  katana,  double katana or hansori.
 
 Taijutsu (Strike) (Requires: Any two Watou Jutsu techniques) [Lost Hijutsu]
 
-Rank: 5,  C;  Learn  DC: 20,  3  successes; Perform: 8  (DC 18);  Time: 1  instant  action;  Components:  M,  F,  Mas; Range: Melee; Target: One creature; Duration: Instant; Save: None; Cost: 5.
+Rank: 5 (C); Learn  DC: 20,  3  successes; Perform: 8  (DC 18);  Time: 1  instant  action;  Components:  M,  F,  Mas; Range: Melee; Target: One creature; Duration: Instant; Save: None; Cost: 5.
 
 This sole counter technique of  Wato style works by blocking the enemy's attack using end of the hilt, and then launching a counterattack empowered by strength of  blocked  attack. Kaishi  Tou  Sei  can  be  used  as  an instant  action,  once  per  round  just  before  an enemy attack or any effect that requires an attack roll (such as an attack or a grapple attempt), as long as the user isn't flat  footed,  denied  his  Dexterity  bonus  to  Defense, unaware of the attacker and his opponent's ECL is not higher than 5. The Perform DC  is equal to the opponent's attack roll (minimum 18), and the user may not convert the Chakra Cost into hit points. This must be declared before the opponent rolls his attack, and will not provoke an attack of opportunity. If the user cannot move,  he  can't  use  this  technique.  If  the  attack  is  a confirmed  critical,  the  user  suffers  a  -4  penalty  to  his Taijutsu check to evade the attack. Attacks originating from  Chakra  Control  or  Ninjutsu  techniques  can't  be blocked this way.
 
@@ -3774,7 +3774,7 @@ Material  Focus -The  user's  Wato,  katana,  double katana or hansori.
 
 Taijutsu  (Strike; Requires: 2 nd step  of  mastery  in  three Watou Jutsu techniques) [Lost Hijutsu]
 
-Rank: 9, A; Learn DC: 28, 4 successes; Perform: 12 (DC 26); Time: 1 full-attack action; Components: M, F; Range: Melee Attack and Personal (see text); Target: One creature and You (see text); Duration: 1 round (see text); Save: None; Cost: 13.
+Rank: 9 (A); Learn DC: 28, 4 successes; Perform: 12 (DC 26); Time: 1 full-attack action; Components: M, F; Range: Melee Attack and Personal (see text); Target: One creature and You (see text); Duration: 1 round (see text); Save: None; Cost: 13.
 
 <!-- page: 206 -->
 
@@ -3790,7 +3790,7 @@ Material  Focus -The  user's  Wato,  katana,  double katana or hansori.
 
 Taijutsu  (Strike; Requires:  Chouten  Tou  Sei  (3)  and Sarutobi no Jutsu (5)) [Lost Hijutsu]
 
-Rank: 6,  B;  Learn  DC: 25,  3  successes; Perform: 9  (DC 21); Time: 1 full-attack action; Components: M, F; Range: Melee; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 6.
+Rank: 6 (B); Learn  DC: 25,  3  successes; Perform: 9  (DC 21); Time: 1 full-attack action; Components: M, F; Range: Melee; Target: One creature; Duration: Instant; Save: Fortitude partial; Cost: 6.
 
 The  advanced  Wato  jumping  technique  gets his strength from the second jump made during the attack. The  user  makes  a  jump  check  counted  as  if  he  had running  start  to  launch  himself  upwards,  and  then proceeds to make a second jump at -5 penalty to propel himself higher and proceeds to make an attack. For every 10 feet upwards that he jumped he gains additional 1d8 damage (up to 1 die per 2 levels) and additionally the opponent must make a fortitude save with DC increased by 1 per 20 feet that user jumped or be knocked prone and stunned for one round.
 
@@ -3802,7 +3802,7 @@ Material  Focus -The  user's  Wato,  katana,  double katana or hansori.
 
 Taijutsu (Strike; Requires: Watou Jutsu - Shuugeki Tou Sei (2)) [Lost Hijutsu]
 
-Rank: 6,  B;  Learn  DC: 22,  4  successes; Perform: 9  (DC 21);  Time: 1  attack  action;  Components: M,  F,  Mas;
+Rank: 6 (B); Learn  DC: 22,  4  successes; Perform: 9  (DC 21);  Time: 1  attack  action;  Components: M,  F,  Mas;
 
 Range: Melee; Target: One creature; Duration: Instant; Save: None; Cost: 10.
 
@@ -3818,7 +3818,7 @@ Material  Focus -The  user's  Wato,  katana,  double katana or hansori.
 
 Taijutsu (Strike) [Lost Hijutsu]
 
-Rank: 3, C; Learn DC: 17, 2 successes; Perform: 6 (DC 16); Time: 1 attack action; Components: M, F, Mas; Range: Melee; Target: One creature; Duration: Instant; Save: None; Cost: 3.
+Rank: 3 (C); Learn DC: 17, 2 successes; Perform: 6 (DC 16); Time: 1 attack action; Components: M, F, Mas; Range: Melee; Target: One creature; Duration: Instant; Save: None; Cost: 3.
 
 The most basic technique of Wato style, Shuugeki Tou Sei is  a  simple  strike  with  blade  kicked  up  to  increase power. The user makes a single melee attack, that if hits deals an additional 1d4 damage per 2 levels of the user (maximum 5d4, not multiplied on critical hit).
 
@@ -3830,7 +3830,7 @@ Material  Focus -The  user's  watou,  katana,  double katana or hansori.
 
 Taijutsu (Stance; Requires: Senran Tou Sei (5), 3 rd step of mastery  in  all  other  Watou  Jutsu  techniques)  [Lost Hijutsu]
 
-Rank: 12, S; Learn DC: 38, 7 successes; Perform: 15 (DC 36); Time: 1 swift action (see text); Components: M, F, Mas;  Range:  Personal;  Target:  You;  Duration:  Stance; Save: None; Cost: 18.
+Rank: 12 (S); Learn DC: 38, 7 successes; Perform: 15 (DC 36); Time: 1 swift action (see text); Components: M, F, Mas;  Range:  Personal;  Target:  You;  Duration:  Stance; Save: None; Cost: 18.
 
 <!-- page: 207 -->
 
@@ -4086,7 +4086,7 @@ Special -If  you  master  this  to  the  fifth  step  for  3 different people, y
 
 ## SHUUGYOU: KOUDO KOUSEN RYU (TRAINING: ADVANCED IRON WIRE STYLE )
 
-Training (Taijutsu; Requires Sleight of Hand 10 Ranks) Rank: 8 (C Rank) Learn DC: 21, 2 successes; Components: M
+Training (Taijutsu; Requires Sleight of Hand 10 Ranks) Rank: 8 (C) Learn DC: 21, 2 successes; Components: M
 
 Using this advanced training with a battle wire, the user is able to wrap his wires around the limbs of his foe or another object within range. Using a single battle wire on a foe, the user is able to Initiate a ranged grapple. The user is free to make attacks with his offhand. If the user has two battle wire, he is free to make normal ranged attacks or another ranged grapple against anyone within range with his offhand, including his grappled foe, if he can beat his grappled foe(s) grapple check per attack. If the  user  fails  this  grapple  check  he  cannot  make  the attack (per normal grapple rules) against any foe, not just the one being grappled with. If both hands are occupied (both  grappling  for  instance)  the  user  is  able  to  make unarmed  attacks  with  his  feet.  (If  he  can  beat  both grapple checks per attack.)
 
