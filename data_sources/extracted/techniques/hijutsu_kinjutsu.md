@@ -82,7 +82,7 @@ Ninjutsu (Medical; Requires Treat Injury 12 ranks and 4 or more Iryou Ninjutsu t
 
 Rank: 9 (S); Learn DC: 25, 5 successes; Perform: 13 (DC 29); Time: 10 Minutes; Components: C, H, M, XP; Range: 5 ft; Target: One living creature; Duration: Instant; Save: Fortitude negates (harmless); CR: Yes (harmless); Cost: 12
 
-You can regenerate non-vital organs or appendages that the target lost no more than 1 day ago per point of Constitution modifier it has, as long as the target's Chakra Pool is full when you use this technique. The target regenerates two simple body parts (such as a toe or fin- ger) or one complex organ (such as an eye or tongue). If the target lost an organ that was implanted and accepted by its body, such an organ is regrown as the implanted one and not its original organ.
+You can regenerate non-vital organs or appendages that the target lost no more than 1 day ago per point of Constitution modifier it has, as long as the target's Chakra Pool is full when you use this technique. The target regenerates two simple body parts (such as a toe or finger) or one complex organ (such as an eye or tongue). If the target lost an organ that was implanted and accepted by its body, such an organ is regrown as the implanted one and not its original organ.
 
 As a result, the target takes 3d6 Chakra coils damage, and its Chakra Pool is reduced to 0. In addition, both you and the target suffer 2 negative levels, which heal by themselves after 24 hours.
 
@@ -360,7 +360,7 @@ Rank: 14 (SS); Learn DC: 31, 8 successes; Perform: 19 (DC 39); Time: 1 Hour; Com
 
 The target must be bearing a child (of any type) and be within a day from going into labor or otherwise birthing it. You take the soul stored with the Katou Shin Fuuin technique, and transfer it from the object into the unborn child. The unborn child gains a bonus to a score modifier, up to +4. (For example, if the subject's highest ability score was 20 Constitution, the infant would gain a +4 bonus to Constitution; in case of a tie, single ability score based on the subject's highest ability determine at random).
 
-In addition, the child gains any template or bloodline the subject has (except Moujuu Aishou), and has a 75% chance to gain the subject's primary allegiance as one of its own allegiances. The GM may decide to award additional effects or special templates depending on the subject (such as granting the Ghastly Inheritance template when sealing the Kyuubi's spirit). Upon child- birth, the creature that bore the child will die (no save). If the target succeeded at their save, the soul escapes and vanishes, allowing it to later be resurrected once again.
+In addition, the child gains any template or bloodline the subject has (except Moujuu Aishou), and has a 75% chance to gain the subject's primary allegiance as one of its own allegiances. The GM may decide to award additional effects or special templates depending on the subject (such as granting the Ghastly Inheritance template when sealing the Kyuubi's spirit). Upon childbirth, the creature that bore the child will die (no save). If the target succeeded at their save, the soul escapes and vanishes, allowing it to later be resurrected once again.
 
 Seal Slots: 1 on the child and 1 on the mother.
 

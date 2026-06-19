@@ -80,7 +80,7 @@ Chakra Control (Body)
 
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: 5 Rounds; Components: C, Mas; Range: Personal; Duration: Concentration; Cost: 0
 
-You shrink yourself by one size (minimum Tiny), gain- ing the following effects:
+You shrink yourself by one size (minimum Tiny), gaining the following effects:
 
 - +1 size bonus to Defense and attack rolls
 - +2 Dexterity, but -2 Strength and Constitution

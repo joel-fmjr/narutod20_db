@@ -478,7 +478,7 @@
     "target": "",
     "effect": "Stores objects into a seal",
     "area": "",
-    "duration": "",
+    "duration": "Permanent",
     "save": "",
     "cr": "Yes (Object)",
     "cost": 4,

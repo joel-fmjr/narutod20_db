@@ -397,7 +397,7 @@ Fuinjutsu (Requires Blood Mage (f) and 4 Ketsuyoujutsu techniques) [Lost Kinjuts
 
 Rank: 5 (C); Learn DC: 18, 4 successes; Perform: 6 (DC 18); Time: 3 rounds; Components: C, E, F, S; Range: Personal; Duration: Until used (D); Cost: 4
 
-You carve glowing runes into your skin, creating a dormant seal that can be activated as an instant action. When activated, you gain a +2 competence bonus to a single Fortitude save, improved to +4 against a poison or disease effect, or DR 3/Chakra against a single physi- cal attack. The seal can be activated only if its bonus would be used immediately, and disappears afterwards.
+You carve glowing runes into your skin, creating a dormant seal that can be activated as an instant action. When activated, you gain a +2 competence bonus to a single Fortitude save, improved to +4 against a poison or disease effect, or DR 3/Chakra against a single physical attack. The seal can be activated only if its bonus would be used immediately, and disappears afterwards.
 
 You take 2 damage every time you attempt to perform this technique. Your body cannot carry more than one Fortitude seal.
 
@@ -883,7 +883,7 @@ Make a melee attack against the target, dealing damage as normal, except half th
 
 Empower - Spend 1 Chakra and 1 HP to increase the damage of the attack by 1d6, up to 1d6 per level or 8d6 total.
 
-Mastery - The third step allows you to take no dam- age when creating a more powerful attack. The fifth step allows you to ignore the damage you would take when empowering this technique.
+Mastery - The third step allows you to take no damage when creating a more powerful attack. The fifth step allows you to ignore the damage you would take when empowering this technique.
 
 Material Focus - A held weapon.
 
@@ -1219,7 +1219,7 @@ Rank: 8 (B); Learn DC: 22, 4 successes; Perform: 10 (DC 23); Time: Attack action
 
 Developed by an elite Hidden Cloud assassin, this technique creates a thick, white fog that carries your Chakra. Any creature sensing Chakra immediately detects it, and the entire cloud has your Chakra Signature and counts as a Strong source. The fog obscures all sight beyond 5 ft and remains stationary once created, and counts as a dense fog for the purpose of concealment (D20 Modern, p146).
 
-By concentrating for a move action, you can increase the size of the cloud's radius or height by 5 ft, up to a total maximum of a 30 ft radius and 20 ft height. A moderate wind (11+ mph) disperses the cloud in 5 rounds, while a strong wind (21+ mph) does so in a sin- gle round. While within the cloud and sensing Chakra, you (and nobody else) can locate any creature or object within the fog, moving and attacking them as though you could see them clearly.
+By concentrating for a move action, you can increase the size of the cloud's radius or height by 5 ft, up to a total maximum of a 30 ft radius and 20 ft height. A moderate wind (11+ mph) disperses the cloud in 5 rounds, while a strong wind (21+ mph) does so in a single round. While within the cloud and sensing Chakra, you (and nobody else) can locate any creature or object within the fog, moving and attacking them as though you could see them clearly.
 
 ## HYOUKENSEISOU (ETERNITY TRAPPED IN ICE)
 
@@ -1485,7 +1485,7 @@ You must have four to eight physical clones adjacent to the target in order to u
 
 After the clones have attacked the target, you launch yourself at the target, gaining a +4 bonus to the Jump check for each clone used (maximum +20). If the check is sufficient to reach the target, you make an unarmed attack against them, which deals double damage and smashes the target down to the ground, causing it to suffer 2d6 fall damage, as if it had fallen 20 ft.
 
-The target cannot be more than two size categories larger than you. If the target attempts to reduce or ne- gate fall damage with the Tumble skill, the DC to do so increases by 10 (Jump cannot reduce this fall damage).
+The target cannot be more than two size categories larger than you. If the target attempts to reduce or negate fall damage with the Tumble skill, the DC to do so increases by 10 (Jump cannot reduce this fall damage).
 
 If you are unable to reach the target, you will not attack it. It still suffers fall damage, though the DC to decrease fall damage is not increased.
 

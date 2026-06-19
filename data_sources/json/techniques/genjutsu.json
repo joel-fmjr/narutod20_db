@@ -33,8 +33,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "",
-    "page": 129
+    "seal_slots": ""
   },
   {
     "name": "BOUSHIYOU NO JUTSU (DREAM APPLICATION TECHNIQUE)",
@@ -70,8 +69,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "",
-    "page": 129
+    "seal_slots": ""
   },
   {
     "name": "BYOURETSU NO JUTSU (VIOLENT SICKNESS TECHNIQUE)",
@@ -944,7 +942,7 @@
     "save": "",
     "cr": "",
     "cost": 4,
-    "description": "You hypnotize yourself, becoming convinced you are completely invincible and indestructible, standing up to any enemy, fearless and confident. You gain a +6 morale bonus to Will saves against feat effects, and a +2 morale bonus to attack and weapon damage rolls, De- fense and skill checks.",
+    "description": "You hypnotize yourself, becoming convinced you are completely invincible and indestructible, standing up to any enemy, fearless and confident. You gain a +6 morale bonus to Will saves against feat effects, and a +2 morale bonus to attack and weapon damage rolls, Defense and skill checks.",
     "mastery": "",
     "material_focus": "",
     "expendable_component": "",
@@ -1131,7 +1129,7 @@
     "save": "Will negates",
     "cr": "Yes",
     "cost": 4,
-    "description": "The subject is shown the illusion that it's body is slowly being covered in a layer of earth and rock, as though it is being petrified. The subject slowly suffers from progressive effects over time, which are cumulative:\n\n- First round: Subject cannot run or charge.\n- Second round: Subject moves at half its speed.\n- Third round: Subject cannot move or perform actions requiring any sort of movement (even speech). They can still breathe. The subject re-\n\nmains affected by this effect until the technique ends.\n\nThe illusion is broken if the target suffers a powerful emotion or instinctual need (such as fear or the need to flee or protect a loved one), and thus ends if the target is afflicted with panic or cowering effects. The technique also immediately ends if the target is attacked, though if they had been affected for three rounds or more, they will lose their Dexterity bonus to Defense against the first attack.\n\nThis technique can be dispelled. Creatures with 8 or more levels/HD gain a +4 bonus to saves to resist this technique.",
+    "description": "The subject is shown the illusion that it's body is slowly being covered in a layer of earth and rock, as though it is being petrified. The subject slowly suffers from progressive effects over time, which are cumulative:\n\n- First round: Subject cannot run or charge.\n- Second round: Subject moves at half its speed.\n- Third round: Subject cannot move or perform actions requiring any sort of movement (even speech). They can still breathe. The subject remains affected by this effect until the technique ends.\n\nThe illusion is broken if the target suffers a powerful emotion or instinctual need (such as fear or the need to flee or protect a loved one), and thus ends if the target is afflicted with panic or cowering effects. The technique also immediately ends if the target is attacked, though if they had been affected for three rounds or more, they will lose their Dexterity bonus to Defense against the first attack.\n\nThis technique can be dispelled. Creatures with 8 or more levels/HD gain a +4 bonus to saves to resist this technique.",
     "mastery": "",
     "material_focus": "",
     "expendable_component": "",

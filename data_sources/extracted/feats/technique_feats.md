@@ -138,7 +138,7 @@ Benefit: Gain +2 to Taijutsu checks, and the save DC of your Taijutsu techniques
 
 ## TECHNIQUE FOCUS
 
-Benefit: Choose a Ninjutsu or Genjutsu technique subtype. You are treated as one level higher when per- forming techniques of that type, and gain a +1 enhancement bonus to your skill threshold for those techniques. You may choose Universal, which applies to all Ninjutsu or Genjutsu without a subtype.
+Benefit: Choose a Ninjutsu or Genjutsu technique subtype. You are treated as one level higher when performing techniques of that type, and gain a +1 enhancement bonus to your skill threshold for those techniques. You may choose Universal, which applies to all Ninjutsu or Genjutsu without a subtype.
 
 Special: May be selected more than once, applying to a different subtype each time.
 
