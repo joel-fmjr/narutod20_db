@@ -218,7 +218,7 @@ Material Focus - 400 lbs. of ice and/or snow nearby.
 
 Ninjutsu (Katon; Requires Ninjutsu 13 ranks and Chakra Control 13 ranks) [Fire]
 
-Components: C, H;
+Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: Full-round action; Components: C, H; Range: Medium; Area: 15 ft. Burst *; Duration: Instant; Save: Reflex halves *; CR: Yes; Cost: 12
 
 As Daikodan no Jutsu (p153), but you spit out a long, slithering dragon of flames. Instead of saving against the secondary penalties of Daikodan no Jutsu, creatures damaged must make a Reflex save to avoid catching fire.
 

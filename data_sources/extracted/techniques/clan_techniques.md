@@ -520,9 +520,9 @@ Material Focus - One kikaichuu.
 
 ## KIKAI GISEI NO JUTSU (BUG SACRIFICE TECHNIQUE)
 
-Ninjutsu (Requires Kikai Host (a))
+Ninjutsu (Requires Kikai Host (a)) [Aburame Clan Hijutsu]
 
-[Aburame Clan Hijutsu] Rank: 4 (C); Learn DC: 17, 3 successes; Perform: 5 (DC 17); Time: Instant action; Components: M; Range: Personal; Duration: Instant; Cost: 2
+Rank: 4 (C); Learn DC: 17, 3 successes; Perform: 5 (DC 17); Time: Instant action; Components: M; Range: Personal; Duration: Instant; Cost: 2
 
 Used when you take damage from any source, you sac- rifice a kikaichuu inside your body to absorb 8 of the damage.
 
@@ -726,7 +726,7 @@ Once the Rage ends, you suffer 1 temporary Charisma damage (Will DC 16 negates).
 
 Chakra Control (Spirit; Requires Overwhelming Chakra (a) and the Ghastly Inerhitance template)
 
-Rank: 5 (Very Easy); Learn DC: 16, 1 success; Perform: 5 (DC 10); Time: Attack action; Components: C; Range: Personal; Duration: Instant; CR: Yes; Cost: *
+Rank: 5 (E); Learn DC: 16, 1 success; Perform: 5 (DC 10); Time: Attack action; Components: C; Range: Personal; Duration: Instant; CR: Yes; Cost: *
 
 You coax out the Kyuubi's healing power without allowing its Chakra to overpower your senses. You must pay for this technique's cost with all the Chakra gained by using the Overwhelming Chakra ability. You gain 2d10 temporary HP, Fast Healing 2 and a +4 bonus to Fortitude saves against massive damage for 1d4 rounds.
 
