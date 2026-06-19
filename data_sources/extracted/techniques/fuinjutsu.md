@@ -162,7 +162,7 @@ Material Focus - One advanced seal.
 
 Fuinjutsu
 
-Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, H; Range: Touch; Effect: Stores objects into a seal; Dura- tion: Permanent; CR: Yes (Object); Cost: 4
+Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, H; Range: Touch; Effect: Stores objects into a seal; Duration: Permanent; CR: Yes (Object); Cost: 4
 
 You create a storage seal which can hold up to 10 lbs. of non-living matter in a pocket plane, and whose seal gives a rough indication of its content (a stored weapon might be marked 'weapon' or 'blade', for example). By performing this technique again, you can add objects to an existing Gesouin seal. In this case, the Cost of the technique is reduced to 1. A storage seal cannot hold objects that carry any type of storage seal. While sealed, objects have no weight and do not age, decay or be otherwise affected by the passage of time. If a liquid is sealed without a container, it will destroy the entire scroll upon being released.
 

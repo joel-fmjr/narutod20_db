@@ -3282,7 +3282,7 @@ Material Focus -A bladed weapon.
 
 ## JUURYUU NAGE - SUPUREKKUSU (TEN-TON STYLE THROWS SUPLEX)
 
-Taijutsu (Strike) (Requires Combat Throw (f)) [Grapple] Rank: 10 (A); Learn DC: 24, 4 successes; Perform: 14 (DC 28); Time: 1 full-attack action; Components: M, E, Mas; Range: Melee Attack; Target: One same- size or smaller creature; Duration: Instant; Save: Fortitude partial; Cost: 5.
+Taijutsu (Strike) (Requires Combat Throw (f)) [Grapple] Rank: 10 (A); Learn DC: 24, 4 successes; Perform: 14 (DC 28); Time: 1 full-attack action; Components: M, E, Mas; Range: Melee Attack; Target: One same-size or smaller creature; Duration: Instant; Save: Fortitude partial; Cost: 5.
 
 This technique can only be performed when the user is behind the target and he is grappling the target. The user makes an opposed grapple check, and lifts the target up to then slam it back down on its head and back if the check succeeds. The suplex deals damage as if the target had  fallen  20  feet,  plus  the  user's  Strength  modifier, weapon  damage  bonus  from  Strength  ranks,  and  an additional  1  point  per  active  Strength  rank.  The  user suffers  1d6  damage  after  successfully  performing  this technique.
 
@@ -3648,7 +3648,7 @@ Rank: 12 (S); Learn DC: 28, 5 successes; Perform: 15 (DC 30);  Time:  1  full-ro
 
 The user cannot be immobilized or flat-footed when performing  this  technique.  He  draws  seven  weapons, size category small or medium, as part of this technique and places them in peculiar locations on his body. The first two are held in the hinge joint of his right and left arms, another between his shoulder blade and neck, one in his mouth, under his left armpit, another between the hip joint of his right, raised leg and the back leg of the same raised leg.
 
-While in this stance, the user suffers a -2 penalty to trip  attempts  and  moves  at  half  his  base  movement speed. However, the user gains a +4 circumstance bonus to his melee attack rolls and defense. In addition, during a full-attack action, the user gains two additional attacks at his highest attack bonus minus 5. He may also initiate a spin attack that provokes an attack of opportunity. This spin attack is considered a full- attack action. The user is able  to  attack  a  number  of  times  up  to  1  per  4  levels
+While in this stance, the user suffers a -2 penalty to trip  attempts  and  moves  at  half  his  base  movement speed. However, the user gains a +4 circumstance bonus to his melee attack rolls and defense. In addition, during a full-attack action, the user gains two additional attacks at his highest attack bonus minus 5. He may also initiate a spin attack that provokes an attack of opportunity. This spin attack is considered a full-attack action. The user is able  to  attack  a  number  of  times  up  to  1  per  4  levels
 
 (Maximum 3) and target multiple enemies within half his base movement speed to attack. Attacking this way incurs a -2 penalty to all attack rolls, and the user must succeed a Fortitude save (DC 20) or else be dazed for one round afterwards.
 

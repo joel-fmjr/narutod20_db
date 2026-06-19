@@ -251,7 +251,7 @@ Genjutsu
 
 Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action; Components: C, H; Range: Personal; Duration: 1r/level; Cost: 4
 
-You hypnotize yourself, becoming convinced you are completely invincible and indestructible, standing up to any enemy, fearless and confident. You gain a +6 morale bonus to Will saves against feat effects, and a +2 morale bonus to attack and weapon damage rolls, De- fense and skill checks.
+You hypnotize yourself, becoming convinced you are completely invincible and indestructible, standing up to any enemy, fearless and confident. You gain a +6 morale bonus to Will saves against feat effects, and a +2 morale bonus to attack and weapon damage rolls, Defense and skill checks.
 
 ## KUCHIJOUZU NO JUTSU (DIPLOMACY TECHNIQUE)
 
@@ -297,9 +297,7 @@ The subject is shown the illusion that it's body is slowly being covered in a la
 
 - First round: Subject cannot run or charge.
 - Second round: Subject moves at half its speed.
-- Third round: Subject cannot move or perform actions requiring any sort of movement (even speech). They can still breathe. The subject re-
-
-mains affected by this effect until the technique ends.
+- Third round: Subject cannot move or perform actions requiring any sort of movement (even speech). They can still breathe. The subject remains affected by this effect until the technique ends.
 
 The illusion is broken if the target suffers a powerful emotion or instinctual need (such as fear or the need to flee or protect a loved one), and thus ends if the target is afflicted with panic or cowering effects. The technique also immediately ends if the target is attacked, though if they had been affected for three rounds or more, they will lose their Dexterity bonus to Defense against the first attack.
 

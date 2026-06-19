@@ -192,7 +192,7 @@ Expendable Components - One kumonosu.
 
 Ninjutsu (Requires Gumokeitou (a)) [Gumoshin Hijutsu]
 
-Rank: 8 (A); Learn DC: 23, 5 successes; Perform: 11 (DC 25); Time: One round; Components: H, M; Area: 50 ft Emanation (S), centered on you; Duration: Concen- tration *; Cost: 6
+Rank: 8 (A); Learn DC: 23, 5 successes; Perform: 11 (DC 25); Time: One round; Components: H, M; Area: 50 ft Emanation (S), centered on you; Duration: Concentration *; Cost: 6
 
 You create a fine web of silken threads, covering the surfaces around you. Any creature that is in direct contact with the ground or a connected surface within range is immediately detected and located by you. While concentrating, you remain aware of all such creatures 'caught' within the web. The technique ends if you move from the location where you used the technique.
 
@@ -468,7 +468,7 @@ Taijutsu (Stance; Requires Bone Weapon (a)) [Kaguya Clan Hijutsu]
 
 Rank: 6 (B); Learn DC: 20, 4 successes; Perform: 8 (DC 21); Time: Attack action; Components: C; Cost: 7
 
-You immediately create two bone weapons (one per hand). While in this stance, you can retract and extend these weapons into (and from) your body as a move action. The weapons are part of your body, and any damage dealt to them is therefor dealt to you. In addi- tion, when you are struck in melee with an unarmed attack, or with a held weapon of Small or smaller size, you can spend 4 Chakra to sprout sharp bones in retaliation, dealing 1d6+1 piercing damage to the attacker. You can do this only once per round.
+You immediately create two bone weapons (one per hand). While in this stance, you can retract and extend these weapons into (and from) your body as a move action. The weapons are part of your body, and any damage dealt to them is therefor dealt to you. In addition, when you are struck in melee with an unarmed attack, or with a held weapon of Small or smaller size, you can spend 4 Chakra to sprout sharp bones in retaliation, dealing 1d6+1 piercing damage to the attacker. You can do this only once per round.
 
 When the technique ends, the bone weapons return to your body.
 
@@ -524,7 +524,7 @@ Ninjutsu (Requires Kikai Host (a)) [Aburame Clan Hijutsu]
 
 Rank: 4 (C); Learn DC: 17, 3 successes; Perform: 5 (DC 17); Time: Instant action; Components: M; Range: Personal; Duration: Instant; Cost: 2
 
-Used when you take damage from any source, you sac- rifice a kikaichuu inside your body to absorb 8 of the damage.
+Used when you take damage from any source, you sacrifice a kikaichuu inside your body to absorb 8 of the damage.
 
 Expendable Components - One kikaichuu per clone.
 
@@ -894,7 +894,7 @@ Taijutsu (Requires Moujuu Aishou (t) and Shikakyu no Jutsu (t)) [Inuzuka Clan Hi
 
 Rank: 4 (C); Learn DC: 17, 3 successes; Perform: 5 (DC 17); Time: Full-round action; Components: Mas, Mob; Range: Charge; Target: One creature; Duration: Instant; Cost: 2
 
-You must be using either the Shikakyu no Jutsu technique or the Feral Combat class ability in order to use this technique, and there must be enough space be- tween you and the target to execute a charge attack. Make a charge attack with a claw or feral combat attack. If it hits, you may add your Strength modifier to the damage twice (instead of the normal once), and you ignore up to 5 hardness.
+You must be using either the Shikakyu no Jutsu technique or the Feral Combat class ability in order to use this technique, and there must be enough space between you and the target to execute a charge attack. Make a charge attack with a claw or feral combat attack. If it hits, you may add your Strength modifier to the damage twice (instead of the normal once), and you ignore up to 5 hardness.
 
 Animal companions can use this technique, but only while affected by Juujin Bunshin no Jutsu.
 

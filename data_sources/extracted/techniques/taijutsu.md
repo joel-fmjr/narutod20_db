@@ -174,7 +174,7 @@ This technique functions as Gouken: Taihouken, except as above, and the bonus da
 
 Taijutsu (Strike; Requires Iwakuzu Taigeki (t)) [Kick or Punch]
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Save: Forti- tude partial; Cost: 4
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature; Save: Fortitude partial; Cost: 4
 
 Make a single unarmed attack against the target, which deals 1d6 bonus damage per 3 levels (maximum 3d6). If the attack hits, the target is knocked back 10 ft (Fortitude negates). You suffer a -4 penalty to Learn checks when learning this technique if you do not have the Gouken feat.
 
@@ -368,7 +368,7 @@ Taijutsu (Strike; Requires Combat Throw (f) and Juuryu Nage: Tsuriotoshi (1)) [G
 
 Rank: 11 (A); Learn DC: 26, 4 successes; Perform: 14 (DC 28); Time: Attack action; Cost: 12 
 
-As Juuryu Nage: Tsuriotoshi, except as above, and the target can also be one size category larger than you. The bonus damage improves to 6d6, and if you throw the target, the distance and additional damage are doubled (to 20 ft and 2d6). You may choose to perform this technique if you are not currently grappling the target. If you do, replace the opposed grapple check with initi- ating a grapple attempt which will not provoke attacks of opportunity.
+As Juuryu Nage: Tsuriotoshi, except as above, and the target can also be one size category larger than you. The bonus damage improves to 6d6, and if you throw the target, the distance and additional damage are doubled (to 20 ft and 2d6). You may choose to perform this technique if you are not currently grappling the target. If you do, replace the opposed grapple check with initiating a grapple attempt which will not provoke attacks of opportunity.
 
 Empower - Spend 1 Chakra to increase the bonus damage by 1d6, up to 1d6 per level or 12d6 total bonus damage, whichever is lower.
 
@@ -765,7 +765,7 @@ Taijutsu (Stance; Requires Jiki-Uchi (t))
 
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Swift action; Cost: 0
 
-While in this stance, each time an adjacent opponent misses you with a melee attack, you may make an at- tack of opportunity as an instant action costing 6 Chakra. You gain a +2 bonus to the attack roll for such attacks.
+While in this stance, each time an adjacent opponent misses you with a melee attack, you may make an attack of opportunity as an instant action costing 6 Chakra. You gain a +2 bonus to the attack roll for such attacks.
 
 ## KOUSEN RYU (IRON WIRE STYLE)
 
@@ -931,7 +931,7 @@ The fifth step allows you to use the technique with only a single hand free, and
 Taijutsu (Strike; Requires Base Attack Bonus +6 and Combat Throw (f)) [Grapple]
 
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Full-round action; Components: Mas,   
-Mob; Range: Melee Touch; Target: One creature *; Du- ration: Instant; Cost: 4
+Mob; Range: Melee Touch; Target: One creature *; Duration: Instant; Cost: 4
 
 To use this technique, the target must be of a size category no larger than you, and must have made an armed melee attack against you since your last turn. You must also have both hands free. Initiate a grapple attempt against the target, which does not provoke an attack of opportunity. If successful, you may immediately make a second grapple check to pin the target.
 
@@ -1247,7 +1247,7 @@ Taijutsu (Strike) [Armed]
 
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: E, F, Mob; Range: Melee Attack; Target: One creature; Duration: Instant; Cost: 2
 
-Make a single attack with your held projectile weapon. If the attack hits, it deals normal damage and pushes the target back 5 ft. If the target is pushed back, you may immediately make a 5 ft step towards the target for free. A Samurai with at least 2 class levels may substi- tute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Soujutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
+Make a single attack with your held projectile weapon. If the attack hits, it deals normal damage and pushes the target back 5 ft. If the target is pushed back, you may immediately make a 5 ft step towards the target for free. A Samurai with at least 2 class levels may substitute this technique for a normal attack when they make a Full Attack (using the same attack bonus as the substituted attack), but only if they chose the Soujutsu path. If you substitute the technique this way, it cannot be empowered and the Perform Requirements are automatically met.
 
 Empower - Spend 4 Chakra to have the attack deal 1d6 bonus damage, plus 1d6 per 4 levels (up to 5d6).
 
@@ -1348,7 +1348,7 @@ Taijutsu (Strike) [Kick or Punch]
 
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One creature *; Duration: Instant; Save: Fortitude partial; Cost: 2
 
-You strike with a powerful blow to the head. The target must be your size category or smaller. Make an unarmed attack against the target that deals normal dam- age. If hit, the target falls prone and is stunned for 1 round (Fortitude negates both).
+You strike with a powerful blow to the head. The target must be your size category or smaller. Make an unarmed attack against the target that deals normal damage. If hit, the target falls prone and is stunned for 1 round (Fortitude negates both).
 
 ## TAIJUTSU: YAMAGERI RENDAN (HAND-TO-HAND: MOUNTAIN KICK COMBO)
 

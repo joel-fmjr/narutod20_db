@@ -68,7 +68,7 @@ Ninjutsu (Doton) [Earth]
 
 Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: C, H, Mas; Range: Close; Area: 10 ft. Burst; Duration: Instant *; Save: Reflex negates *; Cost: 12
 
-You part the earth and open up a pit that is 10 ft. wide, and has a depth of 5 ft. per level (up to 100 ft.). Crea- tures must save to avoid falling down the hole and suffering fall damage. Structures take 10d10 damage. After 30 minutes, the earth returns to its previous state, closing the pit and killing any creature inside (no save).
+You part the earth and open up a pit that is 10 ft. wide, and has a depth of 5 ft. per level (up to 100 ft.). Creatures must save to avoid falling down the hole and suffering fall damage. Structures take 10d10 damage. After 30 minutes, the earth returns to its previous state, closing the pit and killing any creature inside (no save).
 
 This technique can only be used on firm or soft earth.
 
@@ -357,7 +357,7 @@ Huge: 20 ft wide Line, 18 Chakra. 9d10 earth damage.
 
 Ninjutsu (Doton) [Earth]
 
-Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: H, F; Range: 10 ft./level (up to 150 ft.); Area: 10 ft. wide Line *; Du- ration: 1r/level (D) *; Save: Reflex negates *; Cost: 6
+Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action; Components: H, F; Range: 10 ft./level (up to 150 ft.); Area: 10 ft. wide Line *; Duration: 1r/level (D) *; Save: Reflex negates *; Cost: 6
 
 You create a river of mud that starts in front of you and travels forward 40 ft. per round. A creature hit by the river must make a save each round to avoid being caught and getting pushed back 1d4 x 5 ft., and after the first round it can make a second Reflex save to
 
@@ -1135,7 +1135,7 @@ Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: Attack action
 
 You form a tight prison of crystal clear ice, which has an effect depending on the target's size category. A Medium-size creature is immobilized and starts suffocating on its next round. A Small-size creature starts suffocating after 1d4+1 rounds, and although it counts as immobilized, it can still attack with unarmed attacks or held weapons to destroy the prison.
 
-The prison has 35 HP and can be attacked from the outside, though a creature trapped inside takes half damage from any outside attack that destroys the pris- on. Trapped creatures can make a Strength check (DC 30) to break free of the prison.
+The prison has 35 HP and can be attacked from the outside, though a creature trapped inside takes half damage from any outside attack that destroys the prison. Trapped creatures can make a Strength check (DC 30) to break free of the prison.
 
 Material Focus - At least 200 lbs. of snow or ice nearby.
 
@@ -1268,7 +1268,7 @@ Requires Chakra Scalpel Expertise (a))
 
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, E, Mob; Range: Personal; Duration: 1r/level; Save: Fortitude partial *; CR: Yes *; Cost: 3
 
-You imbue your Chakra Scalpel with a charge which enhances its next successful hit. The technique ends when all charges are used. Chakra Scalpel attacks deal 1d6 additional damage, and when you hit you can ex- pend a charge to try and damage a specific limb, which can be saved against. The following effects last 8 hours and can be applied twice (except head/neck):
+You imbue your Chakra Scalpel with a charge which enhances its next successful hit. The technique ends when all charges are used. Chakra Scalpel attacks deal 1d6 additional damage, and when you hit you can expend a charge to try and damage a specific limb, which can be saved against. The following effects last 8 hours and can be applied twice (except head/neck):
 
 - Arm: Target suffers a -1 penalty to attack and damage rolls.
 - Leg: Target suffers a -1 penalty to Defense and Reflex saves, and its land movement speed is reduced by 5 ft.
@@ -1498,7 +1498,7 @@ You must be in contact with the surface you wish to affect, or one directly conn
 
 A creature that is pinned beneath rubble takes 1d6 nonlethal damage every minute, increasing by 1d6 every time (2d6 the second minute, etc). If they fall unconscious, they must make a Constitution check (DC 15) each round to avoid taking 1d4 damage.
 
-If the area does not have a cliff face or roof, the technique only produces a brief earthquake, causing crea- tures to fall prone unless they succeed at a Reflex save (DC 15).
+If the area does not have a cliff face or roof, the technique only produces a brief earthquake, causing creatures to fall prone unless they succeed at a Reflex save (DC 15).
 
 ## JAKUDEN (MINOR ELECTRIC CURRENT)
 
@@ -2022,7 +2022,7 @@ You focus your Chakra into the wires coiled around a creature trapped by Kousen 
 
 Ninjutsu
 
-Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Full-round action; Components: F, H; Range: 20 ft; Target: One Large or smaller creature; Du- ration: Concentration; Save: *; Cost: 5
+Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Full-round action; Components: F, H; Range: 20 ft; Target: One Large or smaller creature; Duration: Concentration; Save: *; Cost: 5
 
 You make a ranged touch attack, which binds the target to a nearby object or suface, immobilizing it as iron wires wrap tightly around them. Though flying targets relying on wings will fall, they will be held at maximum range unless you decide to let them go. A bound creature also suffers a -4 penalty to Defense while it is bound.
 
@@ -2222,7 +2222,7 @@ A creature that can See Chakra gains a +4 bonus to Spot checks against you, and 
 
 Ninjutsu
 
-Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: C, Mas, S; Range: 10 ft; Target: One Medium-sized or smaller an- imal or vermin *; Duration: Concentration (up to 1r/level); Save: Will negates; CR: Yes; Cost: 4
+Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: C, Mas, S; Range: 10 ft; Target: One Medium-sized or smaller animal or vermin *; Duration: Concentration (up to 1r/level); Save: Will negates; CR: Yes; Cost: 4
 
 The target must have no more than 4 HD and an Intelligence score of 2 or lower for this technique to work. You take control of the creature's mind, and can make one very simple mental command each round, which the subject follows to its best ability. Suicidal or selfdestructive commands are not followed.
 
@@ -2433,7 +2433,7 @@ Each time a controlled object is used to deliver damage, you must make an Intell
 | B       | 30 ft             |   15 | 20 ft  |        20 |         4 |      3 |
 | A       | 50 ft             |   20 | 30 ft  |        25 |         5 |      4 |
 
-A chakra thread can reach up to five range increments and can be used to deliver a Trip or Disarm at- tempt at range (as indicated). You do not risk getting tripped or disarmed if you fail such an attempt.
+A chakra thread can reach up to five range increments and can be used to deliver a Trip or Disarm attempt at range (as indicated). You do not risk getting tripped or disarmed if you fail such an attempt.
 
 More powerful threads become increasingly difficult to spot (as shown) and can be used control multiple objects, though each object is controlled individually and a puppeteer is still limited by its (Advanced) Puppetry ability in how many puppets it can control.
 
@@ -3338,7 +3338,7 @@ Ninjutsu (Suiton) [Water]
 
 Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action; Components: F, H; Range: Melee Touch; Target: One creature *; Duration: Concentration, up to 1r/level *; CR: Yes; Cost: 7
 
-This technique creates a sphere of water 1 ft in diameter per level, centered on the target. If the sphere is not big enough to completely engulf the target, it automati- cally fails. In addition, the target must be at least halfway submerged in water. If hit, the target is engulfed, becomes unable to take any action and will start drowning. The target can see outside the sphere, but it takes a -4 penalty to Spot and Listen checks. When freed, it will be flat-footed until the start of its next turn.
+This technique creates a sphere of water 1 ft in diameter per level, centered on the target. If the sphere is not big enough to completely engulf the target, it automatically fails. In addition, the target must be at least halfway submerged in water. If hit, the target is engulfed, becomes unable to take any action and will start drowning. The target can see outside the sphere, but it takes a -4 penalty to Spot and Listen checks. When freed, it will be flat-footed until the start of its next turn.
 
 If you lose contact with the sphere, the technique ends. The sphere is immune to damage, and objects cannot pass into, out of or through it. Any hand used to maintain the prison cannot be used for anything else.
 
@@ -3536,7 +3536,7 @@ Ninjutsu
 
 Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: Instant action; Components: H, Mas; Range: Personal; Duration: Instant; Cost: 5
 
-This technique functions as Kawarimi no Jutsu. When avoiding an attack, the minimum DC increases to 24 and the technique can be used to defend against techniques allowing a Reflex save for half or no damage. If used to avoid a technique, the Perform DC further in- creases by 2 per Rank of the incoming technique (maximum 10). The CR limit increases to 10.
+This technique functions as Kawarimi no Jutsu. When avoiding an attack, the minimum DC increases to 24 and the technique can be used to defend against techniques allowing a Reflex save for half or no damage. If used to avoid a technique, the Perform DC further increases by 2 per Rank of the incoming technique (maximum 10). The CR limit increases to 10.
 
 Mastery - Each step allows you to use this technique an additional time per day.
 
@@ -3609,7 +3609,7 @@ Expendable Components - At least 10 Litres of water nearby.
 Ninjutsu (Hyouton) [Cold]
 
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: C, H;
-Range: 10 ft; Area: Cone; Duration: Instant; Save: Forti- tude partial; CR: Yes; Cost: 4
+Range: 10 ft; Area: Cone; Duration: Instant; Save: Fortitude partial; CR: Yes; Cost: 4
 
 You breathe out a gust of freezing air that deals 3d6 cold damage. Each creature in the area also suffers 1d4 temporary Strength damage (Fortitude negates). If used in very cold environments, the damage is reduced to
 
