@@ -36,6 +36,10 @@ PAGE_OVERRIDES = {
     'CRAFT LESSER CHAKRA STORING GEM': 234,
 }
 
+# JSON files whose page numbers come from their own source markdown, not from
+# the Redux chapters. backfill_pages must not overwrite them.
+SELF_SOURCED_JSON = frozenset({'community_compendium.json'})
+
 JSON_DIR = Path('data_sources/json/techniques')
 
 PAGE_MARKER = re.compile(r'^<!--\s*page:\s*(\d+)\s*-->')
@@ -141,6 +145,8 @@ class Command(BaseCommand):
         unmatched = []
 
         for json_file in json_files:
+            if json_file.name in SELF_SOURCED_JSON:
+                continue
             techniques = json.loads(json_file.read_text())
             changed = False
             for tech in techniques:
