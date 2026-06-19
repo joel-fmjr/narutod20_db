@@ -6,7 +6,7 @@ from django.core.management.base import BaseCommand, CommandError
 from apps.techniques.models import SourceBook, Technique
 
 SOURCE_BOOK_BY_FILENAME = {
-    'community_compendium.json': 'community-compendium-2022',
+    'community_compendium.json': 'community-compendium',
 }
 
 
