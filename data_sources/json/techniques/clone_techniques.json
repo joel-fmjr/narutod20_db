@@ -35,7 +35,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 282
+    "page": 308
   },
   {
     "name": "KAGE BUNSHIN NO JUTSU (SHADOW REPLICATION TECHNIQUE)",
@@ -72,7 +72,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 260
+    "page": 308
   },
   {
     "name": "KASUMI BUNSHIN NO JUTSU (MIST REPLICATION TECHNIQUE)",
@@ -110,7 +110,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 279
+    "page": 309
   },
   {
     "name": "KUU BUNSHIN NO HAETORI (VOID REPLICATION DEATH TRAP)",
@@ -147,7 +147,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 270
+    "page": 309
   },
   {
     "name": "MIZU BUNSHIN NO JUTSU (WATER REPLICATION TECHNIQUE)",
@@ -185,7 +185,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 287
+    "page": 309
   },
   {
     "name": "TAJUU KAGE BUNSHIN NO JUTSU (MULTIPLE SHADOW REPLICATION TECHNIQUE)",
@@ -222,7 +222,7 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 290
+    "page": 310
   },
   {
     "name": "YUKI BUNSHIN NO JUTSU (SNOW REPLICATION TECHNIQUE)",
@@ -260,6 +260,6 @@
     "scribe": "",
     "xp_cost": "",
     "seal_slots": "",
-    "page": 291
+    "page": 310
   }
 ]
