@@ -1,14 +1,13 @@
 # Naruto D20 Techniques Database
 
-A Django web application for browsing and filtering Naruto D20 tabletop RPG techniques. The app displays techniques extracted from the NarutoD20 Redux PDF with a single-page interface featuring real-time filtering, sorting, and AJAX-based detail views.
+Django REST API for browsing and filtering Naruto D20 tabletop RPG techniques extracted from the NarutoD20 Redux PDF. A separate React/Next.js frontend on Vercel consumes this API.
 
 ## Features
 
-- **Comprehensive Database** - Complete database of Fuinjutsu, Taijutsu, Ninjutsu, Genjutsu, Chakra Control, Clone Techniques, and Training techniques, plus clan-specific Hijutsu and Kinjutsu
-- **Real-time Filtering** - Filter by type, subtype, rank, and search by name
-- **AJAX Detail Views** - Click any technique to view full details without page reload
-- **Sortable Columns** - Sort by name, type, subtype, rank, or complexity
-- **Responsive UI** - Split-pane interface with technique list and detail panel
+- **Techniques** - Fuinjutsu, Taijutsu, Ninjutsu, Genjutsu, Chakra Control, Clone Techniques, Training, Hijutsu, Kinjutsu, and Community Compendium techniques
+- **Feats** - General, Weaponry, Technique, Meta-Chakra, Class-Based, Item Creation, and Clan feats
+- **Filtering** - Filter by type, subtype, rank, complexity, cost, and search by name
+- **Sorting** - Sort by name, type, subtype, rank, or complexity
 
 ## Quick Start
 
@@ -43,7 +42,7 @@ docker-compose -f docker-compose.dev.yml up --build
 1. Clone the repository:
 ```bash
 git clone https://github.com/joel-fmjr/narutod20_db.git
-cd techniques_db
+cd narutod20_db
 ```
 
 2. Install dependencies and activate virtual environment:
@@ -67,7 +66,7 @@ python manage.py load_techniques --all
 python manage.py runserver
 ```
 
-6. Open http://localhost:8000 in your browser
+6. API available at http://localhost:8000/api/ — docs at http://localhost:8000/api/docs/
 
 ## Data Pipeline
 
@@ -88,7 +87,7 @@ python manage.py extract_pdf --all
 python manage.py extract_pdf --pages 104-105 --output custom.md
 ```
 
-**Available types**: `fuinjutsu`, `taijutsu`, `ninjutsu`, `genjutsu`, `chakra_control`, `training`, `people_org_hijutsu_kinjutsu`, `special_styles_and_schools`, `hijutsu_kinjutsu`, `lost_hijutsu_kinjutsu`, `people_org_hijutsu_kinjutsu`
+**Available types**: `chakra_control`, `fuinjutsu`, `genjutsu`, `ninjutsu`, `taijutsu`, `training`, `special_styles_and_schools`, `hijutsu_kinjutsu`, `lost_hijutsu_kinjutsu`, `people_org_hijutsu_kinjutsu`, `clone_techniques`, `clan_techniques`, `general_feats`, `first_level_feats`, `weaponry_feats`, `technique_feats`, `meta_chakra_feats`, `class_based_feats`, `item_creation_feats`, `clan_feats`
 
 ### 2. Parse Markdown to JSON
 
@@ -114,7 +113,7 @@ Import JSON data into the Django database:
 
 ```bash
 # Load specific file
-python manage.py load_techniques fuinjutsu_updated.json
+python manage.py load_techniques fuinjutsu.json
 
 # Load all updated JSON files
 python manage.py load_techniques --all
@@ -159,42 +158,62 @@ python manage.py load_feats --all
 ## Project Structure
 
 ```
-techniques_db/
-├── techniques/                 # Main Django app
-│   ├── models.py              # Technique data model
-│   ├── views.py               # List and detail views
-│   ├── urls.py                # URL routing
+narutod20_db/
+├── apps/
+│   ├── core/                          # Shared utilities
+│   │   ├── models.py                  # BaseModel (created_at, updated_at)
+│   │   ├── pagination.py              # StandardResultsSetPagination
+│   │   └── services/
+│   │       ├── parsers.py             # Base parser class
+│   │       └── pdf_extractor.py       # PDF extraction via docling
 │   │
-│   ├── services/              # Service layer (business logic)
-│   │   ├── parsers.py         # Base parser class
-│   │   ├── fuinjutsu_parser.py
-│   │   ├── taijutsu_parser.py
-│   │   ├── ninjutsu_parser.py
-│   │   ├── genjutsu_parser.py
-│   │   ├── chakra_control_parser.py
-│   │   ├── training_parser.py
-│   │   ├── hijutsu_kinjutsu_parser.py
-│   │   ├── lost_hijutsu_kinjutsu_parser.py
-│   │   └── pdf_extractor.py   # PDF extraction service
-│   │
-│   ├── management/
-│   │   └── commands/          # Management commands
+│   ├── techniques/                    # Techniques app
+│   │   ├── models.py
+│   │   ├── querysets.py
+│   │   ├── constants.py               # COMPLEXITY_ORDER
+│   │   ├── api/
+│   │   │   ├── views.py               # TechniqueViewSet (ReadOnly)
+│   │   │   ├── serializers.py
+│   │   │   ├── filters.py
+│   │   │   └── schema.py
+│   │   ├── services/                  # Type-specific parsers
+│   │   │   ├── fuinjutsu_parser.py
+│   │   │   ├── taijutsu_parser.py
+│   │   │   ├── ninjutsu_parser.py
+│   │   │   ├── genjutsu_parser.py
+│   │   │   ├── chakra_control_parser.py
+│   │   │   ├── training_parser.py
+│   │   │   ├── hijutsu_kinjutsu_parser.py
+│   │   │   ├── lost_hijutsu_kinjutsu_parser.py
+│   │   │   └── community_compendium_parser.py
+│   │   └── management/commands/
 │   │       ├── extract_pdf.py
 │   │       ├── update_techniques.py
 │   │       └── load_techniques.py
 │   │
-│   └── templates/
-│       └── techniques/
-│           └── technique_list.html
+│   └── feats/                         # Feats app
+│       ├── models.py
+│       ├── api/
+│       │   ├── views.py               # FeatViewSet (ReadOnly)
+│       │   ├── serializers.py
+│       │   └── filters.py
+│       ├── services/
+│       │   ├── feats_parser.py
+│       │   └── prerequisites.py
+│       └── management/commands/
+│           ├── update_feats.py
+│           └── load_feats.py
 │
-├── data_sources/              # Data pipeline files
-│   ├── pdf/                   # Source PDF files
-│   ├── extracted/             # Extracted markdown (intermediate)
-│   └── json/                  # Processed JSON (ready for import)
+├── data_sources/
+│   ├── pdf/                           # Source PDF files
+│   ├── extracted/                     # Extracted markdown (intermediate)
+│   └── json/                          # Processed JSON (ready for import)
 │
-├── naruto_techniques/         # Django project settings
+├── naruto_techniques/                 # Django project settings
 │   ├── settings.py
-│   └── urls.py
+│   ├── settings_test.py
+│   ├── urls.py
+│   └── api_router.py
 │
 └── manage.py
 ```
@@ -233,24 +252,25 @@ from apps.techniques.models import Technique
 
 # Filter techniques
 ninjutsu = Technique.objects.filter(technique_type='Ninjutsu')
-fire_techniques = Technique.objects.filter(tags__contains=['Fire'])
+fire_techniques = Technique.objects.filter(descriptors__contains=['Fire'])
 high_rank = Technique.objects.filter(rank__gte=10)
 ```
 
 ### Frontend
 
-- **Split-pane UI** - Technique list on left, details on right
-- **Vanilla JavaScript** - No framework dependencies
-- **AJAX Loading** - Details loaded via `/api/technique/<id>/` endpoint
-- **URL Parameters** - Filtering and sorting preserved in URL
+The frontend is a separate React/Next.js application deployed on Vercel that consumes this API.
 
 Supported URL parameters:
+- `?search=<name>` - Case-insensitive partial name match
 - `?type=<type>` - Filter by technique type
+- `?type__in=Ninjutsu,Taijutsu` - Multi-value type filter
 - `?subtype=<subtype>` - Filter by subtype
-- `?rank=<letter>` - Filter by rank letter (A-E, S)
-- `?search=<name>` - Search by technique name
-- `?order_by=<field>` - Sort field (name, type, subtype, rank, complexity)
-- `?direction=<asc|desc>` - Sort direction
+- `?rank=<n>` / `?rank_min=<n>` / `?rank_max=<n>` - Integer rank filters
+- `?complexity=<level>` - Exact complexity (E/D/C/B/A/S/SS/Epic)
+- `?complexity_min=<level>` / `?complexity_max=<level>` - Complexity range
+- `?cost=<n>` / `?cost_min=<n>` / `?cost_max=<n>` - Numeric cost filters
+- `?ordering=<field>` or `?ordering=-<field>` - Sort (prefix `-` for descending)
+- `?page=<n>&page_size=<n>` - Pagination (default 25, max 100)
 
 ## Docker
 
@@ -324,7 +344,7 @@ for tech in s_rank:
 
 ### Adding a New Technique Type
 
-1. Create parser in `techniques/services/`:
+1. Create parser in `apps/techniques/services/`:
 ```python
 from .taijutsu_parser import TaijutsuParser
 
@@ -337,7 +357,7 @@ class NewTypeParser(TaijutsuParser):
 ```python
 PARSER_MAP = {
     # ...
-    'new_type': 'techniques.services.new_type_parser.NewTypeParser',
+    'new_type': 'apps.techniques.services.new_type_parser.NewTypeParser',
 }
 ```
 
