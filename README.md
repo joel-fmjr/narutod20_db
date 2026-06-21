@@ -74,9 +74,12 @@ The project uses a three-stage data pipeline to extract, parse, and load techniq
 
 ### 1. Extract from PDF
 
-Extract technique sections from the NarutoD20 Redux PDF to markdown:
+Extract technique sections from the NarutoD20 Redux PDF to markdown. The PDF path defaults to `data_sources/pdf/narutod20_redux.pdf` and can be overridden with the `NARUTOD20_PDF_PATH` environment variable:
 
 ```bash
+# Override PDF path via env var
+export NARUTOD20_PDF_PATH=/path/to/narutod20_redux.pdf
+
 # Extract specific technique type
 python manage.py extract_pdf --type fuinjutsu
 

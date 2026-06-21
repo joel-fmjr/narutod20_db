@@ -50,8 +50,10 @@ class Command(BaseCommand):
             'pdf_path',
             type=str,
             nargs='?',
-            default='data_sources/pdf/narutod20_redux.pdf',
-            help='Path to PDF file (default: data_sources/pdf/narutod20_redux.pdf)',
+            default=os.environ.get(
+                'NARUTOD20_PDF_PATH', 'data_sources/pdf/narutod20_redux.pdf'
+            ),
+            help='Path to PDF file (default: $NARUTOD20_PDF_PATH or data_sources/pdf/narutod20_redux.pdf)',
         )
         parser.add_argument(
             '--type',
