@@ -5,9 +5,12 @@ from drf_spectacular.views import (
     SpectacularRedocView,
     SpectacularSwaggerView,
 )
+from decouple import config
+
+ADMIN_URL = config('ADMIN_URL', default='admin/')
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
+    path(ADMIN_URL, admin.site.urls),
     path('api/', include('naruto_techniques.api_router')),
     path('api/schema/', SpectacularAPIView.as_view(), name='schema'),
     path(
