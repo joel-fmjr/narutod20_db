@@ -152,6 +152,32 @@ python manage.py extract_pdf --all
 python manage.py update_techniques --type all --load
 ```
 
+## Feats Pipeline
+
+Feats are managed separately from techniques with their own two-stage pipeline.
+
+### 1. Parse Feat Markdown to JSON
+
+```bash
+# Parse a specific feat type
+python manage.py update_feats --type general_feats
+
+# Parse all feat types
+python manage.py update_feats --type all
+```
+
+**Available types**: `general_feats`, `first_level_feats`, `technique_feats`, `weaponry_feats`, `meta_chakra_feats`, `class_based_feats`, `item_creation_feats`, `clan_feats`, `d20_modern`
+
+### 2. Load Feats into Database
+
+```bash
+# Load a specific feat JSON file
+python manage.py load_feats general_feats.json
+
+# Load all feat JSON files (also rebuilds structured prerequisites)
+python manage.py load_feats --all
+```
+
 ## Project Structure
 
 ```

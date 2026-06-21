@@ -186,33 +186,6 @@ The data pipeline uses a multi-stage architecture with management commands:
 
 **Note**: Reference resolution happens during step 2 (update_techniques), not during database loading. The JSON files contain complete stats after processing.
 
-#### Page Backfill
-
-Redux source book pages come from the page-marked markdown in the sibling
-`naruto-rag` repo (not from this project's PDF extraction). The
-`backfill_pages` command reads `chapter-09-techniques.md` and
-`chapter-10-bloodlines-templates.md`, matches each technique by its normalized
-Japanese name, and writes a `"page"` field into the Redux technique JSON files:
-
-```bash
-# Backfill the "page" field into data_sources/json/techniques/*.json
-.venv/bin/python manage.py backfill_pages
-
-# Preview matches without writing
-.venv/bin/python manage.py backfill_pages --dry-run
-
-# Point at a different markdown location
-.venv/bin/python manage.py backfill_pages --source-dir /path/to/naruto-rag/markdown/redux
-```
-
-It is idempotent. Because Redux `update_techniques` regenerates JSON from the
-PDF (and would drop `page`), **re-run `backfill_pages` after Redux
-`update_techniques` runs**, then reload with `load_techniques`. Community
-Compendium pages are versioned directly in
-`data_sources/extracted/techniques/community_compendium/chapter-08-techniques.md`
-and are preserved during `update_techniques --type community_compendium`. The 8
-techniques the Redux source markdown mangles are covered by a hand-verified
-override map inside the command.
 
 #### Feats Pipeline
 ```bash
@@ -249,7 +222,6 @@ This is accomplished using the `db_column` parameter in model field definitions.
    - `extract_pdf.py`: Extract PDF pages to markdown
    - `update_techniques.py`: Parse markdown, generate JSON (with automatic reference resolution), and optionally load into database
    - `load_techniques.py`: Load JSON into Django ORM
-   - `backfill_pages.py`: Write the source-book `page` field into the technique JSON from the page-marked `naruto-rag` markdown
 5. **Model** (`apps/techniques/models.py`): Technique model with indexed fields for filtering
 6. **REST API** (`apps/techniques/api/`):
    - `views.py`: `TechniqueViewSet` (ReadOnly)
@@ -308,7 +280,6 @@ Complexity follows game progression order: **E < D < C < B < A < S < SS < Epic**
   - `extract_pdf.py`: Extract PDF to markdown
   - `update_techniques.py`: Parse markdown to JSON
   - `load_techniques.py`: Load JSON into database
-  - `backfill_pages.py`: Backfill the `page` field into the technique JSON
 
 ### Django Apps
 - `apps/core/models.py`: `BaseModel` (created_at, updated_at)
@@ -381,7 +352,7 @@ The PostgreSQL database contains:
 - `subtype` — single + composite index
 - `rank` — single + composite index
 - `complexity` — single + composite index
-- `page` — nullable source-book page number (single index); populated by `backfill_pages`
+- `page` — nullable source-book page number (single index)
 - Composite: `(technique_type, rank)`, `(technique_type, complexity)`
 
 **`feats_feat`** table — `name` index; fields: `name`, `prerequisite`, `benefit`, `special`, `normal`
