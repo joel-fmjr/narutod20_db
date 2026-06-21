@@ -388,14 +388,26 @@ python manage.py update_techniques --type new_type --load
 
 ## Data Source
 
-Technique data extracted from **NarutoD20 Redux PDF** using the docling library.
+Technique and feat data extracted from **NarutoD20 Redux v1.3** using the docling library.
+
+**NarutoD20 Redux** is a reformatting of the original NarutoD20 system:
+- **Original system (Naruto D20: Scrolls of Knowledge)** — Design, editing, and copyright by **Frankto Vinneti**
+- **Redux version** — Created by **Athildur**
+- **Naruto** — All characters and the world of Naruto are copyright **Masashi Kishimoto**
+- The NarutoD20 system is based on the **D20 Modern SRD** (© 2000 Wizards of the Coast, Inc.)
+
+This project only indexes and exposes the game data for reference purposes. The NarutoD20 system is a free product — if you paid for it, you have been a victim of fraud. Visit the community at [www.narutod20.com](http://www.narutod20.com).
 
 ## License
 
-This project is for educational and personal use. The Naruto D20 system and associated content are property of their respective owners.
+The source code of this project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+
+The game content (techniques, feats, and all related data) is the intellectual property of their respective authors (Frankto Vinneti, Athildur, Masashi Kishimoto) and is not covered by this license.
 
 ## Acknowledgments
 
-- NarutoD20 Redux system creators
-- Django framework
+- **Frankto Vinneti** — creator of the original NarutoD20 system
+- **Athildur** — creator of the NarutoD20 Redux reformatting
+- The NarutoD20 community — playtesters, proofreaders, and contributors
+- Django & Django REST Framework
 - Docling library for PDF extraction
