@@ -51,62 +51,26 @@ uv pip install django
 
 #### Docker Development
 
-The project includes Docker support for easy setup and deployment.
-
-**Quick Start:**
 ```bash
-# Build and start the application
-docker-compose up --build
+# Build and start
+docker-compose -f docker-compose.dev.yml up --build
 
-# Access at http://localhost:8000
-```
-
-**Common Docker Commands:**
-```bash
-# Start application in detached mode
-docker-compose up -d
-
-# Stop application
-docker-compose down
-
-# View logs
-docker-compose logs -f web
-
-# Run database migrations
-docker-compose run --rm web migrate
-
-# Create superuser
-docker-compose run --rm web createsuperuser
-
-# Access Django shell
-docker-compose run --rm web shell
-
-# Load all techniques
-docker-compose run --rm web load_techniques --all
-
-# Extract PDF data
-docker-compose run --rm web extract_pdf --all
-
-# Update techniques (parse and convert)
-docker-compose run --rm web update_techniques --type all --load
-
-# Update feats (parse markdown to JSON)
-docker-compose run --rm web update_feats --type all
-
-# Load all feats (also rebuilds structured prerequisites)
-docker-compose run --rm web load_feats --all
-
-# Access container shell
-docker-compose run --rm web bash
-
-# Rebuild containers after dependency changes
-docker-compose up --build
+# Common commands
+docker-compose -f docker-compose.dev.yml run --rm web migrate
+docker-compose -f docker-compose.dev.yml run --rm web createsuperuser
+docker-compose -f docker-compose.dev.yml run --rm web shell
+docker-compose -f docker-compose.dev.yml run --rm web load_techniques --all
+docker-compose -f docker-compose.dev.yml run --rm web update_techniques --type all --load
+docker-compose -f docker-compose.dev.yml run --rm web update_feats --type all
+docker-compose -f docker-compose.dev.yml run --rm web load_feats --all
+docker-compose -f docker-compose.dev.yml run --rm web bash
+docker-compose -f docker-compose.dev.yml down
 ```
 
 **Docker Files:**
-- `Dockerfile`: Application container definition
-- `docker-compose.yml`: Service orchestration
-- `docker-entrypoint.sh`: Container initialization script
+- `Dockerfile.dev`: Application container definition
+- `docker-compose.dev.yml`: Service orchestration
+- `docker-entrypoint.dev.sh`: Container initialization script
 - `.dockerignore`: Files excluded from Docker build
 - `.env.example`: Environment variable template
 
@@ -118,7 +82,7 @@ cp .env.example .env
 
 The following environment variables are used (via python-decouple):
 - `DEBUG`: Enable/disable debug mode
-- `SECRET_KEY`: Django secret key (keep secret in production)
+- `SECRET_KEY`: Django secret key
 - `ALLOWED_HOSTS`: Comma-separated list of allowed hosts
 - `POSTGRES_DB`: PostgreSQL database name
 - `POSTGRES_USER`: PostgreSQL username
@@ -127,7 +91,7 @@ The following environment variables are used (via python-decouple):
 - `POSTGRES_PORT`: PostgreSQL port (default: 5432)
 
 **Database Notes:**
-- PostgreSQL 16 is used as the database (configured in `docker-compose.yml`)
+- PostgreSQL 16 is used as the database (configured in `docker-compose.dev.yml`)
 - Database data persists in a Docker volume (`postgres_data`)
 - The web service waits for PostgreSQL to be healthy before starting
 - Migrations run automatically when the container starts

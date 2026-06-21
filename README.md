@@ -14,9 +14,6 @@ A Django web application for browsing and filtering Naruto D20 tabletop RPG tech
 
 ### Option 1: Docker (Recommended)
 
-The easiest way to get started is with Docker. Choose development or production setup:
-
-#### Development Setup (with hot-reload)
 ```bash
 # 1. Copy environment template
 cp .env.example .env
@@ -29,28 +26,9 @@ docker-compose -f docker-compose.dev.yml up --build
 ```
 
 **Features**:
-- 🚀 Hot-reload: changes reflect in <1 second
-- ⚡ Fast startup: <10 seconds
-- 🔧 No nginx/SSL complexity
-- 📦 PostgreSQL database included
-
-#### Production Setup (with nginx + SSL)
-```bash
-# 1. Copy and configure environment
-cp .env.example .env
-# Edit .env: Set DEBUG=False, configure SECRET_KEY, etc.
-
-# 2. Start production stack
-docker-compose up -d
-
-# 3. Access at http://localhost
-```
-
-**Features**:
-- 🔒 nginx reverse proxy
-- 🚀 Gunicorn WSGI server
-- 📦 PostgreSQL 16 database
-- 🔧 Static file serving via nginx
+- Hot-reload: changes reflect in <1 second
+- Fast startup: <10 seconds
+- PostgreSQL database included
 
 ### Option 2: Local Development (without Docker)
 
@@ -274,86 +252,32 @@ Supported URL parameters:
 - `?order_by=<field>` - Sort field (name, type, subtype, rank, complexity)
 - `?direction=<asc|desc>` - Sort direction
 
-## Docker Deployment
-
-The project includes Docker support for both development and production environments.
-
-### Development Environment
-
-**Best for**: Local development with hot-reload
+## Docker
 
 ```bash
-# Start development environment
+# Start
 docker-compose -f docker-compose.dev.yml up
 
 # Run management commands
 docker-compose -f docker-compose.dev.yml exec web python manage.py <command>
 
-# Stop environment
+# View logs
+docker-compose -f docker-compose.dev.yml logs -f web
+
+# Stop
 docker-compose -f docker-compose.dev.yml down
 ```
-
-**Key Features**:
-- Code changes automatically reload (no rebuild needed)
-- Django development server with debug mode
-- Direct access on port 8000
-- PostgreSQL database with persistence
-- Fast startup (~8 seconds)
-
-**Complete Documentation**: See [DOCKER_DEV_SETUP_SUMMARY.md](DOCKER_DEV_SETUP_SUMMARY.md)
-
-### Production Environment
-
-**Best for**: Production deployment with nginx, SSL, and Gunicorn
-
-```bash
-# Start production stack
-docker-compose up -d
-
-# Run management commands
-docker-compose exec web python manage.py <command>
-
-# View logs
-docker-compose logs -f
-
-# Stop production stack
-docker-compose down
-```
-
-**Key Features**:
-- nginx reverse proxy and static file serving
-- Gunicorn WSGI server (3 workers)
-- SSL/HTTPS support with certbot
-- PostgreSQL 16 database
-- Production-optimized settings
-
-**Complete Documentation**: See [DOCKER_SETUP_SUMMARY.md](DOCKER_SETUP_SUMMARY.md)
-
-### Docker vs Local Development
-
-| Feature | Docker Dev | Docker Production | Local (no Docker) |
-|---------|-----------|-------------------|-------------------|
-| **Setup Time** | ~1 minute | ~2 minutes | ~5 minutes |
-| **Dependencies** | Docker only | Docker only | Python, PostgreSQL, etc. |
-| **Hot-reload** | ✅ Yes | ❌ No (rebuild needed) | ✅ Yes |
-| **Database** | PostgreSQL | PostgreSQL | SQLite or PostgreSQL |
-| **Port** | 8000 | 80/443 | 8000 |
-| **SSL/HTTPS** | ❌ No | ✅ Yes | ❌ No |
-| **Best For** | Daily development | Production deployment | Quick testing |
 
 ## Development
 
 ### Running Tests
 
 ```bash
-# Local development
+# Local
 python manage.py test
 
-# Docker development
+# Docker
 docker-compose -f docker-compose.dev.yml exec web python manage.py test
-
-# Docker production
-docker-compose exec web python manage.py test
 ```
 
 ### Database Migrations
@@ -361,17 +285,13 @@ docker-compose exec web python manage.py test
 After modifying models:
 
 ```bash
-# Local development
+# Local
 python manage.py makemigrations
 python manage.py migrate
 
-# Docker development
+# Docker
 docker-compose -f docker-compose.dev.yml exec web python manage.py makemigrations
 docker-compose -f docker-compose.dev.yml exec web python manage.py migrate
-
-# Docker production
-docker-compose exec web python manage.py makemigrations
-docker-compose exec web python manage.py migrate
 ```
 
 ### Django Shell
@@ -379,14 +299,11 @@ docker-compose exec web python manage.py migrate
 Access the Django shell for data exploration:
 
 ```bash
-# Local development
+# Local
 python manage.py shell
 
-# Docker development
+# Docker
 docker-compose -f docker-compose.dev.yml exec web python manage.py shell
-
-# Docker production
-docker-compose exec web python manage.py shell
 ```
 
 Example session:
