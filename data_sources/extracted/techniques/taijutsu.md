@@ -74,9 +74,9 @@ Material Focus - A held piercing or slashing weapon.
 
 Taijutsu (Strike; Requires Gatotsu: Isshiki (3) and Gatotsu: Nishiki (t)) [Armed]
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: F, Mob;
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One flying or falling creature; Duration: Instant; Save: Fortitude partial; Cost: 6 
 
-Range: Melee attack; Target: One flying or falling creature; Duration: Instant; Save: Fortitude partial; Cost: 6 You make a melee attack with your held weapon, which deals an additional 2d6 damage (not multiplied on critical hits). If hit, the target must make a save to avoid losing its Dexterity bonus to Defense for 1 round. Damage dealt by this technique is piercing damage.
+You make a melee attack with your held weapon, which deals an additional 2d6 damage (not multiplied on critical hits). If hit, the target must make a save to avoid losing its Dexterity bonus to Defense for 1 round. Damage dealt by this technique is piercing damage.
 
 If the target was falling (uncontrollably), it takes additional d6 damage.
 

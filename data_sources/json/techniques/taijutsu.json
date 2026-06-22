@@ -276,7 +276,7 @@
     "save": "Fortitude partial",
     "cr": "",
     "cost": 6,
-    "description": "If the target was falling (uncontrollably), it takes additional d6 damage.",
+    "description": "You make a melee attack with your held weapon, which deals an additional 2d6 damage (not multiplied on critical hits). If hit, the target must make a save to avoid losing its Dexterity bonus to Defense for 1 round. Damage dealt by this technique is piercing damage.\n\nIf the target was falling (uncontrollably), it takes additional d6 damage.",
     "mastery": "",
     "material_focus": "A held piercing or slashing weapon.",
     "expendable_component": "",
