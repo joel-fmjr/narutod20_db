@@ -195,7 +195,7 @@ class TechniqueOrderingTest(TestCase):
         )
 
     def test_invalid_costs_do_not_return_matches(self):
-        for key in ('cost', 'cost_min', 'cost_max'):
+        for key in ('cost', 'cost_min', 'cost_max', 'cost_gt', 'cost_lt'):
             for value in ('nan', '-inf', 'inf', '1e999', 'invalid'):
                 with self.subTest(key=key, value=value):
                     self.assertEqual(self.names(**{key: value}), [])
@@ -232,7 +232,7 @@ class TechniqueOrderingSchemaTest(SimpleTestCase):
         }
         self.assertNotIn('name', params)
         self.assertIn('search', params)
-        for key in ('cost', 'cost_min', 'cost_max'):
+        for key in ('cost', 'cost_min', 'cost_max', 'cost_gt', 'cost_lt'):
             self.assertEqual(params[key]['schema']['type'], 'number')
         self.assertEqual(
             set(params['order_by']['schema']['enum']),

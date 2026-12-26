@@ -25,7 +25,9 @@ class ComplexityMinMaxFilterTest(TestCase):
         self.a = make_technique(name='T-A', complexity=ComplexityChoices.A)
         self.s = make_technique(name='T-S', complexity=ComplexityChoices.S)
         self.ss = make_technique(name='T-SS', complexity=ComplexityChoices.SS)
-        self.epic = make_technique(name='T-Epic', complexity=ComplexityChoices.EPIC)
+        self.epic = make_technique(
+            name='T-Epic', complexity=ComplexityChoices.EPIC
+        )
 
     # ── complexity_min ────────────────────────────────────────────────────────
 
@@ -109,6 +111,27 @@ class CostFilterTest(TestCase):
         self.assertIn('Cost-8', names)
         self.assertNotIn('Cost-16', names)
         self.assertNotIn('Cost-text', names)
+
+    def test_strict_limits_exclude_the_value_and_accept_fractions(self):
+        make_technique(name='Cost-0', cost='0')
+        make_technique(name='Cost-1.5', cost='1.5')
+        make_technique(name='Cost-2', cost='2')
+        cases = {
+            (('cost_gt', '1.5'),): ['2', '4', '8', '16'],
+            (('cost_lt', '1.5'),): ['0'],
+            (('cost_gt', '8'),): ['16'],
+            (('cost_lt', '8'),): ['0', '1.5', '2', '4'],
+            (('cost_gt', '0'),): ['1.5', '2', '4', '8', '16'],
+            (('cost_lt', '0'),): [],
+            (('cost_gt', '1.5'), ('cost_lt', '8')): ['2', '4'],
+            (('cost_gt', '2'), ('cost_max', '8')): ['4', '8'],
+            (('cost_gt', 'abc'),): [],
+            (('cost_lt', 'nan'),): [],
+        }
+        for params, expected in cases.items():
+            with self.subTest(params):
+                costs = [t.cost for t in _apply_filter(dict(params))]
+                self.assertCountEqual(costs, expected)
 
     def test_cost_invalid_returns_empty(self):
         results = _apply_filter({'cost': 'abc'})
@@ -230,9 +253,7 @@ class SourceBookFilterTest(TestCase):
         )
 
     def test_source_book_slug_filters_exact(self):
-        results = _apply_filter(
-            {'source_book': 'community-compendium-2022'}
-        )
+        results = _apply_filter({'source_book': 'community-compendium-2022'})
 
         self.assertEqual(results, [self.compendium_technique])
 

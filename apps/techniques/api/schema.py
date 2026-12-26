@@ -88,6 +88,16 @@ technique_viewset_schema = utils.extend_schema_view(
                 description='Maximum numeric chakra cost (inclusive).',
             ),
             OpenApiParameter(
+                name='cost_gt',
+                type=OpenApiTypes.DOUBLE,
+                description='Numeric chakra cost greater than this value.',
+            ),
+            OpenApiParameter(
+                name='cost_lt',
+                type=OpenApiTypes.DOUBLE,
+                description='Numeric chakra cost less than this value.',
+            ),
+            OpenApiParameter(
                 name='ordering',
                 type=OpenApiTypes.STR,
                 description=(

@@ -399,7 +399,8 @@ Supported URL parameters:
 - `?rank=<n>` / `?rank_min=<n>` / `?rank_max=<n>` - Integer rank filters
 - `?complexity=<level>` - Exact complexity (E/D/C/B/A/S/SS/Epic)
 - `?complexity_min=<level>` / `?complexity_max=<level>` - Complexity range
-- `?cost=<n>` / `?cost_min=<n>` / `?cost_max=<n>` - Numeric cost filters
+- `?cost=<n>` / `?cost_min=<n>` / `?cost_max=<n>` - Numeric cost filters (inclusive limits)
+- `?cost_gt=<n>` / `?cost_lt=<n>` - Strict numeric cost limits, fractions included
 - `?ordering=complexity,-cost,name` - Sort by game progression, then descending numeric cost, then name
 - `?ordering=source_book__name,-rank` - Group by book display name, then sort by descending rank
 - `?order_by=rank&direction=desc` - Legacy single-field ordering

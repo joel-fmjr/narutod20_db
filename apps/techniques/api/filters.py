@@ -63,10 +63,12 @@ class TechniqueFilter(filters.FilterSet):
     complexity_min = filters.CharFilter(method='filter_complexity_limit')
     complexity_max = filters.CharFilter(method='filter_complexity_limit')
 
-    # Cost filters (exact, min, max) - custom logic for numeric comparison
+    # Cost filters - custom logic for numeric comparison
     cost = filters.CharFilter(method='filter_cost')
     cost_min = filters.CharFilter(method='filter_cost')
     cost_max = filters.CharFilter(method='filter_cost')
+    cost_gt = filters.CharFilter(method='filter_cost')
+    cost_lt = filters.CharFilter(method='filter_cost')
 
     # Presence filters - check if field has content (true) or is empty (false)
     has_mastery = filters.BooleanFilter(method='filter_has_mastery')
@@ -101,7 +103,13 @@ class TechniqueFilter(filters.FilterSet):
         return queryset.by_complexity_limit(value, lookup=lookup)
 
     def filter_cost(self, queryset, name, value):
-        lookup = {'cost': 'exact', 'cost_min': 'gte', 'cost_max': 'lte'}[name]
+        lookup = {
+            'cost': 'exact',
+            'cost_min': 'gte',
+            'cost_max': 'lte',
+            'cost_gt': 'gt',
+            'cost_lt': 'lt',
+        }[name]
         return queryset.by_cost(value, lookup=lookup)
 
     def filter_components(self, queryset, name, value):
