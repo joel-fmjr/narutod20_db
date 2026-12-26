@@ -228,9 +228,7 @@ Rank: 6 (C); Learn DC: 19, 2 successes; Components: F, M
 
 You gain a +1 inherent bonus to your Dexterity score.
 
-Expendable Components - Nutritional supplements
-
-(Purchase DC 22).
+Expendable Components - Nutritional supplements (Purchase DC 22).
 
 <!-- page: 236 -->
 
@@ -382,9 +380,7 @@ Rank: 8 (A); Learn DC: 23, 4 successes;
 
 As Shodan Kousoku. You gain the Speed Rank 4 extraordinary ability. Mastery in this technique applies to Speed Rank 4 instead.
 
-Expendable Components: Muscle Growth Type I
-
-drug.
+Expendable Components: Muscle Growth Type I drug.
 
 <!-- page: 237 -->
 

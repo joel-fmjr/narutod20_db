@@ -196,7 +196,9 @@ You create a storage seal which can hold up to 10 lbs. of non-living matter in a
 
 A Gesouin can be released as a move action with a Ninjutsu check (DC 18) that requires half seals, and can be done by any creature who knows the technique. All items contained in the seal are released at once, and you can have one or more sealed weapons appear in hand, ready for use. If the seal is destroyed, there is an equal chance that all items are destroyed or that they are violently released, which deals 2d6 damage to every creature caught in the same square per full seal destroyed (Reflex DC 25 halves).
 
-A single storage seal takes up one page, and a single scroll or book cannot hold more than 5 storage seals. Mastery - Each step adds 5 lbs. to the seal's capacity.
+A single storage seal takes up one page, and a single scroll or book cannot hold more than 5 storage seals.
+
+Mastery - Each step adds 5 lbs. to the seal's capacity.
 
 Scribe - Fuinjutsu DC 20, 5 rounds.
 
@@ -448,7 +450,9 @@ This relatively obscure technique allows you to feed Chakra into a seal to incre
 
 As an instant action, you may make a Chakra Control check (DC 10 + 2 per point of Chakra removed) to reduce the Chakra contained within in the seal by up to 1 per 2 levels.
 
-Material Focus - One Small or larger object. Scribe - Fuinjutsu DC 17, 5 minutes.
+Material Focus - One Small or larger object.
+
+Scribe - Fuinjutsu DC 17, 5 minutes.
 
 <!-- page: 127 -->
 

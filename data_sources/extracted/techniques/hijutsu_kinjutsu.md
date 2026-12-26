@@ -206,7 +206,9 @@ This truly fearsome technique must be used when the target is still conscious, w
 
 XP Cost: 10,000 XP.
 
-Material Focus - An object that represents the target. Scribe - Fuinjutsu DC 23, 1 round.
+Material Focus - An object that represents the target.
+
+Scribe - Fuinjutsu DC 23, 1 round.
 
 <!-- page: 261 -->
 

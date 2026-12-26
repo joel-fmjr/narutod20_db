@@ -1599,7 +1599,9 @@ The user creates a small barrage of paper shuriken and kunai. Any creature and u
 
 This technique cannot solidify more than one Chakrabearing object (like an exploding tag or advanced seal) among the objects it affects. If such an object is thrown and hits a creature, they have a -4 Reflex save against the object, unless it is removed before it activates.
 
-Mastery -Each step increases the damage by +1. Material Focus -4 pages of paper.
+Mastery -Each step increases the damage by +1.
+
+Material Focus -4 pages of paper.
 
 ## KAMI NO TSURUGI (PAPER SWORD)
 
@@ -1637,7 +1639,9 @@ Ninjutsu (Requires  Blood  Mage  (f),  Blood  Weapon (Small) (a))
 
 Rank: 3  (D); Learn  DC: 14,  1  success; Perform: 5  (DC 14); Time: 1 attack action; Components: None; Range: Touch; Target: One creature;  Duration:  Instant; Save: Fortitude resists; CR: Yes; Cost: 4.
 
-You attempt you revitalize yourself using the blood of your opponent. You make a melee touch attack against an  opponent,  if  you  succeed;  the  opponent  makes  a Fortitude save. If the opponent fails their Fortitude save, they take damage equal to the amount of Constitution damage you have taken or 1, whichever is lower. You then restore an amount of Constitution damage equal to that amount. Mastery: At first, third, and fifth steps of mastery  the  maximum  amount  of  damage  you  may heal/deal is increased by one by paying an additional 3 chakra per point beyond the first.
+You attempt you revitalize yourself using the blood of your opponent. You make a melee touch attack against an  opponent,  if  you  succeed;  the  opponent  makes  a Fortitude save. If the opponent fails their Fortitude save, they take damage equal to the amount of Constitution damage you have taken or 1, whichever is lower. You then restore an amount of Constitution damage equal to that amount.
+
+Mastery: At first, third, and fifth steps of mastery  the  maximum  amount  of  damage  you  may heal/deal is increased by one by paying an additional 3 chakra per point beyond the first.
 
 <!-- page: 160 -->
 
@@ -3235,7 +3239,7 @@ Material Focus -Bladed weapon
 
 ## HIKEN SUZUME KENJUTSU: KUROYOKU HISHOU (SECRET SPARROW SWORD ART: BLACK WING FLIGHT)
 
-Taijutsu  (Strike) (Requires  Fuku  Ejiki  (3))  [Armed] Rank: 4 (C); Learn DC: 16; 2 successes; Perform: 7 (DC 16);  Time: Immediate  action;  Components:  C,  F,  M Mas; Range: Melee; Target: One creature; Duration: Instant (see text); Save: None; Chakra: 5.
+Taijutsu  (Strike) (Requires  Fuku  Ejiki  (3))  [Armed] Rank: 4 (C); Learn DC: 16; 2 successes; Perform: 7 (DC 16);  Time: Immediate  action;  Components:  C,  F,  M Mas; Range: Melee; Target: One creature; Duration: Instant (see text); Save: None; Cost: 5.
 
 This technique is the first in the repertoire to divert an enemy's power away. While in a Hiken Suzume  stance the user may parry just when an opponent prepares to strike a heavy blow, greatly reducing the damage to him. As an immediate action, the user may interrupt a single melee attack targeting him. To do so the user must be aware of the attack, else this technique may not be used. Avoiding  an  attack  requires  the  user  must  make  a Taijutsu check opposed by the enemy's Perform Check, with  -5  penalty  against  non-Taijutsu  techniques  and critical hits. Success means that the technique's effect is reduced as if the user had made a successful save and the attacker  may  not  apply  bonus  damage,  such  as  that gained from Sneak Attack or a high Strength modifier. If the technique does not allow a saving throw, the user instead takes half damage.
 

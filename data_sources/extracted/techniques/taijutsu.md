@@ -591,7 +591,9 @@ If the attack misses, the creature you attacked may make an attack of opportunit
 
 Mastery - Step one: Any attack made using this stance gains Kawarimi Defense 1.
 
-Step two (Requires BaB +10): Kawarimi Defense 2. Step three (Requires BaB +20): Kawarimi Defense 3. Material Focus - A held, bladed weapon.
+Step two (Requires BaB +10): Kawarimi Defense 2. Step three (Requires BaB +20): Kawarimi Defense 3.
+
+Material Focus - A held, bladed weapon.
 
 <!-- page: 218 -->
 
@@ -722,7 +724,9 @@ You must be wielding a light slashing weapon in both hands to use this technique
 
 Mastery - The third step grants Kawarimi Defense 1 to the attack.
 
-The fifth step reduces the attack penalty to -2. Material Focus - Two light slashing weapons.
+The fifth step reduces the attack penalty to -2.
+
+Material Focus - Two light slashing weapons.
 
 <!-- page: 220 -->
 
@@ -1152,7 +1156,9 @@ Taijutsu (Strike; Requires Two-Weapon Fighting (f)) [Armed]
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: F, Mob; Range: Melee attack; Target: One creature; Duration:
 Instant; Cost: 3
 
-Make a single melee attack with each of your weapons. Material Focus - Two held melee weapons.
+Make a single melee attack with each of your weapons.
+
+Material Focus - Two held melee weapons.
 
 <!-- page: 225 -->
 

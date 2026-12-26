@@ -138,7 +138,7 @@ Empower - Spend 2 Chakra to increase the damage and knockback by 1 die, up to 8d
 
 Taijutsu (Strike; Requires Byakugan (a), Byakugan Sight (f), Hyuuga Ryu: Jyuuken - Shodan Dachi (5), Hyuuga Ryu: Jyuuken - Nidan Dachi (3) and Hyuuga Ryu: Hakkeshou Kaiten (2)) [Punch, Hyuuga Clan Hijutsu] 
 
-Rank: 11 (A); Learn DC: 26, 5 successes; Perform: 14 (DC 28); Time: Full-round or instant action; Area: 30 ft hemisphere, centered on you; Save: Reflex partial *;
+Rank: 11 (A); Learn DC: 26, 5 successes; Perform: 14 (DC 28); Time: Full-round or instant action; Area: 30 ft hemisphere, centered on you; Save: Reflex partial *; Cost: 7
 
 Functions as Hyuuga Ryuu: Hakkeshou Kaiten. The knockback increases to 10 ft, and attacks count as Hyuuga Ryuu: Jyuuken - Nidan Dachi attacks even if you're not in that stance. Targets are also knocked prone (Reflex negates).
 
@@ -998,7 +998,9 @@ In preparation for this technique, you must spend 2 rounds drawing a seal on the
 
 You ingest some blood belonging to the target, and attempt to link your bodies together. If the target succeeds at its save, the seal you drew vanishes and the technique ends. If they fail, your skin turns black, with a white, skeletal outline. While the subject is within range, any damage or healing you take is also given to the target, and the same is true for any physical effect inflicted upon you (such as poison), even if you are immune to such an effect, though the target does receive its own save against the effect, if it allows for one. This link also works the other way, so you share any damage, healing and physical effects inflicted upon the subject. If you hold a Small or larger weapon, you can provoke a massive damage save for yourself, or make a coup de grace attack on yourself, with the target suffering appropriate damage and needing to make a save as well.
 
-The link is only active while you stand on the seal, and its effects become inactive until you return to the seal. Once the duration expires, the seal vanishes. Material Focus - A drop of the target's blood.
+The link is only active while you stand on the seal, and its effects become inactive until you return to the seal. Once the duration expires, the seal vanishes.
+
+Material Focus - A drop of the target's blood.
 
 <!-- page: 350 -->
 
