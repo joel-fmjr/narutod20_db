@@ -1,3 +1,5 @@
+<!-- page: 239 -->
+
 ## KAI-MON KAI (INITIAL GATE RELEASE)
 
 Hachimon Tonkou
@@ -9,6 +11,8 @@ You open the Initial Gate, gaining a +2 enhancement bonus to Strength and Dexter
 When the technique ends, you are fatigued for the rest of the encounter, and for 1 minute afterward (Fortitude DC 15 negates). The technique automatically ends when the encounter ends, unless you specify otherwise.
 
 Mastery - The third step allows you to activate this technique as part of opening a greater Gate. Doing so will not grant you its benefits, nor will it have you suffer from any of its penalties.
+
+<!-- page: 239 -->
 
 ## KYU-MON KAI (HEAL GATE RELEASE)
 
@@ -22,6 +26,8 @@ Mastery - The first, third and fifth steps increase the Fast Healing value by 1 
 
 The second step allows you to activate this technique as part of opening a greater Gate. Doing so will not grant you its benefits, nor will it have you suffer from any of its penalties.
 
+<!-- page: 240 -->
+
 ## SEI-MON KAI (LIFE GATE RELEASE)
 
 Hachimon Tonkou (Requires Kyu-mon Kai (t))
@@ -33,6 +39,8 @@ As Kai-mon Kai, except as above, and you open the Life Gate, improving the bonus
 Mastery - The second step allows you to activate this technique as part of opening a greater Gate. Doing so will not grant you its benefits, nor will it have you suffer from any of its penalties.
 
 The fifth step reduces damage taken to 3 per round.
+
+<!-- page: 240 -->
 
 ## SHOU-MON KAI (HARM GATE RELEASE)
 
@@ -48,6 +56,8 @@ Mastery - The second step allows you to activate this technique as part of openi
 
 The fifth step reduces damage taken to 4 per round, limits the penalty to ability scores to -4, and you recover from the penalty to ability scores after 8 hours of rest.
 
+<!-- page: 240 -->
+
 ## TO-MON KAI (LIMIT GATE RELEASE)
 
 Hachimon Tonkou (Requires Shou-mon Kai (t))
@@ -61,6 +71,8 @@ The damage you take increases to 6 damage per round. The save DC increases to 25
 Mastery - The second step allows you to activate this technique as part of opening a greater Gate. Doing so will not grant you its benefits, nor will it have you suffer from any of its penalties.
 
 The fifth step reduces damage taken to 5 per round, and reduced the penalty to ability scores after use to -2.
+
+<!-- page: 240 -->
 
 ## KEI-MON KAI (VIEW GATE RELEASE)
 
@@ -76,6 +88,8 @@ Mastery - The second step allows you to activate this technique as part of openi
 
 The fifth step reduces damage taken to 6 per round, reduces the penalty to ability scores to -2 (still cumulative), and you will not suffer extra damage once the Gate closes.
 
+<!-- page: 241 -->
+
 ## KYO-MON KAI (WONDER GATE RELEASE)
 
 Hachimon Tonkou (Requires Kei-mon Kai (t))
@@ -90,6 +104,8 @@ If the Gate was open for more than 1 round, you take a cumulative -8 penalty to 
 
 Mastery - The fifth step reduces damage taken to 7 per round, reduces the penalty to ability scores to -4 (still cumu-lative), and you will not suffer extra damage once the Gate closes.
 
+<!-- page: 241 -->
+
 ## SHUUGYOU: RENGE HENSHOU (TRAINING: THE LOTUS BLOOMS TWICE)
 
 Training (Taijutsu)
@@ -99,6 +115,8 @@ Rank: 8 (B); Learn DC: 22, 3 successes; Components: Mas
 Whenever you would suffer an ability score penalty when closing a Gate, you can spend 3 Chakra to reduce the penalty by 1. You may do this up to two times each time such a penalty is gained.
 
 Mastery - The first, third and fifth steps allow you to repeat this process two additional times each (up to 8 times total).
+
+<!-- page: 241 -->
 
 ## DO RYU SEN (EARTH DRAGON FLASH)
 
@@ -111,6 +129,8 @@ You must be standing on a firm or hard earthen surface to use this technique (su
 Mastery - The first step increases the range to 40 ft. The fifth step allows you to increase the Perform Requirements by 5 to make the technique 'safe': It will not reduce a creature below 0 HP. However, doing so also incurs a -1 penalty to damage per damage die.
 
 Material Focus - A held weapon that you can wield normally without penalty, but which is not considered a light weapon for you.
+
+<!-- page: 241 -->
 
 ## HI RYU SEN (FLYING DRAGON FLASH)
 
@@ -127,6 +147,8 @@ On a hit, the weapon used will fall to the ground in the target's square: If you
 Mastery - The second step allows you to increase the Perform Requirements by 4 to make the technique deal non-lethal damage.
 
 Material Focus - A sheathed chisa-gatana, katana, kodachi or wakizashi.
+
+<!-- page: 242 -->
 
 ## HITEN MITSURUGI RYU: HIKEN - KUZU RYU SEN (HITEN MITSURUGI STYLE: SECRET TECHNIQUE - NINE-HEADED DRAGON FLASH)
 
@@ -145,6 +167,8 @@ You may continue to move past your opponent once the attacks are made (if you ha
 Mastery - The fourth step increases the base damage per hit to 1d10.
 
 Material Focus - A double katana, hansori, large katana or katana.
+
+<!-- page: 242 -->
 
 ## HITEN MITSURUGI RYU NO HIKEN: AMA KAKERU RYU NO HIRAMEKI (HITEN MITSURUGI STYLE SUCCESSION TECHNIQUE: HEAVEN'S SOARING DRAGON FLASH)
 
@@ -166,6 +190,8 @@ Mastery - Each step reduces the attack penalty to the second attack by -1, and i
 
 Material Focus - A katana and its sheath.
 
+<!-- page: 243 -->
+
 ## RYU KAN SEN (COILING DRAGON FLASH)
 
 Taijutsu (Strike; Requires Tumble 6 ranks) [Armed]
@@ -182,6 +208,8 @@ Mastery - The fifth step reduces the normal penalties to -2 (and thus, the insta
 
 Material Focus - A double katana, hansori, large katana or katana.
 
+<!-- page: 243 -->
+
 ## RYU KAN SEN KOGARASHI (WITHERING COILING DRAGON FLASH)
 
 Taijutsu (Strike; Requires Tumble 10 ranks and Ryu Kan Sen (1)) [Armed]
@@ -191,6 +219,8 @@ Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Components: F, Mob; 
 This technique functions as Ryu Kan Sen, except as above. The penalty is reduced to -2 when used as an attack action. If used as an instant action, you suffer no penalties. The attack will deal an additional d6 damage on hit (of a type appropriate for the weapon used).
 
 Material Focus - A double katana, hansori, large katana or katana.
+
+<!-- page: 243 -->
 
 ## RYU KAN SEN TSUMUJI (COILING DRAGON SPINNING FLASH)
 
@@ -206,6 +236,8 @@ Mastery - The second, fourth and fifth steps grant a +1, +2 and +3 bonus (respec
 
 Material Focus - A double katana, hansori, large katana or katana.
 
+<!-- page: 243 -->
+
 ## RYU MEI SEN (DEAFENING DRAGON FLASH)
 
 Taijutsu (Strike; Requires Speed Rank 2 (a) and 3 Hiten Mitsurugi Ryu techniques) [Armed]
@@ -220,6 +252,8 @@ Creatures within 50 ft suffer a -2 penalty to Listen checks for one round (Forti
 
 Material Focus - A double katana, hansori, large katana or katana.
 
+<!-- page: 243 -->
+
 ## RYU SHOU SEN (RISING DRAGON FLASH)
 
 Taijutsu (Strike; Requires at least two steps of mastery in any 2 Hiten Mitsurugi Ryu techniques) [Armed]
@@ -229,6 +263,8 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action;
 To use this technique, the target must be of the same size category as you, and you must wield the weapon used with two hands. The technique cannot be used on a moving (or falling) target. Make a melee attack against the target, which will deal 1d4 additional slashing damage per 2 levels (up to 5d4) on hit. In addition, the target is thrown upwards 1d3 x 5 ft, losing its Dexterity bonus to Defense and becoming unable to act until it starts falling on its next turn.
 
 Material Focus - A large katana or katana.
+
+<!-- page: 244 -->
 
 ## RYU SOU SEN (DOUBLE DRAGON FLASH)
 
@@ -240,6 +276,8 @@ You must be proficient in the weapon used in order to use this technique. You ma
 
 Material Focus - A large katana or katana.
 
+<!-- page: 244 -->
+
 ## RYU SOU SEN GARAMI (DEADLY DOUBLE DRAGON FLASH)
 
 Taijutsu (Strike; Requires Speed Rank 1 (a) and Ryu Sou Sen (2)) [Armed]
@@ -249,6 +287,8 @@ Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 212); Cost: 12
 This technique functions as Ryu Sou Sen, except as above. You must be moving at Speed Rank 1 or higher to use this technique. You attack the target (as per Ryu Sou Sen). Your critical threat range increases by 1 for these attacks, and the damage die of your weapon increases by one size (d6 becomes d8, 2d6 becomes 2d8, etc).
 
 Material Focus - A large katana or katana.
+
+<!-- page: 244 -->
 
 ## RYU TSUI SEN (DRAGON HAMMER FLASH)
 
@@ -272,6 +312,8 @@ Mastery - The third step allows you to use this technique (and make the jump) wi
 
 Material Focus - A double katana, hansori, large katana or katana.
 
+<!-- page: 244 -->
+
 ## RYU TSUI SEN ZAN (SLAYING DRAGON HAMMER FLASH)
 
 Taijutsu (Strike; Requires Ryu Tsui Sen (3)) [Armed]
@@ -287,6 +329,8 @@ This technique functions as Ryu Tsui Sen, but is much more powerful, increasing 
 | 20-24  | 4d6      |       +2 | 40-44  | 8d6      |       +5 |
 | 25-29  | 5d6      |       +3 | ≥ 45   | 9d6      |       +6 |
 
+<!-- page: 244 -->
+
 ## RYU TSUI SHOU SEN (RISING DRAGON HAMMER FLASH)
 
 Taijutsu (Strike; Requires BaB +8, Ryu Shou Sen (3) and Ryu Tsui Sen (3)) [Armed, Combination]
@@ -297,6 +341,8 @@ This simple yet powerful combination attack starts with you executing an attack 
 
 Material Focus - A large katana or katana.
 
+<!-- page: 244 -->
+
 ## SHI RYU SEN (PIERCING DRAGON FLASH)
 
 Taijutsu (Stance; Requires BaB +2 and Speed Rank 1 (a)) [Armed]
@@ -304,6 +350,8 @@ Taijutsu (Stance; Requires BaB +2 and Speed Rank 1 (a)) [Armed]
 Rank: 3 (D); Learn DC: 15, 1 success; Perform: 3 (DC 14); Time: Swift action; Components: C, Mob; Cost: 3
 
 As long as you are moving at Speed Rank 1 or higher, you gain the benefits of the Cleave feat (D20 Modern, p. 81). This stance does not end if you move at a lower Speed Rank, though it offers no benefit until you start moving at Speed Rank 1 or higher again.
+
+<!-- page: 245 -->
 
 ## SOU RYU SEN (TWIN DRAGON FLASH)
 
@@ -317,6 +365,8 @@ Unlike Iaido, this technique cannot be used as part of a charge. When this techn
 
 Material Focus - A katana and its sheath.
 
+<!-- page: 245 -->
+
 ## SOU RYU SEN IKAZUCHI (TWIN DRAGON THUNDER FLASH)
 
 Taijutsu (Strike; Requires Kenjutsu: Iaido (4) and Sou Ryu Sen (1)) [Armed]
@@ -327,6 +377,8 @@ This technique functions as Sou Ryu Sen, except as above, and you swap the attac
 
 Mastery - The third step allows you to increase the Perform Requirements by 8 and the Cost by 5 to have the Iaido attack also target any creatures adjacent to the target, though doing so will cause you to suffer a -4 penalty to hit with that attack. If you fail to meet the higher Perform Requirements but do meet the normal ones, you perform this technique as normal, without its enhanced effects (at the normal Cost).
 
+<!-- page: 245 -->
+
 ## KAGEHOUYOU NO JUTSU (SHADOW EMBRACE TECHNIQUE)
 
 Ninjutsu (Shadow)
@@ -336,6 +388,8 @@ Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action;
 You make your own shadow wrap around your body and make erratic movements, confusing your foes and granting you 15% concealment against melee attacks unless the attacker makes a save to keep focused enough to ignore the shadow. A successful save makes the attacker immune for a single round, after which it must save again when it attacks.
 
 Blind creatures are immune to this technique.
+
+<!-- page: 245 -->
 
 ## NINPOU: KAGE NUI (NINJA ART: SHADOW NEEDLES)
 
@@ -349,6 +403,8 @@ A single shadow can be used to create 1 shadow needle, plus 1 per size category 
 
 Mastery - The fifth step increases the needles' attack bonus to +15.
 
+<!-- page: 245 -->
+
 ## ONIBUYOU (DEMON'S DANCE)
 
 Ninjutsu (Shadow)
@@ -356,6 +412,8 @@ Ninjutsu (Shadow)
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, H; Range: 10 ft; Target: One held, unanimated weapon; Duration: 1r/level; Cost: 4
 
 You animate your shadow, which grasps the object and will attack with it, using your attack bonus(es), though the shadow does not add any damage bonuses (except those that belong to the weapon itself). The shadow will not stray further than 5 ft from you, but will deanimate if you die or become unconscious. While the shadow is animated, you can grab the weapon it holds as a free action, though doing so will immediately deanimate the shadow. You cannot control more than one shadow created by this technique at the same time.
+
+<!-- page: 246 -->
 
 ## HI: FUUJIN RANBU (RANGED: DUST DANCE)
 
@@ -369,6 +427,8 @@ You may throw objects or non-throwing weapons as improvised weapons, which will 
 
 Material Focus - The weapons or objects to be thrown.
 
+<!-- page: 246 -->
+
 ## KEN: GURENKEN (FIST: RED LOTUS FIST)
 
 Taijutsu (Stance; Requires Chakra Control 8 ranks and Seishou Bakuha (t)) [Kick or Punch]
@@ -376,6 +436,8 @@ Taijutsu (Stance; Requires Chakra Control 8 ranks and Seishou Bakuha (t)) [Kick 
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Swift action; Components: C, Mob; Cost: 6
 
 You hold potent Chakra in your extremities. Your unarmed attacks count as armed and deal lethal damage, plus an additional 1 bonus force damage on hit.
+
+<!-- page: 246 -->
 
 ## KEN: RAIMEIKEN (SWORD: LIGHTNING CUTTER)
 
@@ -388,6 +450,8 @@ You must be outside to use this technique, and most (or all) of the sky must be 
 Mastery - The third step allows you to ignore the required weather conditions. The fifth step also allows you to use this technique indoors.
 
 The mastery for Raimeiken also affects Raimeiken Ni no Tachi, and vice versa.
+
+<!-- page: 246 -->
 
 ## KEN: RAIMEIKEN NI NO TACHI (SWORD: LIGHTNING CUTTER SECOND STRIKE)
 
@@ -403,6 +467,8 @@ Empower - Spend 2 Chakra to increase the damage by 1d6, up to 10d6 total.
 
 Mastery - This technique's mastery is identical to Raimeiken's. The mastery of this technique also affects Raimeiken, and vice versa.
 
+<!-- page: 246 -->
+
 ## KEN: ZANGANKEN (SWORD: STONE CUTTER)
 
 Taijutsu (Strike) [Armed]
@@ -411,6 +477,8 @@ Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action;
 
 Make an attack against the target. If the attack hits, it will ignore 5 hardness or DR, and its base damage die increases by one size (d6 becomes d8, etc). If used against an object, it must be inanimate and unattended. The object must make a Fortitude save to avoid suffering 1d6 damage per level (maximum 10d6) which ignores all hardness.
 
+<!-- page: 247 -->
+
 ## KEN: ZANGANKEN NI NO TACHI (SWORD: STONE CUTTER SECOND STRIKE)
 
 Taijutsu (Strike; Requires Chakra Control 8 ranks and Ken: Zanganken (t)) [Armed]
@@ -418,6 +486,8 @@ Taijutsu (Strike; Requires Chakra Control 8 ranks and Ken: Zanganken (t)) [Armed
 Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Full-round action; Components: F, Mob; Range: Melee attack *; Cost: 4
 
 This technique functions as Zanganken, but you can make a second Zanganken attack against any inanimate object(s) in the square directly behind the target. You may choose to leave the target completely unharmed, only attacking the object(s) behind them.
+
+<!-- page: 247 -->
 
 ## KEN: ZANMAKEN (SWORD: DEMON SLAYING SWORD)
 
@@ -429,6 +499,8 @@ You gather Chakra into your weapon, refining it into a spiritual edge that you s
 
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 10d6 damage total.
 
+<!-- page: 247 -->
+
 ## KEN: ZANMAKEN NI NO TACHI (SWORD: DEMON SLAYING SWORD SECOND STRIKE)
 
 Taijutsu (Strike; Requires Chakra Control 11 ranks and Ken: Zanmaken (t)) [Armed, Force]
@@ -439,6 +511,8 @@ This technique functions as Zanmaken, except if a ray is fired, it may pass thro
 
 Empower - Spend 2 Chakra to increase the damage by 1d6, up to 1d6 per level or 15d6 damage total, whichever is lower.
 
+<!-- page: 247 -->
+
 ## NAGEWAZA: UKIGUMO TSUMUJIISEN (GRAPPLE: FLOATING CLOUD TWISTING FLASH)
 
 Taijutsu (Strike) [Grapple]
@@ -446,6 +520,8 @@ Taijutsu (Strike) [Grapple]
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: One round; Components: Mob; Range: Melee; Target: One creature *; Duration: Instant; Save: Reflex partial *; Cost: 4
 
 In order to use this technique, you must be grappling with the target, the target must be within 1 size category of you, and neither of you can be prone or pinned. Both you and the target twist several times in midair, both falling prone. As a result, the target will be pinned by you, and suffers 1d4 bludgeoning damage per 5 levels (Reflex halves the damage).
+
+<!-- page: 247 -->
 
 ## SEN: HYAKKARYOURAN (FLASH: HUNDRED WARRING FLOWERS)
 
@@ -457,6 +533,8 @@ You swing your Chakra-infused blade in a downward motion, creating a blast of wi
 
 Make a melee attack against each creature in the area, which deals 3d6+3 slashing damage on hit. Any creature in the area (even if missed) is also blown upward 5 ft per two levels (Fortitude negates), and will begin to fall until their initiative count (even if they do not get a turn).
 
+<!-- page: 247 -->
+
 ## SEN: JAKUZANKUUSEN (FLASH: WEAK SEVERING AIR FLASH)
 
 Taijutsu (Strike; Requires Seishou Bakuha (t) and Sen: Zankuusen (t)) [Armed]
@@ -464,6 +542,8 @@ Taijutsu (Strike; Requires Seishou Bakuha (t) and Sen: Zankuusen (t)) [Armed]
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: C, Mob; Range: Touch or Close; Target: One M-sized or smaller, non-living creature or object; Duration: Instant; Cost: 4
 
 You make a (ranged) touch attack against the target. If it hits, the target is thrown back 1d6 x 5 ft if you used a melee touch attack or 1d4 x 5 ft if you made a ray attack. If the target collides with an object larger than it, it suffers 1d4 bludgeoning damage per 10 ft travelled, and falls prone in front of the object, not travelling further.
+
+<!-- page: 248 -->
 
 ## SEN: KAKUSAN ZANKOUSEN (FLASH: SCATTERED SEVERING LIGHT FLASH)
 
@@ -473,6 +553,8 @@ Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Full-round act
 
 You make a Full Attack, converting any number of attacks into Zankousen attacks at the cost of 3 Chakra per attack. This technique cannot benefit from additional attacks by the use of techniques like Renzuki or Tsubaki no Mai.
 
+<!-- page: 248 -->
+
 ## SEN: ZANKOUSEN (FLASH: SEVERING LIGHT FLASH)
 
 Taijutsu (Strike; Requires Seishou Bakuha (t)) [Armed, Force]
@@ -480,6 +562,8 @@ Taijutsu (Strike; Requires Seishou Bakuha (t)) [Armed, Force]
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: C, Mob; Range: 15 ft; Target: One creature; Duration: Instant; Save: Fortitude partial; CR: Yes; Cost: 3
 
 You focus Chakra into your weapon, allowing you to make a melee attack at a target at range. If the attack hits, it deals 1d4 force damage, and the target must make a save to avoid their held weapon(s) take 1 damage per level (maximum 10), which bypasses all hardness. Weapons with mastercraft qualities or weapon seals are unaffected.
+
+<!-- page: 248 -->
 
 ## SEN: ZANKUUSEN (FLASH: SEVERING AIR FLASH)
 
@@ -489,6 +573,8 @@ Rank: 3 (D); Learn DC: 15, 1 success; Perform: 3 (DC 14); Time: Attack action; C
 
 You focus Chakra through your body or through a held weapon, firing off swirling rays of condensed air. Each 'flash' is a ray attack that will deal 1d4 force da-mage on hit. In addition, each hit will throw the target back 5 ft (Fortitude negates). In addition, targets hit must make a Fortitude save for each ray to avoid being stunned for 1 round by the pain (non-cumulative). You can make up to 1 ray attack per 2 levels.
 
+<!-- page: 248 -->
+
 ## SEN: ZANKUUSEN KAI (FLASH: REVISED SEVERING AIR FLASH)
 
 Taijutsu (Strike; Requires Sen: Zankuusen (t)) [Force]
@@ -497,6 +583,8 @@ Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action;
 
 This technique functions as Zankuusen, except as above. The maximum number of rays is 1 per 3 levels, and each ray deals 1d6+1 force damage. The knockback increases to 10 ft, and the DC to avoid being stunned increases to 12.
 
+<!-- page: 248 -->
+
 ## SEN: ZANKUUSEN NI NO TACHI (FLASH: SEVERING AIR FLASH SECOND STRIKE)
 
 Taijutsu (Strike; Requires Chakra Control 12 ranks and Sen: Zankuusen Kai (t)) [Force]
@@ -504,6 +592,8 @@ Taijutsu (Strike; Requires Chakra Control 12 ranks and Sen: Zankuusen Kai (t)) [
 Rank: 9 (B); Learn DC: 23, 3 successes; Perform: 11 (DC 24); Time: Full-round action; Components: C, Mob; Range: Medium; Effect: Ray; Duration: Instant; Save: Fortitude partial *; CR: Yes; Cost: 4 per ray
 
 This technique functions like Zankuusen. The maximum number of rays is 1 per 4 levels, and each ray deals 1d6+2 force damage. The knockback increases to 15 ft and the DC to avoid being stunned increases to 14. You may have the rays pass through any organic matter (including creatures) on their way to their intended target(s), though each creature they pass through will apply a cumulative -1 penalty to the attack roll for that ray attack.
+
+<!-- page: 248 -->
 
 ## SEN: ZANMAKEN NI NO TACHI ISSEN (FLASH: THOUSAND DEMON SLAYING SWORD SECOND STRIKE)
 
@@ -517,6 +607,8 @@ If a bounce misses, it will still bounce to another target. The ray will not bou
 
 Empower - Spend 2 Chakra to increase the damage by 1d6, up to 1d6 per level or 18d6 damage total, whichever is lower.
 
+<!-- page: 248 -->
+
 ## SEN: ZANTETSUSEN (FLASH: SEVERING STEEL FLASH)
 
 Taijutsu (Strike; Requires Taijutsu 10 ranks and Ken: Zankuusen (t))
@@ -524,6 +616,8 @@ Taijutsu (Strike; Requires Taijutsu 10 ranks and Ken: Zankuusen (t))
 Rank: 5 (A); Learn DC: 20, 4 successes; Perform: 8 (DC 22); Time: Full-round action; Components: C, Mob; Range: 5 ft; Area: Semi-circle; Duration: Instant; Save: Fortitude partial; Cost: 4
 
 Make a melee attack against all creatures in the area, which will deal half damage and knock back targets hit for 1d3 x 5 ft. Targets hit are also knocked prone (Fortitude negates). You may use this technique against inanimate, unattended objects of Medium-size or smaller.
+
+<!-- page: 249 -->
 
 ## SHINMEI RYU KESSEN OUGI: SHIN RAIKOUKEN (VOICE OF HEAVEN STYLE ABSOLUTE FIGHTING SKILL: TRUE LIGHTNING SLASH)
 
@@ -534,6 +628,8 @@ Rank: 12 (A); Learn DC: 27, 4 successes; Perform: 15 (DC 29); Time: One round; C
 One of the most destructive techniques of the Shinmei Ryu style, it combines various techniques with advanced Chakra Control to imbue your weapon with excessive amounts of energy. The next attack you make with the weapon is greatly enhanced, striking with extreme velocity and unleashing a burst of power. The attack will gain Kawarimi Defense 3. Whether the attack hits or misses, a burst of energy is unleashed, dealing 4d8 electric and 4d8 force damage to all creatures and unattended objects in a 40 ft radius sphere around you, which does not affect you.
 
 A Reflex save can be made to halve each type of damage. If the target was hit by the first melee strike, it receives a -4 penalty to those saves.
+
+<!-- page: 249 -->
 
 ## SHINMEI RYU OUGI: SEN - MESSETSU ZANKUU ZANMASEN (VOICE OF HEAVEN STYLE SECRET SKILL: FLASH - DEMON CRUSHING AIR VOID FLASH)
 
@@ -555,6 +651,8 @@ Empower - Spend 4 Chakra to increase the damage of each type by 1d6, up to a max
 
 Material Focus - A bladed weapon, which you must be able to wield with two hands at no penalty.
 
+<!-- page: 249 -->
+
 ## SHOU: ZANKUUSHOU (PALM: CRUSHING AIR PALM)
 
 Taijutsu (Strike) [Force, Punch]
@@ -566,6 +664,8 @@ You fire a small bullet of shimmering, white Chakra from your palm. Make a ray a
 Alternatively, you may use this technique to enhance an unarmed melee attack, causing it to deal an additional 1d6 force damage and push the target back 10 ft. If performed this way, you suffer a -4 penalty to meet the Perform Requirements, and the technique cannot be empowered.
 
 Empower - Spend 2 Chakra to increase the damage by 1d6, up to 5d6 damage total.
+
+<!-- page: 249 -->
 
 ## SHOU: ZANKUUSHOU SAN (PALM: SCATTERED CRUSHING AIR PALM)
 
@@ -579,6 +679,8 @@ The bulllets deal 1d4 force damage, or melee attacks are enhanced with 1d4 addit
 
 Empower - Spend 1 Chakra to increase the damage of a single bullet or attack by 1d4, up to 3d4 total per bullet or attack.
 
+<!-- page: 250 -->
+
 ## SHOU: ZANMASHOU NI NO TACHI (PALM: DEMON CRUSHING PALM SECOND STRIKE)
 
 Taijutsu (Strike; Requires Chakra Control 12 ranks and any 6 Shinmei Ryu techniques)
@@ -588,6 +690,8 @@ Rank: 5 (S); Learn DC: 21, 5 successes; Perform: 9 (DC 25); Time: Full-round act
 Despite its fearsome name, this technique is reasonably harmless. You gather Chakra in your palm and push it forward with force, shredding the target's clothing. Any piece of equipment that can be considered clothing, which includes fabric and plastic armor, is completely destroyed.
 
 Leather equipment and mastercraft equipment is unaffected, as is more resilient gear.
+
+<!-- page: 250 -->
 
 ## ZAN: HIENBATTOU KASUMIKIRI (SLASH: FLYING SPARROW MIST CUT)
 
@@ -601,6 +705,8 @@ Mastery - The second step grants the attacks Kawarimi Defense 1, and allows you 
 
 Material Focus - Two bladed weapons you can wield normally, used for two-weapon fighting.
 
+<!-- page: 250 -->
+
 ## ZAN: HYAKURETSU OUKAZAN (SLASH: HUNDRED RAGING CHERRY BLOSSOMS STRIKE)
 
 Taijutsu (Strike; Requires 3 or more Shinmei Ryu: Ken and/or Zan techniques) [Armed]
@@ -608,6 +714,8 @@ Taijutsu (Strike; Requires 3 or more Shinmei Ryu: Ken and/or Zan techniques) [Ar
 Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Full-round action; Components: F, Mob; Range: Personal; Area: 15 ft radius, 10 ft high Cylinder; Duration: Instant; Cost: 14
 
 You focus your Chakra around you, into razor-sharp cherry blossom petals that create a swirling, destructive storm that can shred your enemies to bits. Make a melee attack against all creatures inside the area, which deals 2d6 x 1d4 damage, increasing to 2d6 x 1d4+1 on a critical hit. The attack benefits from Kawarimi Defense 2.
+
+<!-- page: 250 -->
 
 ## ZAN: RYUUHAZAN (SLASH: DRAGON WAVE SLASH)
 
@@ -620,6 +728,8 @@ Instant; Cost: 8
 Make a melee attack against the target, which deals normal damage. If the creature is draconic or reptilian in nature, the attack deals additional damage based on the creature's size (as shown below), and provokes a save against Massive Damage.
 
 The bonus damage is as follows: 4d4 (Small or smaller), 4d6 (Medium), Large (4d8), Huge (4d10), Gargantuan or larger (4d12).
+
+<!-- page: 250 -->
 
 ## ZAN: SAMIDAREKIRI (SLASH: MAY RAIN STRIKE)
 

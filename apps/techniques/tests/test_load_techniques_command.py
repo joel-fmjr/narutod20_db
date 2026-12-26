@@ -1,12 +1,12 @@
 import json
 import tempfile
+from io import StringIO
 from pathlib import Path
 
 from django.core.management import call_command
 from django.core.management.base import CommandError
 from django.test import TestCase
 
-from apps.techniques.management.commands.load_techniques import Command
 from apps.techniques.models import Technique
 from apps.techniques.tests.factories import make_source_book, make_technique
 
@@ -18,8 +18,8 @@ class LoadTechniquesCommandTest(TestCase):
             name='Naruto d20 Redux v1.3',
         )
         self.compendium = make_source_book(
-            slug='community-compendium-2022',
-            name='Community Compendium 2022',
+            slug='community-compendium',
+            name='Community Compendium',
         )
 
     def _write_json_fixture(self, filename, payload):
@@ -46,13 +46,13 @@ class LoadTechniquesCommandTest(TestCase):
 
         technique = Technique.objects.get(
             name='Rasengan',
-            source_book__slug='community-compendium-2022',
+            source_book__slug='community-compendium',
         )
 
         self.assertEqual(Technique.objects.count(), 1)
         self.assertEqual(
             technique.source_book.slug,
-            'community-compendium-2022',
+            'community-compendium',
         )
         self.assertEqual(
             technique.description,
@@ -96,16 +96,35 @@ class LoadTechniquesCommandTest(TestCase):
         )
         self.assertEqual(compendium_rasengan.page, 327)
 
-    def test_resolve_source_book_defaults_unmapped_filename_to_redux(self):
-        source_book = Command().resolve_source_book('/tmp/ninjutsu.json')
+    def test_legacy_json_preserves_existing_page_and_warns(self):
+        technique = make_technique(name='Rasengan', page=170)
+        for fields in ({}, {'page': None}, {'page': ''}, {'page': 0}):
+            with self.subTest(fields=fields):
+                stderr = StringIO()
+                fixture = self._write_json_fixture(
+                    'ninjutsu.json',
+                    [dict(name='Rasengan', description='Updated', **fields)],
+                )
+                call_command('load_techniques', str(fixture), stderr=stderr)
+                technique.refresh_from_db()
+                self.assertEqual(technique.page, 170)
+                self.assertEqual(technique.description, 'Updated')
+                self.assertIn('Rasengan', stderr.getvalue())
 
-        self.assertEqual(source_book.slug, 'naruto-d20-redux-v1-3')
+    def test_external_path_uses_registered_filename(self):
+        fixture = self._write_json_fixture(
+            'ninjutsu.json', [{'name': 'Redux', 'page': 149}]
+        )
+        call_command('load_techniques', str(fixture))
+        self.assertEqual(Technique.objects.get().source_book, self.redux)
 
-    def test_resolve_source_book_raises_when_seed_is_missing(self):
+    def test_load_rejects_missing_seed(self):
         self.compendium.delete()
-
-        with self.assertRaises(CommandError):
-            Command().resolve_source_book('/tmp/community_compendium.json')
+        fixture = self._write_json_fixture(
+            'community_compendium.json', [{'name': 'CC', 'page': 127}]
+        )
+        with self.assertRaisesMessage(CommandError, 'community-compendium'):
+            call_command('load_techniques', str(fixture))
 
 
 class TechniqueQuerySetSourceBookTest(TestCase):
@@ -115,8 +134,8 @@ class TechniqueQuerySetSourceBookTest(TestCase):
             name='Naruto d20 Redux v1.3',
         )
         compendium = make_source_book(
-            slug='community-compendium-2022',
-            name='Community Compendium 2022',
+            slug='community-compendium',
+            name='Community Compendium',
         )
 
         make_technique(name='Rasengan', source_book=redux)
@@ -125,5 +144,5 @@ class TechniqueQuerySetSourceBookTest(TestCase):
 
         self.assertEqual(
             list(Technique.objects.all_source_books()),
-            ['Community Compendium 2022', 'Naruto d20 Redux v1.3'],
+            ['Community Compendium', 'Naruto d20 Redux v1.3'],
         )

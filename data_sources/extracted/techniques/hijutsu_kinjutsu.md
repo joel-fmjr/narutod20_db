@@ -1,3 +1,5 @@
+<!-- page: 258 -->
+
 ## CHAKRA HANKAI NO JUTSU (CHAKRA DISRUPTION TECHNIQUE)
 
 Fuinjutsu (Requires Dense Chakra (f) and Chakra Control, Fuinjutsu and Ninjutsu 10 ranks) [Hijutsu]
@@ -12,6 +14,8 @@ Sealed Item: The DC is 11 + the level of the item or enhancement seal. If succes
 
 Empower - Spend 1 Chakra to increase the maximum bonus by +1, up to a total of your level or +20 (whichever is lower). Spend 5 Chakra to increase the duration of the disruption to an item or seal to 1d6+1 rounds.
 
+<!-- page: 258 -->
+
 ## CHAKRAMANE NO JUTSU (CHAKRA IMITATION TECHNIQUE)
 
 Chakra Control (Spirit) [Kinjutsu]
@@ -19,6 +23,8 @@ Chakra Control (Spirit) [Kinjutsu]
 Rank: 10 (S); Learn DC: 26, 7 successes; Perform: 14 (DC 30); Time: Full-round action; Components: C; Range: Personal; Duration: 1m/level (D); Cost: 1
 
 Highly forbidden in most villages, this technique lets you scramble your own Chakra Signature to become unrecognizable, or change it into one of a creature you are familiar with, as long as you both are of the same type (and subtype). A creature that senses your Signature can make a Wisdom check (DC 18) to look past the deception.
+
+<!-- page: 258 -->
 
 ## CHIKARA NO IN (ENERGY SEAL)
 
@@ -31,6 +37,8 @@ You scribe a tattoo-like seal onto your body using your blood as ink. Once compl
 Seal Slots: 1.
 
 Scribe - DC 26, 1 minute.
+
+<!-- page: 258 -->
 
 ## ESEMONO NO JUTSU (IMPOSTOR TECHNIQUE)
 
@@ -48,6 +56,8 @@ Creatures that can See (Through) Chakra can make a spot check (DC 25) to notice 
 
 Mastery - The first step allows you to change your scent to one appropriate to your new appearance. The third step allows you to change your gender.
 
+<!-- page: 258 -->
+
 ## GEKATA NO FUUKATSU (LESSER SEAL BREAKING)
 
 Ninjutsu [Hijutsu]
@@ -58,6 +68,8 @@ You attempt to remove a single seal of Rank 5 or lower from the target, of which
 
 Removing a seal requires one person using this technique simultaneously per seal slot it occupies on the target's body.
 
+<!-- page: 259 -->
+
 ## GISOU NO JUTSU (CAMOUFLAGE TECHNIQUE)
 
 Ninjutsu (Requires Hide and Survival 6 ranks) [Hijutsu]
@@ -65,6 +77,8 @@ Ninjutsu (Requires Hide and Survival 6 ranks) [Hijutsu]
 Rank: 5 (C); Learn DC: 18, 3 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, H; Range: Personal; Duration: 1m/level (D); Cost: 5
 
 You erect a layer of Chakra around you that blends into the environment, granting you a +8 bonus to Hide checks while you remain in the same type of environment, and allowing you to make a Hide check even while being observed if you stand still for at least one round. Creatures who can See (Through) Chakra gain a +8 bonus to Spot checks against you. If you take any hostile action, the technique ends.
+
+<!-- page: 259 -->
 
 ## HIAKAHOU (BLAZING RED CANNON)
 
@@ -75,6 +89,8 @@ Rank: 1 (E); Learn DC: 12, 2 successes; Perform: 1 (DC 11); Time: Attack action;
 You create a head-sized sphere of fiery Chakra in front of your hands, and then fire it towards the area to deal 1d4 fire damage. If you wish to target a very small object or send the sphere through a small passage, you must make a ranged touch attack in order to hit it (it has a Defense of 5 + size modifiers). In that case, the sphere has a range increment of 10 ft and cannot exceed the technique's range.
 
 Empower - You can spend 1 Chakra to increase the damage by 1d4 (maximum 3d4).
+
+<!-- page: 259 -->
 
 ## IRYOU NINJUTSU: HIKEN – TAISHA NO JUTSU (MEDICAL NINJUTSU: SECRET – REGENERATION TECHNIQUE)
 
@@ -90,6 +106,8 @@ This technique can be used only once per year on the same creature. If it is use
 
 XP Cost - 500 XP.
 
+<!-- page: 259 -->
+
 ## JIKUUKAN IGAMI (SPACETIME DISTORTION)
 
 Ninjutsu (Spacetime) [Hijutsu]
@@ -100,6 +118,8 @@ Rank: 10 (S); Learn DC: 26, 6 successes; Perform: 14 (DC
 
 You ignore difficult terrain and can move through obstacles and other creatures. While moving, you do not trigger traps or provoke attacks of opportunity, as though you were incorporeal. Though you remain affected by gravity, you do not fall through surfaces unless you wish to. If your movement ends in an occupied square, you are shunted to an adjacent square, taking 1d6 damage. If all adjacent squares are occupied, you return to where you started the movement and take 5d8 damage instead.
 
+<!-- page: 259 -->
+
 ## JOUKATA NO FUUKATSU (GREATER SEAL BREAKING)
 
 Ninjutsu [Hijutsu]
@@ -107,6 +127,8 @@ Ninjutsu [Hijutsu]
 Rank: 11 (A); Learn DC: 26, 5 successes; Perform: 14 (DC 28); Time: 10 Minutes; Components: C, H; Range: 10 ft; Target: One willing or helpless living creature; Duration: Instant; Save: Will negates (unwilling); CR: Yes; Cost: 25
 
 You attempt to remove a seal of Rank 10 or lower from the target by making a Chakra Control check (DC 25 + complexity rating of the seal). You must be aware of the seal's presence before you can attempt to remove it. This technique must be performed simultaneously by as many people as the number of seal slots the seal takes up on the target's body (i.e. all performers must start and complete the technique on the same turn and initiative count).
+
+<!-- page: 259 -->
 
 ## JOUSAN NO JUTSU (EVAPORATION TECHNIQUE)
 
@@ -120,6 +142,8 @@ You attempt to instantly heat the water inside a 5 ft cube or a target creature 
 
 Creature (10 Chakra): You temporarily make the target's bodily fluids boil, dealing 6d6 fire damage to it and requiring it to make a Fortitude save to avoid 1d6 Constitution damage and becoming fatigued.
 
+<!-- page: 260 -->
+
 ## JUUIN JUTSU (CURSED SEAL TECHNIQUE)
 
 Fuinjutsu [Kinjutsu]
@@ -129,6 +153,8 @@ Rank: 14 (SS); Learn DC: 31, 8 successes; Perform: 19 (DC 39); Time: One round; 
 You make a bite-like touch attack against the target (a nonproficiency penalty may apply), forcing a cursed seal onto its body and granting it the Cursed Seal template with you as its origin, and the Cursed Seal Level 1 ability (p342). Ths subject is initially unwilling, and will gain a level adjustment (see template). The subject must make one Fortitude save (DC 15) per day for ten days. If they fail two in a row, they die.
 
 You suffer 2 negative levels and must make a Fortitude save (DC 23) after 24 hours. If it succeeds, the negative levels are cured. If not, they become permanent. Once per day per subject, you can use a gaze attack against subjects carrying 'your' cursed seal to have various effects (see Cursed Seal Template).
+
+<!-- page: 260 -->
 
 ## JUURAKUIN (BRAND OF THE BEAST)
 
@@ -142,6 +168,8 @@ Seal Slots: 1.
 
 Scribe - Fuinjutsu DC 23. 1 minute. If the technique is performed with a failed seal, the target is knocked unconscious for 1 hour.
 
+<!-- page: 260 -->
+
 ## KAIYAKU FUUIN (CONTRACT CANCELLING SEAL)
 
 Fuinjutsu (Requires Sealweaver (f) and Fuinjutsu 19 ranks) [Kinjutsu]
@@ -154,6 +182,8 @@ Alternatively, you can use this technique on an object with a seal made by the F
 
 Material Focus - A bit of blood from the creator of the Keiyaku Fuin seal and/or from a target that has signed a blood pact.
 
+<!-- page: 260 -->
+
 ## KANASHIBARI NO JUTSU (BODY BINDING TECHNIQUE)
 
 Ninjutsu [Hijutsu]
@@ -163,6 +193,8 @@ Rank: 6 (B); Learn DC: 20, 4 successes; Perform: 8 (DC 21); Time: Attack action;
 A technique almost exclusively used by ANBU forces, you send your Chakra into the target, mixing it with their own, causing the target to become paralyzed, and allowing it a single save every round to break the effect.
 
 Empower - Spend 4 Chakra to target an additional creature, up to 1 per 5 levels or 5 (whichever is lower).
+
+<!-- page: 261 -->
 
 ## KATOU SHIN FUUIN (LESSER SOUL SEAL)
 
@@ -174,7 +206,11 @@ This truly fearsome technique must be used when the target is still conscious, w
 
 XP Cost: 10,000 XP.
 
-Material Focus - An object that represents the target. Scribe - Fuinjutsu DC 23, 1 round.
+Material Focus - An object that represents the target.
+
+Scribe - Fuinjutsu DC 23, 1 round.
+
+<!-- page: 261 -->
 
 ## KEIYAKU FUUIN (CONTRACT SEAL)
 
@@ -188,6 +224,8 @@ Seal Slots: 1.
 
 Scribe - Fuinjutsu DC 29, 5 rounds. Requires some of your and the target's blood.
 
+<!-- page: 261 -->
+
 ## MAGEN: KYOUNOMEN (DEMONIC MIRAGE: VISAGE OF DEATH)
 
 Genjutsu (Doujutsu; Requires Genjutsu 16 ranks) [Death, Fear, Mind-Affecting, Kinjutsu]
@@ -196,6 +234,8 @@ Rank: 8 (SS); Learn DC: 25, 8 successes; Perform: 13 (DC 33); Time: Attack actio
 
 You pour a powerful surge of killing intent into a melee attack you make against the target. If the attack hits, the subject suffers such a powerful surge of fear that it is immediately reduced to -1 HP and starts dying. If the target succeeds at their save, they are instead cowering for 1 round.
 
+<!-- page: 261 -->
+
 ## MAGEN: KYUUTEN JIKAICHOU (DEMONIC MIRAGE: PALACE OF TRUE ENLIGHTENMENT)
 
 Genjutsu (Doujutsu) [Mind-Affecting, Kinjutsu]
@@ -203,6 +243,8 @@ Genjutsu (Doujutsu) [Mind-Affecting, Kinjutsu]
 Rank: 8 (SS); Learn DC: 25, 8 successes; Perform: 13 (DC 33); Time: Attack action; Components: C, F, H; Range: 10 ft; Target: One creature; Duration: 1r/level (D); Save: Will negates *; CR: Yes; Cost: 8
 
 The target must have an attitude towards you that is indifferent or better for this technique to affect it. The subject truly believes it is in no danger, and as such it will not take any actions. Each round, the subject will answer one question truthfully, though it can make a Will save each time to simply not answer. If the subject's attitude towards you changes to something worse than indifference, the technique ends. This technique can be dispelled.
+
+<!-- page: 261 -->
 
 ## MAGEN: SHINSENJOU NO JUTSU (DEMONIC MIRAGE:  METAPHYSICAL BATTLEGROUND TECHNIQUE)
 
@@ -214,6 +256,8 @@ You trap the target's mind into an imaginary battlefield, where it must fight a 
 
 If you win, the subject is defeated and suffers 3d6 damage, +1 per level (up to 3d6+10), suffers a -4 penalty to Spot and Listen checks for two rounds, and cannot act on its next turn. This technique cannot be used more than once per minute on the same target, and can't be dispelled.
 
+<!-- page: 261 -->
+
 ## MAKAI KYUUDOU: HAKKYOU GYOUSHI (HELL'S ENLIGHTENMENT: INSANITY GLARE)
 
 Genjutsu (Doujutsu) [Fear, Kinjutsu]
@@ -222,6 +266,8 @@ Rank: 7 (A); Learn DC: 22, 6 successes; Perform: 10 (DC 24); Time: Attack action
 
 This dangerous technique was forbidden due to its ability to drive people insane by repeated use. It allows you to send terrifying images from 'hell' with little more than a look. Any creature that meets your gaze is panicked for 2d6+1 rounds and suffers 1d4 temporary Wisdom damage (a Will save negates both). If a creature succeeds at their save, they are shaken for 1d4 rounds instead.
 
+<!-- page: 262 -->
+
 ## NAN KAIZOU NO JUTSU (BODY ALTERATION TECHNIQUE)
 
 Ninjutsu [Kinjutsu]
@@ -229,6 +275,8 @@ Ninjutsu [Kinjutsu]
 Rank: 7 (A); Learn DC: 22, 6 successes; Perform: 10 (DC 24); Time: Attack action; Components: C, H; Range: Personal; Duration: 1r/level (D); Cost: 4
 
 You temporarily change the flexibility of your bones and skin, gaining a +4 bonus to Escape Artist and opposed Grapple checks. You may also spend a full-round action to deliver a melee touch attack at a range of up to 30 ft, stretching your limb temporarily.
+
+<!-- page: 262 -->
 
 ## NINJOUKAN (EMPATHIC CONNECTION)
 
@@ -244,6 +292,8 @@ Seal Slots: 1 on each target.
 
 Scribe - DC 20, 5 rounds. The targets must scribe the seal on each other, using each other's blood. If either seal fails, both targets are knocked unconscious for 1 hour when the technique is performed.
 
+<!-- page: 262 -->
+
 ## RANSOUTENGAI NO JUTSU (HEAVENLY DISPLACEMENT TECHNIQUE)
 
 Ninjutsu (Requires Ninpou: Chakra no Ito (t)) [Kinjutsu]
@@ -251,6 +301,8 @@ Ninjutsu (Requires Ninpou: Chakra no Ito (t)) [Kinjutsu]
 Rank: 9 (A); Learn DC: 24, 6 successes; Perform: 12 (DC 26); Time: One round; Components: C; Range: Personal; Duration: 1r/level; Cost: 10
 
 You attach Chakra strings to yourself, controlling your body by nothing but your will. This technique can be used while paralyzed, and allows you to make a Concentration check (DC 20) each round to act as normal while suffering from that condition. Once the technique ends, it cannot be used again for 1d4 minutes.
+
+<!-- page: 262 -->
 
 ## REIKIBUTSU NO JUTSU (SOUL RECEPTACLE TECHNIQUE)
 
@@ -268,6 +320,8 @@ Material Focus - A body constructed with a sample of the original creature's hai
 
 XP Cost - 2,500 XP.
 
+<!-- page: 262 -->
+
 ## RETSU HASSAI (VIOLENT OUTBREAK)
 
 Genjutsu (Compulsion; Requires Genjutsu 10 ranks) [Hijutsu, Mind-Affecting]
@@ -280,6 +334,8 @@ Mastery - The first and third steps increase the duration by 1 round.
 
 The fifth step allows you to select a secondary target within 15 ft of the first, which is also affected by this technique, though only for a single round.
 
+<!-- page: 262 -->
+
 ## RYUUSATSU NO IN (FLOW SUPPRESSION SEAL)
 
 Fuinjutsu [Hijutsu]
@@ -290,6 +346,8 @@ You seal the flow of the target's Chakra, making the target unable to use Chakra
 
 Scribe - Fuinjutsu DC 25, 2 minutes. If the technique is performed with an unsuccessfully scribed seal, the target takes 2d8 damage.
 
+<!-- page: 263 -->
+
 ## SAIMIN JUTSU: SHINTEIRYUU NO JUTSU  (HYPNOTISM TECHNIQUE: MIND BLOCK TECHNIQUE)
 
 Genjutsu (Doujutsu) [Mind-Affecting, Hijutsu]
@@ -297,6 +355,8 @@ Genjutsu (Doujutsu) [Mind-Affecting, Hijutsu]
 Rank: 9 (B); Learn DC: 23, 4 successes; Perform: 11 (DC 24); Time: Attack action; Components: C, S; Range: Close; Target: One creature; Duration: 1r/level (D); Save: Will negates; CR: Yes; Cost: 6
 
 You create a mental block within the target, making it unable to use two of the following abilities (your choice): Scent, See Chakra, See Through Chakra, Sense Chakra, Detect Emotions. This technique can be dispelled.
+
+<!-- page: 263 -->
 
 ## SEISAKU NO JUTSU (LIFE DISRUPTION TECHNIQUE)
 
@@ -306,6 +366,8 @@ Rank: 4 (A); Learn DC: 19, 6 successes; Perform: 7 (DC 21); Time: Attack action;
 
 You disrupt the rhythm of the target's heartbeat. If the subject has fewer than 6 HD, it dies. Otherwise, the subject takes 4d6 damage, which cannot reduce them below 0 HP.
 
+<!-- page: 263 -->
+
 ## SHIN KASOKU NO JUTSU (MENTAL ACCELERATION TECHNIQUE)
 
 Ninjutsu [Kinjutsu]
@@ -313,6 +375,8 @@ Ninjutsu [Kinjutsu]
 Rank: 3 (C); Learn DC: 16, 4 successes; Perform: 4 (DC 16); Time: Attack action; Components: C, S; Range: Personal; Duration: 1r/level (D); Cost: 3
 
 You manipulate your brain into working faster, gaining a +1 bonus to Defense and saves. If the technique remains in effect for more than (2 + Wis modifier) rounds, you suffer 1 temporary Wisdom damage.
+
+<!-- page: 263 -->
 
 ## SHINBUKI NO JUTSU (MENTAL OVERRIDE TECHNIQUE)
 
@@ -323,6 +387,8 @@ Rank: 12 (SS); Learn DC: 29, 8 successes; Perform: 17 (DC 37); Time: Attack acti
 You speak in a clear voice, giving the target an order that it can understand (if no common language exists, you can only convey basic instructions such as 'go there' or 'fight that person'). The subject obeys the order, and prioritizes it above all other things, completing it to the best of its ability. Other creatures can determine that its actions are being influenced with a Sense Motive check (DC 15).
 
 An obviously self-destructive order will not be carried out, and each time you target the same creature within a 24 hour period beyond the first time, it gains a +2 cumulative bonus to its Will save to resist it. The technique automatically ends if the instructions given have been completed.
+
+<!-- page: 263 -->
 
 ## SHINJI HENKOU NO JUTSU (MIND ALTERATION TECHNIQUE)
 
@@ -342,6 +408,8 @@ Modifying or Restoring Memory will require you to concentrate for the length of 
 
 You can dispel this technique as a full-round action as long as you are within 1 mile of the subject. If you dispel a modified memory, you dispel only a single instance of this technique of your choice.
 
+<!-- page: 264 -->
+
 ## SHINKAI SATSUJIN NO JUTSU (DEEP SEA MURDER TECHNIQUE)
 
 Genjutsu (Compulsion) [Mind-Affecting, Kinjutsu]
@@ -351,6 +419,8 @@ Rank: 7 (A); Learn DC: 22, 6 successes; Perform: 10 (DC 24); Time: One round; Co
 The target sees itself surrounded by clear water, and is able to hold its breath and act normally. If the target failed its save, the water turns dark, making the subject unaware of any creatures around it and causing it to start making Constitution checks to avoid drowning (D20 Modern, p213). If the subject falls unconscious, its HP drops by 1 each round until it dies. While drowning, the subject cannot speak.
 
 If the technique ends or is dispelled before the subject dies, any HP lost because of this technique is instantly restored. This technique can be dispelled.
+
+<!-- page: 264 -->
 
 ## SHINSUBU NO JUTSU (SOUL BINDING TECHNIQUE)
 
@@ -368,6 +438,8 @@ XP Cost - 10,000 XP.
 
 Material Focus - An object, to which a soul is bound with the Katou Shin Fuuin technique.
 
+<!-- page: 264 -->
+
 ## SHUUGYOU: SAIKITSUI NO WAZA (TRAINING: ABILITY IMBUING ART)
 
 Training (*) [Hijutsu]
@@ -378,6 +450,8 @@ This training technique comes in six varieties, each with a different subtype, a
 
 You must have previously ingested an abilityenhancing drug of the appropriate kind (such as a Strength-enhancing Shinobi drug for the Strength variation) in order to be able to complete this training, which will increase the inherent bonus granted by the drug by +1.
 
+<!-- page: 264 -->
+
 ## TENMA MUKURODE (HAND OF THE DEVIL)
 
 Ninjutsu (Katon) [Fire, Kinjutsu]
@@ -387,6 +461,8 @@ Rank: 13 (A); Learn DC: 28, 6 successes; Perform: 16 (DC 30); Time: Full-round a
 This very potent technique has been forbidden because it is a cruel weapon that can leave disturbing mental scars on its subject. Your hand flares up with blazing flames, which will deal 8d8 fire damage to the touched target. In addition, the target is marked with a blazing seal, which deals 2d6+1 fire damage each round and lasts 1d8+2 rounds. Only a successful use of the Fuuka Houin technique can remove the brand and its flames (other than its duration expiring).
 
 Each round the brand deals damage, the target will cower for 1 round and suffer 1 temporary Wisdom damage (Will DC 16 negates both effects).
+
+<!-- page: 264 -->
 
 ## YUUKAIFUU (FUSION SEAL)
 

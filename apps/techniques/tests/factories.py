@@ -4,7 +4,8 @@ Using plain Django TestCase helpers instead of factory_boy to avoid adding
 extra dev dependencies.
 """
 
-from apps.techniques.models import ComplexityChoices, SourceBook, Technique
+from apps.core.models import SourceBook
+from apps.techniques.models import ComplexityChoices, Technique
 
 REDUX_SOURCE_BOOK_SLUG = 'naruto-d20-redux-v1-3'
 REDUX_SOURCE_BOOK_NAME = 'Naruto d20 Redux v1.3'

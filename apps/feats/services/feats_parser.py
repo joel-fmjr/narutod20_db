@@ -1,134 +1,117 @@
-"""
-Parser for feats data from markdown format.
+"""Parse the reviewed feat Markdown into ordered JSON-ready rows."""
 
-This module provides the FeatsParser class that parses feats from markdown
-files and converts them to structured JSON format.
-"""
-
-from typing import Dict, List
-
-from apps.core.services import SimpleDataParser
+import re
+from pathlib import Path
 
 
-class FeatsParser(SimpleDataParser):
-    """Parser for feats data."""
+class FeatsParser:
+    PAGE = re.compile(r'<!--\s*page:\s*(\d+)\s*-->')
+    FIELDS = ('Prerequisite', 'Benefit', 'Special', 'Normal')
+    LABEL = re.compile(r'\b(?:Pre-?requisite|Benefit|Special|Normal)s?:')
 
-    def __init__(self):
-        """Initialize the feats parser."""
-        super().__init__('Feats')
-
-    def parse_item(self, item_name: str, lines: List[str]) -> Dict:
-        """
-        Parse a single feat from its markdown block.
-
-        Args:
-            item_name: Name of the feat from the header
-            lines: Lines of the feat's markdown block
-
-        Returns:
-            Dictionary of parsed feat data
-        """
-        feat_data = {'name': item_name}
-
-        # Initialize fields
-        current_field = None
-        current_content = []
-        blank_line_count = 0
-
-        # Process lines starting from line 1 (skip the name line)
-        for i in range(1, len(lines)):
-            line = lines[i].strip()
-
-            # Skip empty lines at the start of a field
-            if not line and not current_content:
+    def parse(self, path: Path) -> list[dict]:
+        rows = []
+        seen = set()
+        page = None
+        blocks = path.read_text(encoding='utf-8').split('\n## ')
+        for index, block in enumerate(blocks, 1):
+            # Markers inside a block set the page of the headings after it.
+            block_page = page
+            markers = self.PAGE.findall(block)
+            if markers:
+                page = int(markers[-1])
+            if index == 1 and not block.startswith('## '):
                 continue
+            if index == 1:
+                block = block.removeprefix('## ')
+            lines = block.split('\n')
+            if not lines[0].strip():
+                continue
+            name = lines[0].lstrip('#').strip()
+            if name.upper() in seen:
+                raise ValueError(
+                    f'{path}: duplicate heading {name!r} at block {index}'
+                )
+            seen.add(name.upper())
+            try:
+                row = self.parse_item(name, lines)
+            except ValueError as exc:
+                raise ValueError(f'{path}: {name!r}: {exc}') from exc
+            if block_page is not None:
+                row['page'] = block_page
+            rows.append(row)
 
-            # Check for field headers
-            if line.startswith('Prerequisite:'):
-                # Save previous field if any
-                self._save_field(feat_data, current_field, current_content)
-                current_field = 'prerequisite'
-                current_content = [line[len('Prerequisite:') :].strip()]
-                blank_line_count = 0
-            elif line.startswith('Benefit:'):
-                # Save previous field if any
-                self._save_field(feat_data, current_field, current_content)
-                current_field = 'benefit'
-                current_content = [line[len('Benefit:') :].strip()]
-                blank_line_count = 0
-            elif line.startswith('Special:'):
-                # Save previous field if any
-                self._save_field(feat_data, current_field, current_content)
-                current_field = 'special'
-                current_content = [line[len('Special:') :].strip()]
-                blank_line_count = 0
-            elif line.startswith('Normal:'):
-                # Save previous field if any
-                self._save_field(feat_data, current_field, current_content)
-                current_field = 'normal'
-                current_content = [line[len('Normal:') :].strip()]
-                blank_line_count = 0
-            elif line.startswith('##'):
-                # Next feat header, stop
+        print(f'Parsed {len(rows)} Feats from markdown')
+        return rows
+
+    def parse_item(self, item_name: str, lines: list[str]) -> dict:
+        """Preserve paragraph breaks and output fields in catalog order."""
+        fields = {label: [] for label in self.FIELDS}
+        current = None
+        for raw in lines[1:]:
+            line = raw.strip()
+            if self.PAGE.fullmatch(line):
+                continue
+            if line.startswith('##'):
                 break
-            elif current_field:
-                # Handle blank lines for paragraph separation
-                if not line:
-                    blank_line_count += 1
-                    # Add blank line for paragraph break (but only one)
-                    if blank_line_count == 1 and current_content:
-                        current_content.append('')
-                else:
-                    blank_line_count = 0
-                    # Preserve markdown formatting by keeping the stripped line
-                    current_content.append(line)
+            label, separator, value = line.partition(':')
+            is_field = bool(separator) and label in fields
+            if is_field and fields[label]:
+                raise ValueError(f'repeated {label}, is a heading missing?')
+            if self.LABEL.search(value if is_field else line):
+                raise ValueError(f'misplaced label in {line[:80]!r}')
+            if is_field:
+                current = fields[label] = [value.strip()]
+            elif current is not None and (line or current[-1]):
+                current.append(line)
 
-        # Save the last field
-        self._save_field(feat_data, current_field, current_content)
-
-        # Ensure all fields exist (use empty string for missing fields)
-        feat_data.setdefault('prerequisite', '')
-        feat_data.setdefault('benefit', '')
-        feat_data.setdefault('special', '')
-        feat_data.setdefault('normal', '')
-
-        return feat_data
-
-    def _save_field(
-        self, feat_data: Dict, field_name: str, content: List[str]
-    ):
-        """
-        Save accumulated field content to feat data, preserving markdown formatting.
-
-        Args:
-            feat_data: Dictionary to update
-            field_name: Name of the field to save
-            content: List of content lines
-        """
-        if field_name and content:
-            # Strip trailing blank lines (empty strings represent paragraph breaks)
-            while content and not content[-1]:
-                content.pop()
-
-            # Join with newlines to preserve markdown structure
-            # Empty strings in the list will create double newlines (paragraph breaks)
-            text = '\n'.join(content)
-            feat_data[field_name] = text.strip()
-
-    def _create_item_dict(self, parsed_data: Dict) -> Dict:
-        """
-        Create feat dictionary from parsed data.
-
-        Args:
-            parsed_data: Parsed feat data
-
-        Returns:
-            Feat dictionary with all fields for JSON export
-        """
         return {
-            'name': parsed_data['name'],
-            'prerequisite': parsed_data.get('prerequisite', ''),
-            'benefit': parsed_data.get('benefit', ''),
-            'special': parsed_data.get('special', ''),
-            'normal': parsed_data.get('normal', ''),
+            'name': item_name,
+            **{
+                label.lower(): '\n'.join(content).strip()
+                for label, content in fields.items()
+            },
         }
+
+    def print_statistics(self, items: list[dict]):
+        """
+        Print statistics about parsed items.
+
+        Args:
+            items: List of parsed items
+        """
+        if not items:
+            print('No items to analyze.')
+            return
+
+        print('\n' + '=' * 70)
+        print('STATISTICS')
+        print('=' * 70)
+
+        # Count field coverage
+        field_counts: dict[str, int] = {}
+        for item in items:
+            for key, value in item.items():
+                if value:
+                    field_counts[key] = field_counts.get(key, 0) + 1
+
+        print('\nField coverage (non-empty values):')
+        # Sort fields by coverage (most common first)
+        sorted_fields = sorted(
+            field_counts.items(), key=lambda x: x[1], reverse=True
+        )
+        for field, count in sorted_fields:
+            percentage = (count / len(items)) * 100
+            print(
+                f'  {field:25s}: {count:3d}/{len(items)} ({percentage:5.1f}%)'
+            )
+
+        print('\n' + '=' * 70)
+        print('Sample item: ' + items[0].get('name', 'Unknown'))
+        print('=' * 70)
+        for key, value in items[0].items():
+            if value:
+                display_value = str(value)
+                if len(display_value) > 60:
+                    display_value = display_value[:57] + '...'
+                print(f'  {key:18s}: {display_value}')
