@@ -233,3 +233,64 @@ class TechniqueParserTest(SimpleTestCase):
         )
         with self.assertRaisesMessage(CommandError, 'MISFILED'):
             call_command('update_techniques', '--type', source.key)
+
+    def test_stats_continue_after_a_page_break(self):
+        source = self.write_source(
+            'community_compendium',
+            '<!-- page: 187 -->\n## LAVA ARMOR\n\nNinjutsu (Yoton) [Lava]\n\n'
+            'Rank: 3 (C); Components: H, F; Range:\n\n'
+            '<!-- page: 188 -->\n\n'
+            'Personal; Target: You; Duration: 1 minute/level; '
+            'Saving Throws: None; Cost: 5.\n\nMolten armor.\n',
+        )
+        row = source.parser.parse(source.markdown)[0]
+        self.assertEqual(row['page'], 187)
+        self.assertEqual(row['range'], 'Personal')
+        self.assertEqual(row['target'], 'You')
+        self.assertEqual(row['duration'], '1 minute/level')
+        self.assertEqual(row['save'], 'None')
+        self.assertEqual(row['cost'], 5)
+        self.assertEqual(row['description'], 'Molten armor.')
+
+    def test_cost_described_in_the_text_is_marked_as_variable(self):
+        parser = self.sources['ninjutsu'].parser
+        for text, expected in (
+            ('(see text).', '*'),
+            ('See text.', '*'),
+            ('(See Text).', '*'),
+            ('Special (See text).', '*'),
+            ('*', '*'),
+            ('6 (see text).', 6),
+            ('0', 0),
+        ):
+            with self.subTest(text):
+                stats = parser.parse_stats(f'Rank: 1 (C); Cost: {text}')
+                self.assertEqual(stats['cost'], expected)
+        self.assertNotIn('cost', parser.parse_stats('Rank: 1 (C); Cost:'))
+
+    def test_section_labels_accept_every_printed_separator(self):
+        for separator in (' - ', ' -', ' – ', ': '):
+            with self.subTest(separator):
+                source = self.write_source(
+                    'ninjutsu',
+                    '## SAMPLE\nNinjutsu\nRank: 1 (C); Cost: 2\nText.\n\n'
+                    + '\n\n'.join(
+                        f'{label.replace(" ", "  ")}{separator}{value}'
+                        for label, value in (
+                            ('Mastery', 'Faster.'),
+                            ('Empower', 'Stronger.'),
+                            ('Material Focus', '4 pages - or 5.'),
+                            ('Expendable Components', '2 Soul Units.'),
+                            ('XP Cost', '10 XP.'),
+                            ('Scribe', 'DC 17.'),
+                        )
+                    ),
+                )
+                row = source.parser.parse(source.markdown)[0]
+                self.assertEqual(row['description'], 'Text.')
+                self.assertEqual(row['mastery'], 'Faster.')
+                self.assertEqual(row['empower'], 'Stronger.')
+                self.assertEqual(row['material_focus'], '4 pages - or 5.')
+                self.assertEqual(row['expendable_component'], '2 Soul Units.')
+                self.assertEqual(row['xp_cost'], '10 XP.')
+                self.assertEqual(row['scribe'], 'DC 17.')

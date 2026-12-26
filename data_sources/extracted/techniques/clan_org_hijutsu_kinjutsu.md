@@ -489,7 +489,9 @@ Rank: 2 (C); Learn DC: 15, 4 successes; Perform: 3 (DC 15); Time: Attack action;
 
 You carve glowing runes into your skin, which fade to black, granting you low-light vision. You take 1 damage every time you attempt to perform this technique.
 
-Seal Slots: 1. Material Focus - A dagger of power to carve the seals.
+Seal Slots: 1.
+
+Material Focus - A dagger of power to carve the seals.
 
 <!-- page: 285 -->
 
@@ -1367,7 +1369,9 @@ This technique is based on Kage Bunshin, and allows you to create duplicates of 
 
 Bonus damage (such as from sneak attack, mastercraft, weapon seals, feats or class abilities) only applies once to each hit, rather than three times, and the Shuriken Expert abilities Precise Throw and Bullseye do not apply to attacks made with this technique.
 
-Empower - Spend 3 Chakra to increase the number of Shuriken Kage Bunshin by 1, up to 1 per 2 levels total. Material Focus - One small thrown weapon per Shuriken Kage Bunshin.
+Empower - Spend 3 Chakra to increase the number of Shuriken Kage Bunshin by 1, up to 1 per 2 levels total.
+
+Material Focus - One small thrown weapon per Shuriken Kage Bunshin.
 
 <!-- page: 299 -->
 

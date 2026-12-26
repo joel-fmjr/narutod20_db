@@ -178,11 +178,9 @@ Empower - Spend 2 Chakra to increase the number of targets by 1d6, up to 5d6 tot
 
 Ninjutsu [Sonic]
 
-Rank: 6 (C); Learn DC: 18, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: S; Range: flex halves or Fortitude negates *; Cost: 6
+Rank: 6 (C); Learn DC: 18, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: S; Range: Close; Area: 10 ft. Burst; Duration: Instant *; Save: Reflex halves or Fortitude negates *; Cost: 6
 
-You touch a surface directly connected to the target area and send a volatile wave of sound towards it, havarea.
-
-Close; Area: 10 ft. Burst; Duration: Instant *; Save: Reing an effect based on the type of surface in the targeted
+You touch a surface directly connected to the target area and send a volatile wave of sound towards it, having an effect based on the type of surface in the targeted area.
 
 Hard Ground: The wave sends debris flying in all directions; dealing 2d6 bludgeoning and 2d6 slashing damage which can be halved with a Reflex save. A single square inside the area is treated as though it had caltrops spread over it until it is repaired (the surface takes triple damage from this technique).
 
@@ -280,7 +278,7 @@ You gain Sneak Attack (+1d6), or increase your existing sneak attack value by 1d
 
 Ninjutsu (Doton) [Earth]
 
-Rank: 11 (S); Learn DC: 27, 5 successes; Perform: 15 (DC 31);
+Rank: 11 (S); Learn DC: 27, 5 successes; Perform: 15 (DC 31); Cost: 10
 
 As Suishouha no Jutsu, except as above and below. The wave consists of mud, earth and rock and deals earth damage. Rather than being empowered by an Electric technique, it is empowered if hit by a Fire technique, and the empowerment deals fire damage instead of electric damage. You must have your hands in direct contact with the ground while concentrating on this technique.
 
@@ -1878,9 +1876,9 @@ Empower - Spend 6 Chakra to increase the number of creatures that can pass throu
 
 Ninjutsu (Raiton) [Electric]
 
-Rank: 4 (D); Learn DC: 16, 1 success; Perform: 4 (DC 15); Time: Attack action; Components: C, H; Range: Personal *; Duration: 1 Minute; Cost: 
+Rank: 4 (D); Learn DC: 16, 1 success; Perform: 4 (DC 15); Time: Attack action; Components: C, H; Range: Personal *; Duration: 1 Minute; Cost: 6
 
-6 You focus Chakra into your hands, generating one charge per 10 levels (minimum 1).
+You focus Chakra into your hands, generating one charge per 10 levels (minimum 1).
 
 As an attack action that does not provoke attacks of opportunity, you can release a charge by clapping your hands together, creating a loud shockwave that deafens all creatures in a 30 ft Cone-shaped Spread for 1d4+1 minutes (Fortitude negates, CR applies).
 
@@ -2972,7 +2970,7 @@ Expendable Components - 12 exploding tags.
 
 Ninjutsu (Requires Knowledge (Ninja Lore) or Craft (Mechanical) 9 Ranks and Ninpou: Kunai Wana (t))
 
-Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: 5 Minutes *;
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: 5 Minutes *; Cost: 0
 
 As Ninpou: Kunai Wana. You set a Greater Kunai Trap instead.
 
@@ -2984,7 +2982,7 @@ Expendable Components - 6 Kunai and a trap kit (consumes 1 use).
 
 Ninjutsu (Requires Knowledge (Ninja Lore) or Craft (Mechanical) 12 Ranks and Ninpou: Kunai Jouwana (t)) 
 
-Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: 10 Minutes *;
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: 10 Minutes *; Cost: 0
 
 As Ninpou: Kunai Wana. You set a Perfect Kunai Trap instead.
 
@@ -2996,7 +2994,7 @@ Expendable Components - 8 Kunai and a trap kit (consumes 1 use).
 
 Ninjutsu (Requires Knowledge (Ninja Lore) or Craft (Mechanical) 4 Ranks)
 
-Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: 3 Minutes *;
+Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: 3 Minutes *; Cost: 0
 
 As Ninpou: Kunai Wana. You set a Minor Kunai Trap instead.
 
@@ -3179,7 +3177,7 @@ You launch a dragon of yellow lightning, which charges to the area to deal 7d6+5
 
 Ninjutsu (Raiton; Requires Chakra Control and Ninjutsu 14 ranks) [Electric]
 
-Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Components: C, H, F;
+Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Components: C, H, F; Cost: 12
 
 This technique functions as Daikodan no Jutsu (p153). The projectile is the shape of a yellow dragon of lightning, dealing 8d6 electric damage to primary targets, and half that to secondary targets.
 
@@ -4014,7 +4012,7 @@ See the Godai Ransatsu: Nidan Jutsu technique (p158).
 
 Ninjutsu (Suiton; Requires Chakra Control and Ninjutsu 14 ranks) [Water]
 
-Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Components: C, H, F;
+Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Components: C, H, F; Cost: 12
 
 This technique functions as Daikodan no Jutsu (p153), except as above, and the projectile is a watery dragon, dealing 8d6 water damage to primary targets, and half that to secondary targets.
 

@@ -34,17 +34,19 @@ STAT_KEYWORDS = (
     'Effect:',
     'CR:',
 )
-SECTION_PREFIXES = (
-    '##',
-    'Material Focus -',
-    'Empower -',
-    'Mastery -',
-    'Defensive Maneuver',
-    'Expendable Component',
-    'Scribe -',
-    'XP Cost -',
-    'Seal Slots:',
-)
+# Both books alternate between " - ", " -", " – " and ":" after a label.
+LABELS = {
+    'mastery': r'Mastery\s*[-–:]',
+    'empower': r'Empower\s*[-–:]',
+    'defensive_maneuver': r'Defensive\s+Maneuver',
+    'material_focus': r'Material\s+Focus\s*[-–:]',
+    'scribe': r'Scribe\s*[-–:]',
+    'xp_cost': r'XP\s+Cost\s*[-–:]',
+    'expendable_component': r'Expendable\s+Components?\s*[-–:]',
+    'seal_slots': r'Seal\s+Slots:',
+}
+MULTILINE_SECTIONS = ('mastery', 'empower', 'defensive_maneuver')
+SECTION = re.compile('|'.join(f'(?P<{k}>{v})' for k, v in LABELS.items()))
 
 
 @dataclass(frozen=True)
@@ -176,43 +178,23 @@ class TechniqueParser:
             yield lines, entry_page
 
     def _extract_special_sections(self, lines: list[str], data: dict):
-        for key, prefix in (
-            ('mastery', 'Mastery -'),
-            ('empower', 'Empower -'),
-            ('defensive_maneuver', 'Defensive Maneuver'),
-        ):
-            text = self.extract_special_section(lines, prefix)
-            if text:
-                data[key] = text
-
-        for raw in lines:
+        for index, raw in enumerate(lines):
             line = raw.strip()
-            if line.startswith('Material Focus -'):
-                data.setdefault(
-                    'material_focus',
-                    line.removeprefix('Material Focus -').strip(),
-                )
-            elif line.startswith('Scribe -'):
-                data.setdefault(
-                    'scribe', line.removeprefix('Scribe -').strip()
-                )
-            elif line.startswith('XP Cost -'):
-                data.setdefault(
-                    'xp_cost', line.removeprefix('XP Cost -').strip()
-                )
-            elif line.startswith('Expendable Component'):
-                if ' - ' in line:
-                    line = line.split(' - ', 1)[1]
-                elif '–' in line:
-                    line = line.split('–', 1)[1]
-                data.setdefault('expendable_component', line.strip())
-            elif line.startswith('Seal Slots:'):
-                slots = line.removeprefix('Seal Slots:').strip()
-                if '. Scribe' in slots or '. XP' in slots:
-                    slots = slots.split('.')[0].strip()
+            match = SECTION.match(line)
+            if not match or match.lastgroup in data:
+                continue
+            key = match.lastgroup
+            text = line[match.end() :].strip()
+            if key in MULTILINE_SECTIONS:
+                text = self._section_text(lines[index + 1 :], text)
+                if not text:
+                    continue
+            elif key == 'seal_slots':
+                if '. Scribe' in text or '. XP' in text:
+                    text = text.split('.')[0].strip()
                 else:
-                    slots = slots.removesuffix('.')
-                data.setdefault('seal_slots', slots)
+                    text = text.removesuffix('.')
+            data[key] = text
 
     def _create_technique_dict(self, md_data: dict) -> dict:
         """
@@ -261,24 +243,19 @@ class TechniqueParser:
         }
 
     def extract_stats(self, lines: list[str]) -> tuple[str, int]:
-        """Collect continuation lines across at most one blank line."""
+        """Collect continuation lines, including those after a page break."""
         for index, raw in enumerate(lines):
             if not raw.strip().startswith(('Rank:', 'Rank ')):
                 continue
             parts = [raw.strip()]
-            blank = False
             for raw in lines[index + 1 :]:
                 line = raw.strip()
                 if not line:
-                    if blank:
-                        break
-                    blank = True
                     continue
                 if line.startswith('##') or not any(
                     key in line for key in STAT_KEYWORDS
                 ):
                     break
-                blank = False
                 parts.append(line)
             return ' '.join(parts), index
         return '', -1
@@ -329,10 +306,10 @@ class TechniqueParser:
             'target': r'Target:\s*([^;]+?)(?:;|$)',
             'effect': r'Effect:\s*([^;]+?)(?:;|$)',
             'duration': r'Duration:\s*([^;]+?)(?:;|$)',
-            'save': r'Save:\s*([^;]+?)(?:;|$)',
+            'save': r'(?:Save|Saving Throws?):\s*([^;]+?)(?:;|$)',
             'area': r'Area:\s*([^;]+?)(?:;|$)',
             'cr': r'CR:\s*([^;]+?)(?:;|$)',
-            'cost': r'Cost:\s*(\d+|\*)',
+            'cost': r'Cost:\s*(\d+|\*|(?i:(?:special\s*)?\(?see text))',
         }
 
         for key, pattern in stat_patterns.items():
@@ -340,10 +317,7 @@ class TechniqueParser:
             if match:
                 value = match.group(1).strip()
                 if key == 'cost':
-                    if value == '*':
-                        stats[key] = value
-                    else:
-                        stats[key] = int(value)
+                    stats[key] = int(value) if value.isdigit() else '*'
                 else:
                     stats[key] = value
 
@@ -385,20 +359,12 @@ class TechniqueParser:
             start += 1
         return self._section_text(lines[start:])
 
-    def extract_special_section(self, lines: list[str], prefix: str) -> str:
-        for index, raw in enumerate(lines):
-            line = raw.strip().replace('–', '-')
-            if line.startswith(prefix):
-                first = line.removeprefix(prefix).strip()
-                return self._section_text(lines[index + 1 :], first)
-        return ''
-
     def _section_text(self, lines: list[str], first: str = '') -> str:
         """Preserve Markdown paragraphs until the next special section."""
         parts = [first] if first else []
         for raw in lines:
             line = raw.strip()
-            if line.replace('–', '-').startswith(SECTION_PREFIXES):
+            if line.startswith('##') or SECTION.match(line):
                 break
             if line or (parts and parts[-1]):
                 parts.append(line)
