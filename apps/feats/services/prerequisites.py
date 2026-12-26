@@ -3,9 +3,12 @@ Utilities for deriving structured feat prerequisites from source text.
 """
 
 import re
+from collections import defaultdict
 from dataclasses import dataclass
 
-from apps.feats.models import Feat, FeatPrerequisite, FeatRequirement
+from django.db import transaction
+
+from apps.feats import models
 
 _ABILITY_NAMES = {
     'str': 'Strength',
@@ -29,11 +32,6 @@ class ParsedRequirement:
     name: str
     value: int | None
     raw_text: str
-
-
-def normalize_name(value: str) -> str:
-    """Normalize source names for exact-but-case-insensitive matching."""
-    return re.sub(r'\s+', ' ', value).strip().casefold()
 
 
 def split_prerequisite_text(text: str) -> list[str]:
@@ -68,7 +66,7 @@ def split_prerequisite_text(text: str) -> list[str]:
 
 def parse_non_feat_requirement(raw_text: str) -> ParsedRequirement:
     clean = raw_text.strip().rstrip('.')
-    req_type = FeatRequirement.RequirementType
+    req_type = models.FeatRequirement.RequirementType
 
     ability_match = re.fullmatch(
         r'(Str|Strength|Dex|Dexterity|Con|Constitution|Int|Intelligence|Wis|Wisdom|Cha|Charisma)\s+(\d+)\+?',
@@ -191,28 +189,23 @@ def parse_non_feat_requirement(raw_text: str) -> ParsedRequirement:
     )
 
 
-def sync_feat_prerequisites(
-    feat: Feat,
-    feat_lookup: dict[str, Feat] | None = None,
-) -> None:
-    """
-    Rebuild structured prerequisites for a feat from its source text.
+def catalog():
+    lookup = {}
+    for feat in models.Feat.objects.all():
+        key = models.normalize_name(feat.name)
+        if key in lookup:
+            raise ValueError(
+                f'Ambiguous feat {key!r}: IDs {lookup[key].pk}, {feat.pk}'
+            )
+        lookup[key] = feat
+    return lookup
 
-    Exact feat-name matches become FeatPrerequisite rows. Everything else is
-    stored as a typed FeatRequirement, falling back to FREE_TEXT.
-    """
-    feat.feat_prerequisite_links.all().delete()
-    feat.requirements.all().delete()
 
+def _derive(feat, feat_lookup):
+    """Resolve against the final catalog, including unsaved dry-run entries."""
     prerequisite = feat.prerequisite.strip()
     if not prerequisite or prerequisite.casefold() in {'none', 'n/a'}:
-        return
-
-    if feat_lookup is None:
-        feat_lookup = {
-            normalize_name(candidate.name): candidate
-            for candidate in Feat.objects.all()
-        }
+        return [], []
 
     seen_required_feats = set()
     requirements = []
@@ -220,16 +213,20 @@ def sync_feat_prerequisites(
 
     for order, clause in enumerate(split_prerequisite_text(prerequisite)):
         raw_text = clause.strip()
-        lookup_key = normalize_name(raw_text.rstrip('.'))
+        if len(raw_text) > 255:
+            raise ValueError(
+                f'{feat.name}: prerequisite exceeds 255 characters: {raw_text}'
+            )
+        lookup_key = models.normalize_name(raw_text.rstrip('.'))
         required_feat = feat_lookup.get(lookup_key)
 
-        if required_feat and required_feat.pk != feat.pk:
-            if required_feat.pk in seen_required_feats:
+        if required_feat and lookup_key != models.normalize_name(feat.name):
+            if lookup_key in seen_required_feats:
                 continue
 
-            seen_required_feats.add(required_feat.pk)
+            seen_required_feats.add(lookup_key)
             feat_links.append(
-                FeatPrerequisite(
+                models.FeatPrerequisite(
                     feat=feat,
                     required_feat=required_feat,
                     raw_text=raw_text,
@@ -239,8 +236,12 @@ def sync_feat_prerequisites(
             continue
 
         parsed = parse_non_feat_requirement(raw_text)
+        if parsed.value is not None and parsed.value > 2_147_483_647:
+            raise ValueError(
+                f'{feat.name}: requirement value out of range: {raw_text}'
+            )
         requirements.append(
-            FeatRequirement(
+            models.FeatRequirement(
                 feat=feat,
                 type=parsed.type,
                 name=parsed.name,
@@ -250,5 +251,86 @@ def sync_feat_prerequisites(
             )
         )
 
-    FeatPrerequisite.objects.bulk_create(feat_links)
-    FeatRequirement.objects.bulk_create(requirements)
+    return feat_links, requirements
+
+
+def validate_prerequisite_text(text):
+    """Check derived field limits before accepting an Admin edit."""
+    _derive(models.Feat(prerequisite=text), {})
+
+
+def _reconcile(model, existing, desired, fields, dry_run):
+    """Match equal rows one-to-one so even repeated clauses retain their IDs."""
+
+    def key(row):
+        return tuple(getattr(row, field) for field in fields)
+
+    pending = defaultdict(list)
+    for row in existing:
+        pending[key(row)].append(row.pk)
+    additions = []
+    for row in desired:
+        matches = pending.get(key(row))
+        if matches:
+            matches.pop()
+        else:
+            additions.append(row)
+    obsolete = [pk for ids in pending.values() for pk in ids]
+    if not dry_run:
+        if obsolete:
+            model.objects.filter(pk__in=obsolete).delete()
+        if additions:
+            model.objects.bulk_create(additions)
+    return f'{model._meta.model_name}: added={len(additions)} removed={len(obsolete)}'
+
+
+def _sync(feats, lookup, links, requirements, dry_run):
+    desired_links = []
+    desired_requirements = []
+    for feat in feats:
+        new_links, new_requirements = _derive(feat, lookup)
+        desired_links.extend(new_links)
+        desired_requirements.extend(new_requirements)
+    link_report = _reconcile(
+        models.FeatPrerequisite,
+        links,
+        desired_links,
+        ('feat_id', 'required_feat_id', 'order', 'raw_text'),
+        dry_run,
+    )
+    requirement_report = _reconcile(
+        models.FeatRequirement,
+        requirements,
+        desired_requirements,
+        ('feat_id', 'order', 'raw_text', 'type', 'name', 'value'),
+        dry_run,
+    )
+    return f'{link_report}\n{requirement_report}'
+
+
+@transaction.atomic
+def sync_feat_prerequisites(
+    feat: models.Feat, feat_lookup: dict[str, models.Feat] | None = None
+) -> None:
+    if feat_lookup is None:
+        feat_lookup = catalog()
+    _sync(
+        [feat],
+        feat_lookup,
+        feat.feat_prerequisite_links.all(),
+        feat.requirements.all(),
+        False,
+    )
+
+
+def sync_catalog(lookup=None, *, dry_run=False):
+    """Caller owns the transaction spanning the catalog and its derived rows."""
+    if lookup is None:
+        lookup = catalog()
+    return _sync(
+        lookup.values(),
+        lookup,
+        models.FeatPrerequisite.objects.all(),
+        models.FeatRequirement.objects.all(),
+        dry_run,
+    )

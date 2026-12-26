@@ -3,7 +3,12 @@ from django.db import models
 from apps.core.models import BaseModel
 
 
+def normalize_name(value: str) -> str:
+    return ' '.join(value.split()).casefold()
+
+
 class Feat(BaseModel):
+    normalized_name = models.TextField(unique=True, editable=False)
     name = models.CharField(max_length=255, db_index=True)
     # TextFields should not use null=True in Django convention — only blank=True.
     # Using null=True creates two empty states (NULL and ""); blank=True suffices. (B3 fix)
@@ -23,6 +28,14 @@ class Feat(BaseModel):
         ordering = ['name']
         verbose_name = 'Feat'
         verbose_name_plural = 'Feats'
+
+    def save(self, **kwargs):
+        fields = kwargs.get('update_fields')
+        if fields is None or 'name' in fields:
+            self.normalized_name = normalize_name(self.name)
+            if fields is not None:
+                kwargs['update_fields'] = {*fields, 'normalized_name'}
+        super().save(**kwargs)
 
     def __str__(self):
         return self.name

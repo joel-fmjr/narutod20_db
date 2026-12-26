@@ -1,13 +1,11 @@
 """Generate and publish technique JSON from reviewed Markdown."""
 
-import json
 import re
-import shutil
-from contextlib import contextmanager, nullcontext
-from pathlib import Path
-from tempfile import TemporaryDirectory
+from contextlib import nullcontext
 
 from django.db import transaction
+
+from apps.core.services.imports import staged_outputs
 
 from . import importer
 from .sources import JSON_DIR, SOURCES
@@ -91,40 +89,6 @@ def generate(source, skip_references, stats):
     return importer.BatchFile(source.output, source.book, rows)
 
 
-@contextmanager
-def staged_outputs(batch):
-    """Keep the previous files until publication and the DB commit both succeed."""
-    JSON_DIR.mkdir(parents=True, exist_ok=True)
-    with TemporaryDirectory(dir=JSON_DIR) as temp:
-        staged = Path(temp)
-        originals = {}
-        for file in batch:
-            (staged / file.path.name).write_text(
-                json.dumps(file.rows, ensure_ascii=False, indent=2),
-                encoding='utf-8',
-            )
-
-        def publish():
-            for file in batch:
-                target = file.path
-                backup = None
-                if target.exists():
-                    backup = staged / (target.name + '.bak')
-                    shutil.copy2(target, backup)
-                (staged / target.name).replace(target)
-                originals[target] = backup
-
-        try:
-            yield publish
-        except BaseException:
-            for target, backup in originals.items():
-                if backup is None:
-                    target.unlink(missing_ok=True)
-                else:
-                    backup.replace(target)
-            raise
-
-
 def update_sources(key, *, load, dry_run, skip_references, stats, warn):
     if key == 'all':
         importer.warn_extra_files(warn)
@@ -141,7 +105,7 @@ def update_sources(key, *, load, dry_run, skip_references, stats, warn):
             else f'validated={len(entries)}'
         )
 
-    with staged_outputs(batch) as publish:
+    with staged_outputs(batch, JSON_DIR) as publish:
         with transaction.atomic() if load else nullcontext():
             report = (
                 importer.import_entries(entries)

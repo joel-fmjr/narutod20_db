@@ -7,6 +7,7 @@ from pathlib import Path
 from django.core.exceptions import ValidationError
 from django.db import DatabaseError, transaction
 
+from apps.core.services.imports import ImportReport
 from apps.techniques.models import SourceBook, Technique
 
 from .sources import JSON_DIR, SOURCES
@@ -17,20 +18,6 @@ class BatchFile:
     path: Path
     book: str
     rows: list[dict]
-
-
-@dataclass
-class ImportReport:
-    new: int = 0
-    updated: int = 0
-    unchanged: int = 0
-
-    def __str__(self):
-        total = self.new + self.updated + self.unchanged
-        return (
-            f'total={total} new={self.new} updated={self.updated} '
-            f'unchanged={self.unchanged} errors=0'
-        )
 
 
 def warn_extra_files(warn):

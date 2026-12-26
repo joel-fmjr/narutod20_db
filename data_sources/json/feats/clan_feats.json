@@ -148,8 +148,8 @@
   },
   {
     "name": "SUCCESSOR OF THE MURYOU SAIKYOU RYU",
-    "prerequisite": "",
-    "benefit": "See the same feat under the Satori bloodline, above (p335).",
+    "prerequisite": "Any meta-chakra feat, Chakra Pool 30+, Base Attack Bonus +3.",
+    "benefit": "You can perform the Muryou Saikyou Ryu Ninjutsu techniques as an attack action, instead of as a full-round action.",
     "special": "",
     "normal": ""
   },

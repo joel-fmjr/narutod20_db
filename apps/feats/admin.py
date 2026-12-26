@@ -1,38 +1,73 @@
+from django import forms
 from django.contrib import admin
+from django.db import transaction
 
-from .models import Feat, FeatPrerequisite, FeatRequirement
+from .models import Feat, FeatPrerequisite, FeatRequirement, normalize_name
+from .services.prerequisites import sync_catalog, validate_prerequisite_text
 
 
-class FeatPrerequisiteInline(admin.TabularInline):
+class FeatForm(forms.ModelForm):
+    def clean_prerequisite(self):
+        text = self.cleaned_data['prerequisite']
+        try:
+            validate_prerequisite_text(text)
+        except ValueError as exc:
+            raise forms.ValidationError(str(exc)) from exc
+        return text
+
+    def clean_name(self):
+        name = self.cleaned_data['name']
+        if (
+            Feat.objects.filter(normalized_name=normalize_name(name))
+            .exclude(pk=self.instance.pk)
+            .exists()
+        ):
+            raise forms.ValidationError(
+                'A feat with this name already exists.'
+            )
+        return name
+
+
+class DerivedInline(admin.TabularInline):
+    extra = 0
+    can_delete = False
+
+    def has_add_permission(self, request, obj=None):
+        return False
+
+    def has_change_permission(self, request, obj=None):
+        return False
+
+
+class FeatPrerequisiteInline(DerivedInline):
     model = FeatPrerequisite
     fk_name = 'feat'
-    extra = 0
-    autocomplete_fields = ('required_feat',)
     fields = ('required_feat', 'raw_text', 'order')
 
 
-class FeatRequirementInline(admin.TabularInline):
+class FeatRequirementInline(DerivedInline):
     model = FeatRequirement
-    extra = 0
     fields = ('type', 'name', 'value', 'raw_text', 'order')
 
 
 @admin.register(Feat)
 class FeatAdmin(admin.ModelAdmin):
+    form = FeatForm
     list_display = ('name', 'prerequisite', 'benefit')
-    search_fields = ('name', 'prerequisite', 'benefit', 'normal')
+    search_fields = ('name', 'benefit')
     inlines = (FeatPrerequisiteInline, FeatRequirementInline)
 
+    @transaction.atomic
+    def save_model(self, request, obj, form, change):
+        super().save_model(request, obj, form, change)
+        sync_catalog()
 
-@admin.register(FeatRequirement)
-class FeatRequirementAdmin(admin.ModelAdmin):
-    list_display = ('feat', 'type', 'name', 'value', 'raw_text')
-    list_filter = ('type',)
-    search_fields = ('feat__name', 'name', 'raw_text')
+    @transaction.atomic
+    def delete_model(self, request, obj):
+        super().delete_model(request, obj)
+        sync_catalog()
 
-
-@admin.register(FeatPrerequisite)
-class FeatPrerequisiteAdmin(admin.ModelAdmin):
-    list_display = ('feat', 'required_feat', 'raw_text', 'order')
-    search_fields = ('feat__name', 'required_feat__name', 'raw_text')
-    autocomplete_fields = ('feat', 'required_feat')
+    @transaction.atomic
+    def delete_queryset(self, request, queryset):
+        super().delete_queryset(request, queryset)
+        sync_catalog()
