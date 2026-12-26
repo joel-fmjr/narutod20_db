@@ -195,6 +195,14 @@ class SourceBookImportTest(TestCase):
         self.assertIn('unchanged=282', self.load(*args))
 
 
+class InvalidChainImportTest(TestCase):
+    def test_cycle_written_in_bulk_is_a_command_error(self):
+        SourceBook.objects.filter(slug=MODERN).update(base_book=make_book())
+        with self.assertRaisesRegex(CommandError, 'based on itself'):
+            call_command('load_feats', '--all', stdout=StringIO())
+        self.assertFalse(Feat.objects.exists())
+
+
 class FeatPageParserTest(TestCase):
     def test_last_marker_before_heading_sets_page_and_is_not_text(self):
         with TemporaryDirectory() as folder:

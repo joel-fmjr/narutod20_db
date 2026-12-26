@@ -1,3 +1,4 @@
+from django.core.exceptions import ValidationError
 from django.core.management.base import BaseCommand, CommandError
 from django.db import DatabaseError
 
@@ -37,5 +38,5 @@ class Command(BaseCommand):
                 stats=options['stats'],
                 warn=self.stderr.write,
             )
-        except (ValueError, OSError, DatabaseError) as exc:
+        except (ValueError, ValidationError, OSError, DatabaseError) as exc:
             raise CommandError(str(exc)) from exc

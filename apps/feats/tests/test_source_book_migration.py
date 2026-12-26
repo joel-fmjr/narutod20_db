@@ -106,3 +106,49 @@ class SourceBookMigrationTest(TransactionTestCase):
         with self.assertRaisesRegex(RuntimeError, 'True Blinkstrike'):
             self.migrate()
         self.assertEqual(self.links.count(), 1)
+
+    def test_removes_empty_leftovers_and_equivalent_broken_names(self):
+        kept = self.create(
+            'INNATE CONTROL', prerequisite='Harmony.', benefit='Spend one.'
+        )
+        for name in (
+            'ARMORED BODY (EX)',
+            "MA'EN JUTSU: SHOUKEN RYU (FIENDFIRE TECHNIQUE: BURNING FIST  S TYLE )",
+        ):
+            self.create(name)
+        broken = self.create(
+            'I N NATE  C ONTROL',
+            prerequisite='Harmony.',
+            benefit='Spend  one.',
+        )
+        self.links.create(
+            feat=broken, required_feat=kept, raw_text='Innate Control'
+        )
+        self.migrate()
+        self.assertEqual(list(Feat.objects.values_list('pk')), [(kept.pk,)])
+
+    def test_keeps_leftovers_that_hold_information(self):
+        edited = self.create('COMPONENTS', special='House rule')
+        required = self.create('EVIL')
+        self.links.create(
+            feat=self.create('True Blinkstrike'),
+            required_feat=required,
+            raw_text='Evil',
+        )
+        orphan = self.create('VILE  T ECHNIQUE', benefit='Only copy')
+        self.create('IMPROVED AVOIDANCE', benefit='New')
+        different = self.create('I MPROVED  AVOIDANCE', benefit='Old')
+        leftovers = (edited, required, orphan, different)
+        with self.assertRaises(RuntimeError) as error:
+            self.migrate()
+        for feat in leftovers:
+            self.assertIn(f'#{feat.pk} {feat.name}', str(error.exception))
+        self.assertEqual(self.feats.count(), 6)
+
+        self.migrate(','.join(f'{feat.pk}={REDUX}' for feat in leftovers))
+        self.assertEqual(Feat.objects.count(), 6)
+
+    def test_an_explicit_book_keeps_an_empty_leftover(self):
+        feat = self.create('REPAIRABLE')
+        self.migrate(f'{feat.pk}={REDUX}')
+        self.assertEqual(Feat.objects.get().pk, feat.pk)

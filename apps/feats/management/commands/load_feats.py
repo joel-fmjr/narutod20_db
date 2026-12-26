@@ -1,3 +1,4 @@
+from django.core.exceptions import ValidationError
 from django.core.management.base import BaseCommand, CommandError
 from django.db import DatabaseError
 
@@ -30,5 +31,5 @@ class Command(BaseCommand):
             return importer.import_entries(
                 importer.validate_batch(batch), dry_run=options['dry_run']
             )
-        except (ValueError, DatabaseError) as exc:
+        except (ValueError, ValidationError, DatabaseError) as exc:
             raise CommandError(str(exc)) from exc

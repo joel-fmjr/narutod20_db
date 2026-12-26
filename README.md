@@ -237,9 +237,17 @@ and reconcile the affected rows before retrying. Avoid running the previous
 bulk loader during this review because it replaces derived rows.
 
 Migration `feats.0007_source_book_and_page` assigns a book to the 282 known
-feats and keeps their IDs, links and requirements. It stops without changing
-feats when it finds an unknown one or a link that the chain cannot reach. The
-message lists the IDs. Run it again with the missing books:
+feats and keeps their IDs, links and requirements.
+
+It also deletes up to 45 extraction errors from December 2025: 42 empty
+headings and 3 copies with broken names. Each one is deleted only if it is
+still empty, or still equal to the correct feat, and no other feat requires
+it. Reversing the migration does not restore them. List an ID in the
+variable below to keep it.
+
+The migration stops without changing feats when it finds an unknown one or a
+link that the chain cannot reach. The message lists the IDs. Run it again
+with the missing books:
 
 ```bash
 NARUTOD20_FEAT_SOURCE_BOOKS="123=d20-modern,124=naruto-d20-redux-v1-3" python manage.py migrate

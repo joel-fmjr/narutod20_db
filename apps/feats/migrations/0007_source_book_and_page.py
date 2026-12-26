@@ -298,6 +298,88 @@ will over flesh
 }
 
 
+# Headings from December 2025 extractions, loaded as feats with no content.
+# Fourteen are techniques. The others are sections, templates and abilities.
+EMPTY_LEFTOVERS = """
+animal companion
+armored body (ex)
+blazing rage (su)
+components
+demonic (subtype)
+demonic chakra
+demonic techniques
+evil
+fire affinity (ex)
+fortification (ex)
+ghastly inheritance (template)
+ghastly inheritance techniques
+greater health (su)
+i gnis v itae (s ubtype )
+i gnis v itae t echniques
+i mmortal (subtype)
+i mmortal technique
+i mmunities (ex)
+kami no sabaki (god's punishment)
+kyuubi manifestation (su)
+lifeless (ex)
+living puppet (epic template)
+ma'en jutsu: en'mi (fiendfire technique: seed of flame)
+ma'en jutsu: happa (fiendfire technique: blast)
+ma'en jutsu: kaenfubatsu (fiendfire technique: indomitable fire)
+ma'en jutsu: kaengui (fiendfire technique: flame eater)
+ma'en jutsu: kaenrakuin (fiendfire technique: blazing brand)
+ma'en jutsu: shouken ryu (fiendfire technique: burning fist s tyle )
+ma'en jutsu: youni kasouku (fiendfire technique: fiendish c elerity )
+ma'en jutsu: youni seiryoku (fiendfire technique: fiendish potence)
+majin kousei no jutsu (devilish regeneration technique)
+moujuu aishou (template)
+overwhelming chakra
+overwhelming chakra (su)
+repairable
+speak with the flame (su)
+unnatural stamina (ex)
+warm-blooded (ex)
+youton: daimyouriki (demonic release: greater vile power)
+youton: kaimon no jutsu (demonic release: destruction gate technique)
+youton: myouriki (demonic release: vile power)
+youton: shinmyouriki (demonic release: true vile power)
+"""
+
+# Broken spellings from the same period and the feats they duplicate.
+BROKEN_NAMES = {
+    'i mproved avoidance': 'improved avoidance',
+    'i n nate c ontrol': 'innate control',
+    'vile t echnique': 'vile technique',
+}
+
+
+def find_leftovers(feats, required_ids):
+    """Select old extraction errors whose removal loses no information."""
+
+    def content(feat):
+        # Extraction also broke spacing inside the text.
+        return [
+            ''.join(text.split()).casefold()
+            for text in (
+                feat.prerequisite,
+                feat.benefit,
+                feat.special,
+                feat.normal,
+            )
+        ]
+
+    empty = set(EMPTY_LEFTOVERS.strip().splitlines())
+    by_name = {feat.normalized_name: feat for feat in feats.values()}
+    for feat in feats.values():
+        if feat.pk in required_ids:
+            continue
+        original = by_name.get(BROKEN_NAMES.get(feat.normalized_name))
+        if (feat.normalized_name in empty and not any(content(feat))) or (
+            original and content(original) == content(feat)
+        ):
+            yield feat.pk
+
+
 def read_assignments(feats, books):
     """Books chosen by the operator for feats this migration cannot identify."""
     assignments = {}
@@ -336,6 +418,10 @@ def assign_books(apps, schema_editor):
         for name in names.strip().splitlines()
     }
     assignments = read_assignments(feats, books)
+    links = apps.get_model('feats', 'FeatPrerequisite').objects.using(alias)
+    required_ids = set(links.values_list('required_feat_id', flat=True))
+    removed = set(find_leftovers(feats, required_ids)) - assignments.keys()
+    feats = {pk: feat for pk, feat in feats.items() if pk not in removed}
     unknown = []
     for pk, feat in sorted(feats.items()):
         slug = assignments.get(pk) or known.get(feat.normalized_name)
@@ -354,8 +440,7 @@ def assign_books(apps, schema_editor):
 
     # The next synchronization would silently drop links outside the chain.
     dropped = []
-    links = apps.get_model('feats', 'FeatPrerequisite').objects.using(alias)
-    for feat_id, required_id in links.values_list(
+    for feat_id, required_id in links.exclude(feat_id__in=removed).values_list(
         'feat_id', 'required_feat_id'
     ):
         feat, required = feats[feat_id], feats[required_id]
@@ -370,9 +455,12 @@ def assign_books(apps, schema_editor):
             f'the feat. Review them or set {VARIABLE}="ID=SLUG":\n'
             + '\n'.join(dropped)
         )
+    Feat.objects.using(alias).filter(pk__in=removed).delete()
     Feat.objects.using(alias).bulk_update(
         feats.values(), ['source_book'], batch_size=500
     )
+    # PostgreSQL refuses to alter a table with pending foreign key checks.
+    schema_editor.connection.check_constraints()
 
 
 class Migration(migrations.Migration):
