@@ -7,8 +7,9 @@ from pathlib import Path
 from django.core.exceptions import ValidationError
 from django.db import DatabaseError, transaction
 
+from apps.core.models import SourceBook
 from apps.core.services.imports import ImportReport
-from apps.techniques.models import SourceBook, Technique
+from apps.techniques.models import Technique
 
 from .sources import JSON_DIR, SOURCES
 

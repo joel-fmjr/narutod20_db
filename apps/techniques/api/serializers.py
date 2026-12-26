@@ -1,12 +1,7 @@
 from rest_framework import serializers
 
-from apps.techniques.models import SourceBook, Technique
-
-
-class SourceBookSerializer(serializers.ModelSerializer):
-    class Meta:
-        model = SourceBook
-        fields = ['slug', 'name']
+from apps.core.serializers import SourceBookSerializer
+from apps.techniques.models import Technique
 
 
 class TechniqueListSerializer(serializers.ModelSerializer):
