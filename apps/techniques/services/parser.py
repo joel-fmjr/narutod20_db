@@ -34,6 +34,9 @@ STAT_KEYWORDS = (
     'Effect:',
     'CR:',
 )
+STAT_LINE = re.compile(r'\bRank:?\s*\d+.*\bLearn\s+DC\b')
+# A semicolon ends the value unless it is inside closed parentheses.
+VALUE = r'((?:\([^():]*\)|[^;])+?)(?:;|$)'
 # Both books alternate between " - ", " -", " – " and ":" after a label.
 LABELS = {
     'mastery': r'Mastery\s*[-–:]',
@@ -85,6 +88,12 @@ class TechniqueParser:
         return rows
 
     def _parse_entry(self, lines: list[str], data: dict) -> dict:
+        # Without its own heading, a technique is absorbed by the previous one.
+        if sum(bool(STAT_LINE.search(line)) for line in lines) > 1:
+            raise ValueError(
+                f'"{data["name"]}" on page {data["page"]} has more than one '
+                'stat line; check for a missing heading'
+            )
         type_index = self._read_type(lines, data)
         stats, stats_index = self.extract_stats(lines)
         if stats:
@@ -284,7 +293,7 @@ class TechniqueParser:
             stats['learn_dc'] = int(learn_dc_match.group(1))
 
         learn_succ_match = re.search(
-            r'Learn DC:.*?(\d+)\s+s[eu]cc?ess(?:es)?', stats_text
+            r'Learn DC:.*?(\d+)\s+[Ss][eu]cc?ess(?:es)?', stats_text
         )
         if learn_succ_match:
             stats['learn_successes'] = int(learn_succ_match.group(1))
@@ -300,15 +309,15 @@ class TechniqueParser:
 
         # Other stats
         stat_patterns = {
-            'time': r'Time:\s*([^;]+?)(?:;|$)',
-            'components': r'Components:\s*([^;]+?)(?:;|$)',
-            'range': r'Range:\s*([^;]+?)(?:;|$)',
-            'target': r'Target:\s*([^;]+?)(?:;|$)',
-            'effect': r'Effect:\s*([^;]+?)(?:;|$)',
-            'duration': r'Duration:\s*([^;]+?)(?:;|$)',
-            'save': r'(?:Save|Saving Throws?):\s*([^;]+?)(?:;|$)',
-            'area': r'Area:\s*([^;]+?)(?:;|$)',
-            'cr': r'CR:\s*([^;]+?)(?:;|$)',
+            'time': r'Time:\s*' + VALUE,
+            'components': r'Components:\s*' + VALUE,
+            'range': r'Range:\s*' + VALUE,
+            'target': r'Target:\s*' + VALUE,
+            'effect': r'Effect:\s*' + VALUE,
+            'duration': r'Duration:\s*' + VALUE,
+            'save': r'(?:Save|Saving Throws?):\s*' + VALUE,
+            'area': r'Area:\s*' + VALUE,
+            'cr': r'CR:\s*' + VALUE,
             'cost': r'Cost:\s*(\d+|\*|(?i:(?:special\s*)?\(?see text))',
         }
 
@@ -334,6 +343,8 @@ class TechniqueParser:
                 # Check if range starts with the type (handles "Close *", etc.)
                 if range_value.startswith(range_type):
                     # Insert detail before any trailing asterisks or other symbols
+                    if 'ft.' in range_value:
+                        break
                     if range_value == range_type:
                         stats['range'] = range_value + detail
                     else:

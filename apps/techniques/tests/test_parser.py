@@ -294,3 +294,42 @@ class TechniqueParserTest(SimpleTestCase):
                 self.assertEqual(row['expendable_component'], '2 Soul Units.')
                 self.assertEqual(row['xp_cost'], '10 XP.')
                 self.assertEqual(row['scribe'], 'DC 17.')
+
+    def test_entry_with_a_second_stat_line_is_rejected(self):
+        for key, lost in (
+            (
+                'ninjutsu',
+                'LOST (HEADING)\nNinjutsu\nRank: 2 (D); Learn DC: 14',
+            ),
+            (
+                'community_compendium',
+                'LOST (HEADING) Ninjutsu (Spirit) Rank: 2, (D); Learn DC: 14',
+            ),
+        ):
+            with self.subTest(source=key):
+                source = self.write_source(
+                    key,
+                    '<!-- page: 12 -->\n## FIRST\nNinjutsu\n'
+                    'Rank: 1 (E); Learn DC: 12; Cost: 1\nText.\n\n'
+                    f'{lost}, 1 success; Cost: 3\nLost text.\n',
+                )
+                with self.assertRaisesRegex(
+                    ValueError, r'"FIRST" on page 12 .*more than one'
+                ):
+                    source.parser.parse(source.markdown)
+
+    def test_stats_keep_details_printed_in_parentheses(self):
+        stats = self.sources['ninjutsu'].parser.parse_stats(
+            'Rank: 5 (C); Learn DC: 18, 2 Successes; '
+            'Range: Medium (10 ft. + 5 ft./2 levels); '
+            'Duration: 10 minute/level (D; see text); Save: None'
+        )
+        self.assertEqual(stats['learn_successes'], 2)
+        self.assertEqual(stats['range'], 'Medium (10 ft. + 5 ft./2 levels)')
+        self.assertEqual(stats['duration'], '10 minute/level (D; see text)')
+
+        unclosed = self.sources['ninjutsu'].parser.parse_stats(
+            'Rank: 6 (C); Duration: Concentration (1 round; Save: None (*)'
+        )
+        self.assertEqual(unclosed['duration'], 'Concentration (1 round')
+        self.assertEqual(unclosed['save'], 'None (*)')
