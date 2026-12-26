@@ -3,6 +3,11 @@ from django.db.migrations.executor import MigrationExecutor
 from django.test import TransactionTestCase
 
 
+def migrate_to_latest():
+    executor = MigrationExecutor(connection)
+    executor.migrate(executor.loader.graph.leaf_nodes())
+
+
 class NameMigrationTest(TransactionTestCase):
     def test_conflict_preserves_both_rows_then_backfills(self):
         old = [
@@ -11,6 +16,7 @@ class NameMigrationTest(TransactionTestCase):
         new = [('feats', '0006_normalized_name')]
         executor = MigrationExecutor(connection)
         executor.migrate(old)
+        self.addCleanup(migrate_to_latest)
         Feat = executor.loader.project_state(old).apps.get_model(
             'feats', 'Feat'
         )
@@ -30,6 +36,8 @@ class NameMigrationTest(TransactionTestCase):
         self.assertEqual(
             current.objects.get(pk=first.pk).normalized_name, 'power attack'
         )
+        # Later migrations only accept feats from known books.
+        current.objects.all().delete()
 
 
 class LegacyPrerequisitesTest(TransactionTestCase):
@@ -47,7 +55,7 @@ class LegacyPrerequisitesTest(TransactionTestCase):
 
     def restore_schema(self):
         self.feats.all().delete()
-        MigrationExecutor(connection).migrate(self.new)
+        migrate_to_latest()
 
     def test_detects_manual_links_and_different_values_without_deleting(self):
         base = self.feats.create(name='Base')

@@ -1,3 +1,4 @@
+from django.core.exceptions import ValidationError
 from django.core.management.base import BaseCommand, CommandError
 from django.db import DatabaseError
 
@@ -11,7 +12,11 @@ class Command(BaseCommand):
     )
 
     def add_arguments(self, parser):
-        parser.add_argument('--type', choices=(*SOURCES, 'all'), required=True)
+        parser.add_argument(
+            '--type',
+            choices=(*(source.key for source in SOURCES), 'all'),
+            required=True,
+        )
         parser.add_argument(
             '--stats', action='store_true', help='Show parser statistics.'
         )
@@ -33,5 +38,5 @@ class Command(BaseCommand):
                 stats=options['stats'],
                 warn=self.stderr.write,
             )
-        except (ValueError, OSError, DatabaseError) as exc:
+        except (ValueError, ValidationError, OSError, DatabaseError) as exc:
             raise CommandError(str(exc)) from exc

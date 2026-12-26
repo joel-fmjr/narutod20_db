@@ -6,7 +6,8 @@ from django.apps import apps
 from django.db import IntegrityError, transaction
 from django.test import TestCase
 
-from apps.techniques.models import ComplexityChoices, SourceBook, Technique
+from apps.core.models import SourceBook
+from apps.techniques.models import ComplexityChoices, Technique
 from apps.techniques.tests.factories import make_source_book, make_technique
 
 
@@ -53,7 +54,7 @@ class TechniqueMarkdownTest(TestCase):
 class SourceBookModelTest(TestCase):
     def _get_source_book_model(self):
         try:
-            return apps.get_model('techniques', 'SourceBook')
+            return apps.get_model('core', 'SourceBook')
         except LookupError as exc:
             self.fail(f'SourceBook model missing: {exc}')
 
@@ -71,7 +72,7 @@ class SourceBookModelTest(TestCase):
 class TechniqueSourceBookIdentityTest(TestCase):
     def _get_source_book_model(self):
         try:
-            return apps.get_model('techniques', 'SourceBook')
+            return apps.get_model('core', 'SourceBook')
         except LookupError as exc:
             self.fail(f'SourceBook model missing: {exc}')
 
@@ -102,7 +103,9 @@ class TechniqueSourceBookIdentityTest(TestCase):
         )
 
         self._make_technique(name='Rasengan', source_book=redux)
-        technique = self._make_technique(name='Rasengan', source_book=compendium)
+        technique = self._make_technique(
+            name='Rasengan', source_book=compendium
+        )
 
         self.assertEqual(technique.source_book, compendium)
 
@@ -139,7 +142,10 @@ class TechniqueSourceBookIdentityTest(TestCase):
             ['Community Compendium 2022', 'Naruto d20 Redux v1.3'],
         )
 
-    def test_factory_does_not_create_redux_book_when_source_book_is_explicit(self):
+    def test_factory_does_not_create_redux_book_when_source_book_is_explicit(
+        self,
+    ):
+        SourceBook.objects.update(base_book=None)
         SourceBook.objects.all().delete()
         custom_book = make_source_book(
             slug='shinobi-field-manual',

@@ -3,6 +3,7 @@ from collections import defaultdict
 
 from django.db import connection, transaction
 
+from apps.core.models import SourceBook
 from apps.feats import models
 from apps.feats import prerequisite_rules_v1 as rules
 
@@ -21,16 +22,47 @@ def lock_catalog():
             cursor.execute(f'LOCK TABLE {table} IN SHARE ROW EXCLUSIVE MODE')
 
 
-def catalog():
-    lookup = {}
-    for feat in models.Feat.objects.all():
-        key = models.normalize_name(feat.name)
-        if key in lookup:
+class Catalog:
+    """Feats by book and name, resolved along each chain of base books."""
+
+    def __init__(self):
+        self.books = SourceBook.objects.in_bulk()
+        self._lineages = SourceBook.objects.lineages()
+        self._by_name = defaultdict(dict)
+
+    @classmethod
+    def load(cls):
+        catalog = cls()
+        for feat in models.Feat.objects.all():
+            catalog.add(feat)
+        return catalog
+
+    def __iter__(self):
+        for entries in self._by_name.values():
+            yield from entries.values()
+
+    def add(self, feat):
+        entries = self._by_name[models.normalize_name(feat.name)]
+        current = entries.setdefault(feat.source_book_id, feat)
+        if current is not feat:
             raise ValueError(
-                f'Ambiguous feat {key!r}: IDs {lookup[key].pk}, {feat.pk}'
+                f'Ambiguous feat {feat.name!r}: IDs {current.pk}, {feat.pk}'
             )
-        lookup[key] = feat
-    return lookup
+
+    def get(self, book_id, key):
+        return self._by_name.get(key, {}).get(book_id)
+
+    def visible_from(self, book_id):
+        """Map each reachable name to its nearest feat, starting at the book."""
+        lineage = self._lineages[book_id]
+        return {
+            key: next(entries[pk] for pk in lineage if pk in entries)
+            for key, entries in self._by_name.items()
+            if not entries.keys().isdisjoint(lineage)
+        }
+
+    def books_with(self, key):
+        return sorted(self.books[pk].name for pk in self._by_name.get(key, {}))
 
 
 def validate_prerequisite_text(text):
@@ -63,19 +95,32 @@ def _reconcile(model, existing, desired, fields, dry_run):
     return f'{model._meta.model_name}: added={len(additions)} removed={len(obsolete)}'
 
 
-def _sync(feats, lookup, links, requirements, dry_run):
+def _sync(feats, catalog, links, requirements, dry_run):
     desired_links = []
     desired_requirements = []
+    warnings = []
+    lookups = {}
     for feat in feats:
-        new_links, new_requirements = rules.derive(feat, lookup)
+        book_id = feat.source_book_id
+        if book_id not in lookups:
+            lookups[book_id] = catalog.visible_from(book_id)
+        new_links, new_requirements = rules.derive(feat, lookups[book_id])
         desired_links.extend(
             models.FeatPrerequisite(feat=feat, **row._asdict())
             for row in new_links
         )
-        desired_requirements.extend(
-            models.FeatRequirement(feat=feat, **row._asdict())
-            for row in new_requirements
-        )
+        for row in new_requirements:
+            desired_requirements.append(
+                models.FeatRequirement(feat=feat, **row._asdict())
+            )
+            key = models.normalize_name(row.raw_text.rstrip('.'))
+            books = catalog.books_with(key)
+            if books and key not in lookups[book_id]:
+                warnings.append(
+                    f'Warning: {feat.name} ({catalog.books[book_id].name}) '
+                    f'requires {row.raw_text!r}, found only in '
+                    f'{", ".join(books)}. Kept as text.'
+                )
     link_report = _reconcile(
         models.FeatPrerequisite,
         links,
@@ -90,7 +135,7 @@ def _sync(feats, lookup, links, requirements, dry_run):
         ('feat_id', *rules.Requirement._fields),
         dry_run,
     )
-    return f'{link_report}\n{requirement_report}'
+    return '\n'.join([link_report, requirement_report, *warnings])
 
 
 @transaction.atomic
@@ -100,7 +145,7 @@ def sync_feat_prerequisites(feat: models.Feat) -> None:
     current = models.Feat.objects.get(pk=feat.pk)
     _sync(
         [current],
-        catalog(),
+        Catalog.load(),
         current.feat_prerequisite_links.all(),
         current.requirements.all(),
         False,
@@ -112,12 +157,12 @@ def sync_catalog(*, preview=None):
     """A caller-supplied snapshot is only safe for read-only previews."""
     if preview is None:
         lock_catalog()
-        lookup = catalog()
+        catalog = Catalog.load()
     else:
-        lookup = preview
+        catalog = preview
     return _sync(
-        lookup.values(),
-        lookup,
+        catalog,
+        catalog,
         models.FeatPrerequisite.objects.all(),
         models.FeatRequirement.objects.all(),
         preview is not None,

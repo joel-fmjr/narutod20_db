@@ -2,6 +2,7 @@ from django.test import TestCase
 
 from apps.feats.models import Feat, FeatRequirement
 from apps.feats.services import prerequisites
+from apps.feats.tests.factories import make_feat
 
 
 class FeatPrerequisiteParserTest(TestCase):
@@ -38,8 +39,8 @@ class FeatPrerequisiteParserTest(TestCase):
         )
 
     def test_sync_creates_feat_links_and_typed_requirements(self):
-        required = Feat.objects.create(name='Power Attack')
-        feat = Feat.objects.create(
+        required = make_feat(name='Power Attack')
+        feat = make_feat(
             name='Cleave',
             prerequisite=(
                 'Str 13, Power Attack, base attack bonus +1, '
@@ -60,9 +61,9 @@ class FeatPrerequisiteParserTest(TestCase):
         )
 
     def test_sync_rebuilds_existing_rows(self):
-        old_required = Feat.objects.create(name='Power Attack')
-        new_required = Feat.objects.create(name='Combat Expertise')
-        feat = Feat.objects.create(
+        old_required = make_feat(name='Power Attack')
+        new_required = make_feat(name='Combat Expertise')
+        feat = make_feat(
             name='Improved Trip',
             prerequisite='Power Attack',
         )
@@ -78,7 +79,7 @@ class FeatPrerequisiteParserTest(TestCase):
         self.assertEqual(feat.requirements.get().name, 'Intelligence')
 
     def test_stale_instance_cannot_replace_current_requirements(self):
-        feat = Feat.objects.create(name='Other', prerequisite='Str 13')
+        feat = make_feat(name='Other', prerequisite='Str 13')
         current = Feat.objects.get(pk=feat.pk)
         current.prerequisite = 'Dex 15'
         current.save()

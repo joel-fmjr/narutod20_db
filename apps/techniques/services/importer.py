@@ -1,64 +1,30 @@
 """Validate, compare and persist a batch of techniques by book and name."""
 
 import json
-from dataclasses import dataclass
-from pathlib import Path
 
 from django.core.exceptions import ValidationError
 from django.db import DatabaseError, transaction
 
-from apps.core.services.imports import ImportReport
-from apps.techniques.models import SourceBook, Technique
+from apps.core.services import imports
+from apps.core.services.imports import ImportReport, get_books
+from apps.techniques.models import Technique
 
 from .sources import JSON_DIR, SOURCES
 
 
-@dataclass
-class BatchFile:
-    path: Path
-    book: str
-    rows: list[dict]
-
-
 def warn_extra_files(warn):
-    registered = {source.output for source in SOURCES}
-    for path in sorted(set(JSON_DIR.glob('*.json')) - registered):
-        warn(f'Ignoring unregistered file: {path}')
+    imports.warn_extra_files(SOURCES, JSON_DIR, warn)
 
 
 def read_batch(filename, all_files, book, warn):
-    if all_files:
-        if filename or book:
-            raise ValueError(
-                '--all cannot be combined with a filename or --source-book.'
-            )
-        warn_extra_files(warn)
-        files = [(s.output, s.book) for s in SOURCES]
-    else:
-        path = Path(filename or 'training.json')
-        if path.parent == Path('.') and not str(filename).startswith('./'):
-            path = JSON_DIR / path
-        registered = next(
-            (s for s in SOURCES if s.output.name == path.name), None
-        )
-        if registered:
-            if book and book != registered.book:
-                raise ValueError(f'{path.name} belongs to {registered.book}.')
-            book = registered.book
-        if not book:
-            raise ValueError(
-                f'Unregistered file {path.name} requires --source-book SLUG.'
-            )
-        files = [(path, book)]
-
-    batch = []
-    for path, slug in files:
-        try:
-            rows = json.loads(path.read_text(encoding='utf-8'))
-        except (ValueError, OSError) as exc:
-            raise ValueError(f'{path}: {exc}') from exc
-        batch.append(BatchFile(path, slug, rows))
-    return batch
+    return imports.read_batch(
+        filename if all_files else filename or 'training.json',
+        all_files,
+        book,
+        sources=SOURCES,
+        directory=JSON_DIR,
+        warn=warn,
+    )
 
 
 TEXT_FIELDS = (
@@ -178,13 +144,7 @@ def validate_batch(batch, warn, *, generated=False):
 
 @transaction.atomic
 def import_entries(entries, *, dry_run=False):
-    slugs = {slug for slug, _, _ in entries}
-    books = SourceBook.objects.in_bulk(slugs, field_name='slug')
-    missing = slugs - books.keys()
-    if missing:
-        raise ValueError(
-            f'Source book not seeded: {", ".join(sorted(missing))}'
-        )
+    books = get_books(slug for slug, _, _ in entries)
     queryset = Technique.objects.filter(
         source_book__in=books.values(),
         name__in={name for _, name, _ in entries},

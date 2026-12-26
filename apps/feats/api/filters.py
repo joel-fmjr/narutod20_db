@@ -22,7 +22,14 @@ def case_insensitive_in_query(field_name, values):
 
 
 class FeatFilter(filters.FilterSet):
-    """Filters for structured feat prerequisites."""
+    """Filters for source books and structured feat prerequisites."""
+
+    source_book = filters.CharFilter(
+        field_name='source_book__slug', lookup_expr='iexact'
+    )
+    source_book__in = CharInFilter(
+        field_name='source_book__slug', lookup_expr='in'
+    )
 
     required_feat_id = filters.NumberFilter(
         field_name='feat_prerequisite_links__required_feat_id'
@@ -71,6 +78,8 @@ class FeatFilter(filters.FilterSet):
     class Meta:
         model = Feat
         fields = [
+            'source_book',
+            'source_book__in',
             'required_feat_id',
             'required_feat_id__in',
             'required_feat_name',
@@ -87,6 +96,16 @@ class FeatFilter(filters.FilterSet):
     def filter_queryset(self, queryset):
         cleaned_data = self.form.cleaned_data
         should_distinct = False
+
+        if cleaned_data.get('source_book'):
+            queryset = queryset.filter(
+                source_book__slug__iexact=cleaned_data['source_book']
+            )
+        queryset = queryset.filter(
+            case_insensitive_in_query(
+                'source_book__slug', cleaned_data.get('source_book__in')
+            )
+        )
 
         feat_filters = {}
         feat_query = Q()
@@ -153,7 +172,9 @@ class FeatFilter(filters.FilterSet):
                 'requirements__value__lte'
             ] = requirement_value_max
         if requirement_filters or requirement_query:
-            queryset = queryset.filter(requirement_query, **requirement_filters)
+            queryset = queryset.filter(
+                requirement_query, **requirement_filters
+            )
             should_distinct = True
 
         if should_distinct:

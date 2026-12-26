@@ -6,20 +6,8 @@ from django.test import TestCase
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from apps.feats.models import Feat
 from apps.feats.services.prerequisites import sync_feat_prerequisites
-
-
-def make_feat(**kwargs) -> Feat:
-    defaults = {
-        'name': 'Test Feat',
-        'prerequisite': 'None',
-        'benefit': 'You gain a bonus.',
-        'special': '',
-        'normal': '',
-    }
-    defaults.update(kwargs)
-    return Feat.objects.create(**defaults)
+from apps.feats.tests.factories import make_feat
 
 
 class FeatListAPITest(TestCase):
@@ -225,6 +213,16 @@ class FeatFilterOptionsAPITest(TestCase):
                     {
                         'id': self.power_attack.id,
                         'name': 'Power Attack',
+                        'source_book': {
+                            'slug': 'naruto-d20-redux-v1-3',
+                            'name': 'Naruto d20 Redux v1.3',
+                        },
+                    }
+                ],
+                'all_source_books': [
+                    {
+                        'slug': 'naruto-d20-redux-v1-3',
+                        'name': 'Naruto d20 Redux v1.3',
                     }
                 ],
                 'all_requirement_types': [
@@ -289,6 +287,10 @@ class FeatDetailAPITest(TestCase):
                     'required_feat': {
                         'id': required.id,
                         'name': 'Power Attack',
+                        'source_book': {
+                            'slug': 'naruto-d20-redux-v1-3',
+                            'name': 'Naruto d20 Redux v1.3',
+                        },
                     },
                     'raw_text': 'Power Attack',
                     'order': 1,
@@ -308,7 +310,7 @@ class FeatModelTest(TestCase):
     """B3 regression: TextField fields should not be NULL in the database."""
 
     def test_blank_fields_default_to_empty_string(self):
-        feat = Feat.objects.create(name='Minimal Feat')
+        feat = make_feat(name='Minimal Feat')
         self.assertIsNotNone(feat.prerequisite)
         self.assertIsNotNone(feat.benefit)
         self.assertIsNotNone(feat.special)

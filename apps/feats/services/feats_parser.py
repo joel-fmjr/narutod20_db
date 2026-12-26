@@ -1,16 +1,24 @@
 """Parse the reviewed feat Markdown into ordered JSON-ready rows."""
 
+import re
 from pathlib import Path
 
 
 class FeatsParser:
+    PAGE = re.compile(r'<!--\s*page:\s*(\d+)\s*-->')
     FIELDS = ('Prerequisite', 'Benefit', 'Special', 'Normal')
 
     def parse(self, path: Path) -> list[dict]:
         rows = []
         seen = set()
+        page = None
         blocks = path.read_text(encoding='utf-8').split('\n## ')
         for index, block in enumerate(blocks, 1):
+            # Markers inside a block set the page of the headings after it.
+            block_page = page
+            markers = self.PAGE.findall(block)
+            if markers:
+                page = int(markers[-1])
             if index == 1 and not block.startswith('## '):
                 continue
             if index == 1:
@@ -24,7 +32,10 @@ class FeatsParser:
                     f'{path}: duplicate heading {name!r} at block {index}'
                 )
             seen.add(name.upper())
-            rows.append(self.parse_item(name, lines))
+            row = self.parse_item(name, lines)
+            if block_page is not None:
+                row['page'] = block_page
+            rows.append(row)
 
         print(f'Parsed {len(rows)} Feats from markdown')
         return rows
@@ -35,6 +46,8 @@ class FeatsParser:
         current = None
         for raw in lines[1:]:
             line = raw.strip()
+            if self.PAGE.fullmatch(line):
+                continue
             if line.startswith('##'):
                 break
             label, separator, value = line.partition(':')

@@ -181,12 +181,17 @@ python manage.py load_techniques ./custom.json --source-book community-compendiu
 
 ## Feats Pipeline
 
-Feats use one catalog across all sources. The normalized name identifies
-a feat globally and resolves its prerequisites. Adding a new Markdown file
-to the [feat catalog](apps/feats/services/sources.py) works for the same
-format with distinct names. There is no book field for feats. A batch with
-duplicate normalized names fails. A separate load of an existing name can
-update that feat, so review name conflicts before loading another book.
+Each feat is identified by its source book and normalized name, so different
+books and editions can define feats with the same name. The
+[registered sources](apps/feats/services/sources.py) assign `d20_modern` to
+**d20 Modern** and the other files to **Naruto d20 Redux v1.3**.
+
+A source book can have a base book, editable in the Admin. Prerequisites are
+looked up in the feat's own book, then along its chain of base books, and the
+nearest match wins. The seeded chain is Community Compendium, Redux v1.3,
+d20 Modern. Loading a supplement therefore never changes the links of its base
+books. A name found only outside the chain stays as text and the import report
+shows a warning.
 
 ### 1. Parse Feat Markdown to JSON
 
@@ -205,6 +210,9 @@ python manage.py update_feats --type all
 ```bash
 # Load a specific feat JSON file
 python manage.py load_feats general_feats.json
+
+# Load an unregistered file into an existing source book
+python manage.py load_feats path/to/new_feats.json --source-book community-compendium
 
 # Preview a database import, then load all nine registered files
 python manage.py load_feats --all --dry-run
@@ -228,11 +236,38 @@ version of the Admin. Preserve any manual information in the source text
 and reconcile the affected rows before retrying. Avoid running the previous
 bulk loader during this review because it replaces derived rows.
 
+Migration `feats.0007_source_book_and_page` assigns a book to the 282 known
+feats and keeps their IDs, links and requirements.
+
+It also deletes up to 45 extraction errors from December 2025: 42 empty
+headings and 3 copies with broken names. Each one is deleted only if it is
+still empty, or still equal to the correct feat, and no other feat requires
+it. Reversing the migration does not restore them. List an ID in the
+variable below to keep it.
+
+The migration stops without changing feats when it finds an unknown one or a
+link that the chain cannot reach. The message lists the IDs. Run it again
+with the missing books:
+
+```bash
+NARUTOD20_FEAT_SOURCE_BOOKS="123=d20-modern,124=naruto-d20-redux-v1-3" python manage.py migrate
+```
+
+Page is optional for Redux v1.3 and d20 Modern, whose reviewed Markdown has no
+page markers. Every other book must provide a positive integer `page` in JSON
+or a `<!-- page: N -->` marker before the heading in Markdown. Omitting a page
+keeps the stored value.
+
+The API returns `source_book` and `page` for each feat, and `source_book` for
+each required feat. Filter with `source_book` or `source_book__in` using slugs.
+`required_feat_id` selects one entry, while `required_feat_name` matches that
+name in every book.
+
 Names retain their spelling for display. Identity ignores case and collapses whitespace. Use `save()` when
 changing a name, as bulk ORM writes bypass normalization.
 
 - A full load requires all registered files and warns about ignored extras.
-  Explicit single-file imports are supported. Duplicate names within a batch
+  Explicit single-file imports are supported. Duplicate names within a book
   abort the load. Omitted feats stay in the catalog.
 - Every import resolves prerequisites against the entire resulting catalog.
   The original text drives links and typed requirements. Unclassified clauses
@@ -254,10 +289,11 @@ changing a name, as bulk ORM writes bypass normalization.
 narutod20_db/
 ├── apps/
 │   ├── core/                          # Shared utilities
-│   │   ├── models.py                  # BaseModel (created_at, updated_at)
+│   │   ├── models.py                  # BaseModel, SourceBook
+│   │   ├── serializers.py             # SourceBookSerializer
 │   │   ├── pagination.py              # StandardResultsSetPagination
 │   │   └── services/
-│   │       ├── imports.py             # Import reports and staged publication
+│   │       ├── imports.py             # Batch files, reports and staged publication
 │   │       └── pdf_extractor.py       # PDF extraction via docling
 │   │
 │   ├── techniques/                    # Techniques app
