@@ -8,6 +8,54 @@ Rank 4 (B); Learn DC: 18, 3 successes, Perform: 6 (DC 19); Time: attack actionn;
 
 You use your Chakra and your body as fuel, causing an explosion dealing 6d8 fire damage, after which you die and leave nothing but a burned corpse.
 
+<!-- page: 149 -->
+
+## BAKURETSU KAWARIMI NO JUTSU (EXPLODING BODY SUBSTITUTION TECHNIQUE)
+
+Ninjutsu
+
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: attack or instant action; Components: H, Mob, F; Range: Personal; Duration: Instant; Save: None; Cost: 2
+
+This technique functions the same as Kawarimi no Jutsu, but you can apply a charged exploding tag, greater exploding tag, trap note or sunburst tag to the substituted object, which can be set off as part of performing this technique (though the chakra Control check DC for doing so increases by 3).
+
+Material Focus - The tag to be attached.
+
+Mastery - Each step allows you to use this technique an additional time per day to avoid an attack, and increases the CR against which you can defend.
+
+Step one - Can avoid up to CR 5.
+
+Step two - Up to CR 10, but the cost increasses to 4.
+
+Step three - Up to CR 15, but the cost increasses to 6.
+
+Step five - Up to CR 20, but the cost increasses to 8.
+
+<!-- page: 149 -->
+
+## BAKUSUIHOU (EXPLODING WATER CANNONS)
+
+Ninjutsu (Suiton) [Water]
+
+Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Full-round action; Components: H, F, E; Range: Medium; Effect: 5ft wide line; Duration: Instant; Save: Reflex halves; Cost: 6
+
+You send your Chakra into a body of water, firing a jet of water extending in a line up to this technique's range (maximum 100 ft.), dealing 5d6 water damage, which ignores hardness.
+
+Empower - Spend 5 Chakra to fire an additional jet of water (maximum one jet per 5 levels total). Each jet may target a different area.
+
+Material Focus - At least 30L of water per cannon.
+
+<!-- page: 149 -->
+
+## BAKUSUISHOUHA NO JUTSU (BURSTING WATER WAVE TECHNIQUE)
+
+Ninjutsu (Suiton; Requires Issui Suberi no Jutsu (t) and Suishouha no Jutsu (t)) [Water]
+
+Rank: 12 (S); Learn DC: 28, 5 successes; Perform: 16 (DC 32); Range: Medium; Duration: Concentration + 1 round (up to 1r/level); Cost: 16
+
+This technique functions the same as Suishouha no Jutsu. You ride on the wave as it moves, and are not affected by damage caused by Raiton techniques being used on the wave. While riding the wave, you can charge any creature within the wave without penalty, and can descend as a move action.
+
+Material Focus - At least 10,000L of water nearby.
+
 <!-- page: 150 -->
 
 ## BIFUU NO JUTSU (ZEPHYR TECHNIQUE)
@@ -4609,3 +4657,51 @@ Ninjutsu (Requires Unki Tate no Jutsu (2))
 Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Attack action; Components: C, H; Range: Personal; Duration: 10m/level (D); Cost: 8
 
 You cover yourself with a protective cocoon of energy, granting 5 energy resistance to either cold, earth, electric, fire, water or wind. No more than one instance of this technique can be active at a time.
+
+<!-- page: 251 -->
+
+## KANEGAKURE NO JUTSU (METAL CONCEALMENT TECHNIQUE)
+
+Ninjutsu (Doton) [Earth]
+
+Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: One round; Components: C, S; Range: Touch; Target: One metal object weighing up to 2lbs/level; Duration: 1h/level (D); Cost: 2
+
+You sheathe the object in Chakra, making it undetectable to devices used to detect metal. This also nullifies any equipment bonuses to Spot and Search checks people may get to find the object, if they use such kind of device.
+
+## KANSOU SENTAKU NO JUTSU (DRY CLEANING TECHNIQUE)
+
+Ninjutsu (Katon; Requires Chakra Control 6 ranks) [Fire]
+
+Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: *; Components: C, H; Range: Touch; Target: *; Duration: Instant; Save: Fortitude negates (harmless); Cost: *
+
+You clean a target room, object or creature, removing any dirt, grime and bacterial contaminants from it. For objects and rooms, it will also remove any other materials a thorough mundane cleaning would clear up, which will render most evidence collection impossible. If used on a creature, there is a 20% chance its wounds are disinfected, increasing its effective level by 2 for the purpose of determining its natural healing rate and removing its scent for 2 rounds. Using this technique on worn objects or very thin materials may damage or destroy them (GM's discretion).
+
+This technique requires one round if used on a creature or object, or 1 minute if used on a room. Its Cost is 3, 6 or 12 Chakra when targeting a creature, object or room (respectively). A targeted creature or object can weigh no more than 25 lbs per level, and a targeted room can be no more than 10 square feet per level.
+
+## KYOUSOKU NO JUTSU (SPEED BURST TECHNIQUE)
+
+Ninjutsu
+
+Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, S; Range: Touch; Target: One Large or smaller vehicle; Duration: 1m/level (D); Cost: 4
+
+You increase the speed of the vehicle by 2 squares per level, and its chase speed by 1 square per 5 levels. Its maneuver bonus is reduced by 2, but its initiative bonus increases by 2.
+
+## SHINJUN DENKOU NO JUTSU (INFILTRATION CURRENT TECHNIQUE)
+
+Ninjutsu (Raiton) [Electric]
+
+Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: One round; Components: C, S; Range: Personal; Area: 5ft Emanation; Duration: Concentration (up to 1r/level); Cost: 8
+
+Creatures and objects within the area become nearly undetectable to devices of all kinds, though this effect only extends to video and audio. Any video recordings are reduced to a faint outline, and any sound is reduced to a low, almost imperceptible crackling noise.
+
+As a result, affected creatures and objects are invisible to creatures relying on electronic devices to see (such as robotic creatures), but also makes it impossible to speak through devices (such as phones or radios) and makes various sensors ignore you (such as automated sliding doors, stoplight sensors at an intersection, etc).
+
+Any offensive action taken by any creature within the area will end the technique immediately, and it will end if any creature in the area is attacked.
+
+## TOUKA KANSEI NO JUTSU (BLACKOUT TECHNIQUE)
+
+Ninjutsu (Raiton) [Electric]
+
+Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: C, S; Range: Medium; Effect: Ray; Target: One electronic device (up to 5 lbs/level); Duration: *; Save: Will negates (object); Cost: 4
+
+You fire a beam of static electricity, which renders the target device nonfunctional for 1d4 rounds, plus one per two levels (up to 1d4+5 rounds). The same object can only be affected once per hour.
