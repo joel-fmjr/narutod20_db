@@ -59,6 +59,9 @@ class SourceBookMigrationTest(TransactionTestCase):
                 # Its lost heading was restored after this migration.
                 if row['name'] == 'BATTLE-READY (SHARINGAN) [META-CHAKRA]':
                     continue
+                # Pages came with this migration, so these feats are newer.
+                if 'page' in row:
+                    continue
                 expected[self.create(row['name']).pk] = slug
         feats = dict(self.feats.values_list('normalized_name', 'pk'))
         link = self.links.create(

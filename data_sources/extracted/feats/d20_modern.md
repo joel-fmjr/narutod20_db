@@ -939,3 +939,45 @@ Prerequisite: Dexterity 13, Tumble 4 ranks.
 Benefit: You take no penalty on attack rolls in low-gravity or zero-gravity environments. In addition, you do not suffer the debilitating effects of space sickness.
 
 Normal: Without this feat, you take a -4 penalty on attack rolls while operating in zero-gravity environments, or a -2 penalty on attack rolls while operating in low-gravity environments. In addition, you are subject to the effects of Space Adaptation Syndrome, also known as space sickness.
+
+<!-- page: 53 -->
+
+## COMBAT EXPERTISE
+
+Prerequisite: Intelligence 13.
+
+Benefit: When the character uses the attack action or the full attack action in melee, the character can take a penalty of up to -5 on his or her attack roll and add the same number (up to +5) to the character's Defense. This number may not exceed the character's base attack bonus. The changes to attack rolls and Defense last until the character's next action. The bonus to the character's Defense is a dodge bonus (and as such it stacks with other dodge bonuses the character may have).
+
+Normal: A character without the Combat Expertise feat can fight defensively while using the attack or full attack action to take a -4 penalty on attacks and gain a +2 dodge bonus to Defense.
+
+<!-- page: 56 -->
+
+## MOBILITY
+
+Prerequisite: Dexterity 13, Dodge.
+
+Benefit: The character gets a +4 dodge bonus to Defense against attacks of opportunity provoked when the character moves out of a threatened square.
+
+Special: A condition that makes a character lose his or her Dexterity bonus to Defense also makes the character lose dodge bonuses. Also, dodge bonuses stack with each other, unlike most other types of bonuses.
+
+## POINT BLANK SHOT
+
+Benefit: The character gets a +1 bonus on attack and damage rolls with ranged weapons against opponents within 30 feet.
+
+## POWER ATTACK
+
+Prerequisite: Strength 13.
+
+Benefit: On the character's action, before making attack rolls for a round, the character may choose to subtract a number from all melee attack rolls and add the same number to all melee damage rolls. This number may not exceed the character's base attack bonus. The penalty on attacks and bonus on damage applies until the character's next action.
+
+<!-- page: 57 -->
+
+## SUNDER
+
+Prerequisite: Strength 13, Power Attack.
+
+Benefit: When the character strikes an object held or carried by an opponent, such as a weapon, the character does not provoke an attack of opportunity.
+
+The character gains a +4 bonus on any attack roll made to attack an object held or carried by another character. The character deals double normal damage to objects, whether they are held or carried or not.
+
+Normal: A character without this feat incurs an attack of opportunity when he or she strikes at an object held or carried by another character.
