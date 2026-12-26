@@ -1,3 +1,5 @@
+<!-- page: 53 -->
+
 ## ADEPT PUPPETEER
 
 Prerequisite: Ninjutsu 12 ranks, Int 15, Advanced Puppetry class ability.
@@ -30,6 +32,8 @@ Prerequisite: Efficient Technique, Chakra Control 12 ranks.
 
 Benefit: When applied to a non-Taijutsu technique, the cost of the technique is completely concealed and the cost is reduced by 1 point of Chakra for every 4 ranks it has (minimum 1). The Perform Requirements increase by 6
 
+<!-- page: 54 -->
+
 ## CRITICAL STARE
 
 Prerequisite: Any 2 meta-Chakra Specializations (class ability), Spot 6 ranks.
@@ -55,6 +59,8 @@ Benefit: You gain one extra secondary elemental affinity, allowing use of anothe
 Prerequisite: Any 1 meta-Chakra feat, Ninjutsu 12 ranks.
 
 Benefit: When applied to an elemental ninjutsu technique with a cone, line, emanation or burst area of effect, you add the Shapeable (S) component to it. The Perform Requirements increase by 2, and the Chakra Cost increases by 1 for every 2 Ranks of the technique (rounded up).
+
+<!-- page: 55 -->
 
 ## EMPOWER SUMMONING
 
@@ -131,6 +137,8 @@ Prerequisite: Empower Technique, Chakra Pool 60, Chakra Control 15 ranks.
 Benefit: When applied to a Fuinjutsu, Genjutsu or Ninjutsu technique, all random, numerical variables are counted as though you rolled the highest amount possible. Saving throws, weapon damage and opposed rolls are not affected. The Perform Requirements increase by 3, and the Chakra Cost increases by 3, plus 1 for every Rank of the technique.
 
 Special: A technique enhanced in this way cannot be enhanced by other meta-Chakra feats.
+
+<!-- page: 56 -->
 
 ## ONE-HANDED SEALS
 

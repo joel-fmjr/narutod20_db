@@ -1,5 +1,7 @@
 <!-- Cross-reference after MARK OF THE RED KING: SUCCESSOR OF THE MURYOU SAIKYOU RYU — See the same feat under the Satori bloodline, above (p335). -->
 
+<!-- page: 312 -->
+
 ## ALL-SEEING EYE
 
 Prerequisite: Advanced Bloodline (Byakugan), Byakugan Sight, Byakugan +3, Keen Sight +4.
@@ -18,11 +20,15 @@ Prerequisite: Advanced Bloodline (Byakugan), Wis 13, Spot 6 ranks, Byakugan +2, 
 
 Benefit: While your Byakugan is active, you can only be flanked by creatures of your level of higher. When using Telescopic Eye, you can look in any direction without needing to move your head or body. Finally, you cannot be denied your Dexterity bonus to Defense while your Byakugan is active (including while using Telescopic Sight), unless you are flat-footed, immobilized, or a technique or ability specifically denies you your Dexterity to Defense.
 
+<!-- page: 313 -->
+
 ## FARSEEING EYE
 
 Prerequisite: Advanced Bloodline (Byakugan), Byakugan +2, Keen Sight +2, Telescopic Eye.
 
 Benefit: While your Byakugan is active, you ignore distance penalties to Spot checks for the first 50 feet. While using Telescopic Eye, you ignore Spot penalties for an additional 100 feet, and distance penalties become -1 for every 50 feet beyond that instead of their usual value.
+
+<!-- page: 316 -->
 
 ## BATTLE-READY (DOUKAGAN) [META-CHAKRA]
 
@@ -36,11 +42,15 @@ Prerequisite: Advanced Bloodline (Doukagan), Osmosis.
 
 Benefit: Up to twice per day, you can spend a metachakra charge instead of an action point to use Osmosis.
 
+<!-- page: 318 -->
+
 ## WEBSPINNER
 
 Prerequisite: Advanced Bloodline (Gumoshin), Gumokeitou.
 
 Benefit: You can spend 2 Chakra as a free action to create 2 additional kumonosu, up to three times per day. You cannot exceed your maximum number of kumonosu this way. Your kumonosu recharge rate is now 4 per hour.
+
+<!-- page: 323 -->
 
 ## BATTLE-READY (KEIRIGAN) [META-CHAKRA]
 
@@ -56,6 +66,8 @@ Benefit: You can spend a meta-chakra charge to empower an attack made with the E
 
 This feat can be used twice per day. Critical threat range and Save DC increases do not stack with similar bonuses provided by other sources.
 
+<!-- page: 325 -->
+
 ## TIMELESS BODY [EPIC FEAT]
 
 Prerequisite: Kyuushou Kousei, Wis 17
@@ -63,6 +75,8 @@ Prerequisite: Kyuushou Kousei, Wis 17
 Benefit: Your lifespan increases by 10d6 years.
 
 Special: Can be selected multiple times.
+
+<!-- page: 327 -->
 
 ## BATTLE-READY (SHARINGAN) [META-CHAKRA]
 
@@ -107,6 +121,8 @@ Mangekyou Sharingan Blindness: Relying too much on the power of the Mangekyou Sh
 | 9           | -4       | -6        | -16    | -4       | Exhausted for 4h after encounters             |
 | 10 or more  | -4       | -7        | -18    | -4       | Blinded and Exhausted for 8h after encounters |
 
+<!-- page: 328 -->
+
 ## NINJA'S MIMICRY
 
 Prerequisite: Advanced Bloodline (Sharingan), Sharingan +2.
@@ -125,6 +141,8 @@ Prerequisite: Advanced Bloodline (Sharingan), Sharingan +4, Genjutsu, Ninjutsu a
 
 Benefit: You can partially activate your Sharingan, reducing its cost to 1 Chakra per 10 minutes. While partially active, you only benefit from half the normal Sharingan bonuses (rounded down, maximum +3), and do not benefit from Offensive Foresight, Glare or High Speed Sight. You can still use techniques requiring an active Sharingan, use Ninja's Mimicry, concentrate to See Chakra and activate the  Mangekyou Sharingan (which increases the Sharingan bonus by +1, up to +4 maximum in this state).
 
+<!-- page: 333 -->
+
 ## BLACK DEATH
 
 Prerequisite: Symbiote, Hivemind, Greater Hivemind.
@@ -142,6 +160,8 @@ Benefit: The maximum amount of swarms you can carry and/or control increases by 
 Prerequisite: Symbiote.
 
 Benefit: Your swarms gain 1 hp per Hit Die, and the DC of their distractions increases by 2.
+
+<!-- page: 334 -->
 
 ## EMERGENCE
 
@@ -163,6 +183,8 @@ Benefit: In addition to your insect swarms, your body produces 1 Hive Mother per
 
 A Hive Mother can merge with an insect swarm that does not yet have one, increasing the swarm's Constitution score by 2. If the swarm is destroyed, so is the Hive Mother merged with it. See the Friends and Foes chapter (p370) for more details on a Hive Mother.
 
+<!-- page: 335 -->
+
 ## HEART OF THE BLADE [META-CHAKRA]
 
 Prerequisite: Wis 15, Blade Affinity +1, DR 1/Bludgeoning or Piercing, Satori (20 feet).
@@ -174,6 +196,8 @@ Benefit: You can spend a meta-chakra charge as a free action to increase the Def
 Prerequisite: Any meta-chakra feat, Chakra Pool 30+, Base Attack Bonus +3.
 
 Benefit: You can perform the Muryou Saikyou Ryu Ninjutsu techniques as an attack action, instead of as a full-round action.
+
+<!-- page: 336 -->
 
 ## TRUE RED EYES
 
@@ -189,11 +213,15 @@ Benefit: As a swift action up to twice a day, you can spend a meta-chakra charge
 
 Lasts 2 rounds.
 
+<!-- page: 343 -->
+
 ## CURSED TOUGHNESS
 
 Prerequisite: Toughness, Cursed Strike 2/day class ability.
 
 Benefit: At the end of each day, your CSP decreases by 3.
+
+<!-- page: 344 -->
 
 ## TRUE ORIGIN
 
@@ -204,6 +232,8 @@ Benefit: You were born with the Cursed Seal template, and have the Cursed Seal L
 While your Cursed Seal is active, you are overcome with a frenzy lasting (6 + your Con modifier) rounds, during which you must attack those you perceive as foes to the best of your ability, without regard for your own safety. If you run out of enemies, you can make a Will save (DC 25) or a Control Cursed Seal check (DC 20, willing bearer only) each round to end the frenzy. If unsuccessful, you start attacking the nearest creature. A partial manifestation does not induce this frenzy.
 
 Special: Your Level Adjustment increases by 1.
+
+<!-- page: 350 -->
 
 ## ANIMAL BOND
 

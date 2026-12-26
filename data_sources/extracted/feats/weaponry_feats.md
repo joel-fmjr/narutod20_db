@@ -1,8 +1,12 @@
+<!-- page: 48 -->
+
 ## ADVANCED TWO-WEAPON DEFENSE
 
 Prerequisite: Improved Two-Weapon Defense, Two-Weapon Defense, Two-Weapon Fighting.
 
 Benefit: As Two-Weapon Defense, but the bonus increases to +3, or +6 when fighting defensively or using the total defense action.
+
+<!-- page: 49 -->
 
 ## IMPROVED POWER ATTACK
 
@@ -45,6 +49,8 @@ Benefit: You can wield one-handed and two-handed weapons one size larger than yo
 ## NIN WEAPONS PROFICIENCY
 
 Benefit: You gain proficiency in all weapons from the Nin Weapons group.
+
+<!-- page: 50 -->
 
 ## OVERSIZED TWO-WEAPON FIGHTING
 
