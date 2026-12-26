@@ -92,7 +92,7 @@ python manage.py extract_pdf --type fuinjutsu --output data_sources/pdf/fuinjuts
 python manage.py extract_pdf --pages 104-105 --output custom.md
 ```
 
-**Available types**: `chakra_control`, `fuinjutsu`, `genjutsu`, `ninjutsu`, `taijutsu`, `training`, `special_styles_and_schools`, `hijutsu_kinjutsu`, `lost_hijutsu_kinjutsu`, `people_org_hijutsu_kinjutsu`, `clone_techniques`, `clan_techniques`, `general_feats`, `first_level_feats`, `weaponry_feats`, `technique_feats`, `meta_chakra_feats`, `class_based_feats`, `item_creation_feats`, `clan_feats`
+**Available types**: `chakra_control`, `fuinjutsu`, `genjutsu`, `ninjutsu`, `taijutsu`, `training`, `special_styles_and_schools`, `hijutsu_kinjutsu`, `lost_hijutsu_kinjutsu`, `people_org_hijutsu_kinjutsu`, `clone_techniques`, `clan_techniques`, `relic_techniques`, `epic_techniques`, `general_feats`, `first_level_feats`, `weaponry_feats`, `technique_feats`, `meta_chakra_feats`, `class_based_feats`, `item_creation_feats`, `clan_feats`
 
 ### 2. Parse Markdown to JSON
 

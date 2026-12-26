@@ -59,6 +59,8 @@ SOURCES = (
         'clone_techniques', TechniqueParser('Ninjutsu'), (307, 310)
     ),
     TechniqueSource('clan_techniques', HijutsuKinjutsuParser(), (313, 352)),
+    TechniqueSource('relic_techniques', HijutsuKinjutsuParser(), (424, 426)),
+    TechniqueSource('epic_techniques', HijutsuKinjutsuParser(), (442, 447)),
     TechniqueSource(
         'community_compendium',
         CommunityCompendiumParser(),

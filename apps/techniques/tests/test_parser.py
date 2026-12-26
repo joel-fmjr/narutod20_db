@@ -333,3 +333,16 @@ class TechniqueParserTest(SimpleTestCase):
         )
         self.assertEqual(unclosed['duration'], 'Concentration (1 round')
         self.assertEqual(unclosed['save'], 'None (*)')
+
+    def test_relic_techniques_require_their_item(self):
+        source = self.write_source(
+            'relic_techniques',
+            '<!-- page: 425 -->\n## GETSUGA (MOON)\n'
+            'Chakra Control (Body; Requires Zangetsu)\n'
+            'Rank: 8 (A); Learn DC: 23, 4 successes; Cost: 8\nText.\n',
+        )
+        (row,) = source.parser.parse(source.markdown)
+        self.assertEqual(
+            (row['type'], row['subtype'], row['requires']),
+            ('Chakra Control', 'Body', 'Zangetsu'),
+        )
