@@ -195,8 +195,17 @@ python manage.py update_feats --type all --load
 
 Run migration `feats.0006_normalized_name` before loading. It reports IDs
 for blank or conflicting names and stops before applying the unique constraint.
-Resolve these conflicts before retrying. Names retain their spelling for
-display. Identity ignores case and collapses whitespace. Use `save()` when
+It also checks whether any stored links or requirements would be lost when
+rebuilding from the original text, including repeated rows and manual changes.
+Missing derived rows are safe to recreate. A clause over 255 characters or a
+parsed number outside the supported integer range also stops the migration.
+
+If the migration stops, review the reported feat IDs using the previous
+version of the Admin. Preserve any manual information in the source text
+and reconcile the affected rows before retrying. Avoid running the previous
+bulk loader during this review because it replaces derived rows.
+
+Names retain their spelling for display. Identity ignores case and collapses whitespace. Use `save()` when
 changing a name, as bulk ORM writes bypass normalization.
 
 - A full load requires all registered files and warns about ignored extras.
@@ -205,6 +214,10 @@ changing a name, as bulk ORM writes bypass normalization.
 - Every import resolves prerequisites against the entire resulting catalog.
   The original text drives links and typed requirements. Unclassified clauses
   remain free text. Admin edits also refresh the read-only derived rows.
+- PostgreSQL serializes catalog writes, including Admin changes, with a
+  transaction-scoped table lock. Ordinary reads remain available. Save a feat
+  before calling `sync_feat_prerequisites(feat)`. The function now rereads
+  persisted data and no longer accepts a cached lookup.
 - The report counts new, updated and unchanged input feats and lists changes
   to links and requirements across the catalog. Unchanged rows keep their IDs
   and timestamps. Dry runs write neither files nor database records.

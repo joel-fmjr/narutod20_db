@@ -8,7 +8,7 @@ from django.db import transaction
 from apps.core.services.imports import ImportReport
 from apps.feats.models import Feat, normalize_name
 
-from .prerequisites import catalog, sync_catalog
+from .prerequisites import catalog, lock_catalog, sync_catalog
 from .sources import JSON_DIR, SOURCES, warn_extra_files
 
 
@@ -75,6 +75,8 @@ def validate_batch(batch):
 
 @transaction.atomic
 def import_entries(entries, *, dry_run=False):
+    if not dry_run:
+        lock_catalog()
     lookup = catalog()
     report = ImportReport()
     for key, fields in entries.items():
@@ -91,5 +93,5 @@ def import_entries(entries, *, dry_run=False):
             continue
         if not dry_run:
             feat.save()
-    changes = sync_catalog(lookup, dry_run=dry_run)
+    changes = sync_catalog(preview=lookup if dry_run else None)
     return f'{report}\n{changes}'

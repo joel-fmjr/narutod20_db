@@ -3,14 +3,14 @@ from django.contrib import admin
 from django.db import transaction
 
 from .models import Feat, FeatPrerequisite, FeatRequirement, normalize_name
-from .services.prerequisites import sync_catalog, validate_prerequisite_text
+from .services import prerequisites
 
 
 class FeatForm(forms.ModelForm):
     def clean_prerequisite(self):
         text = self.cleaned_data['prerequisite']
         try:
-            validate_prerequisite_text(text)
+            prerequisites.validate_prerequisite_text(text)
         except ValueError as exc:
             raise forms.ValidationError(str(exc)) from exc
         return text
@@ -57,17 +57,31 @@ class FeatAdmin(admin.ModelAdmin):
     search_fields = ('name', 'benefit')
     inlines = (FeatPrerequisiteInline, FeatRequirementInline)
 
+    def changeform_view(
+        self, request, object_id=None, form_url='', extra_context=None
+    ):
+        # Wait before Django reads the object and validates the normalized name.
+        view = super().changeform_view
+        if request.method != 'POST':
+            return view(request, object_id, form_url, extra_context)
+        with transaction.atomic():
+            prerequisites.lock_catalog()
+            return view(request, object_id, form_url, extra_context)
+
     @transaction.atomic
     def save_model(self, request, obj, form, change):
+        prerequisites.lock_catalog()
         super().save_model(request, obj, form, change)
-        sync_catalog()
+        prerequisites.sync_catalog()
 
     @transaction.atomic
     def delete_model(self, request, obj):
+        prerequisites.lock_catalog()
         super().delete_model(request, obj)
-        sync_catalog()
+        prerequisites.sync_catalog()
 
     @transaction.atomic
     def delete_queryset(self, request, queryset):
+        prerequisites.lock_catalog()
         super().delete_queryset(request, queryset)
-        sync_catalog()
+        prerequisites.sync_catalog()

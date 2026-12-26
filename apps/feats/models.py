@@ -1,10 +1,9 @@
 from django.db import models
 
 from apps.core.models import BaseModel
+from apps.feats import prerequisite_rules_v1 as rules
 
-
-def normalize_name(value: str) -> str:
-    return ' '.join(value.split()).casefold()
+normalize_name = rules.normalize_name
 
 
 class Feat(BaseModel):
@@ -77,18 +76,7 @@ class FeatPrerequisite(BaseModel):
 
 
 class FeatRequirement(BaseModel):
-    class RequirementType(models.TextChoices):
-        SKILL_RANK = 'skill_rank', 'Skill rank'
-        ABILITY_SCORE = 'ability_score', 'Ability score'
-        BASE_ATTACK_BONUS = 'base_attack_bonus', 'Base attack bonus'
-        CHAKRA_POOL = 'chakra_pool', 'Chakra pool'
-        CLASS_ABILITY = 'class_ability', 'Class ability'
-        CLASS_LEVEL = 'class_level', 'Class level'
-        CHARACTER_LEVEL = 'character_level', 'Character level'
-        BLOODLINE = 'bloodline', 'Bloodline'
-        TECHNIQUE = 'technique', 'Technique'
-        FEAT_GROUP = 'feat_group', 'Feat group'
-        FREE_TEXT = 'free_text', 'Free text'
+    RequirementType = rules.RequirementType
 
     feat = models.ForeignKey(
         Feat,

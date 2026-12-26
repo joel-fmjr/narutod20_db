@@ -246,9 +246,10 @@ class FeatImportTest(TestCase):
         from apps.feats.services import sync_feat_prerequisites
 
         self.command('load_feats', '--all')
-        before = snapshot()
         feat = Feat.objects.get(name='Cleave')
         feat.prerequisite = 'Dex 15'
+        feat.save()
+        before = snapshot()
         with patch.object(
             FeatRequirement.objects,
             'bulk_create',
