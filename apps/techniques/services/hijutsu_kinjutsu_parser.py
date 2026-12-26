@@ -29,28 +29,14 @@ class HijutsuKinjutsuParser(BaseTechniqueParser):
         """
         techniques = {}
 
-        with open(md_file_path, 'r', encoding='utf-8') as f:
-            content = f.read()
-
-        # Split by technique headers
-        technique_blocks = re.split(r'\n## ', content)
-
-        for idx, block in enumerate(technique_blocks):
-            if idx == 0 and block.startswith('## '):
-                block = block[3:]
-            elif idx == 0:
-                continue
-
-            lines = [line.rstrip() for line in block.split('\n')]
-            if not lines or not lines[0].strip():
-                continue
-
+        for lines, page in self._technique_blocks(md_file_path):
             # Parse technique name
             full_name, japanese_name, english_name = self.parse_technique_name(
                 lines[0]
             )
             technique_data = {
                 'name': full_name,
+                'page': page,
                 'japanese_name': japanese_name,
                 'english_name': english_name,
             }

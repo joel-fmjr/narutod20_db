@@ -11,7 +11,6 @@ from apps.core.services import BaseTechniqueParser
 class CommunityCompendiumParser(BaseTechniqueParser):
     """Parser for Community Compendium techniques."""
 
-    PAGE_MARKER_RE = re.compile(r'^<!--\s*page:\s*(\d+)\s*-->$')
     TYPE_PREFIXES = (
         'Chakra Control',
         'Fuinjutsu',
@@ -33,33 +32,8 @@ class CommunityCompendiumParser(BaseTechniqueParser):
         """
         techniques = {}
 
-        with open(md_file_path, 'r', encoding='utf-8') as f:
-            lines = [line.rstrip() for line in f]
-
-        current_page = None
-        current_block = []
-        current_block_page = None
-
-        for line in lines:
-            marker = self.PAGE_MARKER_RE.match(line.strip())
-            if marker:
-                current_page = int(marker.group(1))
-                continue
-
-            if line.startswith('## '):
-                if current_block:
-                    self._parse_block(
-                        current_block, current_block_page, techniques
-                    )
-                current_block = [line[3:].strip()]
-                current_block_page = current_page
-                continue
-
-            if current_block:
-                current_block.append(line)
-
-        if current_block:
-            self._parse_block(current_block, current_block_page, techniques)
+        for lines, page in self._technique_blocks(md_file_path):
+            self._parse_block(lines, page, techniques)
 
         print(
             'Parsed '
@@ -106,7 +80,7 @@ class CommunityCompendiumParser(BaseTechniqueParser):
         # can find the Rank: token.
         rank_pos = re.search(r'\s+Rank[: ]', type_line)
         if rank_pos:
-            stats_inline = type_line[rank_pos.start():].strip()
+            stats_inline = type_line[rank_pos.start() :].strip()
             type_line = type_line[: rank_pos.start()]
             lines = list(lines)
             lines.insert(type_line_idx + 1, stats_inline)
@@ -130,7 +104,9 @@ class CommunityCompendiumParser(BaseTechniqueParser):
     def _is_type_line(self, line: str) -> bool:
         """Return True when the line starts with a supported technique type."""
         normalized = re.sub(r'  +', ' ', line)
-        return any(normalized.startswith(prefix) for prefix in self.TYPE_PREFIXES)
+        return any(
+            normalized.startswith(prefix) for prefix in self.TYPE_PREFIXES
+        )
 
     def _parse_type_line(self, type_line: str, technique_data: Dict):
         """Parse dynamic type, subtype, and requires from the type line."""
@@ -156,19 +132,25 @@ class CommunityCompendiumParser(BaseTechniqueParser):
 
         if parts[0].startswith('Requires'):
             technique_data['subtype'] = ''
-            technique_data['requires'] = parts[0].replace('Requires', '').strip()
+            technique_data['requires'] = (
+                parts[0].replace('Requires', '').strip()
+            )
         else:
             technique_data['subtype'] = parts[0]
             for part in parts[1:]:
                 if part.startswith('Requires'):
-                    technique_data['requires'] = part.replace('Requires', '').strip()
+                    technique_data['requires'] = part.replace(
+                        'Requires', ''
+                    ).strip()
 
         # Additional groups are always requirements (explicit or implicit)
         for group in groups[1:]:
             group = group.strip()
             req = group.removeprefix('Requires').strip()
             existing = technique_data.get('requires', '')
-            technique_data['requires'] = f'{existing}; {req}'.strip('; ') if existing else req
+            technique_data['requires'] = (
+                f'{existing}; {req}'.strip('; ') if existing else req
+            )
 
     def _extract_paren_groups(self, text: str) -> list[str]:
         """Return contents of each top-level parenthetical group in text."""
@@ -191,5 +173,4 @@ class CommunityCompendiumParser(BaseTechniqueParser):
         """Create JSON-ready technique data with dynamic type and page."""
         technique = super()._create_technique_dict(md_data)
         technique['type'] = md_data.get('type', technique['type'])
-        technique['page'] = md_data.get('page')
         return technique

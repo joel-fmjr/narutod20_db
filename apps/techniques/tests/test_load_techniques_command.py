@@ -1,5 +1,6 @@
 import json
 import tempfile
+from io import StringIO
 from pathlib import Path
 
 from django.core.management import call_command
@@ -18,8 +19,8 @@ class LoadTechniquesCommandTest(TestCase):
             name='Naruto d20 Redux v1.3',
         )
         self.compendium = make_source_book(
-            slug='community-compendium-2022',
-            name='Community Compendium 2022',
+            slug='community-compendium',
+            name='Community Compendium',
         )
 
     def _write_json_fixture(self, filename, payload):
@@ -46,13 +47,13 @@ class LoadTechniquesCommandTest(TestCase):
 
         technique = Technique.objects.get(
             name='Rasengan',
-            source_book__slug='community-compendium-2022',
+            source_book__slug='community-compendium',
         )
 
         self.assertEqual(Technique.objects.count(), 1)
         self.assertEqual(
             technique.source_book.slug,
-            'community-compendium-2022',
+            'community-compendium',
         )
         self.assertEqual(
             technique.description,
@@ -96,6 +97,21 @@ class LoadTechniquesCommandTest(TestCase):
         )
         self.assertEqual(compendium_rasengan.page, 327)
 
+    def test_legacy_json_preserves_existing_page_and_warns(self):
+        technique = make_technique(name='Rasengan', page=170)
+        for fields in ({}, {'page': None}, {'page': ''}, {'page': 0}):
+            with self.subTest(fields=fields):
+                stderr = StringIO()
+                fixture = self._write_json_fixture(
+                    'ninjutsu.json',
+                    [dict(name='Rasengan', description='Updated', **fields)],
+                )
+                call_command('load_techniques', str(fixture), stderr=stderr)
+                technique.refresh_from_db()
+                self.assertEqual(technique.page, 170)
+                self.assertEqual(technique.description, 'Updated')
+                self.assertIn('Rasengan', stderr.getvalue())
+
     def test_resolve_source_book_defaults_unmapped_filename_to_redux(self):
         source_book = Command().resolve_source_book('/tmp/ninjutsu.json')
 
@@ -115,8 +131,8 @@ class TechniqueQuerySetSourceBookTest(TestCase):
             name='Naruto d20 Redux v1.3',
         )
         compendium = make_source_book(
-            slug='community-compendium-2022',
-            name='Community Compendium 2022',
+            slug='community-compendium',
+            name='Community Compendium',
         )
 
         make_technique(name='Rasengan', source_book=redux)
@@ -125,5 +141,5 @@ class TechniqueQuerySetSourceBookTest(TestCase):
 
         self.assertEqual(
             list(Technique.objects.all_source_books()),
-            ['Community Compendium 2022', 'Naruto d20 Redux v1.3'],
+            ['Community Compendium', 'Naruto d20 Redux v1.3'],
         )

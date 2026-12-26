@@ -72,7 +72,12 @@ python manage.py runserver
 
 The project uses a three-stage data pipeline to extract, parse, and load technique data:
 
-### 1. Extract from PDF
+### 1. Extract from PDF (optional)
+
+Keep local copies in the Git-ignored directory `data_sources/pdf/` as
+`narutod20_redux.pdf` and `community_compendium.pdf`. Tests and JSON generation
+read the tracked Markdown and require neither PDF. Use a separate output path
+for raw extraction to avoid overwriting reviewed text and page markers.
 
 Extract technique sections from the NarutoD20 Redux PDF to markdown. The PDF path defaults to `data_sources/pdf/narutod20_redux.pdf` and can be overridden with the `NARUTOD20_PDF_PATH` environment variable:
 
@@ -81,10 +86,7 @@ Extract technique sections from the NarutoD20 Redux PDF to markdown. The PDF pat
 export NARUTOD20_PDF_PATH=/path/to/narutod20_redux.pdf
 
 # Extract specific technique type
-python manage.py extract_pdf --type fuinjutsu
-
-# Extract all technique types
-python manage.py extract_pdf --all
+python manage.py extract_pdf --type fuinjutsu --output data_sources/pdf/fuinjutsu.md
 
 # Extract custom page range
 python manage.py extract_pdf --pages 104-105 --output custom.md
@@ -94,7 +96,14 @@ python manage.py extract_pdf --pages 104-105 --output custom.md
 
 ### 2. Parse Markdown to JSON
 
-Parse extracted markdown and convert to structured JSON:
+Use `<!-- page: 149 -->` to mark a page in either book. The latest marker
+before a technique heading determines its page, even when its description
+continues on another page or references another technique. Generation stops
+before writing JSON if a technique has no valid page. Loading legacy JSON
+without a valid page warns and preserves any existing database page.
+
+The `people_org_hijutsu_kinjutsu` command option reads and writes the
+`clan_org_hijutsu_kinjutsu` files.
 
 ```bash
 # Process specific technique type
@@ -124,11 +133,9 @@ python manage.py load_techniques --all
 
 ### Complete Workflow
 
-Update all techniques from PDF to database in one command:
+Regenerate all techniques from reviewed Markdown and load them:
 
 ```bash
-# Extract all -> Parse all -> Load all
-python manage.py extract_pdf --all
 python manage.py update_techniques --type all --load
 ```
 

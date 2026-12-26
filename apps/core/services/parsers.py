@@ -21,6 +21,29 @@ class BaseTechniqueParser(SimpleDataParser):
         super().__init__(technique_type)
         self.technique_type = technique_type
 
+    def _technique_blocks(self, md_file_path: str):
+        """Capture the page at each heading, even when its text spans pages."""
+        current_page = None
+        entry_page = None
+        lines = []
+        with open(md_file_path, encoding='utf-8') as source:
+            for raw in source:
+                line = raw.rstrip()
+                marker = re.fullmatch(
+                    r'<!--\s*page:\s*(\d+)\s*-->', line.strip()
+                )
+                if marker:
+                    current_page = int(marker[1])
+                elif line.startswith('## '):
+                    if lines:
+                        yield lines, entry_page
+                    lines = [line[3:].strip()]
+                    entry_page = current_page
+                elif lines:
+                    lines.append(line)
+        if lines:
+            yield lines, entry_page
+
     def parse_from_markdown(self, md_file_path: str) -> Dict[str, Dict]:
         """
         Parse techniques from markdown file.
@@ -33,24 +56,7 @@ class BaseTechniqueParser(SimpleDataParser):
         """
         techniques = {}
 
-        with open(md_file_path, 'r', encoding='utf-8') as f:
-            content = f.read()
-
-        # Split by technique headers (## TECHNIQUE NAME)
-        technique_blocks = re.split(r'\n## ', content)
-
-        for idx, block in enumerate(technique_blocks):
-            # For first block, remove leading "## " if present
-            if idx == 0 and block.startswith('## '):
-                block = block[3:]
-            elif idx == 0:
-                # First block before any ## headers, skip it
-                continue
-
-            lines = [line.rstrip() for line in block.split('\n')]
-            if not lines or not lines[0].strip():
-                continue
-
+        for lines, page in self._technique_blocks(md_file_path):
             # Parse technique name to extract Japanese and English names
             full_name, japanese_name, english_name = self.parse_technique_name(
                 lines[0]
@@ -59,6 +65,7 @@ class BaseTechniqueParser(SimpleDataParser):
             # Initialize technique data
             technique_data = {
                 'name': full_name,
+                'page': page,
                 'japanese_name': japanese_name,
                 'english_name': english_name,
             }
@@ -178,7 +185,9 @@ class BaseTechniqueParser(SimpleDataParser):
                             'Requires', ''
                         ).strip()
 
-    def _extract_special_sections(self, lines: List[str], technique_data: Dict):
+    def _extract_special_sections(
+        self, lines: List[str], technique_data: Dict
+    ):
         """
         Extract all special sections from technique lines.
 
@@ -335,6 +344,7 @@ class BaseTechniqueParser(SimpleDataParser):
             'scribe': md_data.get('scribe', ''),
             'xp_cost': md_data.get('xp_cost', ''),
             'seal_slots': md_data.get('seal_slots', ''),
+            'page': md_data.get('page'),
         }
 
     def extract_stats(self, lines: List[str]) -> tuple[str, int]:
