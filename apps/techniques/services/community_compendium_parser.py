@@ -4,20 +4,11 @@ Community Compendium technique parser service.
 
 import re
 
-from .parser import TechniqueParser
+from .parser import TYPE_LINE, TechniqueParser
 
 
 class CommunityCompendiumParser(TechniqueParser):
     """Parser for Community Compendium techniques."""
-
-    TYPE_PREFIXES = (
-        'Chakra Control',
-        'Fuinjutsu',
-        'Genjutsu',
-        'Ninjutsu',
-        'Taijutsu',
-        'Training',
-    )
 
     def __init__(self):
         super().__init__('Community Compendium')
@@ -29,8 +20,12 @@ class CommunityCompendiumParser(TechniqueParser):
     def _read_type(self, lines: list[str], data: dict) -> int:
         for index, line in enumerate(lines[1:], 1):
             line = line.strip()
-            if not self._is_type_line(line):
+            if line.startswith(('Rank:', 'Rank ')):
+                break
+            match = TYPE_LINE.match(re.sub(r'  +', ' ', line))
+            if not match:
                 continue
+            data['type'] = match[1]
 
             # The chapter sometimes prints the stats on the type line.
             if rank := re.search(r'\s+Rank[: ]', line):
@@ -46,26 +41,11 @@ class CommunityCompendiumParser(TechniqueParser):
             f'"{data["name"]}" on page {page}.'
         )
 
-    def _is_type_line(self, line: str) -> bool:
-        """Return True when the line starts with a supported technique type."""
-        normalized = re.sub(r'  +', ' ', line)
-        return any(
-            normalized.startswith(prefix) for prefix in self.TYPE_PREFIXES
-        )
-
     def _parse_type_line(self, type_line: str, technique_data: dict):
         """Parse dynamic type, subtype, and requires from the type line."""
         type_line = re.sub(r'  +', ' ', type_line)
         # Remove all [...] descriptor blocks before parsing groups
         type_line_cleaned = re.sub(r'\s*\[.*?\]\s*', ' ', type_line).strip()
-        type_pattern = '|'.join(
-            re.escape(prefix) for prefix in self.TYPE_PREFIXES
-        )
-
-        type_match = re.match(rf'^({type_pattern})\b', type_line_cleaned)
-        if type_match:
-            technique_data['type'] = type_match.group(1).strip()
-
         groups = self._extract_paren_groups(type_line_cleaned)
         if not groups:
             return

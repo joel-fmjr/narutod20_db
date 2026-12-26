@@ -133,6 +133,16 @@ identifies the source and both pages. Across files in a single batch, the
 importer rejects duplicate book/name pairs. Resolve conflicting entries
 in the reviewed Markdown before publishing the batch.
 
+A fixed-type source must declare its configured type in the heading or on
+the first nonempty line below it. The Chakra Control source also accepts
+`Chakra`. Subtypes, requirements and descriptors in the heading are kept.
+
+For a `See` reference, generation looks within that file for a master entry
+with subtype `*` and descriptor `*`. It tries the full name and the Japanese
+and English names before a partial match. An ambiguous match stops generation
+and lists the candidates. An unmatched reference keeps its original text.
+Use `--skip-references` to inspect the entries without inheriting statistics.
+
 ```bash
 # Validate Markdown without writing files or querying the database
 python manage.py update_techniques --type all --dry-run
@@ -474,11 +484,17 @@ TechniqueSource(
 ```
 
 4. The default book is Redux. Use a page range for Redux extraction and
-   `pages=None` for other books. Extract a new PDF separately with
-   `extract_pdf --pages START-END --output PATH`. Review the Markdown and
-   page markers before placing it under `data_sources/extracted/techniques/`.
-   The optional `stem` sets the output basename and the default input basename.
-5. Preview generation, compare against the database, then load.
+   `pages=None` for other books. Pass the new PDF explicitly to avoid
+   extracting the default Redux book. Keep raw output separate from reviewed
+   Markdown. The optional `stem` sets the output basename and the default input basename.
+
+```bash
+python manage.py extract_pdf data_sources/pdf/supplement.pdf --pages 8-12 --output data_sources/pdf/supplement-ninjutsu.md
+```
+
+5. Review the extracted Markdown and add page markers before saving the reviewed
+   file at `data_sources/extracted/techniques/supplement/ninjutsu.md`.
+   Preview generation, compare against the database, then load.
 
 ```bash
 python manage.py update_techniques --type supplement_ninjutsu --stats --dry-run

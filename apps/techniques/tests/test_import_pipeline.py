@@ -148,19 +148,20 @@ class ImportPipelineTest(TestCase):
         # Two real sources, with an I/O failure only on the second replacement.
         from apps.techniques.services.sources import SOURCES
 
-        for key in ('chakra_control', 'fuinjutsu'):
+        for key, label in [
+            ('chakra_control', 'Chakra Control'),
+            ('fuinjutsu', 'Fuinjutsu'),
+        ]:
             path = Path('data_sources/extracted/techniques', key + '.md')
             path.parent.mkdir(exist_ok=True, parents=True)
-            path.write_text(
-                f'<!-- page: 121 -->\n## {key.upper()}\nFuinjutsu\n'
-            )
+            path.write_text(f'<!-- page: 121 -->\n## {key.upper()}\n{label}\n')
         first = self.directory / 'chakra_control.json'
         previous = first.read_bytes()
         second = self.directory / 'fuinjutsu.json'
         second.unlink()
         second.mkdir()
         with patch('apps.techniques.services.generation.SOURCES', SOURCES[:2]):
-            with self.assertRaises(CommandError):
+            with self.assertRaisesMessage(CommandError, 'fuinjutsu.json'):
                 call_command('update_techniques', '--type', 'all', '--load')
         self.assertEqual(first.read_bytes(), previous)
         self.assertFalse(Technique.objects.exists())

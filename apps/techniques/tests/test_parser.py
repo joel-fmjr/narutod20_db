@@ -121,3 +121,115 @@ class TechniqueParserTest(SimpleTestCase):
                 _, wind = json.loads(source.output.read_text())
                 self.assertEqual((wind['rank'], wind['page']), (rank, 21))
                 self.assertRegex(log.getvalue(), rf'perform\s+:\s+{count}/2')
+
+    def test_inline_type_preserves_name_requirements_and_descriptors(self):
+        source = self.write_source(
+            'ninjutsu',
+            '<!-- page: 192 -->\n'
+            '## SAND (QUICKSAND) Ninjutsu (Doton) [Earth]\n'
+            'Rank: 7 (B); Cost: 4\nBody.\n'
+            '## HEAL Ninjutsu (Medical; Requires Chakra Control 12 ranks)\n'
+            'Rank: 8 (A)\n',
+        )
+        sand, heal = source.parser.parse(source.markdown)
+        self.assertEqual(sand['name'], 'SAND (QUICKSAND)')
+        self.assertEqual(sand['subtype'], 'Doton')
+        self.assertEqual(sand['descriptors'], ['Earth'])
+        self.assertEqual(sand['description'], 'Body.')
+        self.assertEqual(heal['name'], 'HEAL')
+        self.assertEqual(heal['subtype'], 'Medical')
+        self.assertEqual(heal['requires'], 'Chakra Control 12 ranks')
+
+    def test_abbreviated_chakra_line_preserves_spirit_subtype(self):
+        source = self.write_source(
+            'chakra_control',
+            '<!-- page: 114 -->\n## DETECT\nChakra (Spirit)\nRank: 1 (C)\n',
+        )
+        (row,) = source.parser.parse(source.markdown)
+        self.assertEqual(
+            (row['type'], row['subtype']), ('Chakra Control', 'Spirit')
+        )
+
+    def test_invalid_type_cannot_be_hidden_by_source_or_description(self):
+        for key, declaration in (
+            ('ninjutsu', 'Taijutsu (Fire)'),
+            ('ninjutsu', 'NinjutsuUnknown (Fire)'),
+            ('community_compendium', 'NinjutsuUnknown (Fire)'),
+            ('community_compendium', 'NinjutsuRank: 3 (C)'),
+        ):
+            with self.subTest(source=key, declaration=declaration):
+                source = self.write_source(
+                    key,
+                    f'<!-- page: 13 -->\n## WRONG ART\n{declaration}\n'
+                    'Rank: 2 (C)\nNinjutsu is mentioned in the text.\n',
+                )
+                with self.assertRaises(CommandError) as error:
+                    call_command(
+                        'update_techniques', '--type', key, '--dry-run'
+                    )
+                self.assertIn(str(source.markdown), str(error.exception))
+                self.assertIn('WRONG ART', str(error.exception))
+                self.assertIn('13', str(error.exception))
+
+    def test_reference_prefers_exact_name_in_either_order(self):
+        longer = '## FIRE STORM\nNinjutsu (*) [*]\nRank: 9 (A)\n'
+        exact = '## STORM (GALE)\nNinjutsu (*) [*]\nRank: 2 (C)\n'
+        for masters in (longer + exact, exact + longer):
+            with self.subTest(masters=masters):
+                source = self.write_source(
+                    'ninjutsu',
+                    '<!-- page: 9 -->\n'
+                    + masters
+                    + '<!-- page: 12 -->\n## WIND\nNinjutsu (Air)\n'
+                    'See the Storm technique (p9).\n',
+                )
+                call_command('update_techniques', '--type', source.key)
+                wind = json.loads(source.output.read_text())[-1]
+                self.assertEqual((wind['rank'], wind['page']), (2, 12))
+
+    def test_ambiguous_reference_fails_before_publishing_unless_skipped(self):
+        source = self.write_source(
+            'ninjutsu',
+            '<!-- page: 20 -->\n'
+            '## FIRE STORM\nNinjutsu (*) [*]\nRank: 9 (A)\n'
+            '## ICE STORM\nNinjutsu (*) [*]\nRank: 3 (B)\n'
+            '## WIND\nNinjutsu (Air)\nSee Storm.\n',
+        )
+        call_command(
+            'update_techniques', '--type', source.key, '--skip-references'
+        )
+        previous = source.output.read_bytes()
+        self.assertEqual(json.loads(previous)[-1]['rank'], '')
+        with self.assertRaises(CommandError) as error:
+            call_command('update_techniques', '--type', source.key)
+        for detail in (
+            str(source.markdown),
+            'WIND',
+            'FIRE STORM',
+            'ICE STORM',
+        ):
+            self.assertIn(detail, str(error.exception))
+        self.assertEqual(source.output.read_bytes(), previous)
+
+    def test_reference_distinguishes_full_names_and_meaningful_suffixes(self):
+        source = self.write_source(
+            'ninjutsu',
+            '<!-- page: 17 -->\n'
+            '## STORM (WIND)\nNinjutsu (*) [*]\nRank: 1 (C)\n'
+            '## STORM (ICE)\nNinjutsu (*) [*]\nRank: 2 (C)\n'
+            '## STORM JUTSU\nNinjutsu (*) [*]\nRank: 3 (C)\n'
+            '## NORTH\nNinjutsu\nSee Storm (Ice).\n'
+            '## SOUTH\nNinjutsu\nSee Storm Jutsu.\n',
+        )
+        call_command('update_techniques', '--type', source.key)
+        north, south = json.loads(source.output.read_text())[-2:]
+        self.assertEqual((north['rank'], south['rank']), (2, 3))
+
+    def test_inline_type_cannot_mask_a_conflicting_type_line(self):
+        source = self.write_source(
+            'ninjutsu',
+            '<!-- page: 10 -->\n## MISFILED Ninjutsu\n'
+            'Taijutsu (Defense)\nRank: 3 (C)\n',
+        )
+        with self.assertRaisesMessage(CommandError, 'MISFILED'):
+            call_command('update_techniques', '--type', source.key)

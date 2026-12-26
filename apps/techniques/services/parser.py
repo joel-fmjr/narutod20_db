@@ -4,6 +4,22 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
+TECHNIQUE_TYPES = (
+    'Chakra Control',
+    'Fuinjutsu',
+    'Genjutsu',
+    'Ninjutsu',
+    'Taijutsu',
+    'Training',
+)
+TYPE_LINE = re.compile(
+    rf"^({'|'.join(TECHNIQUE_TYPES)})(?=\s*[\[(]|\s+Rank[: ]|$)"
+)
+INLINE_TYPE = re.compile(
+    rf"\s+(?P<type>{'|'.join(TECHNIQUE_TYPES)}|Hijutsu/Kinjutsu)"
+    r'(?:\s*\(.*\))?(?:\s*\[[^\]]+\])*$'
+)
+
 STAT_KEYWORDS = (
     'Range:',
     'Target:',
@@ -43,6 +59,7 @@ class TechniqueParser:
         pages = {}
         try:
             for lines, page in self._technique_blocks(path):
+                self._split_heading(lines, page)
                 name, japanese, english = self.parse_technique_name(lines[0])
                 key = name.upper()
                 if key in pages:
@@ -82,17 +99,48 @@ class TechniqueParser:
     def label(self) -> str:
         return self.technique_type
 
+    def _split_heading(self, lines: list[str], page: int | None) -> None:
+        """Treat a type printed in the heading like a separate type line."""
+        match = INLINE_TYPE.search(lines[0])
+        if not match:
+            return
+        declaration = match[0].strip()
+        lines[0] = lines[0][: match.start()].strip()
+        # Some headings repeat a bare type before a more detailed declaration.
+        first = next((line.strip() for line in lines[1:] if line.strip()), '')
+        if body := TYPE_LINE.match(first):
+            if body[1] != match['type']:
+                raise ValueError(
+                    f'Conflicting types for "{lines[0]}" on page {page}: '
+                    f'{match["type"]} and {body[1]}'
+                )
+            if declaration == match['type'] or declaration == first:
+                return
+        lines.insert(1, declaration)
+
     def _read_type(self, lines: list[str], data: dict) -> int:
-        for index, line in enumerate(lines[1:], 1):
-            if self.technique_type in line:
-                line = line.strip()
-                cleaned = re.sub(r'\s*\[.*?\]\s*$', '', line)
-                pattern = rf'{re.escape(self.technique_type)}\s*\((.*)\)\s*$'
-                if match := re.search(pattern, cleaned):
-                    self._parse_subtype(match[1], data)
-                data['descriptors'] = self.extract_descriptors(line)
-                return index
-        return -1
+        """Validate the declaration before reading statistics or prose."""
+        expected = re.escape(self.technique_type)
+        if self.technique_type == 'Chakra Control':
+            expected = r'Chakra(?: Control)?'
+
+        line = ''
+        for index, raw in enumerate(lines[1:], 1):
+            line = raw.strip()
+            if not line:
+                continue
+            if not re.match(rf'^{expected}(?=\s*[\[(]|$)', line):
+                break
+            cleaned = re.sub(r'\s*\[.*?\]\s*$', '', line)
+            if match := re.fullmatch(rf'{expected}\s*\((.*)\)', cleaned):
+                self._parse_subtype(match[1], data)
+            data['descriptors'] = self.extract_descriptors(line)
+            return index
+
+        raise ValueError(
+            f'Expected {self.technique_type} for "{data["name"]}" '
+            f'on page {data["page"]}, found {line!r}.'
+        )
 
     def _parse_subtype(self, group: str, data: dict, separators: str = '[;:]'):
         first, *rest = re.split(rf'{separators}(?=\s*Requires)', group.strip())
@@ -357,43 +405,8 @@ class TechniqueParser:
         return '\n'.join(parts).strip()
 
     def parse_technique_name(self, name_line: str) -> tuple[str, str, str]:
-        """
-        Parse technique name to extract full name, Japanese name, and
-        English name.
-
-        The format is typically: "JAPANESE NAME (ENGLISH NAME)"
-        Examples:
-        - "BUNSHIN NO JUTSU (DUPLICATION TECHNIQUE)"
-        - "ADVANCED SEAL BAKUDAN (ADVANCED SEAL: BOMB)"
-
-        Sometimes the markdown has extra text like:
-        - "KETSUKAI HOUJIN (JOINT SEAL SQUARE BIND) Fuinjutsu"
-
-        Args:
-            name_line: Line containing technique name (usually from ## header)
-
-        Returns:
-            Tuple of (full_name, japanese_name, english_name)
-            - full_name: Complete name as it appears in markdown (with parentheses)
-            - japanese_name: The Japanese portion before parentheses
-            - english_name: The English portion inside parentheses
-        """
-        # Remove markdown header markers
+        """Split the full heading into the original and translated names."""
         name_line = name_line.lstrip('#').strip()
-
-        # Remove trailing technique type keywords that sometimes appear on
-        # the same line. Common patterns: "Fuinjutsu", etc.
-        type_keywords = [
-            r'\s+Fuinjutsu\s*$',
-            r'\s+Ninjutsu\s*(\([^)]+\))?\s*(\[[^\]]+\])?\s*$',
-            r'\s+Taijutsu\s*(\([^)]+\))?\s*(\[[^\]]+\])?\s*$',
-            r'\s+Genjutsu\s*(\([^)]+\))?\s*(\[[^\]]+\])?\s*$',
-            r'\s+Chakra Control\s*(\([^)]+\))?\s*$',
-            r'\s+Training\s*$',
-            r'\s+Hijutsu/Kinjutsu\s*$',
-        ]
-        for pattern in type_keywords:
-            name_line = re.sub(pattern, '', name_line)
 
         # Try to match pattern: "JAPANESE NAME (ENGLISH NAME)"
         match = re.match(r'^(.+?)\s*\((.+?)\)\s*$', name_line)
