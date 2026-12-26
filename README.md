@@ -119,25 +119,47 @@ python manage.py update_techniques --type fuinjutsu --load
 python manage.py update_techniques --type fuinjutsu --stats
 ```
 
-### 3. Load into Database
+### 3. Preview and load techniques
 
-Import JSON data into the Django database:
+The [technique catalog](apps/techniques/services/sources.py) associates each
+command key with its book, parser, Markdown, JSON and optional Redux page
+range. Both commands identify a technique by book and name.
 
 ```bash
-# Load specific file
+# Validate Markdown without writing files or querying the database
+python manage.py update_techniques --type all --dry-run
+
+# Compare freshly generated records with the database, without writing
+python manage.py update_techniques --type all --load --dry-run
+
+# Generate JSON and persist that exact batch
+python manage.py update_techniques --type all --load
+
+# Preview or apply existing registered JSON
+python manage.py load_techniques --all --dry-run
+python manage.py load_techniques --all
 python manage.py load_techniques fuinjutsu.json
 
-# Load all updated JSON files
-python manage.py load_techniques --all
+# An unregistered filename requires an existing book slug
+python manage.py load_techniques ./custom.json --source-book community-compendium --dry-run
 ```
 
-### Complete Workflow
-
-Regenerate all techniques from reviewed Markdown and load them:
-
-```bash
-python manage.py update_techniques --type all --load
-```
+- A bare filename resolves under `data_sources/json/techniques/`. Use
+  `./` or an absolute path for an external file. Registered filenames
+  always use their catalog book. The default file is `training.json`.
+- Batch loading requires every registered JSON. Extra JSON files are
+  ignored with a warning. The combined command imports generated records
+  directly without reading stale files.
+- The report counts new, updated and unchanged techniques. Unchanged
+  rows keep their timestamps. Entries absent from the batch remain in
+  the database. Validation stops at the first error with a nonzero exit
+  code and a diagnostic, including in dry-run mode.
+- Each database load uses one transaction for the whole batch. JSON
+  generation stages files before replacement and restores previous files
+  on handled publication or commit errors. A process crash during file
+  replacement can still require regeneration from reviewed Markdown.
+- The Docker development entrypoint exits if its optional import fails
+  when `LOAD_DATA_ON_STARTUP=true`.
 
 ## Feats Pipeline
 
@@ -363,25 +385,16 @@ class NewTypeParser(TaijutsuParser):
         self.technique_type = 'New Type'
 ```
 
-2. Add to `PARSER_MAP` in `update_techniques.py`:
-```python
-PARSER_MAP = {
-    # ...
-    'new_type': 'apps.techniques.services.new_type_parser.NewTypeParser',
-}
-```
+2. Register the parser in `SOURCES` in `apps/techniques/services/sources.py`.
+   An entry such as `TechniqueSource('new_type', NewTypeParser, (100, 105))`
+   uses Redux and derives both filenames from the key. Set `pages=None`
+   for sources outside Redux extraction. Supply `book` for another seeded
+   book, `stem` for an alternate basename or `markdown_file` for a relative
+   path under the techniques Markdown directory.
+3. Review the Markdown and page markers, then preview the import before applying it.
 
-3. Add page range to `extract_pdf.py`:
-```python
-TECHNIQUE_PAGE_RANGES = {
-    # ...
-    'new_type': (START_PAGE, END_PAGE),
-}
-```
-
-4. Run the pipeline:
 ```bash
-python manage.py extract_pdf --type new_type
+python manage.py update_techniques --type new_type --load --dry-run
 python manage.py update_techniques --type new_type --load
 ```
 
