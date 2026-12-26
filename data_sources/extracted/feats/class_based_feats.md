@@ -30,7 +30,9 @@ Benefit: You may treat attacks with a quarterstaff, tonfa, nunchaku or kama as a
 
 ## MULTIPUPPET FIGHTING
 
-Prerequisite: Advanced Puppetry class ability, Dex 13. Benefit: You can animate multiple puppets with an attack action. When animating or fighting with more than one puppet, you can increase the amount of hit dice of puppets you can control by half, but doing so lowers the maximum hit dice any puppet can be animated with by 3.
+Prerequisite: Advanced Puppetry class ability, Dex 13.
+
+Benefit: You can animate multiple puppets with an attack action. When animating or fighting with more than one puppet, you can increase the amount of hit dice of puppets you can control by half, but doing so lowers the maximum hit dice any puppet can be animated with by 3.
 
 ## PUPPET MULTIATTACK
 

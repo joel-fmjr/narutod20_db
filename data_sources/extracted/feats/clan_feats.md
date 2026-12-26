@@ -60,9 +60,11 @@ This feat can be used twice per day. Critical threat range and Save DC increases
 
 Prerequisite: Kyuushou Kousei, Wis 17
 
-Benefit: Your lifespan increases by 10d6 years. Special: Can be selected multiple times.
+Benefit: Your lifespan increases by 10d6 years.
 
-BATTLE-READY (SHARINGAN) [META-CHAKRA]
+Special: Can be selected multiple times.
+
+## BATTLE-READY (SHARINGAN) [META-CHAKRA]
 
 Prerequisite: Advanced Bloodline (Sharingan), Sharingan +2.
 
@@ -125,7 +127,9 @@ Benefit: You can partially activate your Sharingan, reducing its cost to 1 Chakr
 
 ## BLACK DEATH
 
-Prerequisite: Symbiote, Hivemind, Greater Hivemind. Benefit: Every Hive Mother born inside your body has a poison added to her bite attack, which does not apply when she merges with a swarm. The poison deals 1d4 Dexterity damage as both primary and secondary damage, and has a Fortitude save DC of 10 + 1/3 level + Hive Mother's Constitution modifier.
+Prerequisite: Symbiote, Hivemind, Greater Hivemind.
+
+Benefit: Every Hive Mother born inside your body has a poison added to her bite attack, which does not apply when she merges with a swarm. The poison deals 1d4 Dexterity damage as both primary and secondary damage, and has a Fortitude save DC of 10 + 1/3 level + Hive Mother's Constitution modifier.
 
 ## BUG RESERVE
 
@@ -203,7 +207,9 @@ Special: Your Level Adjustment increases by 1.
 
 ## ANIMAL BOND
 
-Prerequisite: Handle Animal 6 ranks, Moujuu Aishou. Benefit: Your effective level for the purpose of determining your animal companion's strength increases by 1. An animal companion can never have more HD than you.
+Prerequisite: Handle Animal 6 ranks, Moujuu Aishou.
+
+Benefit: Your effective level for the purpose of determining your animal companion's strength increases by 1. An animal companion can never have more HD than you.
 
 ## SPIRIT OF THE BEAST [EPIC FEAT]
 

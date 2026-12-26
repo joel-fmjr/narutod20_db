@@ -7,6 +7,7 @@ from pathlib import Path
 class FeatsParser:
     PAGE = re.compile(r'<!--\s*page:\s*(\d+)\s*-->')
     FIELDS = ('Prerequisite', 'Benefit', 'Special', 'Normal')
+    LABEL = re.compile(r'\b(?:Pre-?requisite|Benefit|Special|Normal)s?:')
 
     def parse(self, path: Path) -> list[dict]:
         rows = []
@@ -32,7 +33,10 @@ class FeatsParser:
                     f'{path}: duplicate heading {name!r} at block {index}'
                 )
             seen.add(name.upper())
-            row = self.parse_item(name, lines)
+            try:
+                row = self.parse_item(name, lines)
+            except ValueError as exc:
+                raise ValueError(f'{path}: {name!r}: {exc}') from exc
             if block_page is not None:
                 row['page'] = block_page
             rows.append(row)
@@ -51,7 +55,12 @@ class FeatsParser:
             if line.startswith('##'):
                 break
             label, separator, value = line.partition(':')
-            if separator and label in fields:
+            is_field = bool(separator) and label in fields
+            if is_field and fields[label]:
+                raise ValueError(f'repeated {label}, is a heading missing?')
+            if self.LABEL.search(value if is_field else line):
+                raise ValueError(f'misplaced label in {line[:80]!r}')
+            if is_field:
                 current = fields[label] = [value.strip()]
             elif current is not None and (line or current[-1]):
                 current.append(line)
