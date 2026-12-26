@@ -5,7 +5,7 @@ Django REST API for browsing and filtering Naruto D20 tabletop RPG techniques ex
 ## Features
 
 - **Techniques** - Fuinjutsu, Taijutsu, Ninjutsu, Genjutsu, Chakra Control, Clone Techniques, Training, Hijutsu, Kinjutsu, and Community Compendium techniques
-- **Feats** - General, Weaponry, Technique, Meta-Chakra, Class-Based, Item Creation, and Clan feats
+- **Feats** - General, Weaponry, Technique, Meta-Chakra, Class-Based, Item Creation, and Clan feats, plus the Community Compendium
 - **Filtering** - Filter by type, subtype, rank, complexity, cost, and search by name
 - **Sorting** - Sort by name, type, subtype, rank, or complexity
 
@@ -184,7 +184,9 @@ python manage.py load_techniques ./custom.json --source-book community-compendiu
 Each feat is identified by its source book and normalized name, so different
 books and editions can define feats with the same name. The
 [registered sources](apps/feats/services/sources.py) assign `d20_modern` to
-**d20 Modern** and the other files to **Naruto d20 Redux v1.3**.
+**d20 Modern**, `community_compendium` to **Community Compendium** and the
+other files to **Naruto d20 Redux v1.3**. The Compendium Markdown also keeps
+the introductory sentence of each feat, which is not imported.
 
 A source book can have a base book, editable in the Admin. Prerequisites are
 looked up in the feat's own book, then along its chain of base books, and the
@@ -203,7 +205,7 @@ python manage.py update_feats --type general_feats
 python manage.py update_feats --type all
 ```
 
-**Available types**: `general_feats`, `first_level_feats`, `technique_feats`, `weaponry_feats`, `meta_chakra_feats`, `class_based_feats`, `item_creation_feats`, `clan_feats`, `d20_modern`
+**Available types**: `general_feats`, `first_level_feats`, `technique_feats`, `weaponry_feats`, `meta_chakra_feats`, `class_based_feats`, `item_creation_feats`, `clan_feats`, `d20_modern`, `community_compendium`
 
 ### 2. Load Feats into Database
 
