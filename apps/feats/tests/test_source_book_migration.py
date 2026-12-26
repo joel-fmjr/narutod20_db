@@ -11,6 +11,21 @@ from apps.feats.models import Feat
 from apps.feats.tests.factories import MODERN, REDUX, make_book
 
 VARIABLE = 'NARUTOD20_FEAT_SOURCE_BOOKS'
+# Added or renamed after this migration, which does not know them.
+NEWER = {
+    'BATTLE-READY (SHARINGAN) [META-CHAKRA]',
+    'COMBAT EXPERTISE',
+    'DEAD AIM',
+    'EXOTIC MELEE WEAPON PROFICIENCY',
+    'IMPROVED BULL RUSH',
+    'IMPROVED DISARM',
+    'IMPROVED TRIP',
+    'IMPROVED TWO-WEAPON FIGHTING',
+    'MOBILITY',
+    'POINT BLANK SHOT',
+    'POWER ATTACK',
+    'SUNDER',
+}
 
 
 class SourceBookMigrationTest(TransactionTestCase):
@@ -56,11 +71,7 @@ class SourceBookMigrationTest(TransactionTestCase):
                 continue
             slug = MODERN if path.stem == 'd20_modern' else REDUX
             for row in json.loads(path.read_text()):
-                # Its lost heading was restored after this migration.
-                if row['name'] == 'BATTLE-READY (SHARINGAN) [META-CHAKRA]':
-                    continue
-                # Pages came with this migration, so these feats are newer.
-                if 'page' in row:
+                if row['name'] in NEWER:
                     continue
                 expected[self.create(row['name']).pk] = slug
         feats = dict(self.feats.values_list('normalized_name', 'pk'))

@@ -1,3 +1,5 @@
+<!-- page: 47 -->
+
 ## ADVANCED BLOODLINE
 
 Prerequisite: Can only be taken at first level.
@@ -40,6 +42,8 @@ Prerequisite: Disguise 2 ranks, heroic character, can only be taken at first lev
 
 Benefit: You gain a +2 bonus to disguise checks to assume the identity of a specific person. This feat is required to learn Kao Utsushi no Jutsu (p283).
 
+<!-- page: 48 -->
+
 ## GENIUS NINJA
 
 Prerequisite: Can only be taken as a first level heroic character. Relevant ability score 13+.
@@ -72,11 +76,15 @@ Prerequisite: Can only be taken at first level.
 
 Benefit: You are granted the Moujuu Aishou (p349) template.
 
+<!-- page: 21 -->
+
 ## MUTATION
 
 Prerequisite: Monstrous human only, can only be taken at 1st level.
 
 Benefit: You gain an additional deformity.
+
+<!-- page: 48 -->
 
 ## SKILLED
 

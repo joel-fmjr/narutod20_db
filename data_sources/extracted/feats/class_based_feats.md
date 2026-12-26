@@ -1,3 +1,5 @@
+<!-- page: 57 -->
+
 ## BLOODTHIRST
 
 Prerequisite: Rage or Frenzy ability.
@@ -53,6 +55,8 @@ Counter: Gain a +2 insight bonus to attack and damage against puppets of an oppo
 Defend: You and your puppets gain a +2 insight bonus to Defense and saves against an opponent's puppet attacks.
 
 You may gain focus when an encounter starts, as long as you were not caught by surprise.
+
+<!-- page: 58 -->
 
 ## REVERSE DOCTOR
 

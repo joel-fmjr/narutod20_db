@@ -1,3 +1,5 @@
+<!-- page: 50 -->
+
 ## ADVANCED SEAL PROFICIENCY
 
 Prerequisite: Fuinjutsu 6 ranks.
@@ -39,6 +41,8 @@ TABLE 6-5: BLOOD PACT REQUIREMENTS
 | Toad          | Wis 13               | +4 to Jump checks (luck)                             |
 | Turtle        | -                    | +2 to Fortitude saves (resistance)                   |
 | War Hero      | Cha 15               | +1 to weapon attack and weapon damage rolls (morale) |
+
+<!-- page: 52 -->
 
 ## CHAKRA PENETRATION
 
@@ -141,6 +145,8 @@ Benefit: Gain +2 to Taijutsu checks, and the save DC of your Taijutsu techniques
 Benefit: Choose a Ninjutsu or Genjutsu technique subtype. You are treated as one level higher when performing techniques of that type, and gain a +1 enhancement bonus to your skill threshold for those techniques. You may choose Universal, which applies to all Ninjutsu or Genjutsu without a subtype.
 
 Special: May be selected more than once, applying to a different subtype each time.
+
+<!-- page: 53 -->
 
 ## TRAINING
 
