@@ -3,17 +3,9 @@
 from dataclasses import dataclass
 from pathlib import Path
 
-from apps.core.services import BaseTechniqueParser
-
-from .chakra_control_parser import ChakraControlParser
 from .community_compendium_parser import CommunityCompendiumParser
-from .fuinjutsu_parser import FuinjutsuParser
-from .genjutsu_parser import GenjutsuParser
 from .hijutsu_kinjutsu_parser import HijutsuKinjutsuParser
-from .lost_hijutsu_kinjutsu_parser import LostHijutsuKinjutsuParser
-from .ninjutsu_parser import NinjutsuParser
-from .taijutsu_parser import TaijutsuParser
-from .training_parser import TrainingParser
+from .parser import TechniqueParser
 
 JSON_DIR = Path('data_sources/json/techniques')
 MARKDOWN_DIR = Path('data_sources/extracted/techniques')
@@ -22,7 +14,7 @@ MARKDOWN_DIR = Path('data_sources/extracted/techniques')
 @dataclass(frozen=True)
 class TechniqueSource:
     key: str
-    parser: type[BaseTechniqueParser]
+    parser: TechniqueParser
     pages: tuple[int, int] | None
     book: str = 'naruto-d20-redux-v1-3'
     stem: str = ''
@@ -40,30 +32,36 @@ class TechniqueSource:
 
 
 SOURCES = (
-    TechniqueSource('chakra_control', ChakraControlParser, (113, 119)),
-    TechniqueSource('fuinjutsu', FuinjutsuParser, (121, 127)),
-    TechniqueSource('genjutsu', GenjutsuParser, (129, 141)),
-    TechniqueSource('ninjutsu', NinjutsuParser, (149, 207)),
-    TechniqueSource('taijutsu', TaijutsuParser, (211, 232)),
-    TechniqueSource('training', TrainingParser, (234, 237)),
     TechniqueSource(
-        'special_styles_and_schools', HijutsuKinjutsuParser, (239, 250)
+        'chakra_control', TechniqueParser('Chakra Control'), (113, 119)
     ),
-    TechniqueSource('hijutsu_kinjutsu', HijutsuKinjutsuParser, (258, 265)),
+    TechniqueSource('fuinjutsu', TechniqueParser('Fuinjutsu'), (121, 127)),
+    TechniqueSource('genjutsu', TechniqueParser('Genjutsu'), (129, 141)),
+    TechniqueSource('ninjutsu', TechniqueParser('Ninjutsu'), (149, 207)),
+    TechniqueSource('taijutsu', TechniqueParser('Taijutsu'), (211, 232)),
+    TechniqueSource('training', TechniqueParser('Training'), (234, 237)),
     TechniqueSource(
-        'lost_hijutsu_kinjutsu', LostHijutsuKinjutsuParser, (265, 277)
+        'special_styles_and_schools', HijutsuKinjutsuParser(), (239, 250)
+    ),
+    TechniqueSource('hijutsu_kinjutsu', HijutsuKinjutsuParser(), (258, 265)),
+    TechniqueSource(
+        'lost_hijutsu_kinjutsu',
+        HijutsuKinjutsuParser('Lost Hijutsu/Kinjutsu'),
+        (265, 277),
     ),
     TechniqueSource(
         'people_org_hijutsu_kinjutsu',
-        HijutsuKinjutsuParser,
+        HijutsuKinjutsuParser(),
         (277, 307),
         stem='clan_org_hijutsu_kinjutsu',
     ),
-    TechniqueSource('clone_techniques', NinjutsuParser, (307, 310)),
-    TechniqueSource('clan_techniques', HijutsuKinjutsuParser, (313, 352)),
+    TechniqueSource(
+        'clone_techniques', TechniqueParser('Ninjutsu'), (307, 310)
+    ),
+    TechniqueSource('clan_techniques', HijutsuKinjutsuParser(), (313, 352)),
     TechniqueSource(
         'community_compendium',
-        CommunityCompendiumParser,
+        CommunityCompendiumParser(),
         None,
         book='community-compendium',
         markdown_file='community_compendium/chapter-08-techniques.md',

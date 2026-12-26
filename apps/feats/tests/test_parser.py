@@ -1,4 +1,5 @@
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from django.test import SimpleTestCase
 
@@ -39,3 +40,23 @@ class FeatsParserTest(SimpleTestCase):
         self.assertTrue(
             Path('data_sources/extracted/feats/d20_modern.md').exists()
         )
+
+    def test_parse_preserves_markdown_and_orders_optional_fields(self):
+        path = Path(self.enterContext(TemporaryDirectory())) / 'feats.md'
+        path.write_text(
+            '# List\n## Focus\nSpecial: Optional.\n'
+            'Benefit: First.\n\n\n- Second.\n## Next\nBenefit: New.\n'
+        )
+        first, second = FeatsParser().parse(path)
+        self.assertEqual(
+            first,
+            {
+                'name': 'Focus',
+                'prerequisite': '',
+                'benefit': 'First.\n\n- Second.',
+                'special': 'Optional.',
+                'normal': '',
+            },
+        )
+        self.assertEqual(second['name'], 'Next')
+        self.assertEqual(second['special'], '')

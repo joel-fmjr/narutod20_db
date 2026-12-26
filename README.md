@@ -123,7 +123,25 @@ python manage.py update_techniques --type fuinjutsu --stats
 
 The [technique catalog](apps/techniques/services/sources.py) associates each
 command key with its book, parser, Markdown, JSON and optional Redux page
-range. Both commands identify a technique by book and name.
+range. Both commands identify a technique by book and exact name. Identical
+names in different books produce separate records. Reloading a technique
+with a different time, area or cost updates the record in that book.
+
+Within a Markdown file, the parser rejects repeated full names after
+removing trailing type labels and comparing names in uppercase. The error
+identifies the source and both pages. Across files in a single batch, the
+importer rejects duplicate book/name pairs. Resolve conflicting entries
+in the reviewed Markdown before publishing the batch.
+
+A fixed-type source must declare its configured type in the heading or on
+the first nonempty line below it. The Chakra Control source also accepts
+`Chakra`. Subtypes, requirements and descriptors in the heading are kept.
+
+For a `See` reference, generation looks within that file for a master entry
+with subtype `*` and descriptor `*`. It tries the full name and the Japanese
+and English names before a partial match. An ambiguous match stops generation
+and lists the candidates. An unmatched reference keeps its original text.
+Use `--skip-references` to inspect the entries without inheriting statistics.
 
 ```bash
 # Validate Markdown without writing files or querying the database
@@ -163,7 +181,12 @@ python manage.py load_techniques ./custom.json --source-book community-compendiu
 
 ## Feats Pipeline
 
-Feats are managed separately from techniques with their own two-stage pipeline.
+Feats use one catalog across all sources. The normalized name identifies
+a feat globally and resolves its prerequisites. Adding a new Markdown file
+to the [feat catalog](apps/feats/services/sources.py) works for the same
+format with distinct names. There is no book field for feats. A batch with
+duplicate normalized names fails. A separate load of an existing name can
+update that feat, so review name conflicts before loading another book.
 
 ### 1. Parse Feat Markdown to JSON
 
@@ -234,7 +257,7 @@ narutod20_db/
 │   │   ├── models.py                  # BaseModel (created_at, updated_at)
 │   │   ├── pagination.py              # StandardResultsSetPagination
 │   │   └── services/
-│   │       ├── parsers.py             # Base parser class
+│   │       ├── imports.py             # Import reports and staged publication
 │   │       └── pdf_extractor.py       # PDF extraction via docling
 │   │
 │   ├── techniques/                    # Techniques app
@@ -246,15 +269,12 @@ narutod20_db/
 │   │   │   ├── serializers.py
 │   │   │   ├── filters.py
 │   │   │   └── schema.py
-│   │   ├── services/                  # Type-specific parsers
-│   │   │   ├── fuinjutsu_parser.py
-│   │   │   ├── taijutsu_parser.py
-│   │   │   ├── ninjutsu_parser.py
-│   │   │   ├── genjutsu_parser.py
-│   │   │   ├── chakra_control_parser.py
-│   │   │   ├── training_parser.py
+│   │   ├── services/
+│   │   │   ├── sources.py             # Book and parser for each source
+│   │   │   ├── generation.py
+│   │   │   ├── importer.py
+│   │   │   ├── parser.py              # Fixed types and shared technique rules
 │   │   │   ├── hijutsu_kinjutsu_parser.py
-│   │   │   ├── lost_hijutsu_kinjutsu_parser.py
 │   │   │   └── community_compendium_parser.py
 │   │   └── management/commands/
 │   │       ├── extract_pdf.py
@@ -268,6 +288,9 @@ narutod20_db/
 │       │   ├── serializers.py
 │       │   └── filters.py
 │       ├── services/
+│       │   ├── sources.py
+│       │   ├── generation.py
+│       │   ├── importer.py
 │       │   ├── feats_parser.py
 │       │   └── prerequisites.py
 │       └── management/commands/
@@ -292,20 +315,20 @@ narutod20_db/
 
 ### Service Layer
 
-The project follows Django best practices with a dedicated service layer for business logic:
+Each app reads its own reviewed Markdown. A parser returns JSON-ready
+records in source order. The technique generator resolves references
+within each source unless `--skip-references` is set, then prints optional
+statistics. The importers validate each batch before publication.
 
-- **Base Parser** (`parsers.py`) - Shared parsing utilities and abstract base class
-- **Type-Specific Parsers** - Each technique type has its own parser with specialized logic
-- **PDF Extractor** - Encapsulates docling integration for PDF extraction
-
-Services can be used programmatically:
+The Python interface replaces the per-type parser imports and the old
+`parse_from_markdown` and `convert_to_json` calls. For example, to inspect
+a source before resolving references, use its configured parser.
 
 ```python
-from apps.techniques.services.fuinjutsu_parser import FuinjutsuParser
+from apps.techniques.services.sources import SOURCES
 
-parser = FuinjutsuParser()
-techniques = parser.parse_from_markdown('data_sources/extracted/fuinjutsu.md')
-json_data = parser.convert_to_json(techniques)
+source = next(item for item in SOURCES if item.key == 'fuinjutsu')
+rows = source.parser.parse(source.markdown)
 ```
 
 ### Data Model
@@ -437,28 +460,46 @@ for tech in s_rank:
     print(f"{tech.name} - {tech.technique_type}")
 ```
 
-### Adding a New Technique Type
+### Adding a technique source or book
 
-1. Create parser in `apps/techniques/services/`:
+1. For a new book, seed a `SourceBook` with a unique slug and name before
+   loading. Check that its rules fit the existing fields and complexity levels.
+2. Choose the parser by Markdown format. Use `TechniqueParser('Ninjutsu')`
+   for a fixed type, `HijutsuKinjutsuParser()` for entries with a dynamic
+   first line or standalone references, or `CommunityCompendiumParser()`
+   for the Compendium chapter format. Add a parser and representative tests
+   when a new layout requires different rules.
+3. Register the source in `SOURCES` in `apps/techniques/services/sources.py`.
+   Use a distinct key and output filename for each source. For example,
+   a supplement with fixed-type Ninjutsu entries could use this configuration.
+
 ```python
-from .taijutsu_parser import TaijutsuParser
-
-class NewTypeParser(TaijutsuParser):
-    def __init__(self):
-        self.technique_type = 'New Type'
+TechniqueSource(
+    'supplement_ninjutsu',
+    TechniqueParser('Ninjutsu'),
+    pages=None,
+    book='test-supplement',
+    markdown_file='supplement/ninjutsu.md',
+)
 ```
 
-2. Register the parser in `SOURCES` in `apps/techniques/services/sources.py`.
-   An entry such as `TechniqueSource('new_type', NewTypeParser, (100, 105))`
-   uses Redux and derives both filenames from the key. Set `pages=None`
-   for sources outside Redux extraction. Supply `book` for another seeded
-   book, `stem` for an alternate basename or `markdown_file` for a relative
-   path under the techniques Markdown directory.
-3. Review the Markdown and page markers, then preview the import before applying it.
+4. The default book is Redux. Use a page range for Redux extraction and
+   `pages=None` for other books. Pass the new PDF explicitly to avoid
+   extracting the default Redux book. Keep raw output separate from reviewed
+   Markdown. The optional `stem` sets the output basename and the default input basename.
 
 ```bash
-python manage.py update_techniques --type new_type --load --dry-run
-python manage.py update_techniques --type new_type --load
+python manage.py extract_pdf data_sources/pdf/supplement.pdf --pages 8-12 --output data_sources/pdf/supplement-ninjutsu.md
+```
+
+5. Review the extracted Markdown and add page markers before saving the reviewed
+   file at `data_sources/extracted/techniques/supplement/ninjutsu.md`.
+   Preview generation, compare against the database, then load.
+
+```bash
+python manage.py update_techniques --type supplement_ninjutsu --stats --dry-run
+python manage.py update_techniques --type supplement_ninjutsu --load --dry-run
+python manage.py update_techniques --type supplement_ninjutsu --load
 ```
 
 ## Contributing

@@ -9906,8 +9906,10 @@
     "japanese_name": "RYUUSA NO JUTSU",
     "english_name": "QUICKSAND TECHNIQUE",
     "type": "Ninjutsu",
-    "subtype": "",
-    "descriptors": [],
+    "subtype": "Doton",
+    "descriptors": [
+      "Earth"
+    ],
     "requires": "",
     "rank": 7,
     "complexity": "B",
@@ -10858,9 +10860,9 @@
     "japanese_name": "SHUKKETSUSHI NO JUTSU",
     "english_name": "PROFUSE BLEEDING TECHNIQUE",
     "type": "Ninjutsu",
-    "subtype": "",
+    "subtype": "Medical",
     "descriptors": [],
-    "requires": "",
+    "requires": "Chakra Control 12 ranks",
     "rank": 8,
     "complexity": "A",
     "learn_dc": 23,
@@ -11635,8 +11637,10 @@
     "japanese_name": "SUIGADAN NO JUTSU",
     "english_name": "WATER FANG BLAST TECHNIQUE",
     "type": "Ninjutsu",
-    "subtype": "",
-    "descriptors": [],
+    "subtype": "Suiton",
+    "descriptors": [
+      "Water"
+    ],
     "requires": "",
     "rank": 7,
     "complexity": "B",

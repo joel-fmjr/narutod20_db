@@ -11,54 +11,63 @@ from . import importer
 from .sources import JSON_DIR, SOURCES
 
 
-def resolve_references(json_techniques: list):
-    """Copy referenced stats while preserving each entry's own identity and page."""
-    # Find all techniques with references (descriptions starting with "See")
-    referencing = [
-        t
-        for t in json_techniques
-        if t.get('description', '').startswith('See')
+def _reference_matches(description: str, masters: list[dict]) -> list[dict]:
+    """Prefer a complete name, then either language, before trying a fragment."""
+    match = re.fullmatch(
+        r'See (.+?)(?:\s*\(p\.?\s*\d+\))?\.?', description.strip(), re.I
+    )
+    if not match:
+        return []
+    title = match[1].strip().casefold()
+    without_article = re.sub(r'^the\s+', '', title)
+    short = re.sub(r'\s+(technique|jutsu)$', '', without_article)
+
+    # Some names genuinely end in "Jutsu". Try the literal title first.
+    for target in dict.fromkeys((title, without_article, short)):
+        if not target:
+            continue
+        exact = [row for row in masters if row['name'].casefold() == target]
+        if exact:
+            return exact
+        aliases = [
+            row
+            for row in masters
+            if target
+            in (
+                row.get('japanese_name', '').casefold(),
+                row.get('english_name', '').casefold(),
+            )
+        ]
+        if aliases:
+            return aliases
+
+    # Preserve legacy partial references only when there is a single match.
+    return [
+        row for row in masters if short and short in row['name'].casefold()
     ]
 
-    # Find all referenced "master" techniques (subtype="*", descriptors=["*"])
-    referenced = {
-        t['name']: t
-        for t in json_techniques
-        if t.get('subtype') == '*' and t.get('descriptors') == ['*']
-    }
 
-    for technique in referencing:
-        # Extract referenced technique name
-        match = re.match(
-            r'^See ([^(]+?)(?:\s*\([^)]*\))?\s*\.?$',
-            technique['description'].strip(),
-        )
-
-        if not match:
+def resolve_references(json_techniques: list):
+    """Copy referenced stats while preserving each entry's own identity and page."""
+    masters = [
+        row
+        for row in json_techniques
+        if row.get('subtype') == '*' and row.get('descriptors') == ['*']
+    ]
+    for technique in json_techniques:
+        description = technique.get('description', '')
+        if not description.startswith('See '):
             continue
-
-        referenced_name = match.group(1).strip()
-
-        # Clean up the referenced name
-        referenced_name = re.sub(
-            r'^the\s+', '', referenced_name, flags=re.IGNORECASE
-        )
-        referenced_name = re.sub(
-            r'\s+(technique|jutsu)$',
-            '',
-            referenced_name,
-            flags=re.IGNORECASE,
-        )
-
-        # Try to find the referenced technique
-        ref_technique = None
-        for name, tech in referenced.items():
-            if referenced_name.upper() in name.upper():
-                ref_technique = tech
-                break
-
-        if not ref_technique:
+        matches = _reference_matches(description, masters)
+        if not matches:
             continue
+        if len(matches) > 1:
+            candidates = ', '.join(sorted(row['name'] for row in matches))
+            raise ValueError(
+                f'{technique["name"]} on page {technique.get("page")}: '
+                f'ambiguous reference {description!r} matches {candidates}'
+            )
+        ref_technique = matches[0]
 
         identity = {
             'name',
@@ -75,17 +84,14 @@ def resolve_references(json_techniques: list):
 
 
 def generate(source, skip_references, stats):
-    parser = source.parser()
-    try:
-        rows = parser.convert_to_json(
-            parser.parse_from_markdown(str(source.markdown))
-        )
-        if not skip_references:
+    rows = source.parser.parse(source.markdown)
+    if not skip_references:
+        try:
             resolve_references(rows)
-        if stats:
-            parser.print_statistics(rows)
-    except (ValueError, OSError) as exc:
-        raise ValueError(f'{source.markdown}: {exc}') from exc
+        except ValueError as exc:
+            raise ValueError(f'{source.markdown}: {exc}') from exc
+    if stats:
+        source.parser.print_statistics(rows)
     return importer.BatchFile(source.output, source.book, rows)
 
 

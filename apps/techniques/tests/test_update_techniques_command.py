@@ -96,6 +96,6 @@ Rank: 1 (C); Learn DC: 15, 1 success; Perform: 12 (DC 15); Time: 1 standard acti
         self.input_file.write_text(markdown)
         with self.assertRaisesMessage(
             CommandError,
-            'Unsupported or missing technique type for "BROKEN TECHNIQUE" on page 126.',
+            f'{self.input_file}: Unsupported or missing technique type for "BROKEN TECHNIQUE" on page 126.',
         ):
             call_command('update_techniques', '--type', 'community_compendium')
