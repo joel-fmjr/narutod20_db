@@ -75,17 +75,11 @@ def resolve_references(json_techniques: list):
 
 
 def generate(source, skip_references, stats):
-    parser = source.parser()
-    try:
-        rows = parser.convert_to_json(
-            parser.parse_from_markdown(str(source.markdown))
-        )
-        if not skip_references:
-            resolve_references(rows)
-        if stats:
-            parser.print_statistics(rows)
-    except (ValueError, OSError) as exc:
-        raise ValueError(f'{source.markdown}: {exc}') from exc
+    rows = source.parser.parse(source.markdown)
+    if not skip_references:
+        resolve_references(rows)
+    if stats:
+        source.parser.print_statistics(rows)
     return importer.BatchFile(source.output, source.book, rows)
 
 

@@ -2,6 +2,9 @@
 
 > Fonte: Community Compendium v2, páginas 126–213
 
+<!-- SENKOO NANKAN NO JUTSU aparece integralmente nas páginas 179 e 180.
+Mantemos a entrada da página 180 para preservar a referência do catálogo. -->
+
 <!-- page: 126 -->
 
 #### CHAPTER 8: TECHNIQUES
@@ -2497,20 +2500,6 @@ The third step of mastery allows the user to increase the cost to 6 when avoidin
 The fifth step of mastery allows the user to increase the cost to 8 when avoiding an attack, to avoid an attack of up to his ECL or 20, whichever is lower.
 
 Material Focus -Senbon (10 + additional 10 for each extra point of chakra spent).
-
-## SENKOO NANKAN NO JUTSU (RADIANT BARRIER TECHNIQUE)
-
-Ninjutsu (Mirror Arts; Requires Mirror Arts (f))
-
-Rank: 10 (A); Learn DC: 25, 6 successes; Perform: 13 (DC 27);  Time:  1  attack  action;  Components:  H,  F,  Mas; Range:  (See  Text);  Effect:  Deflect  a  Chakra  Move; Duration: Instant; Save: (See Text); CR: (see text); Cost: (see text).
-
-If the user ready a mirror, it can absorb the technique using the surface and deflect it against the original user. The user can use Senkoo Nankan no Jutsu even against an area attack, but first the user must succeed against the original  Saving  Throw  (and  does  not  take  the  "half" damage or effect).
-
-To deflect it the user must pay the chakra costs that has  been  paid  to  perform  the  technique  and  win  or equalize  an  opposed  Chakra  Control  check  if  it  is  a Chakra Control technique, an opposed Ninjutsu check if it  is  a  Ninjutsu  or  an  opposed Genjutsu check if it is a Genjutsu against the performer of the technique. If the user beats the compared check by 10 Points he reflects the  technique,  and  now  it  targets  the  original  user.  A taijutsu  technique  cannot  be  subject  to  this  ability. (Some  from  this  text  is  from  "Alternative  Jinchuuriki Rules" by: Infinitus). This technique can't be "Quickened".
-
-Mastery -The fifth step of mastery can reflect taijutsu too, but the target must miss a direct attack against the user.
-
-Material Focus -One Mirror.
 
 <!-- page: 180 -->
 

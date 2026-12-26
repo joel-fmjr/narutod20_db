@@ -13,7 +13,7 @@ from .sources import JSON_DIR, MARKDOWN_DIR, SOURCES, warn_extra_files
 def generate(key, stats):
     source = MARKDOWN_DIR / f'{key}.md'
     parser = FeatsParser()
-    rows = parser.convert_to_json(parser.parse_from_markdown(str(source)))
+    rows = parser.parse(source)
     if stats:
         parser.print_statistics(rows)
     return BatchFile(JSON_DIR / f'{key}.json', rows)
