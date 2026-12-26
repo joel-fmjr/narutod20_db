@@ -2,8 +2,8 @@ from pathlib import Path
 
 from django.test import SimpleTestCase
 
-from apps.feats.management.commands.update_feats import PARSER_MAP
 from apps.feats.services import FeatsParser
+from apps.feats.services.sources import SOURCES
 
 
 class FeatsParserTest(SimpleTestCase):
@@ -35,7 +35,7 @@ class FeatsParserTest(SimpleTestCase):
         )
 
     def test_d20_modern_is_registered_and_source_exists(self):
-        self.assertIn('d20_modern', PARSER_MAP)
+        self.assertIn('d20_modern', SOURCES)
         self.assertTrue(
             Path('data_sources/extracted/feats/d20_modern.md').exists()
         )

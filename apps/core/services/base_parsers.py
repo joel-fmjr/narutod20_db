@@ -69,7 +69,13 @@ class SimpleDataParser(ABC):
 
             if item_data:
                 # Use uppercase name as key for matching
-                items[item_name.upper()] = item_data
+                key = item_name.upper()
+                if key in items:
+                    raise ValueError(
+                        f'{md_file_path}: duplicate heading {item_name!r} '
+                        f'at block {idx + 1}'
+                    )
+                items[key] = item_data
 
         print(f'Parsed {len(items)} {self.data_type} from markdown')
         return items

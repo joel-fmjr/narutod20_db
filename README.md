@@ -183,9 +183,47 @@ python manage.py update_feats --type all
 # Load a specific feat JSON file
 python manage.py load_feats general_feats.json
 
-# Load all feat JSON files (also rebuilds structured prerequisites)
+# Preview a database import, then load all nine registered files
+python manage.py load_feats --all --dry-run
 python manage.py load_feats --all
+
+# Validate generation alone, preview a combined import, or apply both
+python manage.py update_feats --type all --dry-run
+python manage.py update_feats --type all --load --dry-run
+python manage.py update_feats --type all --load
 ```
+
+Run migration `feats.0006_normalized_name` before loading. It reports IDs
+for blank or conflicting names and stops before applying the unique constraint.
+It also checks whether any stored links or requirements would be lost when
+rebuilding from the original text, including repeated rows and manual changes.
+Missing derived rows are safe to recreate. A clause over 255 characters or a
+parsed number outside the supported integer range also stops the migration.
+
+If the migration stops, review the reported feat IDs using the previous
+version of the Admin. Preserve any manual information in the source text
+and reconcile the affected rows before retrying. Avoid running the previous
+bulk loader during this review because it replaces derived rows.
+
+Names retain their spelling for display. Identity ignores case and collapses whitespace. Use `save()` when
+changing a name, as bulk ORM writes bypass normalization.
+
+- A full load requires all registered files and warns about ignored extras.
+  Explicit single-file imports are supported. Duplicate names within a batch
+  abort the load. Omitted feats stay in the catalog.
+- Every import resolves prerequisites against the entire resulting catalog.
+  The original text drives links and typed requirements. Unclassified clauses
+  remain free text. Admin edits also refresh the read-only derived rows.
+- PostgreSQL serializes catalog writes, including Admin changes, with a
+  transaction-scoped table lock. Ordinary reads remain available. Save a feat
+  before calling `sync_feat_prerequisites(feat)`. The function now rereads
+  persisted data and no longer accepts a cached lookup.
+- The report counts new, updated and unchanged input feats and lists changes
+  to links and requirements across the catalog. Unchanged rows keep their IDs
+  and timestamps. Dry runs write neither files nor database records.
+- Combined generation imports the fresh rows directly. A failed batch rolls
+  back database changes and restores files on handled publication or commit
+  errors. Regenerate after an abrupt interruption during file replacement.
 
 ## Project Structure
 

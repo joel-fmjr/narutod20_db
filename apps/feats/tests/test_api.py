@@ -88,17 +88,13 @@ class FeatPrerequisiteFilterAPITest(TestCase):
             prerequisite='Str 13, Dex 13',
         )
 
-        feat_lookup = {
-            self.power_attack.name.casefold(): self.power_attack,
-            self.combat_expertise.name.casefold(): self.combat_expertise,
-        }
         for feat in [
             self.cleave,
             self.improved_trip,
             self.mixed_requirement,
             self.dual_ability,
         ]:
-            sync_feat_prerequisites(feat, feat_lookup=feat_lookup)
+            sync_feat_prerequisites(feat)
 
     def _names_for(self, query_string):
         response = self.client.get(f'/api/feats/?{query_string}')
@@ -216,10 +212,7 @@ class FeatFilterOptionsAPITest(TestCase):
                 'Chakra Control 4 ranks'
             ),
         )
-        sync_feat_prerequisites(
-            self.cleave,
-            feat_lookup={self.power_attack.name.casefold(): self.power_attack},
-        )
+        sync_feat_prerequisites(self.cleave)
 
     def test_filter_options_returns_available_prerequisite_options(self):
         response = self.client.get('/api/feats/filter_options/')
@@ -283,10 +276,7 @@ class FeatDetailAPITest(TestCase):
         required = make_feat(name='Power Attack')
         self.feat.prerequisite = 'Str 13, Power Attack, base attack bonus +1.'
         self.feat.save()
-        sync_feat_prerequisites(
-            self.feat,
-            feat_lookup={required.name.casefold(): required},
-        )
+        sync_feat_prerequisites(self.feat)
 
         response = self.client.get(f'/api/feats/{self.feat.id}/')
         data = response.json()
