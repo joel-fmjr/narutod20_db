@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 from django.core.exceptions import ValidationError
 from django.core.management import CommandError, call_command
 from django.db import IntegrityError, connection, transaction
-from django.db.models import Count
+from django.db.models import Count, Q
 from django.test import TestCase
 from django.test.utils import CaptureQueriesContext
 
@@ -173,7 +173,7 @@ class SourceBookImportTest(TestCase):
             ]
 
         before = snapshot()
-        self.assertEqual([len(rows) for rows in before], [513, 178, 657])
+        self.assertEqual([len(rows) for rows in before], [513, 190, 653])
         make_book('third-book', base_book=make_book())
         rows = [
             {'name': name, 'prerequisite': text, 'page': 1}
@@ -189,7 +189,7 @@ class SourceBookImportTest(TestCase):
         links = FeatPrerequisite.objects.filter(
             feat__source_book__slug='third-book'
         )
-        self.assertEqual(links.count(), 102)
+        self.assertEqual(links.count(), 114)
         self.assertFalse(
             links.exclude(
                 required_feat__source_book__slug='third-book'
@@ -200,10 +200,10 @@ class SourceBookImportTest(TestCase):
     def test_core_feats_link_the_feats_that_require_them(self):
         call_command('load_feats', '--all', stdout=StringIO())
         expected = {
-            'COMBAT EXPERTISE': (53, 6),
-            'MOBILITY': (56, 2),
-            'POINT BLANK SHOT': (56, 4),
-            'POWER ATTACK': (56, 4),
+            'COMBAT EXPERTISE': (53, 9),
+            'MOBILITY': (56, 5),
+            'POINT BLANK SHOT': (56, 8),
+            'POWER ATTACK': (56, 7),
             'SUNDER': (57, 1),
         }
         feats = Feat.objects.filter(source_book__slug=MODERN)
@@ -219,11 +219,76 @@ class SourceBookImportTest(TestCase):
             },
             expected,
         )
-        self.assertEqual(feats.exclude(page=None).count(), 5)
         self.assertFalse(
             FeatRequirement.objects.filter(
                 type='free_text', name__in=[n.title() for n in expected]
             ).exists()
+        )
+
+    def test_d20_modern_feats_follow_the_srd(self):
+        call_command('load_feats', '--all', stdout=StringIO())
+        feats = Feat.objects.filter(source_book__slug=MODERN)
+        required = {
+            'ADVANCED TWO-WEAPON FIGHTING': {
+                'IMPROVED TWO-WEAPON FIGHTING',
+                'TWO-WEAPON FIGHTING',
+            },
+            'CLEAVE': {'POWER ATTACK'},
+            'DOUBLE TAP': {'POINT BLANK SHOT'},
+            'GREAT CLEAVE': {'CLEAVE', 'POWER ATTACK'},
+            'IMPROVED BULL RUSH': {'POWER ATTACK'},
+            'IMPROVED DISARM': {'COMBAT EXPERTISE'},
+            'IMPROVED TRIP': {'COMBAT EXPERTISE'},
+            'PRECISE SHOT': {'POINT BLANK SHOT'},
+            'SHOT ON THE RUN': {'DODGE', 'MOBILITY', 'POINT BLANK SHOT'},
+            'SPRING ATTACK': {'DODGE', 'MOBILITY'},
+            'WHIRLWIND ATTACK': {
+                'COMBAT EXPERTISE',
+                'DODGE',
+                'MOBILITY',
+                'SPRING ATTACK',
+            },
+        }
+        self.assertEqual(
+            {
+                feat.name: set(
+                    feat.prerequisite_feats.values_list('name', flat=True)
+                )
+                for feat in feats.filter(name__in=required)
+            },
+            required,
+        )
+        self.assertFalse(
+            Feat.objects.filter(
+                Q(benefit__contains='<!--') | Q(normal__contains='<!--')
+            ).exists()
+        )
+        text = ' '.join(
+            f'{f.prerequisite} {f.benefit} {f.normal} {f.special}'
+            for f in feats
+        )
+        for term in ('Risky Strike', 'Defensive Stance', 'Combat Maneuver'):
+            self.assertNotIn(term, text)
+        self.assertNotIn('+4', feats.get(name='DODGE').benefit)
+        self.assertNotIn('group', feats.get(name='WEAPON FOCUS').benefit)
+        self.assertEqual(feats.get(name='CLEAVE').page, 53)
+        # The others come from supplements that the SRD does not include.
+        self.assertEqual(feats.filter(page=None).count(), 39)
+
+    def test_every_redux_feat_has_a_page(self):
+        call_command('load_feats', '--all', stdout=StringIO())
+        feats = Feat.objects.filter(source_book__slug=REDUX)
+        self.assertFalse(feats.filter(page=None).exists())
+        pages = {
+            'HEROIC SURGE': 45,
+            'CONCEALED TECHNIQUE': 53,
+            'MULTIPUPPET FIGHTING': 57,
+            'MASTERCRAFTER': 59,
+            'CURSED TOUGHNESS': 343,
+        }
+        self.assertEqual(
+            dict(feats.filter(name__in=pages).values_list('name', 'page')),
+            pages,
         )
 
     def test_compendium_supplements_the_catalog(self):

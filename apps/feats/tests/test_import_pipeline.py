@@ -119,8 +119,8 @@ class FeatImportTest(TestCase):
         self.assertFalse(Feat.objects.exists())
         self.command(*args, '--load')
         self.assertEqual(Feat.objects.count(), 513)
-        self.assertEqual(FeatPrerequisite.objects.count(), 178)
-        self.assertEqual(FeatRequirement.objects.count(), 657)
+        self.assertEqual(FeatPrerequisite.objects.count(), 190)
+        self.assertEqual(FeatRequirement.objects.count(), 653)
         successor = Feat.objects.get(
             name='SUCCESSOR OF THE MURYOU SAIKYOU RYU'
         )

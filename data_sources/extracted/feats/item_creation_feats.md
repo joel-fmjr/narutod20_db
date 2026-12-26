@@ -1,3 +1,5 @@
+<!-- page: 58 -->
+
 ## CRAFT ARMOR SEALS
 
 Prerequisite: Craft (calligraphy) 4 ranks, Craft (mechanical) 6 ranks, Chakra Control 4 ranks, Heroic character.
@@ -33,6 +35,8 @@ Benefit: You can use the craft (calligraphy) skill to create the new Chakra insc
 Prerequisite: Craft (calligraphy) 4 ranks, Craft (mechanical) 6 ranks, Chakra Control 4 ranks, Heroic character.
 
 Benefit: You can add Weapon Seals to eligible equipment. The penalty to learn Fuinjutsu is reduced by 4.
+
+<!-- page: 59 -->
 
 ## GRANDMASTER CRAFTSMAN
 

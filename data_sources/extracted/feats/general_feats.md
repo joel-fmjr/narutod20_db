@@ -1,3 +1,5 @@
+<!-- page: 45 -->
+
 ## CHAKRA PRESENCE
 
 Prerequisite: Chakra Pool 50+.
@@ -38,6 +40,8 @@ Prerequisite: Knowledge (earth and life sciences) 6 ranks, Treat Injury 6 ranks.
 
 Benefit: You can perform autopsies by using the Knowledge (earth and life sciences) skill (See p39). You can only perform an autopsy on subjects of the same creature type as you. For every 3 ranks in the Knowledge (earth and life sciences) skill you have beyond 6, you learn to autopsy an additional creature type. (Skill ranks gained after this feat was acquired can still add additional creature types)
 
+<!-- page: 46 -->
+
 ## GENIN
 
 Prerequisite: Know at least 4 techniques.
@@ -45,6 +49,8 @@ Prerequisite: Know at least 4 techniques.
 Benefit: You get a 'Licensed' license in your Ninja village, a +1 Wealth bonus and a +1 bonus to one of the following: Chakra Control, Gather Information, Genjutsu, Hide, Investigate, Move Silently, Ninjutsu or Taijutsu. You may substitute the skill bonus for the Sense Chakra (p11) or Suppress Chakra (p11) ability.
 
 Gaining this feat does not grant you the Genin title, and getting the title does not grant you this feat.
+
+<!-- page: 45 -->
 
 ## HEROIC SURGE
 
@@ -55,6 +61,8 @@ Benefit: The character gains a quickened move or attack action during his turn. 
 The character can only gain one quickened action per round, no matter what type (see Basic Game Mechanics for rules on Quickened Actions).
 
 Special: This feat replaces the standard d20 Modern version of the feat of the same name.
+
+<!-- page: 46 -->
 
 ## IMPROVED CHAKRA POOL
 
@@ -94,6 +102,8 @@ Benefit: You get a 'Military' license in your Ninja village, a +4 Wealth bonus a
 
 Gaining this feat does not grant you the Jounin title, and getting the title does not grant you this feat.
 
+<!-- page: 47 -->
+
 ## KEEN SENSES
 
 Prerequisite: Heroic character level 6, Wis 13, Sense Chakra.
@@ -125,6 +135,8 @@ Benefit: When Averting One's Eyes (D20 Modern, p227, Gaze (Su)) to defend agains
 ## TALENTED SHINOBI
 
 Benefit: Gain (5 + your Intelligence modifier) skill points (minimum 4). Spend these points only on class skills and/or the following: Balance, Chakra Control, Concentration, Craft (calligraphy, chemical, mechanical), Fuinjutsu, Genjutsu, Hide, Jump, Knowledge (ninja lore, tactics), Listen, Move Silently, Ninjutsu, Search, Sign Language, Sleight of Hand, Spot, Survival, Taijutsu and Tumble.
+
+<!-- page: 45 -->
 
 ## UNBALANCE OPPONENT
 

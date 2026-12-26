@@ -1,57 +1,8 @@
 [
   {
-    "name": "ACROBATIC",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Jump checks and Tumble checks.",
-    "special": "Remember that the Tumble skill can't be used untrained.",
-    "normal": ""
-  },
-  {
     "name": "ACTION BOOST",
     "prerequisite": "",
     "benefit": "When you spend an action point, you roll d8s instead of d6s for the action result.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "ADVANCED COMBAT MARTIAL ARTS",
-    "prerequisite": "Base attack bonus 8, Combat Martial Arts, Improved Combat Martial Arts.",
-    "benefit": "When the character scores a critical hit on an opponent with an unarmed strike, the character deals triple damage.",
-    "special": "",
-    "normal": "An unarmed strike critical hit deals double damage."
-  },
-  {
-    "name": "ADVANCED FIREARMS PROFICIENCY",
-    "prerequisite": "Personal Firearms Proficiency.",
-    "benefit": "The character can fire any personal firearm on autofire without penalty (provided, of course, that it has an autofire setting).",
-    "special": "",
-    "normal": "Characters without this feat take a -4 penalty on attack rolls made with personal firearms set on autofire."
-  },
-  {
-    "name": "ADVANCED TWO-WEAPON FIGHTING",
-    "prerequisite": "Base attack bonus 11, Dexterity 13, Two-Weapon Fighting, Greater Two-Weapon Fighting.",
-    "benefit": "The character gets a third attack with their offhand weapon, albeit at a -10 penalty. This feat also allows the character to use a melee weapon in one hand and a ranged weapon in the other.",
-    "special": "",
-    "normal": "See Attacking with Two Weapons for normal penalties."
-  },
-  {
-    "name": "AGILE RIPOSTE",
-    "prerequisite": "Base attack bonus 11, Dexterity 13, Dodge.",
-    "benefit": "Once per round, if the opponent the character has designated as his or her dodge target (see the Dodge feat) makes a melee attack or melee touch attack against the character and misses, the character may make an attack of opportunity against that opponent. Resolve and apply the effects from both attacks simultaneously. Even a character with the Combat Reflexes feat can't use the Agile Riposte feat more than once per round. This feat does not grant more attacks of opportunity than the character is normally allowed in a round.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "AIRCRAFT OPERATION",
-    "prerequisite": "Pilot 4 ranks.",
-    "benefit": "Select a class of aircraft (heavy aircraft, helicopters, jet fighters, or spacecraft). The character takes no penalty on Pilot checks or attack rolls made when operating an aircraft of the selected class. The heavy aircraft class includes jumbo passenger airplanes, large cargo planes, heavy bombers, and any other aircraft with three or more engines. Helicopters include transport and combat helicopters of all types. Jet fighters include military fighter and ground attack jets. Spacecraft are vehicles such as the space shuttle and the lunar lander.",
-    "special": "The character can gain this feat multiple times. Each time the character takes the feat, the character selects a different class of aircraft.",
-    "normal": "Characters without this feat take a -4 penalty on Pilot checks made to operate an aircraft that falls in any of these classes, and on attacks made with aircraft weapons. There is no penalty when the character operates a general-purpose aircraft."
-  },
-  {
-    "name": "ALERTNESS",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Listen checks and Spot checks.",
     "special": "",
     "normal": ""
   },
@@ -63,46 +14,11 @@
     "normal": ""
   },
   {
-    "name": "ANIMAL AFFINITY",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Handle Animal checks and Ride checks.",
-    "special": "Remember that the Handle Animal skill can't be used untrained.",
-    "normal": ""
-  },
-  {
-    "name": "ARCHAIC WEAPONS PROFICIENCY",
-    "prerequisite": "",
-    "benefit": "The character takes no penalty on attack rolls when using any kind of archaic weapon, including swords, bows, and axes.",
-    "special": "",
-    "normal": "A character without this feat takes the -4 nonproficient penalty when making attacks with archaic weapons."
-  },
-  {
     "name": "ARMED TO THE TEETH",
     "prerequisite": "",
     "benefit": "(No description available in source.)",
     "special": "",
     "normal": ""
-  },
-  {
-    "name": "ARMOR PROFICIENCY (HEAVY)",
-    "prerequisite": "Armor Proficiency (Light), Armor Proficiency (Medium).",
-    "benefit": "When the character wears a type of armor with which the character is proficient, the character gets to add the armor's equipment bonus to his or her Defense. Also, the armor check penalty only applies to the following skills: Balance, Climb, Escape Artist, Hide, Jump, Move Silently, and Tumble.",
-    "special": "",
-    "normal": "A character who wears armor with which he or she is not proficient adds only the armor's nonproficient equipment bonus to her Defense. Also, she suffers its armor check penalty on attack rolls and on all skill checks that involve moving."
-  },
-  {
-    "name": "ARMOR PROFICIENCY (LIGHT)",
-    "prerequisite": "",
-    "benefit": "When the character wears a type of armor with which the character is proficient, the character gets to add the armor's equipment bonus to his or her Defense. Also, the armor check penalty only applies to the following skills: Balance, Climb, Escape Artist, Hide, Jump, Move Silently, and Tumble.",
-    "special": "",
-    "normal": "A character who wears armor with which he or she is not proficient adds only the armor's nonproficient equipment bonus to her Defense. Also, she suffers its armor check penalty on attack rolls and on all skill checks that involve moving."
-  },
-  {
-    "name": "ARMOR PROFICIENCY (MEDIUM)",
-    "prerequisite": "Armor Proficiency (Light).",
-    "benefit": "When the character wears a type of armor with which the character is proficient, the character gets to add the armor's equipment bonus to his or her Defense. Also, the armor check penalty only applies to the following skills: Balance, Climb, Escape Artist, Hide, Jump, Move Silently, and Tumble.",
-    "special": "",
-    "normal": "A character who wears armor with which he or she is not proficient adds only the armor's nonproficient equipment bonus to her Defense. Also, she suffers its armor check penalty on attack rolls and on all skill checks that involve moving."
   },
   {
     "name": "ARMOR PROFICIENCY (POWERED)",
@@ -112,59 +28,10 @@
     "normal": "A character not proficient with powered armor adds only a portion of the armor's equipment bonus to her Defense."
   },
   {
-    "name": "ATHLETIC",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Climb checks and Swim checks.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "ATTENTIVE",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Investigate checks and Sense Motive checks.",
-    "special": "Remember that the Investigate skill can't be used untrained.",
-    "normal": ""
-  },
-  {
-    "name": "BLIND-FIGHT",
-    "prerequisite": "",
-    "benefit": "In melee combat, every time the character misses because of concealment, the character can reroll the miss chance roll one time to see if the character actually hits.\n\nThe character takes only half the usual penalty to speed for being unable to see. Darkness and poor visibility in general reduces the character's speed to three-quarters of normal.",
-    "special": "",
-    "normal": "Darkness and poor visibility in general reduces the character's speed to half of normal. See Movement in Darkness."
-  },
-  {
-    "name": "BRAWL",
-    "prerequisite": "",
-    "benefit": "When making an unarmed attack, the character receives a +1 competence bonus on attack rolls, and the character deals nonlethal damage equal to 1d6 + his or her Strength modifier.",
-    "special": "",
-    "normal": "Unarmed attacks normally deal nonlethal damage equal to 1d3 + Strength modifier."
-  },
-  {
-    "name": "BUILDER",
-    "prerequisite": "",
-    "benefit": "Pick two of the following skills: Craft (chemical), Craft (electronic), Craft (mechanical), and Craft (structural). The character gets a +2 bonus on all checks with those skills.",
-    "special": "The character can select this feat twice. The second time, the character applies it to the two skills he or she didn't pick originally. Remember that Craft (chemical), Craft (electronic), and Craft (mechanical) cannot be used untrained.",
-    "normal": ""
-  },
-  {
     "name": "BULL'S EYE",
     "prerequisite": "",
     "benefit": "(No description available in source.)",
     "special": "",
-    "normal": ""
-  },
-  {
-    "name": "BURST FIRE",
-    "prerequisite": "Wisdom 13, Personal Firearms Proficiency, Advanced Firearms Proficiency.",
-    "benefit": "When using an automatic firearm with at least five bullets loaded, the character may fire a short burst as a single attack against a single target. The character receives a -4 penalty on the attack roll, but deals +2 dice of damage. Firing a burst expends five bullets and can only be done if the weapon has five bullets in it.",
-    "special": "If the firearm has a three-round burst setting, firing a burst expends three bullets instead of five and can be used if the weapon has only three bullets in it.",
-    "normal": "Autofire uses ten bullets, targets a 10-foot-by-10-foot area, and can't be aimed at a specific target. Without this feat, if a character attempts an autofire attack at a specific target, it simply counts as a normal attack and all the extra bullets are wasted."
-  },
-  {
-    "name": "CAUTIOUS",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Demolitions checks and Disable Device checks.",
-    "special": "Remember that the Demolitions skill and the Disable Device skill can't be used untrained.",
     "normal": ""
   },
   {
@@ -175,52 +42,10 @@
     "normal": ""
   },
   {
-    "name": "CLEAVE",
-    "prerequisite": "Strength 13, Risky Strike.",
-    "benefit": "If the character deals an opponent enough damage to make the opponent drop (either by knocking the opponent out due to massive damage or by reducing the opponent's hit points to less than 0), the character gets an immediate extra melee attack against another opponent adjacent to the character. The character can't take a 5-foot step before making this extra attack. The extra attack is with the same weapon and at the same bonus as the attack that dropped the previous opponent. The character can use this ability once per round.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "COMBAT MARTIAL ARTS",
-    "prerequisite": "Base attack bonus 1.",
-    "benefit": "With an unarmed strike, the character deals lethal or nonlethal damage (the character's choice) equal to 1d4 + the character's Strength modifier. The character's unarmed attacks count as armed, which means that opponents do not get Attacks of Opportunity when the character attacks them unarmed. The character may make attacks of opportunity against opponents who provoke such attacks.",
-    "special": "",
-    "normal": "Without this feat, a character deals only 1d3 points of nonlethal damage. Unarmed attacks normally provoke attacks of opportunity, and unarmed combatants cannot normally make attacks of opportunity."
-  },
-  {
-    "name": "COMBAT REFLEXES",
-    "prerequisite": "",
-    "benefit": "The maximum number of Attacks of Opportunity the character may make each round is equal to the character's Dexterity modifier + 1. The character can still only make one attack of opportunity on a single opponent. With this feat, the character may also make attacks of opportunity when flat-footed.",
-    "special": "The Combat Reflexes feat doesn't allow a Fast Hero with the opportunist talent to use that talent more than once per round.",
-    "normal": "A character without the Combat Reflexes feat can make only one attack of opportunity per round and can't make attacks of opportunity when flat-footed."
-  },
-  {
-    "name": "COMBAT THROW",
-    "prerequisite": "Defensive Martial Arts.",
-    "benefit": "The character gains a +2 bonus on opposed Strength and Dexterity checks any time the character attempts trip or grapple attacks, or when the character tries to avoid a trip or grapple attack made against him.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "CONFIDENT",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Gamble checks and Intimidate checks, and on level checks to resist intimidation.",
-    "special": "",
-    "normal": ""
-  },
-  {
     "name": "CRAFT CYBERNETICS",
     "prerequisite": "Craft (mechanical) 10 ranks, Craft (electrical) 10 ranks, Knowledge 5 ranks.",
     "benefit": "The character can build cybernetic attachments. They must first make a Wealth check against the purchase DC of the attachment (to acquire the necessary components), then invest 24 hours in its construction. At the end of that time, they must succeed at a Craft (mechanical) check (DC 30) and a Craft (electrical) check (DC 30).\n\nIf both Craft checks succeed, the cybernetic attachment functions properly and can be installed at any time (see the Cybernetic Surgery feat). If either or both checks fail, the attachment's design is flawed; another 24 hours must be spent fixing the problems, and two new checks must be made at the end of that time.",
     "special": "This feat does not allow a cybernetic attachment of a higher Progress Level to be built.",
-    "normal": ""
-  },
-  {
-    "name": "CREATIVE",
-    "prerequisite": "",
-    "benefit": "Pick two of the following skills: Craft (visual art), Craft (writing), Perform (act), Perform (dance), Perform (keyboards), Perform (percussion instruments), Perform (sing), Perform (stand-up), Perform (string instruments), Perform (wind instruments). The character gets a +2 bonus on all checks with those two skills.",
-    "special": "A character can select this feat as many as five times. Each time, the character selects two new skills from the choices given above.",
     "normal": ""
   },
   {
@@ -238,94 +63,10 @@
     "normal": ""
   },
   {
-    "name": "DECEPTIVE",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Bluff checks and Disguise checks.",
-    "special": "",
-    "normal": ""
-  },
-  {
     "name": "DEDICATED PLUS",
     "prerequisite": "By the letter of the rules, a character must have at least three levels in the Dedicated Hero class to take this feat.",
     "benefit": "Character gains two talents from the Dedicated hero's talent trees. The talents must be selected from the following list, a talent cannot be selected from more than one talent tree, and the character must meet all the prerequisites of a talent to select it.\n- Empathic Talent Tree: Improved Aid Another or Intuition\n- Healing Talent Tree: Healing Touch 1 or Healing Touch 2\n- Insightful Talent Tree: Aware, Faith, or Cool Under Pressure",
     "special": "This feat may be selected multiple times. Each time it is selected, a different pair of talents must be chosen than the previous times.",
-    "normal": ""
-  },
-  {
-    "name": "DEFENSIVE MARTIAL ARTS",
-    "prerequisite": "",
-    "benefit": "The character gains a +1 dodge bonus to Defense against melee attacks.",
-    "special": "",
-    "normal": "A condition that makes the character lose his or her Dexterity bonus to Defense also makes the character lose dodge bonuses. Also, dodge bonuses stack, unlike most other types of bonuses."
-  },
-  {
-    "name": "DEFT MANEUVERS",
-    "prerequisite": "",
-    "benefit": "You do not provoke an attack of opportunity when performing a Trip, Disarm, Dirty Trick, Feint, Reposition, or Steal combat maneuver. In addition, you receive a +2 bonus on checks with these combat maneuvers, and you can make a Bluff check to feint in combat as a move action.\n\nYou also receive a +2 bonus to your Combat Maneuver Defense whenever an opponent tries to perform any of these maneuvers against you.",
-    "special": "",
-    "normal": "These maneuvers provoke an attack of opportunity. Feinting is a standard action."
-  },
-  {
-    "name": "DODGE",
-    "prerequisite": "",
-    "benefit": "You gain a +1 dodge bonus to your Defense. A condition that makes you lose your Dexterity bonus to Defense also makes you lose the benefits of this feat.\n\nAdditionally, you gain a +4 dodge bonus to Defense against attacks of opportunity provoked when you move out of or within a threatened square.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "DOUBLE TAP",
-    "prerequisite": "Dexterity 13, Precise Shot.",
-    "benefit": "When using a semiautomatic firearm with at least two bullets loaded, the character may fire two bullets as a single attack against a single target. The character receives a -2 penalty on this attack, but deals +1 die of damage with a successful hit.\n\nUsing this feat fires two bullets and can only be done if the weapon has two bullets in it.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "DRIVE-BY ATTACK",
-    "prerequisite": "",
-    "benefit": "The character takes no vehicle speed penalty when making an attack while in a moving vehicle. Also, if the character is the driver, he or she can take his or her attack action to make an attack at any point along the vehicle's movement.",
-    "special": "",
-    "normal": "When attacking from a moving vehicle, a character takes a penalty based on the vehicle's speed. Passengers can ready an action to make an attack when their vehicle reaches a particular location, but the driver must make his or her attack action either before or after the vehicle's movement."
-  },
-  {
-    "name": "EDUCATED",
-    "prerequisite": "",
-    "benefit": "Pick two Knowledge skills. The character gets a +2 bonus on all checks with those skills.",
-    "special": "A character can select this feat as many as seven times. Each time, the character selects two new Knowledge skills.",
-    "normal": ""
-  },
-  {
-    "name": "ELUSIVE TARGET",
-    "prerequisite": "Dexterity 13, Defensive Martial Arts.",
-    "benefit": "When fighting an opponent or multiple opponents in melee, other opponents attempting to target the character with ranged attacks take a -4 penalty. This penalty is in addition to the normal -4 penalty for firing into melee, making the penalty to target the character -8.",
-    "special": "An opponent with the Precise Shot feat has the penalty lessened to -4 when targeting the character.",
-    "normal": ""
-  },
-  {
-    "name": "ENDURANCE",
-    "prerequisite": "",
-    "benefit": "The character gains a +4 bonus on the following checks and saves: hourly Swim checks to avoid becoming fatigued, Constitution checks to continue running, Constitution checks to hold the character's breath, Constitution checks to avoid damage from starvation or thirst, Fortitude saves to avoid damage from hot or cold environments, and Fortitude saves to resist suffocation or drowning.\n\nAlso, the character may sleep in medium or light armor without becoming Fatigued.",
-    "special": "",
-    "normal": "A character without this feat who sleeps in armor is automatically fatigued the following day."
-  },
-  {
-    "name": "EXOTIC FIREARMS PROFICIENCY",
-    "prerequisite": "Personal Firearms Proficiency, Advanced Firearms Proficiency.",
-    "benefit": "Choose a weapon type from the following list: cannons, heavy machine guns, grenade launchers, and rocket launchers. The character makes attack rolls with the weapon normally and understands how to use all weapons within that group in combat.",
-    "special": "A character can gain this feat as many as four times. Each time a character takes the feat, he or she selects a different weapon group.",
-    "normal": "A character who uses a weapon without being proficient with it takes a -4 penalty on attack rolls."
-  },
-  {
-    "name": "EXOTIC MELEE WEAPONS PROFICIENCY",
-    "prerequisite": "Base attack bonus 1.",
-    "benefit": "Choose one exotic melee weapon from the Exotic Weapons Table. The character makes attack rolls with the chosen weapon normally.",
-    "special": "A character can gain this feat multiple times. Each time the character takes the feat, he or she selects a different exotic melee weapon.",
-    "normal": "A character who uses a weapon without being proficient with it takes a -4 penalty on attack rolls."
-  },
-  {
-    "name": "FAR SHOT",
-    "prerequisite": "",
-    "benefit": "When the character uses a firearm or archaic ranged weapon, its range increment increases by one-half (multiply by 1.5). When the character throws a weapon, its range increment is doubled.",
-    "special": "",
     "normal": ""
   },
   {
@@ -341,69 +82,6 @@
     "benefit": "When flying, the creature can take a move action (including a dive) and another partial action at any point during the move. The creature cannot take a second move action during a round when it makes a flyby attack.",
     "special": "",
     "normal": "Without this feat, a creature can take a partial action either before or after its move."
-  },
-  {
-    "name": "FOCUSED",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Balance checks and Concentration checks.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "FORCE STOP",
-    "prerequisite": "Drive 4 ranks, Vehicle Expert.",
-    "benefit": "When the character attempts a sideswipe stunt with a surface vehicle, the character can force the other vehicle to a stop by nudging it into a controlled sideways skid. In addition to the normal requirements for attempting a sideswipe stunt, the character must have sufficient movement remaining to move a number of squares equal to the character's turn number. After succeeding on the check to attempt the sideswipe, the character makes a Drive check opposed by the other driver. If the character succeeds, turn the other vehicle 90 degrees across the front of the character's, so that they form a tee. Move them forward a distance equal to the character's turn number. The vehicles end their movement at that location, at stationary speed, and take their normal sideswipe damage. If the character fails the check, resolve the sideswipe normally.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "FRIGHTFUL PRESENCE",
-    "prerequisite": "Charisma 15, Intimidate 9 ranks.",
-    "benefit": "When the character uses this feat, all opponents within 10 feet who have fewer levels than the character must make a Will saving throw (DC 10 + 1/2 the character's level + the character's Charisma modifier). An opponent who fails his or her save is shaken, taking a -2 penalty on attack rolls, saves, and skill checks for a number of rounds equal to 1d6 + the character's Charisma modifier. The character can use the feat once per round as a free action. A successful save indicates that the opponent is immune to the character's use of this feat for 24 hours. This feat does not affect creatures with an Intelligence of 3 or lower.",
-    "special": "If the character has the Renown feat, the Will saving throw's DC increases by 5.",
-    "normal": ""
-  },
-  {
-    "name": "GEARHEAD",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Computer Use checks and Repair checks.",
-    "special": "Remember that the Computer Use skill and the Repair skill can only be used untrained in certain situations.",
-    "normal": ""
-  },
-  {
-    "name": "GREAT CLEAVE",
-    "prerequisite": "Base attack bonus 4, Strength 13, Risky Strike, Cleave.",
-    "benefit": "As Cleave, except that the character has no limit to the number of times he or she can use it per round.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "GREAT FORTITUDE",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Fortitude saving throws.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "GREATER TWO-WEAPON FIGHTING",
-    "prerequisite": "Dexterity 15, Two-Weapon Fighting, base attack bonus +6.",
-    "benefit": "In addition to the standard single extra attack you get with an off-hand weapon, you get a second attack with it, albeit at a -5 penalty. When your base attack bonus reaches +11, you also gain a third attack with your off-hand weapon, albeit at a -10 penalty.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "GREATER WEAPON FOCUS",
-    "prerequisite": "Weapon Focus with the selected weapon group, base attack bonus +1, 8th-level fighter.",
-    "benefit": "You gain a +1 bonus on attack rolls you make using the selected weapon group. This bonus stacks with other bonuses on attack rolls, including those from Weapon Focus.",
-    "special": "You can gain Greater Weapon Focus multiple times. Each time you take the feat, it applies to a new weapon group. This feat applies to entire Weapon Groups instead of individual weapons.",
-    "normal": ""
-  },
-  {
-    "name": "GUIDE",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Navigate checks and Survival checks.",
-    "special": "",
-    "normal": ""
   },
   {
     "name": "GUNS AKIMBO",
@@ -441,94 +119,10 @@
     "normal": ""
   },
   {
-    "name": "IMPROVED BRAWL",
-    "prerequisite": "Base attack bonus 3, Brawl.",
-    "benefit": "When making an unarmed attack, the character receives a +2 competence bonus on his or her attack roll, and the character deals nonlethal damage equal to 1d8 + the character's Strength modifier.",
-    "special": "",
-    "normal": "Unarmed attacks normally deal nonlethal damage equal to 1d3 + Strength modifier."
-  },
-  {
-    "name": "IMPROVED COMBAT MARTIAL ARTS",
-    "prerequisite": "Base attack bonus 4, Combat Martial Arts.",
-    "benefit": "The character's threat range on an unarmed strike improves to 19-20.",
-    "special": "",
-    "normal": "A character without this feat threatens a critical hit with an unarmed strike only on a natural 20."
-  },
-  {
-    "name": "IMPROVED COMBAT THROW",
-    "prerequisite": "Base attack bonus 3, Defensive Martial Arts, Combat Throw.",
-    "benefit": "In melee combat, if an opponent attacks and misses you, you may immediately make a trip attack against the opponent. This counts as an attack of opportunity which the character can make even if they are unarmed.",
-    "special": "This feat doesn't grant the character more attacks of opportunity than he is normally allowed in a round.",
-    "normal": "Unarmed characters cannot make attacks of opportunity unless they are armored."
-  },
-  {
-    "name": "IMPROVED DAMAGE THRESHOLD",
-    "prerequisite": "",
-    "benefit": "The character increases his or her Massive Damage Threshold by 3 points.",
-    "special": "",
-    "normal": "A character without this feat has a massive damage threshold equal to his or her current Constitution score. With this feat, the character's massive damage threshold is current +3."
-  },
-  {
-    "name": "IMPROVED INITIATIVE",
-    "prerequisite": "",
-    "benefit": "The character gets a +4 circumstance bonus on initiative checks.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "IMPROVED KNOCKOUT PUNCH",
-    "prerequisite": "Base attack bonus 6, Brawl, Knockout Punch.",
-    "benefit": "When making the character's first unarmed attack against a flat-footed opponent, treat a successful attack as a critical hit. This critical hit deals triple damage. The damage is nonlethal damage.",
-    "special": "Even if the character has the ability to treat unarmed damage as lethal damage, the damage from a knockout punch is always nonlethal.",
-    "normal": ""
-  },
-  {
-    "name": "IRON WILL",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Will saving throws.",
-    "special": "",
-    "normal": ""
-  },
-  {
     "name": "JACK OF ALL TRADES",
     "prerequisite": "Character level 8th+.",
     "benefit": "Use any skill untrained, even those that normally require training and those that are exclusive to classes this character does not have.",
     "special": "This character still cannot gain ranks in a skill unless they are allowed to select it.",
-    "normal": ""
-  },
-  {
-    "name": "KNOCKOUT PUNCH",
-    "prerequisite": "Base attack bonus 3, Brawl.",
-    "benefit": "When making the character's first unarmed attack against a flat-footed opponent, treat a successful attack as a critical hit. This damage is nonlethal damage.",
-    "special": "Even if the character has the ability to treat unarmed damage as lethal damage, the damage from a knockout punch is always nonlethal.",
-    "normal": ""
-  },
-  {
-    "name": "LIGHTNING REFLEXES",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Reflex saving throws.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "LOW PROFILE",
-    "prerequisite": "",
-    "benefit": "Reduce the character's Reputation bonus by 3 points.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "MEDICAL EXPERT",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Craft (pharmaceutical) checks and Treat Injury checks.",
-    "special": "Remember that the Craft (pharmaceutical) skill can't be used untrained.",
-    "normal": ""
-  },
-  {
-    "name": "METICULOUS",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Forgery checks and Search checks.",
-    "special": "",
     "normal": ""
   },
   {
@@ -539,25 +133,11 @@
     "normal": ""
   },
   {
-    "name": "NIMBLE",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Escape Artist checks and Sleight of Hand checks.",
-    "special": "Remember that the Sleight of Hand skill can't be used untrained.",
-    "normal": ""
-  },
-  {
     "name": "OATHBOUND",
     "prerequisite": "At least one declared allegiance.",
     "benefit": "You swear undying allegiance to a person, group, organization, nation, planet, stellar empire, ethical philosophy, moral philosophy, or belief system. Choose one of your allegiances. The allegiance you select becomes your primary allegiance and cannot be broken, except by you. The strength of your allegiance enables you to better assist other beings who have the same allegiance; if your aid another attempt succeeds, your ally gains a +3 circumstance bonus (instead of +2) on his skill check result or attack roll. Your dedication also grants you a +1 bonus on attack rolls made against creatures that do not have this allegiance.",
     "special": "You cannot apply the benefits of this feat to multiple allegiances. If you break your oathbound allegiance, you forever lose the benefits of this feat but may take the feat again and apply the benefits to a new allegiance.",
     "normal": ""
-  },
-  {
-    "name": "PERSONAL FIREARMS PROFICIENCY",
-    "prerequisite": "",
-    "benefit": "The character can fire any personal firearm without penalty.",
-    "special": "",
-    "normal": "Characters without this feat take a -4 penalty on attack rolls made with personal firearms."
   },
   {
     "name": "PLANETARY ADAPTATION",
@@ -567,34 +147,6 @@
     "normal": ""
   },
   {
-    "name": "POWERFUL MANEUVERS",
-    "prerequisite": "",
-    "benefit": "You do not provoke an attack of opportunity when performing a Bull Rush, Drag, Overrun, or Powerful Maneuvers combat maneuver. In addition, you receive a +2 bonus on checks with these combat maneuvers.\n\nYou also receive a +2 bonus to your Combat Maneuver Defense whenever an opponent tries to perform any of these maneuvers against you.",
-    "special": "",
-    "normal": "These maneuvers provoke an attack of opportunity."
-  },
-  {
-    "name": "PRECISE SHOT",
-    "prerequisite": "",
-    "benefit": "You can shoot or throw ranged weapons at an opponent engaged in melee without taking the standard -4 penalty on your attack roll.",
-    "special": "",
-    "normal": "Shooting into melee incurs a -4 penalty."
-  },
-  {
-    "name": "QUICK DRAW",
-    "prerequisite": "Base attack bonus 1.",
-    "benefit": "The character can draw a weapon as a free action. A character with this feat may throw weapons at his or her full normal rate of attacks.",
-    "special": "",
-    "normal": "A character can draw a weapon as a move action. If a character has a base attack bonus of +1 or higher, the character can draw a weapon as a free action when moving."
-  },
-  {
-    "name": "QUICK RELOAD",
-    "prerequisite": "Base attack bonus 1.",
-    "benefit": "Reloading a firearm with an already filled box magazine or speed loader is a free action. Reloading a revolver without a speed loader, or reloading any firearm with an internal magazine, is a move action.",
-    "special": "",
-    "normal": "Reloading a firearm with an already filled box magazine or speed loader is a move action. Reloading a revolver without a speed loader, or reloading any firearm with an internal magazine, is a full-round action."
-  },
-  {
     "name": "REACTIVE SHOOTER",
     "prerequisite": "",
     "benefit": "If you have a Medium-size or smaller ranged weapon in hand, you may act in the surprise round even if you are surprised. You roll initiative as though you were not surprised. The only action you may take in the surprise round, however, is a single ranged attack with the weapon in your hand. You make this attack at your highest attack bonus, but you suffer a -5 penalty on the attack. You are still considered flat-footed during the surprise round.",
@@ -602,45 +154,10 @@
     "normal": "If you are surprised at the beginning of combat, you cannot take any actions during the surprise round."
   },
   {
-    "name": "RENOWN",
-    "prerequisite": "",
-    "benefit": "The character's Reputation bonus increases by +3.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "RUN",
-    "prerequisite": "",
-    "benefit": "When running, the character moves a maximum of five times his or her normal speed instead of four times. If the character is in heavy armor, the character can move four times his or her speed rather than three times. If the character makes a long jump, the character gains a +2 competence bonus on his or her Jump check.",
-    "special": "",
-    "normal": ""
-  },
-  {
     "name": "SALVAGE",
     "prerequisite": "",
     "benefit": "You can salvage electrical and mechanical parts from destroyed vehicles, mecha, starships, robots, and cybernetic attachments. Salvaging takes time, as noted in the table below.\n\n| Salvaged Machine | Time Required | Search Check DC | Wealth Increase |\n|---|---|---|---|\n| **Vehicle** | | | |\n| Huge or smaller | 30 min. | 15 | +3 |\n| Gargantuan | 1 hr. | 20 | +2 |\n| Colossal | 3 hr. | 25 | +3 |\n| **Mecha** | | | |\n| Huge or smaller | 30 min. | 25 | +2 |\n| Gargantuan | 1 hr. | 30 | +4 |\n| Colossal | 3 hr. | 35 | +6 |\n| **Starship** | | | |\n| Huge | 1 hr. | 30 | +3 |\n| Gargantuan | 3 hr. | 35 | +5 |\n| Colossal | 6 hr. | 40 | +8 |\n| **Robot** | | | |\n| Tiny or smaller | 10 min. | 20 | +1 |\n| Small to Large | 30 min. | 25 | +2 |\n| Huge or bigger | 1 hr. | 30 | +3 |\n| **Cybernetic Attachment** | | | |\n| Replacement | 10 min. | 15 | +1 |\n| Enhancement | 30 min. | 20 | +2 |\n\nAt the end of this time, make a Search check. If the check succeeds, you may increase your Wealth score by the amount indicated on the table, either by selling the salvaged parts for scrap or using them to offset the cost of future building projects.",
     "special": "A particular vehicle, mecha, starship, robot, or cybernetic attachment can be successfully salvaged only once. Any further attempts to salvage the wreckage fail automatically.",
-    "normal": ""
-  },
-  {
-    "name": "SHOT ON THE RUN",
-    "prerequisite": "Dexterity 13, Dodge, Precise Shot.",
-    "benefit": "When using an attack action with a ranged weapon, the character can move both before and after the attack, provided that the character's total distance moved is not greater than his or her base movement speed. Moving in this way does not provoke an attack of opportunity from the defender the character is attacking (though it can provoke attacks of opportunity from others, as normal).",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "SIMPLE WEAPONS PROFICIENCY",
-    "prerequisite": "",
-    "benefit": "The character makes attack rolls with simple weapons normally.",
-    "special": "",
-    "normal": "A character without this feat takes the -4 nonproficient penalty when making attacks with simple weapons."
-  },
-  {
-    "name": "SKIP SHOT",
-    "prerequisite": "Precise Shot.",
-    "benefit": "If the character has a solid, relatively smooth surface on which to skip a bullet (such as a street or a concrete wall), and a target within 10 feet of that surface, the character may ignore cover between the character and the target. However, the character receives a -2 penalty on his or her attack roll, and the character's attack deals -1 die of damage.\n\nThe surface doesn't have to be perfectly smooth and level; a brick wall or an asphalt road can be used. The target can have no more than nine-tenths cover for a character to attempt a skip shot.",
-    "special": "",
     "normal": ""
   },
   {
@@ -654,13 +171,6 @@
     "name": "SPACER",
     "prerequisite": "",
     "benefit": "(No description available in source.)",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "SPRING ATTACK",
-    "prerequisite": "Base attack bonus 4, Dexterity 13, Dodge.",
-    "benefit": "When using an attack action with a melee weapon, the character can move both before and after the attack, provided that the total distance moved is not greater than the character's speed. Moving in this way does not provoke an attack of opportunity from the defender the character is attacking (though it can provoke attacks of opportunity from others, as normal). A character can't use this feat if he or she is carrying a heavy load or wearing heavy armor.",
     "special": "",
     "normal": ""
   },
@@ -714,38 +224,10 @@
     "normal": "A starship weapon on autofire normally affects a 1,000-foot-by-1,000-foot area."
   },
   {
-    "name": "STEALTHY",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Hide checks and Move Silently checks.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "STRAFE",
-    "prerequisite": "Personal Firearms Proficiency, Advanced Firearms Proficiency.",
-    "benefit": "When using a firearm on autofire, the character can affect any four squares in a straight line (that is, an area four 5-foot squares long and one square wide).",
-    "special": "",
-    "normal": "A firearm on autofire normally affects a 10-foot-by-10-foot area."
-  },
-  {
-    "name": "STREETFIGHTING",
-    "prerequisite": "Base attack bonus 2, Brawl.",
-    "benefit": "Once per round, if the character makes a successful melee attack with an unarmed strike or a light weapon, the character deals an extra 1d4 points of damage.",
-    "special": "",
-    "normal": ""
-  },
-  {
     "name": "STRONG PLUS",
     "prerequisite": "By the letter of the rules, a character must have at least three ranks in the Strong Hero class to take this feat.",
     "benefit": "Character gains two talents from the Strong hero's talent trees. The talents must be selected from the following list, a talent cannot be selected from more than one talent tree, and the character must meet all the prerequisites of a talent to select it.\n- Extreme Effort Talent Tree: Improved Extreme Effort or Advanced Extreme Effort\n- Ignore Hardness Talent Tree: Improved Ignore Hardness or Advanced Ignore Hardness\n- Melee Smash Talent Tree: Improved Melee Smash or Advanced Melee Smash",
     "special": "This feat may be selected multiple times. Each time it is selected, a different pair of talents must be chosen than the previous times.",
-    "normal": ""
-  },
-  {
-    "name": "STUDIOUS",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Decipher Script checks and Research checks.",
-    "special": "",
     "normal": ""
   },
   {
@@ -756,53 +238,11 @@
     "normal": ""
   },
   {
-    "name": "SURFACE VEHICLE OPERATION",
-    "prerequisite": "Drive or Pilot 4 ranks.",
-    "benefit": "Select a class of surface vehicle (heavy wheeled, powerboat, sailboat, ship, or tracked). The character takes no penalty on Drive checks or attack rolls made when operating a surface vehicle of the selected class.\n- Heavy wheeled class includes all kinds of semi-trucks and tractor-trailers, as well as wheeled construction vehicles (such as earth movers) and wheeled armored vehicles (such as some armored personnel carriers).\n- Powerboats are engine-powered water vessels designed for operation by a single person and usually no more than 100 feet in length.\n- Sailboats are wind-powered water vessels.\n- Ships are large, multicrewed water vessels.\n- Tracked vehicles include bulldozers and tanks and other military vehicles.",
-    "special": "A character can gain this feat as many as five times. Each time the character takes the feat, he or she selects a different class of surface vehicle.",
-    "normal": "Characters without this feat take a -4 penalty on Drive checks made to operate a surface vehicle that falls under any of these classes, and to attacks made with vehicle weapons. There is no penalty when you operate a general-purpose surface vehicle."
-  },
-  {
-    "name": "SURGERY",
-    "prerequisite": "Treat Injury 4 ranks.",
-    "benefit": "The character can use the Treat Injury skill to perform surgery without penalty.",
-    "special": "",
-    "normal": "Characters without this feat take a -4 penalty on Treat Injury checks made to perform surgery."
-  },
-  {
     "name": "TOUGH PLUS",
     "prerequisite": "Unlike other \"Hero Plus\" feats, there are enough talents without other talents as requirements and, thus, this does not require any ranks in the Tough Hero class for the first two times it is selected. Any further selections after the first two would require at least one level in the class.",
     "benefit": "Character gains two talents from the Tough hero's talent trees. The talents must be selected from the following list, a talent cannot be selected from more than one talent tree, and the character must meet all the prerequisites of a talent to select it.\n- Damage Reduction Talent Tree: Damage Reduction 2/—, Damage Reduction 3/—\n- Energy Resistance Talent Tree: Energy Resistance (choose one energy type: Acid Resistance, Cold Resistance, Electricity Resistance, Fire Resistance, Sonic/Concussion Resistance)\n- Unbreakable Talent Tree: Remain Conscious, Second Wind, or Stamina",
     "special": "This feat may be selected multiple times. Each time it is selected, a different pair of talents must be chosen than the previous times.",
     "normal": ""
-  },
-  {
-    "name": "TOUGHNESS",
-    "prerequisite": "",
-    "benefit": "The character gains +3 hit points.",
-    "special": "A character may gain this feat multiple times. Its effects stack.",
-    "normal": ""
-  },
-  {
-    "name": "TRACK",
-    "prerequisite": "",
-    "benefit": "You can follow trails of characters and creatures across most types of terrain. To find tracks or follow them for one mile requires a Survival check. The character must make another Survival check every time the tracks become difficult to follow. The character moves at half his or her normal speed (or at the character's normal speed with a -5 penalty on the check, or at up to twice the character's speed with a -20 penalty on the check). The DC depends on the surface and the prevailing conditions.\n\n| Surface | Track DC | Description |\n|---|---|---|\n| Very soft | 5 | Any surface (fresh snow, thick dust, wet mud) that holds deep, clear impressions of footprints. |\n| Soft | 10 | Any surface soft enough to yield to pressure, but firmer than wet mud or fresh snow, in which the quarry leaves frequent but shallow footprints. |\n| Firm | 15 | Most normal outdoor or exceptionally soft or dirty indoor surfaces. The quarry might leave some traces of its passage, but only occasional or partial footprints can be found. |\n| Hard | 20 | Any surface that doesn't hold footprints at all, such as bare rock, concrete, metal deckings, or indoor floors. The quarry leaves only traces, such as scuff marks. |\n\nIf the character fails a Survival check to track, he or she can retry after 1 hour (outdoors) or 10 minutes (indoors) of searching.\n\n| Condition | DC Modifier |\n|---|---|\n| Every three targets in the group being tracked | -1 |\n| Size of target: Fine | +8 |\n| Size of target: Diminutive | +4 |\n| Size of target: Tiny | +2 |\n| Size of target: Small | +1 |\n| Size of target: Medium-size | +0 |\n| Size of target: Large | -1 |\n| Size of target: Huge | -2 |\n| Size of target: Gargantuan | -4 |\n| Size of target: Colossal | -8 |\n| Every 24 hours since the trail was made | +1 |\n| Every hour of rain since the trail was made | +1 |\n| Fresh snow cover since the trail was made | +10 |\n| Poor visibility: Overcast or moonless night | +6 |\n| Poor visibility: Moonlight | +3 |\n| Poor visibility: Fog or precipitation | +3 |\n| Tracked target hides trail (and moves at half speed) | +5 |\n\nFor a group of mixed sizes, apply only the modifier for the largest size category represented. For poor visibility, apply only the largest modifier from that category.",
-    "special": "",
-    "normal": "A character without this feat can use the Survival skill to find tracks, but can only follow tracks if the DC is 10 or less. A character can use the Search skill to find individual footprints, but cannot follow tracks using Search."
-  },
-  {
-    "name": "TRUSTWORTHY",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Diplomacy checks and Gather Information checks.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "TWO-WEAPON FIGHTING",
-    "prerequisite": "Dexterity 13.",
-    "benefit": "The character's penalties for fighting with two weapons are lessened by 2 for the primary hand and 6 for the off hand. The weapons used must both be melee weapons or both be ranged weapons (the character can't mix the types).",
-    "special": "",
-    "normal": "See Attacking with Two Weapons for normal penalties."
   },
   {
     "name": "ULTRA IMMUNE SYSTEM",
@@ -812,60 +252,11 @@
     "normal": ""
   },
   {
-    "name": "UNARMED COMBATANT",
-    "prerequisite": "",
-    "benefit": "You are considered to be armed even when unarmed—you do not provoke attacks of opportunity when you attack foes while unarmed. Your unarmed strikes deal 1d6 damage (Medium) or 1d4 (Small), and can deal lethal or nonlethal damage at your choice.\n\nAdditionally, you do not provoke an attack of opportunity when performing a Grapple combat maneuver. You receive a +2 bonus on checks made to grapple a foe and a +2 bonus to Combat Maneuver Defense against grapple attempts.",
-    "special": "",
-    "normal": "Attacking unarmed or starting a grapple provokes an attack of opportunity."
-  },
-  {
     "name": "URBAN TRACKING",
     "prerequisite": "",
     "benefit": "You can track down the location of missing persons or wanted individuals. To find the trail of an individual or to follow it for 1 hour requires a Gather Information check. You must make another Gather Information check every hour of the search, as well as each time the trail becomes difficult to follow, such as when it moves to a different area of town. The DC of the check and the number of checks required to track down your quarry depends on the community population and the conditions.\n\n| Population | DC | Checks Required |\n|---|---|---|\n| Fewer than 2,000 | 5 | 1d4 |\n| 2,000–9,999 | 10 | 1d4+0 |\n| 10,000–49,999 | 15 | 2d4 |\n| 50,000–99,999 | 20 | 2d4+1 |\n| 100,000–499,999 | 25 | 3d4 |\n| 500,000+ | 30 | 3d4+1 |\n\n| Condition | DC Modifier |\n|---|---|\n| Every three creatures in the group being sought | -1 |\n| Every 24 hours the quarry has been missing or sought | +1 |\n| Tracked quarry \"lies low\" | +5 |\n\nIf you fail a Gather Information check, you can retry after 1 hour of questioning. The GM rolls the number of checks required secretly, so the player doesn't know exactly how long the task requires.",
     "special": "You can cut the time per Gather Information check in half (to 30 minutes per check rather than 1 hour per check), but you suffer a -5 penalty on the check.",
     "normal": "A character without this feat can use Gather Information to find out information about a particular individual, but each check takes 1d4+1 hours and doesn't allow effective trailing."
-  },
-  {
-    "name": "VEHICLE DODGE",
-    "prerequisite": "Dexterity 13, Drive or Pilot 6 ranks, Vehicle Expert.",
-    "benefit": "When driving a vehicle, during the character's action the character designates an opposing vehicle or a single opponent. The character's vehicle and everyone aboard it receive a +1 dodge bonus to Defense against attacks from that vehicle or opponent. The character can select a new vehicle or opponent on any action.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "VEHICLE EXPERT",
-    "prerequisite": "",
-    "benefit": "The character gets a +2 bonus on all Drive checks and Pilot checks.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "WEAPON FOCUS",
-    "prerequisite": "Base attack bonus +1, proficient with at least one weapon in the group.",
-    "benefit": "Choose a weapon group (e.g., Light Blades, Heavy Blades, Thrown, etc.). You gain a +1 bonus on all attack rolls you make using weapons from the selected weapon group.",
-    "special": "You can gain this feat multiple times. Each time you take the feat, it applies to a new weapon group. This feat applies to entire Weapon Groups instead of individual weapons.",
-    "normal": ""
-  },
-  {
-    "name": "WEAPON SPECIALIZATION",
-    "prerequisite": "Weapon Focus with the selected weapon group, Fighter level 4th.",
-    "benefit": "Choose a weapon group for which you have the Weapon Focus feat. You gain a +2 bonus on all damage rolls you make using weapons from the selected weapon group.",
-    "special": "You can gain this feat multiple times. Each time you take the feat, it applies to a new weapon group. This feat applies to entire Weapon Groups instead of individual weapons.",
-    "normal": ""
-  },
-  {
-    "name": "WHIRLWIND ATTACK",
-    "prerequisite": "Base attack bonus 4, Dexterity 13, Intelligence 13, Dodge, Spring Attack, Defensive Stance.",
-    "benefit": "When the character performs a full-round action, the character can give up his or her regular attacks and instead make one melee attack at the character's highest base attack bonus against each adjacent opponent.",
-    "special": "",
-    "normal": ""
-  },
-  {
-    "name": "WINDFALL",
-    "prerequisite": "",
-    "benefit": "The character's Wealth bonus increases by +3. Also, this feat provides a +1 bonus on all Profession checks.",
-    "special": "A character can select this feat multiple times. Each time, both of its effects stack.",
-    "normal": ""
   },
   {
     "name": "XENOMEDIC",
@@ -882,6 +273,174 @@
     "normal": "Without this feat, you take a -4 penalty on attack rolls while operating in zero-gravity environments, or a -2 penalty on attack rolls while operating in low-gravity environments. In addition, you are subject to the effects of Space Adaptation Syndrome, also known as space sickness."
   },
   {
+    "name": "WEAPON SPECIALIZATION",
+    "prerequisite": "",
+    "benefit": "At 2nd level, a Soldier gains weapon specialization with a specific melee or ranged weapon that he or she also has applied the Weapon Focus feat or class feature to. The soldier gets a +2 bonus on damage rolls with the chosen weapon.",
+    "special": "",
+    "normal": "",
+    "page": 36
+  },
+  {
+    "name": "ACROBATIC",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Jump checks and Tumble checks.",
+    "special": "Remember that the Tumble skill can't be used untrained.",
+    "normal": "",
+    "page": 52
+  },
+  {
+    "name": "ADVANCED COMBAT MARTIAL ARTS",
+    "prerequisite": "Combat Martial Arts, Improved Combat Martial Arts, base attack bonus +8.",
+    "benefit": "When the character scores a critical hit on an opponent with an unarmed strike, the character deals triple damage.",
+    "special": "",
+    "normal": "An unarmed strike critical hit deals double damage.",
+    "page": 52
+  },
+  {
+    "name": "ADVANCED FIREARMS PROFICIENCY",
+    "prerequisite": "Personal Firearms Proficiency.",
+    "benefit": "The character can fire any personal firearm on autofire without penalty (provided, of course, that it has an autofire setting).",
+    "special": "",
+    "normal": "Characters without this feat take a -4 penalty on attack rolls made with personal firearms set on autofire.",
+    "page": 52
+  },
+  {
+    "name": "ADVANCED TWO-WEAPON FIGHTING",
+    "prerequisite": "Dexterity 13, Two-Weapon Fighting, Improved Two-Weapon Fighting, base attack bonus +11.",
+    "benefit": "The character gets a third attack with his or her offhand weapon, albeit at a -10 penalty. This feat also allows the character to use a melee weapon in one hand and a ranged weapon in the other.",
+    "special": "",
+    "normal": "",
+    "page": 52
+  },
+  {
+    "name": "AGILE RIPOSTE",
+    "prerequisite": "Dexterity 13, Dodge.",
+    "benefit": "Once per round, if the opponent the character has designated as his or her dodge target (see the Dodge feat) makes a melee attack or melee touch attack against the character and misses, the character may make an attack of opportunity with a melee weapon against that opponent. Resolve and apply the effects from both attacks simultaneously.\n\nEven a character with the Combat Reflexes feat can't use the Agile Riposte feat more than once per round. This feat does not grant more attacks of opportunity than the character is normally allowed in a round.",
+    "special": "",
+    "normal": "",
+    "page": 52
+  },
+  {
+    "name": "AIRCRAFT OPERATION",
+    "prerequisite": "Pilot 4 ranks.",
+    "benefit": "Select a class of aircraft (heavy aircraft, helicopters, jet fighters, or spacecraft). The character takes no penalty on Pilot checks or attack rolls made when operating an aircraft of the selected class. The heavy aircraft class includes jumbo passenger airplanes, large cargo planes, heavy bombers, and any other aircraft with three or more engines. Helicopters include transport and combat helicopters of all types. Jet fighters include military fighter and ground attack jets. Spacecraft are vehicles such as the space shuttle and the lunar lander.",
+    "special": "The character can gain this feat multiple times. Each time the character takes the feat, the character selects a different class of aircraft.",
+    "normal": "Characters without this feat take a -4 penalty on Pilot checks made to operate an aircraft that falls in any of these classes, and on attacks made with aircraft weapons. There is no penalty when the character operates a general-purpose aircraft.",
+    "page": 52
+  },
+  {
+    "name": "ALERTNESS",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Listen checks and Spot checks.",
+    "special": "",
+    "normal": "",
+    "page": 52
+  },
+  {
+    "name": "ANIMAL AFFINITY",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Handle Animal checks and Ride checks.",
+    "special": "Remember that the Handle Animal skill can't be used untrained.",
+    "normal": "",
+    "page": 52
+  },
+  {
+    "name": "ARCHAIC WEAPONS PROFICIENCY",
+    "prerequisite": "",
+    "benefit": "The character takes no penalty on attack rolls when using any kind of archaic weapon.",
+    "special": "",
+    "normal": "A character without this feat takes the -4 nonproficient penalty when making attacks with archaic weapons.",
+    "page": 52
+  },
+  {
+    "name": "ARMOR PROFICIENCY (HEAVY)",
+    "prerequisite": "Armor Proficiency (light), Armor Proficiency (medium).",
+    "benefit": "See Armor Proficiency (light).",
+    "special": "",
+    "normal": "See Armor Proficiency (light).",
+    "page": 52
+  },
+  {
+    "name": "ARMOR PROFICIENCY (LIGHT)",
+    "prerequisite": "",
+    "benefit": "When the character wears a type of armor with which the character is proficient, the character gets to add the armor's entire equipment bonus to his or her Defense.",
+    "special": "",
+    "normal": "A character who wears armor with which he or she is not proficient takes an armor penalty on checks involving the following skills: Balance, Climb, Escape Artist, Hide, Jump, Move Silently, and Tumble.\n\nAlso, a character who wears armor with which he or she is not proficient adds only a portion of the armor's equipment bonus to his or her Defense.",
+    "page": 52
+  },
+  {
+    "name": "ARMOR PROFICIENCY (MEDIUM)",
+    "prerequisite": "Armor Proficiency (light).",
+    "benefit": "See Armor Proficiency (light).",
+    "special": "",
+    "normal": "See Armor Proficiency (light).",
+    "page": 53
+  },
+  {
+    "name": "ATHLETIC",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Climb checks and Swim checks.",
+    "special": "",
+    "normal": "",
+    "page": 53
+  },
+  {
+    "name": "ATTENTIVE",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Investigate checks and Sense Motive checks.",
+    "special": "Remember that the Investigate skill can't be used untrained.",
+    "normal": "",
+    "page": 53
+  },
+  {
+    "name": "BLIND-FIGHT",
+    "prerequisite": "",
+    "benefit": "In melee combat, every time the character misses because of concealment, the character can reroll the miss chance roll one time to see if the character actually hits.\n\nThe character takes only half the usual penalty to speed for being unable to see. Darkness and poor visibility in general reduces the character's speed to three-quarters of normal, instead of one-half.",
+    "special": "",
+    "normal": "",
+    "page": 53
+  },
+  {
+    "name": "BRAWL",
+    "prerequisite": "",
+    "benefit": "When making an unarmed attack, the character receives a +1 competence bonus on attack rolls, and the character deals nonlethal damage equal to 1d6 + his or her Strength modifier.",
+    "special": "",
+    "normal": "Unarmed attacks normally deal nonlethal damage equal to 1d3 + Strength modifier.",
+    "page": 53
+  },
+  {
+    "name": "BUILDER",
+    "prerequisite": "",
+    "benefit": "Pick two of the following skills: Craft (chemical), Craft (electronic), Craft (mechanical), and Craft (structural). The character gets a +2 bonus on all checks with those skills.",
+    "special": "The character can select this feat twice. The second time, the character applies it to the two skills he or she didn't pick originally. Remember that Craft (chemical), Craft (electronic), and Craft (mechanical) cannot be used untrained.",
+    "normal": "",
+    "page": 53
+  },
+  {
+    "name": "BURST FIRE",
+    "prerequisite": "Wisdom 13, Personal Firearms Proficiency, Advanced Firearms Proficiency.",
+    "benefit": "When using an automatic firearm with at least five bullets loaded, the character may fire a short burst as a single attack against a single target. The character receives a -4 penalty on the attack roll, but deals +2 dice of damage. Firing a burst expends five bullets and can only be done if the weapon has five bullets in it.",
+    "special": "If the firearm has a three-round burst setting, firing a burst expends three bullets instead of five and can be used if the weapon has only three bullets in it.",
+    "normal": "Autofire uses ten bullets, targets a 10-foot-by-10-foot area, and can't be aimed at a specific target. Without this feat, if a character attempts an autofire attack at a specific target, it simply counts as a normal attack and all the extra bullets are wasted.",
+    "page": 53
+  },
+  {
+    "name": "CAUTIOUS",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Demolitions checks and Disable Device checks.",
+    "special": "Remember that the Demolitions skill and the Disable Device skill can't be used untrained.",
+    "normal": "",
+    "page": 53
+  },
+  {
+    "name": "CLEAVE",
+    "prerequisite": "Strength 13, Power Attack.",
+    "benefit": "If the character deals an opponent enough damage to make the opponent drop (either by knocking the opponent out due to massive damage or by reducing the opponent's hit points to less than 0), the character gets an immediate extra melee attack against another opponent adjacent to the character. The character can't take a 5-foot step before making this extra attack. The extra attack is with the same weapon and at the same bonus as the attack that dropped the previous opponent. The character can use this ability once per round.",
+    "special": "",
+    "normal": "",
+    "page": 53
+  },
+  {
     "name": "COMBAT EXPERTISE",
     "prerequisite": "Intelligence 13.",
     "benefit": "When the character uses the attack action or the full attack action in melee, the character can take a penalty of up to -5 on his or her attack roll and add the same number (up to +5) to the character's Defense. This number may not exceed the character's base attack bonus. The changes to attack rolls and Defense last until the character's next action. The bonus to the character's Defense is a dodge bonus (and as such it stacks with other dodge bonuses the character may have).",
@@ -890,11 +449,347 @@
     "page": 53
   },
   {
+    "name": "COMBAT MARTIAL ARTS",
+    "prerequisite": "Base attack bonus +1.",
+    "benefit": "With an unarmed strike, the character deals lethal or nonlethal damage (the character's choice) equal to 1d4 + the character's Strength modifier. The character's unarmed attacks count as armed, which means that opponents do not get Attacks of Opportunity when the character attacks them unarmed. The character may make attacks of opportunity against opponents who provoke such attacks.",
+    "special": "",
+    "normal": "Without this feat, a character deals only 1d3 points of nonlethal damage. Unarmed attacks normally provoke attacks of opportunity, and unarmed combatants cannot normally make attacks of opportunity.",
+    "page": 53
+  },
+  {
+    "name": "COMBAT REFLEXES",
+    "prerequisite": "",
+    "benefit": "The maximum number of Attacks of Opportunity the character may make each round is equal to the character's Dexterity modifier + 1. The character can still only make one attack of opportunity on a single opponent. With this feat, the character may also make attacks of opportunity when flat-footed.",
+    "special": "The Combat Reflexes feat doesn't allow a Fast Hero with the opportunist talent to use that talent more than once per round.",
+    "normal": "A character without the Combat Reflexes feat can make only one attack of opportunity per round and can't make attacks of opportunity when flat-footed.",
+    "page": 53
+  },
+  {
+    "name": "COMBAT THROW",
+    "prerequisite": "Defensive Martial Arts.",
+    "benefit": "The character gains a +2 bonus on opposed Strength and Dexterity checks any time the character attempts trip or grapple attacks, or when the character tries to avoid a trip or grapple attack made against him.",
+    "special": "",
+    "normal": "",
+    "page": 54
+  },
+  {
+    "name": "CONFIDENT",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Gamble checks and Intimidate checks, and on level checks to resist intimidation.",
+    "special": "",
+    "normal": "",
+    "page": 54
+  },
+  {
+    "name": "CREATIVE",
+    "prerequisite": "",
+    "benefit": "Pick two of the following skills: Craft (visual art), Craft (writing), Perform (act), Perform (dance), Perform (keyboards), Perform (percussion instruments), Perform (sing), Perform (stand-up), Perform (string instruments), Perform (wind instruments). The character gets a +2 bonus on all checks with those two skills.",
+    "special": "A character can select this feat as many as five times. Each time, the character selects two new skills from the choices given above.",
+    "normal": "",
+    "page": 54
+  },
+  {
+    "name": "DEAD AIM",
+    "prerequisite": "Wisdom 13, Far Shot.",
+    "benefit": "Before making a ranged attack, the character may take a full-round action to line up his or her shot. This grants the character a +2 circumstance bonus on his or her next attack roll. Once the character begins aiming, he or she can't move, even to take a 5-foot step, until after the character makes his or her next attack, or the benefit of the feat is lost. Likewise, if the character's concentration is disrupted or the character is attacked before his or her next action, the character loses the benefit of aiming.",
+    "special": "",
+    "normal": "",
+    "page": 54
+  },
+  {
+    "name": "DECEPTIVE",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Bluff checks and Disguise checks.",
+    "special": "",
+    "normal": "",
+    "page": 54
+  },
+  {
+    "name": "DEFENSIVE MARTIAL ARTS",
+    "prerequisite": "",
+    "benefit": "The character gains a +1 dodge bonus to Defense against melee attacks.",
+    "special": "A condition that makes the character lose his or her Dexterity bonus to Defense also makes the character lose dodge bonuses. Also, dodge bonuses stack, unlike most other types of bonuses.",
+    "normal": "",
+    "page": 54
+  },
+  {
+    "name": "DODGE",
+    "prerequisite": "Dexterity 13.",
+    "benefit": "During the character's action, the character designates an opponent and receives a +1 dodge bonus to Defense against any subsequent attacks from that opponent. The character can select a new opponent on any action.",
+    "special": "A condition that makes the character lose his or her Dexterity bonus to Defense also makes the character lose dodge bonuses. Also, dodge bonuses stack with each other, unlike most other types of bonuses.",
+    "normal": "",
+    "page": 54
+  },
+  {
+    "name": "DOUBLE TAP",
+    "prerequisite": "Dexterity 13, Point Blank Shot.",
+    "benefit": "When using a semiautomatic firearm with at least two bullets loaded, the character may fire two bullets as a single attack against a single target. The character receives a -2 penalty on this attack, but deals +1 die of damage with a successful hit.\n\nUsing this feat fires two bullets and can only be done if the weapon has two bullets in it.",
+    "special": "",
+    "normal": "",
+    "page": 54
+  },
+  {
+    "name": "DRIVE-BY ATTACK",
+    "prerequisite": "",
+    "benefit": "The character takes no vehicle speed penalty when making an attack while in a moving vehicle. Also, if the character is the driver, he or she can take his or her attack action to make an attack at any point along the vehicle's movement.",
+    "special": "",
+    "normal": "When attacking from a moving vehicle, a character takes a penalty based on the vehicle's speed. Passengers can ready an action to make an attack when their vehicle reaches a particular location, but the driver must make his or her attack action either before or after the vehicle's movement.",
+    "page": 54
+  },
+  {
+    "name": "EDUCATED",
+    "prerequisite": "",
+    "benefit": "Pick two Knowledge skills. The character gets a +2 bonus on all checks with those skills.",
+    "special": "A character can select this feat as many as seven times. Each time, the character selects two new Knowledge skills.",
+    "normal": "",
+    "page": 54
+  },
+  {
+    "name": "ELUSIVE TARGET",
+    "prerequisite": "Dexterity 13, Defensive Martial Arts.",
+    "benefit": "When fighting an opponent or multiple opponents in melee, other opponents attempting to target the character with ranged attacks take a -4 penalty. This penalty is in addition to the normal -4 penalty for firing into melee, making the penalty to target the character -8.",
+    "special": "An opponent with the Precise Shot feat has the penalty lessened to -4 when targeting the character.",
+    "normal": "",
+    "page": 54
+  },
+  {
+    "name": "ENDURANCE",
+    "prerequisite": "",
+    "benefit": "The character gains a +4 bonus on the following checks and saves: hourly Swim checks to avoid becoming fatigued, Constitution checks to continue running, Constitution checks to hold the character's breath, Constitution checks to avoid damage from starvation or thirst, Fortitude saves to avoid damage from hot or cold environments, and Fortitude saves to resist suffocation or drowning.\n\nAlso, the character may sleep in medium or light armor without becoming Fatigued.",
+    "special": "",
+    "normal": "A character without this feat who sleeps in armor is automatically fatigued the following day.",
+    "page": 54
+  },
+  {
+    "name": "EXOTIC FIREARMS PROFICIENCY",
+    "prerequisite": "Personal Firearms Proficiency, Advanced Firearms Proficiency.",
+    "benefit": "Choose a weapon type from the following list: cannons, heavy machine guns, grenade launchers, and rocket launchers. The character makes attack rolls with the weapon normally.",
+    "special": "A character can gain this feat as many as four times. Each time a character takes the feat, he or she selects a different weapon group.",
+    "normal": "A character who uses a weapon without being proficient with it takes a -4 penalty on attack rolls.",
+    "page": 54
+  },
+  {
+    "name": "EXOTIC MELEE WEAPON PROFICIENCY",
+    "prerequisite": "Base attack bonus +1.",
+    "benefit": "Choose one exotic melee weapon. The character is proficient with that melee weapon in combat. The character makes attack rolls with the weapon normally.",
+    "special": "A character can gain this feat multiple times. Each time the character takes the feat, he or she selects a different exotic melee weapon.",
+    "normal": "A character who uses a weapon without being proficient with it takes a -4 penalty on attack rolls.",
+    "page": 55
+  },
+  {
+    "name": "FAR SHOT",
+    "prerequisite": "",
+    "benefit": "When the character uses a firearm or archaic ranged weapon, its range increment increases by one-half (multiply by 1.5). When the character throws a weapon, its range increment is doubled.",
+    "special": "",
+    "normal": "",
+    "page": 55
+  },
+  {
+    "name": "FOCUSED",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Balance checks and Concentration checks.",
+    "special": "",
+    "normal": "",
+    "page": 55
+  },
+  {
+    "name": "FORCE STOP",
+    "prerequisite": "Drive 4 ranks, Vehicle Expert.",
+    "benefit": "When the character attempts a sideswipe stunt with a surface vehicle, the character can force the other vehicle to a stop by nudging it into a controlled sideways skid. In addition to the normal requirements for attempting a sideswipe stunt, the character must have sufficient movement remaining to move a number of squares equal to the character's turn number. After succeeding on the check to attempt the sideswipe, the character makes a Drive check opposed by the other driver. If the character succeeds, turn the other vehicle 90 degrees across the front of the character's, so that they form a tee. Move them forward a distance equal to the character's turn number. The vehicles end their movement at that location, at stationary speed, and take their normal sideswipe damage. If the character fails the check, resolve the sideswipe normally.",
+    "special": "",
+    "normal": "",
+    "page": 55
+  },
+  {
+    "name": "FRIGHTFUL PRESENCE",
+    "prerequisite": "Charisma 15, Intimidate 9 ranks.",
+    "benefit": "When the character uses this feat, all opponents within 10 feet who have fewer levels than the character must make a Will saving throw (DC 10 + ½ the character's level + the character's Charisma modifier). An opponent who fails his or her save is shaken, taking a -2 penalty on attack rolls, saves, and skill checks for a number of rounds equal to 1d6 + the character's Charisma modifier. The character can use the feat once per round as a free action.\n\nA successful save indicates that the opponent is immune to the character's use of this feat for 24 hours. This feat does not affect creatures with an Intelligence of 3 or lower.\n\nIf the character has the Renown feat, the Will saving throw's DC increases by 5.",
+    "special": "",
+    "normal": "",
+    "page": 55
+  },
+  {
+    "name": "GEARHEAD",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Computer Use checks and Repair checks.",
+    "special": "Remember that the Computer Use skill and the Repair skill can only be used untrained in certain situations.",
+    "normal": "",
+    "page": 55
+  },
+  {
+    "name": "GREAT CLEAVE",
+    "prerequisite": "Strength 13, Power Attack, Cleave, base attack bonus +4.",
+    "benefit": "As Cleave, except that the character has no limit to the number of times he or she can use it per round.",
+    "special": "",
+    "normal": "",
+    "page": 55
+  },
+  {
+    "name": "GREAT FORTITUDE",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Fortitude saving throws.",
+    "special": "",
+    "normal": "",
+    "page": 55
+  },
+  {
+    "name": "GUIDE",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Navigate checks and Survival checks.",
+    "special": "",
+    "normal": "",
+    "page": 55
+  },
+  {
+    "name": "IMPROVED BRAWL",
+    "prerequisite": "Brawl, base attack bonus +3.",
+    "benefit": "When making an unarmed attack, the character receives a +2 competence bonus on his or her attack roll, and the character deals nonlethal damage equal to 1d8 + the character's Strength modifier.",
+    "special": "",
+    "normal": "Unarmed attacks normally deal nonlethal damage equal to 1d3 + Strength modifier.",
+    "page": 55
+  },
+  {
+    "name": "IMPROVED BULL RUSH",
+    "prerequisite": "Strength 13, Power Attack.",
+    "benefit": "When the character performs a bull rush, the character does not provoke an attack of opportunity from the defender.",
+    "special": "",
+    "normal": "",
+    "page": 55
+  },
+  {
+    "name": "IMPROVED COMBAT MARTIAL ARTS",
+    "prerequisite": "Combat Martial Arts, base attack bonus +4.",
+    "benefit": "The character's threat range on an unarmed strike improves to 19-20.",
+    "special": "",
+    "normal": "A character without this feat threatens a critical hit with an unarmed strike only on a 20.",
+    "page": 55
+  },
+  {
+    "name": "IMPROVED COMBAT THROW",
+    "prerequisite": "Defensive Martial Arts, Combat Throw, base attack bonus +3.",
+    "benefit": "In melee combat, if an opponent attacks and misses the character, the character may immediately make a trip attack against the opponent. This counts as an attack of opportunity.",
+    "special": "This feat doesn't grant the character more attacks of opportunity than he or she is normally allowed in a round.",
+    "normal": "",
+    "page": 55
+  },
+  {
+    "name": "IMPROVED DAMAGE THRESHOLD",
+    "prerequisite": "",
+    "benefit": "The character increases his or her massive damage threshold by 3 points.",
+    "special": "A character may gain this feat multiple times. Its effects stack.",
+    "normal": "A character without this feat has a massive damage threshold equal to his or her current Constitution score. With this feat, the character's massive damage threshold is current Con +3.",
+    "page": 55
+  },
+  {
+    "name": "IMPROVED DISARM",
+    "prerequisite": "Intelligence 13, Combat Expertise.",
+    "benefit": "The character does not provoke an attack of opportunity when the character attempts to disarm an opponent, nor does the opponent get a chance to disarm the character.",
+    "special": "",
+    "normal": "",
+    "page": 56
+  },
+  {
+    "name": "IMPROVED INITIATIVE",
+    "prerequisite": "",
+    "benefit": "The character gets a +4 circumstance bonus on initiative checks.",
+    "special": "",
+    "normal": "",
+    "page": 56
+  },
+  {
+    "name": "IMPROVED KNOCKOUT PUNCH",
+    "prerequisite": "Brawl, Knockout Punch, base attack bonus +6.",
+    "benefit": "When making the character's first unarmed attack against a flat-footed opponent, treat a successful attack as a critical hit. This critical hit deals triple damage. The damage is nonlethal damage.",
+    "special": "Even if the character has the ability to treat unarmed damage as lethal damage, the damage from a knockout punch is always nonlethal.",
+    "normal": "",
+    "page": 56
+  },
+  {
+    "name": "IMPROVED TRIP",
+    "prerequisite": "Intelligence 13, Combat Expertise.",
+    "benefit": "The character does not provoke an attack of opportunity when the character tries to trip an opponent while the character is unarmed.\n\nIf the character trips an opponent in melee combat, the character immediately gets to make a melee attack against that opponent as if the character had not used his or her attack action for the trip attempt.",
+    "special": "",
+    "normal": "",
+    "page": 56
+  },
+  {
+    "name": "IMPROVED TWO-WEAPON FIGHTING",
+    "prerequisite": "Dexterity 13, Two-Weapon Fighting, base attack bonus +6.",
+    "benefit": "The character gets a second attack with his or her offhand weapon, albeit at a -5 penalty. Also, this feat allows the character to use a melee weapon in one hand and a ranged weapon in the other.",
+    "special": "",
+    "normal": "Without this feat, a character can only get a single extra attack with an off-hand weapon, and both weapons must be of the same type (either both ranged weapons or both melee weapons).",
+    "page": 56
+  },
+  {
+    "name": "IRON WILL",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Will saving throws.",
+    "special": "",
+    "normal": "",
+    "page": 56
+  },
+  {
+    "name": "KNOCKOUT PUNCH",
+    "prerequisite": "Brawl, base attack bonus +3.",
+    "benefit": "When making the character's first unarmed attack against a flat-footed opponent, treat a successful attack as a critical hit. This damage is nonlethal damage.",
+    "special": "Even if the character has the ability to treat unarmed damage as lethal damage, the damage from a knockout punch is always nonlethal.",
+    "normal": "",
+    "page": 56
+  },
+  {
+    "name": "LIGHTNING REFLEXES",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Reflex saving throws.",
+    "special": "",
+    "normal": "",
+    "page": 56
+  },
+  {
+    "name": "LOW PROFILE",
+    "prerequisite": "",
+    "benefit": "Reduce the character's Reputation bonus by 3 points.",
+    "special": "",
+    "normal": "",
+    "page": 56
+  },
+  {
+    "name": "MEDICAL EXPERT",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Craft (pharmaceutical) checks and Treat Injury checks.",
+    "special": "Remember that the Craft (pharmaceutical) skill can't be used untrained.",
+    "normal": "",
+    "page": 56
+  },
+  {
+    "name": "METICULOUS",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Forgery checks and Search checks.",
+    "special": "",
+    "normal": "",
+    "page": 56
+  },
+  {
     "name": "MOBILITY",
     "prerequisite": "Dexterity 13, Dodge.",
     "benefit": "The character gets a +4 dodge bonus to Defense against attacks of opportunity provoked when the character moves out of a threatened square.",
     "special": "A condition that makes a character lose his or her Dexterity bonus to Defense also makes the character lose dodge bonuses. Also, dodge bonuses stack with each other, unlike most other types of bonuses.",
     "normal": "",
+    "page": 56
+  },
+  {
+    "name": "NIMBLE",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Escape Artist checks and Sleight of Hand checks.",
+    "special": "Remember that the Sleight of Hand skill can't be used untrained.",
+    "normal": "",
+    "page": 56
+  },
+  {
+    "name": "PERSONAL FIREARMS PROFICIENCY",
+    "prerequisite": "",
+    "benefit": "The character can fire any personal firearm without penalty.",
+    "special": "",
+    "normal": "Characters without this feat take a -4 penalty on attack rolls made with personal firearms.",
     "page": 56
   },
   {
@@ -914,11 +809,203 @@
     "page": 56
   },
   {
+    "name": "PRECISE SHOT",
+    "prerequisite": "Point Blank Shot.",
+    "benefit": "The character can shoot or throw ranged weapons at an opponent engaged in melee without penalty.",
+    "special": "",
+    "normal": "A character takes a -4 penalty when using a ranged weapon to attack an opponent who is engaged in melee combat.",
+    "page": 56
+  },
+  {
+    "name": "QUICK DRAW",
+    "prerequisite": "Base attack bonus +1.",
+    "benefit": "The character can draw a weapon as a free action. A character with this feat may throw weapons at his or her full normal rate of attacks.",
+    "special": "",
+    "normal": "A character can draw a weapon as a move action. If a character has a base attack bonus of +1 or higher, the character can draw a weapon as a free action when moving.",
+    "page": 57
+  },
+  {
+    "name": "QUICK RELOAD",
+    "prerequisite": "Base attack bonus +1.",
+    "benefit": "Reloading a firearm with an already filled box magazine or speed loader is a free action. Reloading a revolver without a speed loader, or reloading any firearm with an internal magazine, is a move action.",
+    "special": "",
+    "normal": "Reloading a firearm with an already filled box magazine or speed loader is a move action. Reloading a revolver without a speed loader, or reloading any firearm with an internal magazine, is a full-round action.",
+    "page": 57
+  },
+  {
+    "name": "RENOWN",
+    "prerequisite": "",
+    "benefit": "The character's Reputation bonus increases by +3.",
+    "special": "",
+    "normal": "",
+    "page": 57
+  },
+  {
+    "name": "RUN",
+    "prerequisite": "",
+    "benefit": "When running, the character moves a maximum of five times his or her normal speed instead of four times. If the character is in heavy armor, the character can move four times his or her speed rather than three times. If the character makes a long jump, the character gains a +2 competence bonus on his or her Jump check.",
+    "special": "",
+    "normal": "",
+    "page": 57
+  },
+  {
+    "name": "SHOT ON THE RUN",
+    "prerequisite": "Dexterity 13, Point Blank Shot, Dodge, Mobility.",
+    "benefit": "When using an attack action with a ranged weapon, the character can move both before and after the attack, provided that the character's total distance moved is not greater than his or her speed.\n\nMoving in this way does not provoke an attack of opportunity from the defender the character is attacking (though it can provoke attacks of opportunity from others, as normal).",
+    "special": "",
+    "normal": "",
+    "page": 57
+  },
+  {
+    "name": "SIMPLE WEAPONS PROFICIENCY",
+    "prerequisite": "",
+    "benefit": "The character makes attack rolls with simple weapons normally.",
+    "special": "",
+    "normal": "A character without this feat takes the -4 nonproficient penalty when making attacks with simple weapons.",
+    "page": 57
+  },
+  {
+    "name": "SKIP SHOT",
+    "prerequisite": "Point Blank Shot, Precise Shot.",
+    "benefit": "If the character has a solid, relatively smooth surface on which to skip a bullet (such as a street or a concrete wall), and a target within 10 feet of that surface, the character may ignore cover between the character and the target. However, the character receives a -2 penalty on his or her attack roll, and the character's attack deals -1 die of damage.",
+    "special": "The surface doesn't have to be perfectly smooth and level; a brick wall or an asphalt road can be used. The target can have no more than nine-tenths cover for a character to attempt a skip shot.",
+    "normal": "",
+    "page": 57
+  },
+  {
+    "name": "SPRING ATTACK",
+    "prerequisite": "Dexterity 13, Dodge, Mobility, base attack bonus +4.",
+    "benefit": "When using an attack action with a melee weapon, the character can move both before and after the attack, provided that the total distance moved is not greater than the character's speed. Moving in this way does not provoke an attack of opportunity from the defender the character is attacking (though it can provoke attacks of opportunity from others, as normal). A character can't use this feat if he or she is carrying a heavy load or wearing heavy armor.",
+    "special": "",
+    "normal": "",
+    "page": 57
+  },
+  {
+    "name": "STEALTHY",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Hide checks and Move Silently checks.",
+    "special": "",
+    "normal": "",
+    "page": 57
+  },
+  {
+    "name": "STRAFE",
+    "prerequisite": "Personal Firearms Proficiency, Advanced Firearms Proficiency.",
+    "benefit": "When using a firearm on autofire, the character can affect any four squares in a straight line (that is, an area four 5-foot squares long and one square wide).",
+    "special": "",
+    "normal": "A firearm on autofire normally affects a 10-foot-by-10-foot area.",
+    "page": 57
+  },
+  {
+    "name": "STREETFIGHTING",
+    "prerequisite": "Brawl, base attack bonus +2.",
+    "benefit": "Once per round, if the character makes a successful melee attack with an unarmed strike or a light weapon, the character deals an extra 1d4 points of damage.",
+    "special": "",
+    "normal": "",
+    "page": 57
+  },
+  {
+    "name": "STUDIOUS",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Decipher Script checks and Research checks.",
+    "special": "",
+    "normal": "",
+    "page": 57
+  },
+  {
     "name": "SUNDER",
     "prerequisite": "Strength 13, Power Attack.",
     "benefit": "When the character strikes an object held or carried by an opponent, such as a weapon, the character does not provoke an attack of opportunity.\n\nThe character gains a +4 bonus on any attack roll made to attack an object held or carried by another character. The character deals double normal damage to objects, whether they are held or carried or not.",
     "special": "",
     "normal": "A character without this feat incurs an attack of opportunity when he or she strikes at an object held or carried by another character.",
     "page": 57
+  },
+  {
+    "name": "SURFACE VEHICLE OPERATION",
+    "prerequisite": "Drive 4 ranks.",
+    "benefit": "Select a class of surface vehicle (heavy wheeled, powerboat, sailboat, ship, or tracked). The character takes no penalty on Drive checks or attack rolls made when operating a surface vehicle of the selected class.\n- Heavy wheeled class includes all kinds of semi-trucks and tractor-trailers, as well as wheeled construction vehicles (such as earth movers) and wheeled armored vehicles (such as some armored personnel carriers).\n- Powerboats are engine-powered water vessels designed for operation by a single person and usually no more than 100 feet in length.\n- Sailboats are wind-powered water vessels.\n- Ships are large, multicrewed water vessels.\n- Tracked vehicles include bulldozers and tanks and other military vehicles.",
+    "special": "A character can gain this feat as many as five times. Each time the character takes the feat, he or she selects a different class of surface vehicle.",
+    "normal": "Characters without this feat take a -4 penalty on Drive checks made to operate a surface vehicle that falls under any of these classes, and to attacks made with vehicle weapons. There is no penalty when you operate a general-purpose surface vehicle.",
+    "page": 57
+  },
+  {
+    "name": "SURGERY",
+    "prerequisite": "Treat Injury 4 ranks.",
+    "benefit": "The character can use the Treat Injury skill to perform surgery without penalty.",
+    "special": "",
+    "normal": "Characters without this feat take a -4 penalty on Treat Injury checks made to perform surgery.",
+    "page": 58
+  },
+  {
+    "name": "TOUGHNESS",
+    "prerequisite": "",
+    "benefit": "The character gains +3 hit points.",
+    "special": "A character may gain this feat multiple times. Its effects stack.",
+    "normal": "",
+    "page": 58
+  },
+  {
+    "name": "TRACK",
+    "prerequisite": "",
+    "benefit": "You can follow trails of characters and creatures across most types of terrain. To find tracks or follow them for one mile requires a Survival check. The character must make another Survival check every time the tracks become difficult to follow. The character moves at half his or her normal speed (or at the character's normal speed with a -5 penalty on the check, or at up to twice the character's speed with a -20 penalty on the check). The DC depends on the surface and the prevailing conditions.\n\n| Surface | Track DC | Description |\n|---|---|---|\n| Very soft | 5 | Any surface (fresh snow, thick dust, wet mud) that holds deep, clear impressions of footprints. |\n| Soft | 10 | Any surface soft enough to yield to pressure, but firmer than wet mud or fresh snow, in which the quarry leaves frequent but shallow footprints. |\n| Firm | 15 | Most normal outdoor or exceptionally soft or dirty indoor surfaces. The quarry might leave some traces of its passage, but only occasional or partial footprints can be found. |\n| Hard | 20 | Any surface that doesn't hold footprints at all, such as bare rock, concrete, metal deckings, or indoor floors. The quarry leaves only traces, such as scuff marks. |\n\nIf the character fails a Survival check to track, he or she can retry after 1 hour (outdoors) or 10 minutes (indoors) of searching.\n\n| Condition | DC Modifier |\n|---|---|\n| Every three targets in the group being tracked | -1 |\n| Size of target: Fine | +8 |\n| Size of target: Diminutive | +4 |\n| Size of target: Tiny | +2 |\n| Size of target: Small | +1 |\n| Size of target: Medium-size | +0 |\n| Size of target: Large | -1 |\n| Size of target: Huge | -2 |\n| Size of target: Gargantuan | -4 |\n| Size of target: Colossal | -8 |\n| Every 24 hours since the trail was made | +1 |\n| Every hour of rain since the trail was made | +1 |\n| Fresh snow cover since the trail was made | +10 |\n| Poor visibility: Overcast or moonless night | +6 |\n| Poor visibility: Moonlight | +3 |\n| Poor visibility: Fog or precipitation | +3 |\n| Tracked target hides trail (and moves at half speed) | +5 |\n\nFor a group of mixed sizes, apply only the modifier for the largest size category represented. For poor visibility, apply only the largest modifier from that category.",
+    "special": "",
+    "normal": "A character without this feat can use the Survival skill to find tracks, but can only follow tracks if the DC is 10 or less. A character can use the Search skill to find individual footprints, but cannot follow tracks using Search.",
+    "page": 58
+  },
+  {
+    "name": "TRUSTWORTHY",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Diplomacy checks and Gather Information checks.",
+    "special": "",
+    "normal": "",
+    "page": 58
+  },
+  {
+    "name": "TWO-WEAPON FIGHTING",
+    "prerequisite": "Dexterity 13.",
+    "benefit": "The character's penalties for fighting with two weapons are lessened by 2.\n\nThe weapons used must both be melee weapons or both be ranged weapons (the character can't mix the types).",
+    "special": "",
+    "normal": "",
+    "page": 58
+  },
+  {
+    "name": "VEHICLE DODGE",
+    "prerequisite": "Dexterity 13, Drive 6 ranks, Vehicle Expert.",
+    "benefit": "When driving a vehicle, during the character's action the character designates an opposing vehicle or a single opponent. The character's vehicle and everyone aboard it receive a +1 dodge bonus to Defense against attacks from that vehicle or opponent. The character can select a new vehicle or opponent on any action.",
+    "special": "",
+    "normal": "",
+    "page": 58
+  },
+  {
+    "name": "VEHICLE EXPERT",
+    "prerequisite": "",
+    "benefit": "The character gets a +2 bonus on all Drive checks and Pilot checks.",
+    "special": "",
+    "normal": "",
+    "page": 58
+  },
+  {
+    "name": "WEAPON FOCUS",
+    "prerequisite": "Proficient with weapon, base attack bonus +1.",
+    "benefit": "Choose a specific weapon. A character can choose unarmed strike or grapple as the weapon for purposes of this feat. The character adds +1 to all attack rolls he or she makes using the selected weapon.",
+    "special": "A character can gain this feat multiple times. Each time the character takes the feat, the character must select a different weapon.",
+    "normal": "",
+    "page": 59
+  },
+  {
+    "name": "WHIRLWIND ATTACK",
+    "prerequisite": "Dexterity 13, Intelligence 13, Dodge, Mobility, Spring Attack, Combat Expertise, base attack bonus +4.",
+    "benefit": "When the character performs a full-round action, the character can give up his or her regular attacks and instead make one melee attack at the character's highest base attack bonus against each adjacent opponent.",
+    "special": "",
+    "normal": "",
+    "page": 59
+  },
+  {
+    "name": "WINDFALL",
+    "prerequisite": "",
+    "benefit": "The character's Wealth bonus increases by +3. Also, this feat provides a +1 bonus on all Profession checks.",
+    "special": "A character can select this feat multiple times. Each time, both of its effects stack.",
+    "normal": "",
+    "page": 59
   }
 ]
