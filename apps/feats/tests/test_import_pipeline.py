@@ -114,13 +114,13 @@ class FeatImportTest(TestCase):
         before = self.first.read_bytes()
         with self.assertNumQueries(0):
             self.command(*args, '--dry-run')
-        self.assertIn('new=508', self.command(*args, '--load', '--dry-run'))
+        self.assertIn('new=513', self.command(*args, '--load', '--dry-run'))
         self.assertEqual(self.first.read_bytes(), before)
         self.assertFalse(Feat.objects.exists())
         self.command(*args, '--load')
-        self.assertEqual(Feat.objects.count(), 508)
-        self.assertEqual(FeatPrerequisite.objects.count(), 160)
-        self.assertEqual(FeatRequirement.objects.count(), 669)
+        self.assertEqual(Feat.objects.count(), 513)
+        self.assertEqual(FeatPrerequisite.objects.count(), 178)
+        self.assertEqual(FeatRequirement.objects.count(), 657)
         successor = Feat.objects.get(
             name='SUCCESSOR OF THE MURYOU SAIKYOU RYU'
         )

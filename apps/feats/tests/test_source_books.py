@@ -156,7 +156,7 @@ class SourceBookImportTest(TestCase):
             .values_list('slug')
             .annotate(total=Count('feats'))
         )
-        self.assertEqual(counts, {REDUX: 157, MODERN: 126, COMPENDIUM: 225})
+        self.assertEqual(counts, {REDUX: 157, MODERN: 131, COMPENDIUM: 225})
 
         def snapshot():
             return [
@@ -173,7 +173,7 @@ class SourceBookImportTest(TestCase):
             ]
 
         before = snapshot()
-        self.assertEqual([len(rows) for rows in before], [508, 160, 669])
+        self.assertEqual([len(rows) for rows in before], [513, 178, 657])
         make_book('third-book', base_book=make_book())
         rows = [
             {'name': name, 'prerequisite': text, 'page': 1}
@@ -182,20 +182,49 @@ class SourceBookImportTest(TestCase):
             ).values_list('name', 'prerequisite')
         ]
         args = (rows, '--source-book', 'third-book')
-        self.assertIn('new=283', self.load(*args, '--dry-run'))
-        self.assertEqual(Feat.objects.count(), 508)
+        self.assertIn('new=288', self.load(*args, '--dry-run'))
+        self.assertEqual(Feat.objects.count(), 513)
         self.load(*args)
         self.assertEqual(snapshot(), before)
         links = FeatPrerequisite.objects.filter(
             feat__source_book__slug='third-book'
         )
-        self.assertEqual(links.count(), 94)
+        self.assertEqual(links.count(), 102)
         self.assertFalse(
             links.exclude(
                 required_feat__source_book__slug='third-book'
             ).exists()
         )
-        self.assertIn('unchanged=283', self.load(*args))
+        self.assertIn('unchanged=288', self.load(*args))
+
+    def test_core_feats_link_the_feats_that_require_them(self):
+        call_command('load_feats', '--all', stdout=StringIO())
+        expected = {
+            'COMBAT EXPERTISE': (53, 6),
+            'MOBILITY': (56, 2),
+            'POINT BLANK SHOT': (56, 4),
+            'POWER ATTACK': (56, 4),
+            'SUNDER': (57, 1),
+        }
+        feats = Feat.objects.filter(source_book__slug=MODERN)
+        self.assertEqual(
+            {
+                feat.name: (
+                    feat.page,
+                    FeatPrerequisite.objects.filter(
+                        required_feat=feat
+                    ).count(),
+                )
+                for feat in feats.filter(name__in=expected)
+            },
+            expected,
+        )
+        self.assertEqual(feats.exclude(page=None).count(), 5)
+        self.assertFalse(
+            FeatRequirement.objects.filter(
+                type='free_text', name__in=[n.title() for n in expected]
+            ).exists()
+        )
 
     def test_compendium_supplements_the_catalog(self):
         def base_rows():

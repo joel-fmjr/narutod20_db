@@ -255,8 +255,9 @@ with the missing books:
 NARUTOD20_FEAT_SOURCE_BOOKS="123=d20-modern,124=naruto-d20-redux-v1-3" python manage.py migrate
 ```
 
-Page is optional for Redux v1.3 and d20 Modern, whose reviewed Markdown has no
-page markers. Every other book must provide a positive integer `page` in JSON
+Page is optional for Redux v1.3 and d20 Modern, whose first reviewed Markdown
+has no page markers. A marker applies to every heading after it, so add feats
+with pages at the end of those files. Every other book must provide a positive integer `page` in JSON
 or a `<!-- page: N -->` marker before the heading in Markdown. Omitting a page
 keeps the stored value.
 
