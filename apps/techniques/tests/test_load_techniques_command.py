@@ -7,7 +7,6 @@ from django.core.management import call_command
 from django.core.management.base import CommandError
 from django.test import TestCase
 
-from apps.techniques.management.commands.load_techniques import Command
 from apps.techniques.models import Technique
 from apps.techniques.tests.factories import make_source_book, make_technique
 
@@ -112,16 +111,20 @@ class LoadTechniquesCommandTest(TestCase):
                 self.assertEqual(technique.description, 'Updated')
                 self.assertIn('Rasengan', stderr.getvalue())
 
-    def test_resolve_source_book_defaults_unmapped_filename_to_redux(self):
-        source_book = Command().resolve_source_book('/tmp/ninjutsu.json')
+    def test_external_path_uses_registered_filename(self):
+        fixture = self._write_json_fixture(
+            'ninjutsu.json', [{'name': 'Redux', 'page': 149}]
+        )
+        call_command('load_techniques', str(fixture))
+        self.assertEqual(Technique.objects.get().source_book, self.redux)
 
-        self.assertEqual(source_book.slug, 'naruto-d20-redux-v1-3')
-
-    def test_resolve_source_book_raises_when_seed_is_missing(self):
+    def test_load_rejects_missing_seed(self):
         self.compendium.delete()
-
-        with self.assertRaises(CommandError):
-            Command().resolve_source_book('/tmp/community_compendium.json')
+        fixture = self._write_json_fixture(
+            'community_compendium.json', [{'name': 'CC', 'page': 127}]
+        )
+        with self.assertRaisesMessage(CommandError, 'community-compendium'):
+            call_command('load_techniques', str(fixture))
 
 
 class TechniqueQuerySetSourceBookTest(TestCase):
