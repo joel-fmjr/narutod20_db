@@ -49,11 +49,14 @@ class SourceBookMigrationTest(TransactionTestCase):
         with patch.dict(os.environ, {VARIABLE: value}):
             MigrationExecutor(connection).migrate(self.new)
 
-    def test_all_current_feats_receive_their_book_and_keep_ids(self):
+    def test_all_known_feats_receive_their_book_and_keep_ids(self):
         expected = {}
         for path in Path('data_sources/json/feats').glob('*.json'):
             slug = MODERN if path.stem == 'd20_modern' else REDUX
             for row in json.loads(path.read_text()):
+                # Its lost heading was restored after this migration.
+                if row['name'] == 'BATTLE-READY (SHARINGAN) [META-CHAKRA]':
+                    continue
                 expected[self.create(row['name']).pk] = slug
         feats = dict(self.feats.values_list('normalized_name', 'pk'))
         link = self.links.create(

@@ -155,7 +155,7 @@ class SourceBookImportTest(TestCase):
             .values_list('slug')
             .annotate(total=Count('feats'))
         )
-        self.assertEqual(counts, {REDUX: 156, MODERN: 126})
+        self.assertEqual(counts, {REDUX: 157, MODERN: 126})
 
         def snapshot():
             return [
@@ -172,27 +172,27 @@ class SourceBookImportTest(TestCase):
             ]
 
         before = snapshot()
-        self.assertEqual([len(rows) for rows in before], [282, 92, 351])
+        self.assertEqual([len(rows) for rows in before], [283, 94, 347])
         make_book('third-book', base_book=make_book())
         rows = [
             {'name': name, 'prerequisite': text, 'page': 1}
             for name, text in Feat.objects.values_list('name', 'prerequisite')
         ]
         args = (rows, '--source-book', 'third-book')
-        self.assertIn('new=282', self.load(*args, '--dry-run'))
-        self.assertEqual(Feat.objects.count(), 282)
+        self.assertIn('new=283', self.load(*args, '--dry-run'))
+        self.assertEqual(Feat.objects.count(), 283)
         self.load(*args)
         self.assertEqual(snapshot(), before)
         links = FeatPrerequisite.objects.filter(
             feat__source_book__slug='third-book'
         )
-        self.assertEqual(links.count(), 92)
+        self.assertEqual(links.count(), 94)
         self.assertFalse(
             links.exclude(
                 required_feat__source_book__slug='third-book'
             ).exists()
         )
-        self.assertIn('unchanged=282', self.load(*args))
+        self.assertIn('unchanged=283', self.load(*args))
 
 
 class InvalidChainImportTest(TestCase):

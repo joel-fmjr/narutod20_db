@@ -20,7 +20,9 @@ Can be used three times per encounter. This bonus cannot be active at the same t
 
 ## CHAKRA WEAVING
 
-Benefit: You gain an additional meta-Chakra charge. Special: You can take this feat multiple times.
+Benefit: You gain an additional meta-Chakra charge.
+
+Special: You can take this feat multiple times.
 
 ## CONCEALED TECHNIQUE
 

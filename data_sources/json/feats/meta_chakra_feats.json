@@ -23,8 +23,8 @@
   {
     "name": "CHAKRA WEAVING",
     "prerequisite": "",
-    "benefit": "You gain an additional meta-Chakra charge. Special: You can take this feat multiple times.",
-    "special": "",
+    "benefit": "You gain an additional meta-Chakra charge.",
+    "special": "You can take this feat multiple times.",
     "normal": ""
   },
   {

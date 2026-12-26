@@ -60,3 +60,16 @@ class FeatsParserTest(SimpleTestCase):
         )
         self.assertEqual(second['name'], 'Next')
         self.assertEqual(second['special'], '')
+
+    def test_rejects_labels_that_would_misplace_or_replace_text(self):
+        path = Path(self.enterContext(TemporaryDirectory())) / 'feats.md'
+        cases = {
+            'embedded': 'Prerequisite: Focus. Benefit: One.',
+            'repeated': 'Benefit: One.\n\nLOST HEADING\n\nBenefit: Two.',
+            'misspelled': 'Pre-requisites: Focus.\nBenefit: One.',
+        }
+        for case, content in cases.items():
+            with self.subTest(case):
+                path.write_text(f'## Example\n{content}\n')
+                with self.assertRaisesRegex(ValueError, "'Example'"):
+                    FeatsParser().parse(path)
