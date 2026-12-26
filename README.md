@@ -263,6 +263,9 @@ Page is optional for Redux v1.3 and d20 Modern. Every other book must provide a
 positive integer `page` in JSON or a `<!-- page: N -->` marker before the
 heading in Markdown. Omitting a page keeps the stored value.
 
+The feat `search` parameter matches names only. Use the prerequisite filters to
+find feats by what they require.
+
 The API returns `source_book` and `page` for each feat, and `source_book` for
 each required feat. Filter with `source_book` or `source_book__in` using slugs.
 `required_feat_id` selects one entry, while `required_feat_name` matches that

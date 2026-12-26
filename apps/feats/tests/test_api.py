@@ -34,21 +34,20 @@ class FeatListAPITest(TestCase):
         self.assertIn('Great Fortitude', names)
         self.assertNotIn('Lightning Reflexes', names)
 
-    def test_search_in_benefit(self):
-        """SearchFilter should look in benefit field as well."""
-        response = self.client.get('/api/feats/?search=Reflex')
-        names = [f['name'] for f in response.json()['results']]
-        self.assertIn('Lightning Reflexes', names)
-
-    def test_search_in_normal(self):
-        """SearchFilter should look in normal field as well."""
-        make_feat(
-            name='Quick Reload',
-            normal='Reloading a firearm is usually a move action.',
+    def test_search_ignores_everything_but_the_name(self):
+        dodge = make_feat(name='Dodge')
+        make_feat(name='Uncanny Dodge')
+        for field in ('prerequisite', 'benefit', 'special', 'normal'):
+            feat = make_feat(
+                name=f'Only in {field}', **{field: 'Dodge, Dex 13'}
+            )
+            sync_feat_prerequisites(feat)
+        self.assertTrue(dodge.unlocks.exists())
+        response = self.client.get('/api/feats/?search=dodge')
+        self.assertEqual(
+            [f['name'] for f in response.json()['results']],
+            ['Dodge', 'Uncanny Dodge'],
         )
-        response = self.client.get('/api/feats/?search=Reloading')
-        names = [f['name'] for f in response.json()['results']]
-        self.assertIn('Quick Reload', names)
 
 
 class FeatPrerequisiteFilterAPITest(TestCase):

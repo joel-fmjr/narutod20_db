@@ -26,7 +26,7 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
     API ViewSet for Feat model.
 
     Supports:
-    - Full-text search across name, prerequisite, benefit, special and structured requirements (?search=)
+    - Search by name (?search=)
     - Filtering by source book slug (?source_book=, ?source_book__in=)
     - Ordering by name or book (?ordering=name, ?ordering=source_book__name)
     - Pagination: 25 items per page by default (max 100 via ?page_size=)
@@ -48,18 +48,8 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
         FeatOrderingFilter,
         filters.SearchFilter,
     ]
-    # Q4 fix: removed filterset_fields (exact match on TextFields is almost never useful).
-    # SearchFilter already handles full-text search via ?search=.
-    search_fields = [
-        'name',
-        'prerequisite',
-        'benefit',
-        'special',
-        'normal',
-        'requirements__name',
-        'requirements__raw_text',
-        'prerequisite_feats__name',
-    ]
+    # Prerequisites have their own filters in FeatFilter.
+    search_fields = ['name']
     ordering_fields = ['name', 'source_book__name']
     ordering = ['name']
 
