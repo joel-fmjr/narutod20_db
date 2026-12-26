@@ -14,6 +14,7 @@ from apps.core.models import SourceBook
 from apps.feats.models import Feat, FeatPrerequisite, FeatRequirement
 from apps.feats.services.feats_parser import FeatsParser
 from apps.feats.services.prerequisites import sync_catalog
+from apps.feats.services.sources import SOURCES
 from apps.feats.tests import factories
 from apps.feats.tests.factories import COMPENDIUM, MODERN, REDUX, make_book
 
@@ -155,7 +156,7 @@ class SourceBookImportTest(TestCase):
             .values_list('slug')
             .annotate(total=Count('feats'))
         )
-        self.assertEqual(counts, {REDUX: 157, MODERN: 126})
+        self.assertEqual(counts, {REDUX: 157, MODERN: 126, COMPENDIUM: 225})
 
         def snapshot():
             return [
@@ -172,15 +173,17 @@ class SourceBookImportTest(TestCase):
             ]
 
         before = snapshot()
-        self.assertEqual([len(rows) for rows in before], [283, 94, 347])
+        self.assertEqual([len(rows) for rows in before], [508, 160, 669])
         make_book('third-book', base_book=make_book())
         rows = [
             {'name': name, 'prerequisite': text, 'page': 1}
-            for name, text in Feat.objects.values_list('name', 'prerequisite')
+            for name, text in Feat.objects.exclude(
+                source_book__slug=COMPENDIUM
+            ).values_list('name', 'prerequisite')
         ]
         args = (rows, '--source-book', 'third-book')
         self.assertIn('new=283', self.load(*args, '--dry-run'))
-        self.assertEqual(Feat.objects.count(), 283)
+        self.assertEqual(Feat.objects.count(), 508)
         self.load(*args)
         self.assertEqual(snapshot(), before)
         links = FeatPrerequisite.objects.filter(
@@ -193,6 +196,54 @@ class SourceBookImportTest(TestCase):
             ).exists()
         )
         self.assertIn('unchanged=283', self.load(*args))
+
+    def test_compendium_supplements_the_catalog(self):
+        def base_rows():
+            return [
+                set(
+                    model.objects.exclude(
+                        feat__source_book__slug=COMPENDIUM
+                    ).values_list(*fields)
+                )
+                for model, fields in (
+                    (FeatPrerequisite, ('feat__name', 'required_feat_id')),
+                    (FeatRequirement, ('feat__name', 'raw_text')),
+                )
+            ]
+
+        for source in SOURCES:
+            if source.book != COMPENDIUM:
+                call_command(
+                    'load_feats', source.output.name, stdout=StringIO()
+                )
+        before = base_rows()
+        call_command(
+            'load_feats', 'community_compendium.json', stdout=StringIO()
+        )
+        self.assertEqual(base_rows(), before)
+        feats = Feat.objects.filter(source_book__slug=COMPENDIUM)
+        self.assertEqual(feats.count(), 225)
+        self.assertFalse(feats.filter(page=None).exists())
+        self.assertFalse(feats.filter(benefit='').exists())
+        self.assertEqual(feats.get(name='SWIFT CLAW').page, 276)
+        required = {
+            name: dict(
+                feats.get(name=name).feat_prerequisite_links.values_list(
+                    'required_feat__name', 'required_feat__source_book__slug'
+                )
+            )
+            for name in ('BOWL OVER', 'EPIC LEADERSHIP', 'IMPROVED GRAPPLE')
+        }
+        self.assertEqual(
+            required,
+            {
+                'BOWL OVER': dict.fromkeys(
+                    ('HEFT', 'ROUTE', 'WINDUP'), COMPENDIUM
+                ),
+                'EPIC LEADERSHIP': {'LEADERSHIP': COMPENDIUM},
+                'IMPROVED GRAPPLE': {'BRAWL': MODERN},
+            },
+        )
 
 
 class InvalidChainImportTest(TestCase):
