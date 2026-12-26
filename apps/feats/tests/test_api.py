@@ -6,20 +6,8 @@ from django.test import TestCase
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from apps.feats.models import Feat
 from apps.feats.services.prerequisites import sync_feat_prerequisites
-
-
-def make_feat(**kwargs) -> Feat:
-    defaults = {
-        'name': 'Test Feat',
-        'prerequisite': 'None',
-        'benefit': 'You gain a bonus.',
-        'special': '',
-        'normal': '',
-    }
-    defaults.update(kwargs)
-    return Feat.objects.create(**defaults)
+from apps.feats.tests.factories import make_feat
 
 
 class FeatListAPITest(TestCase):
@@ -88,17 +76,13 @@ class FeatPrerequisiteFilterAPITest(TestCase):
             prerequisite='Str 13, Dex 13',
         )
 
-        feat_lookup = {
-            self.power_attack.name.casefold(): self.power_attack,
-            self.combat_expertise.name.casefold(): self.combat_expertise,
-        }
         for feat in [
             self.cleave,
             self.improved_trip,
             self.mixed_requirement,
             self.dual_ability,
         ]:
-            sync_feat_prerequisites(feat, feat_lookup=feat_lookup)
+            sync_feat_prerequisites(feat)
 
     def _names_for(self, query_string):
         response = self.client.get(f'/api/feats/?{query_string}')
@@ -216,10 +200,7 @@ class FeatFilterOptionsAPITest(TestCase):
                 'Chakra Control 4 ranks'
             ),
         )
-        sync_feat_prerequisites(
-            self.cleave,
-            feat_lookup={self.power_attack.name.casefold(): self.power_attack},
-        )
+        sync_feat_prerequisites(self.cleave)
 
     def test_filter_options_returns_available_prerequisite_options(self):
         response = self.client.get('/api/feats/filter_options/')
@@ -232,6 +213,16 @@ class FeatFilterOptionsAPITest(TestCase):
                     {
                         'id': self.power_attack.id,
                         'name': 'Power Attack',
+                        'source_book': {
+                            'slug': 'naruto-d20-redux-v1-3',
+                            'name': 'Naruto d20 Redux v1.3',
+                        },
+                    }
+                ],
+                'all_source_books': [
+                    {
+                        'slug': 'naruto-d20-redux-v1-3',
+                        'name': 'Naruto d20 Redux v1.3',
                     }
                 ],
                 'all_requirement_types': [
@@ -283,10 +274,7 @@ class FeatDetailAPITest(TestCase):
         required = make_feat(name='Power Attack')
         self.feat.prerequisite = 'Str 13, Power Attack, base attack bonus +1.'
         self.feat.save()
-        sync_feat_prerequisites(
-            self.feat,
-            feat_lookup={required.name.casefold(): required},
-        )
+        sync_feat_prerequisites(self.feat)
 
         response = self.client.get(f'/api/feats/{self.feat.id}/')
         data = response.json()
@@ -299,6 +287,10 @@ class FeatDetailAPITest(TestCase):
                     'required_feat': {
                         'id': required.id,
                         'name': 'Power Attack',
+                        'source_book': {
+                            'slug': 'naruto-d20-redux-v1-3',
+                            'name': 'Naruto d20 Redux v1.3',
+                        },
                     },
                     'raw_text': 'Power Attack',
                     'order': 1,
@@ -318,7 +310,7 @@ class FeatModelTest(TestCase):
     """B3 regression: TextField fields should not be NULL in the database."""
 
     def test_blank_fields_default_to_empty_string(self):
-        feat = Feat.objects.create(name='Minimal Feat')
+        feat = make_feat(name='Minimal Feat')
         self.assertIsNotNone(feat.prerequisite)
         self.assertIsNotNone(feat.benefit)
         self.assertIsNotNone(feat.special)

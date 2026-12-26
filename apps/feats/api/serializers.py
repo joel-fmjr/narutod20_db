@@ -1,12 +1,15 @@
 from rest_framework import serializers
 
+from apps.core.serializers import SourceBookSerializer
 from apps.feats.models import Feat, FeatRequirement
 
 
 class SimpleFeatSerializer(serializers.ModelSerializer):
+    source_book = SourceBookSerializer(read_only=True)
+
     class Meta:
         model = Feat
-        fields = ['id', 'name']
+        fields = ['id', 'name', 'source_book']
 
 
 class FeatPrerequisiteSerializer(serializers.Serializer):
@@ -30,6 +33,7 @@ class FeatRequirementSerializer(serializers.ModelSerializer):
 
 
 class FeatSerializer(serializers.ModelSerializer):
+    source_book = SourceBookSerializer(read_only=True)
     prerequisite_feats = FeatPrerequisiteSerializer(
         source='feat_prerequisite_links',
         many=True,
@@ -42,6 +46,8 @@ class FeatSerializer(serializers.ModelSerializer):
         fields = [
             'id',
             'name',
+            'source_book',
+            'page',
             'prerequisite',
             'prerequisite_feats',
             'requirements',

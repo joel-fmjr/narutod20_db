@@ -6,23 +6,11 @@ import os
 
 from django.core.management.base import BaseCommand, CommandError
 
-from apps.core.services.pdf_extractor import PDFExtractor
+from apps.techniques.services.sources import SOURCES
 
-# Page ranges for different technique types
 TECHNIQUE_PAGE_RANGES = {
     'types_and_subtypes': (104, 105),
-    'chakra_control': (113, 119),
-    'fuinjutsu': (121, 127),
-    'genjutsu': (129, 141),
-    'ninjutsu': (149, 207),
-    'taijutsu': (211, 232),
-    'training': (234, 237),
-    'special_styles_and_schools': (239, 250),
-    'hijutsu_kinjutsu': (258, 265),
-    'lost_hijutsu_kinjutsu': (265, 277),
-    'people_org_hijutsu_kinjutsu': (277, 307),
-    'clone_techniques': (307, 310),
-    'clan_techniques': (313, 352),
+    **{source.key: source.pages for source in SOURCES if source.pages},
 }
 
 FEAT_PAGE_RANGES = {
@@ -50,8 +38,10 @@ class Command(BaseCommand):
             'pdf_path',
             type=str,
             nargs='?',
-            default='data_sources/pdf/narutod20_redux.pdf',
-            help='Path to PDF file (default: data_sources/pdf/narutod20_redux.pdf)',
+            default=os.environ.get(
+                'NARUTOD20_PDF_PATH', 'data_sources/pdf/narutod20_redux.pdf'
+            ),
+            help='Path to PDF file (default: $NARUTOD20_PDF_PATH or data_sources/pdf/narutod20_redux.pdf)',
         )
         parser.add_argument(
             '--type',
@@ -80,7 +70,13 @@ class Command(BaseCommand):
         output_path = options.get('output')
         extract_all = options.get('all', False)
 
-        # Initialize extractor
+        # Docling is optional for generation, loading and command discovery.
+        try:
+            from apps.core.services.pdf_extractor import PDFExtractor
+        except ModuleNotFoundError as exc:
+            if exc.name != 'docling':
+                raise
+            raise CommandError('PDF extraction requires docling.') from exc
         extractor = PDFExtractor()
 
         # Extract all types
@@ -137,7 +133,7 @@ class Command(BaseCommand):
 
     def _extract_type(
         self,
-        extractor: PDFExtractor,
+        extractor,
         pdf_path: str,
         technique_type: str,
         output_path: str = None,
@@ -157,26 +153,20 @@ class Command(BaseCommand):
                 f'Available types: {", ".join(GENERAL_PAGE_RANGES.keys())}'
             )
 
-        # Use default output path if not provided
+        key = technique_type.lower()
         if not output_path:
-            # Determine subdirectory based on type
-            if technique_type.lower() in FEAT_PAGE_RANGES:
-                subdir = 'feats'
+            source = next((item for item in SOURCES if item.key == key), None)
+            if source:
+                output_path = str(source.markdown)
             else:
-                subdir = 'techniques'
-
-            output_dir = os.path.join('data_sources/extracted', subdir)
-            os.makedirs(output_dir, exist_ok=True)
-            output_path = os.path.join(
-                output_dir, f'{technique_type.lower()}.md'
-            )
+                subdir = 'feats' if key in FEAT_PAGE_RANGES else 'techniques'
+                output_path = os.path.join(
+                    'data_sources/extracted', subdir, f'{key}.md'
+                )
 
         try:
-            extractor.extract_technique_type(
-                pdf_path,
-                technique_type,
-                os.path.dirname(output_path),
-                GENERAL_PAGE_RANGES,
+            extractor.extract_pages(
+                pdf_path, output_path, *GENERAL_PAGE_RANGES[key]
             )
             self.stdout.write(
                 self.style.SUCCESS(

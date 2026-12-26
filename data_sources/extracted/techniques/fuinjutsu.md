@@ -1,4 +1,6 @@
 
+<!-- page: 121 -->
+
 ## ADVANCED SEAL BAKUDAN (ADVANCED SEAL: BOMB) 
 
 Fuinjutsu (Advanced Seal) [Fire]
@@ -8,6 +10,8 @@ Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: attack action;
 You send yout chakra to an advanced seal and throw it at the targeted area, where it explodes for 3d8 fire damage. You can also use this technique on an advanced seal within range to make it explode, though doing so require the use of hand seals.
 
 Expendable Component – One advanced seal.
+
+<!-- page: 121 -->
 
 ## ADVANCED SEAL: HYOUHOU (ADVANCED SEAL: ICE DAGGERS)
 
@@ -21,6 +25,8 @@ Empower – Spend 2 Chakra to throw an extra seal, up to 1 per level total. Each
 
 Expendable Component – One Advanced Seal per attack. 
 
+<!-- page: 121 -->
+
 ## ADVANCED SEAL: RYOKUIN (ADVANCED SEAL: ENERGY SEAL)
 
 Fuinjutsu (Advanced Seal)
@@ -30,6 +36,8 @@ Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: attack action
 Spend an amount of Chakra to infuse the seal and throw it at the target. If you succeed at a ranged touch attack, the seal drains an amount of Chakra from the target equal to the Chakra you infused into it. For 1d4+2 rounds, either the victim can eat the seal to regain the Chakra drained from it or you can touch the seal to absorb any Chakra drained by it and gain as much temporary HP for 1 minute. A creature with the Chakra Vampire ability can drain the seal as though it were a creature that has amount of Chakra drained.
 
 Material Focus - One advanced seal. 
+
+<!-- page: 121 -->
 
 ## CHACHA NO IN (DISRUPTION SEAL)
 
@@ -42,6 +50,8 @@ You cause a seal to appear on the subject, which scrambles its Chakra pathways. 
 This seal can be dispelled by using this technique on the target and succeeding at a level check (DC equal to the original seal's save DC).
 
 Seal Slots: 1.
+
+<!-- page: 122 -->
 
 ## CHAKRA NO SOUIN (CHAKRA CONTAINMENT SEAL)
 
@@ -56,6 +66,8 @@ Creatures with 2 or more Chakra coming within the seal's area must nake a Fortit
 Seal Slots: 1 (if placed on a creature).
 
 Scribe - Fuinjutsu DC 25, 1 minute.
+
+<!-- page: 122 -->
 
 ## CHAKRAGAKURE NO WAZA (CHAKRA CONCEALING METHOD)
 
@@ -73,6 +85,8 @@ Mastery - The first, third and fifth step allow the seal to hold 1 additional Ch
 
 Scribe - Fuinjutsu DC 22, 5 rounds.
 
+<!-- page: 122 -->
+
 ## CHUUZOUIN (STORAGE SEAL)
 
 Fuinjutsu (Requires Gesouin (t))
@@ -88,6 +102,8 @@ This technique is the same as Gesouin, except:
 
 Scribe - Fuinjutsu DC 24, 1 minute.
 
+<!-- page: 122 -->
+
 ## FUKI NO IN (MOVEMENT SEAL)
 
 Fuinjutsu
@@ -95,6 +111,8 @@ Fuinjutsu
 Rank: 8 (S); Learn DC: 24, 5 successes; Perform: 12 (DC 28); Time: One round; Components: H; Range: Melee touch; Target: One creature; Duration: 1m/level; Save: Fortitude negates; CR: Yes; Cost: 10
 
 You touch a target and cause a seal to appear, causing the target to become paralyzed. The seal uses a seal slot, and can be dispelled by using this technique on the target and making a Fuinjutsu check (DC 10 + your HD when you performed the first seal).
+
+<!-- page: 122 -->
 
 ## FUUJA HOUIN (EVIL SUPPRESSOR)
 
@@ -110,6 +128,8 @@ Scribe - Fuinjutsu DC 22, 10 minutes.
 
 XP Cost - 100 XP.
 
+<!-- page: 122 -->
+
 ## FUUJIRU NO KOE (SEALING THE VOICE)
 
 Fuinjutsu
@@ -120,6 +140,8 @@ This useful technique sheathes your hand in a faint purple glow that coalesces i
 
 Seal Slots: 1.
 
+<!-- page: 123 -->
+
 ## FUUKA HOUIN (FIRE SUPPRESSOR)
 
 Fuinjutsu
@@ -129,6 +151,8 @@ Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: 1 Minute; Com
 You scribe a description of the environment onto a blank page, after which you send your Chakra to the target area and seal any fire present into the scroll, where the 'Seal' kanji will appear. This technique puts out fires and can remove the caught on fire effect, but it cannot seal away lava or hot substances.
 
 Scribe - Fuinjutsu DC 25, 5 rounds.
+
+<!-- page: 123 -->
 
 ## GENKAI FUUIN (LIMITER SEAL)
 
@@ -148,6 +172,8 @@ Seal Slots: Varies.
 
 Scribe - Fuinjutsu DC 21, 1 round.
 
+<!-- page: 123 -->
+
 ## GENZOU NO IN (ILLUSION SEAL)
 
 Fuinjutsu (Advanced Seal)
@@ -157,6 +183,8 @@ Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: attack action;
 You place the advanced seal within range, and cause it to radiate an illusory field. The illusion makes the seal look like a Medium-size or smaller creature or object. If the seal is moved or destroyed, the illusion immediately ends. While the illusion can be identified, analyzed and disbelieved as though it were a Genjutsu, it cannot be dispelled.
 
 Material Focus - One advanced seal.
+
+<!-- page: 123 -->
 
 ## GESOUIN (MINOR STORAGE SEAL)
 
@@ -168,9 +196,13 @@ You create a storage seal which can hold up to 10 lbs. of non-living matter in a
 
 A Gesouin can be released as a move action with a Ninjutsu check (DC 18) that requires half seals, and can be done by any creature who knows the technique. All items contained in the seal are released at once, and you can have one or more sealed weapons appear in hand, ready for use. If the seal is destroyed, there is an equal chance that all items are destroyed or that they are violently released, which deals 2d6 damage to every creature caught in the same square per full seal destroyed (Reflex DC 25 halves).
 
-A single storage seal takes up one page, and a single scroll or book cannot hold more than 5 storage seals. Mastery - Each step adds 5 lbs. to the seal's capacity.
+A single storage seal takes up one page, and a single scroll or book cannot hold more than 5 storage seals.
+
+Mastery - Each step adds 5 lbs. to the seal's capacity.
 
 Scribe - Fuinjutsu DC 20, 5 rounds.
+
+<!-- page: 124 -->
 
 ## GOGYOU FUUIN (FIVE ELEMENT SEAL)
 
@@ -186,6 +218,8 @@ Seal Slots: 1.
 
 Expendable Components - Your blood, which is used to scribe a simple seal in your hand.
 
+<!-- page: 124 -->
+
 ## GOURIKI GENKAI (POWER LIMITER)
 
 Fuinjutsu
@@ -197,6 +231,8 @@ A potent seal makes the subject take a -1 penalty to Speed and Strength Ranks. T
 Seal Slots: 1.
 
 Empower - Spend 1 Chakra to increase the penalty by 1, up to -5. Each point of penalty takes up an additional seal slot.
+
+<!-- page: 124 -->
 
 ## JOU NO IN (LOCKING SEAL)
 
@@ -210,6 +246,8 @@ Empower - Spend 3 Chakra to add a password or code to the seal. If the seal is b
 
 Scribe - Fuinjutsu DC 16, 1 round.
 
+<!-- page: 124 -->
+
 ## JOU NO IN KAI (LOCKING SEAL RELEASE)
 
 Fuinjutsu
@@ -217,6 +255,8 @@ Fuinjutsu
 Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: C; Range: Touch; Target: One object sealed by Jou no In; Duration: Instant; Cost: 1 *
 
 You touch a seal created by Jou no In and dispel it, allowing the object to be opened once more. If the seal requires a code or password, you must focus on it in your mind and spend 1 additional Chakra to properly undo the seal.
+
+<!-- page: 124 -->
 
 ## KAIKKEN NO IN (CANCELLATION SEAL)
 
@@ -227,6 +267,8 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action;
 You seal all traces of residual Chakra in the area onto the page of a scroll. All traces of Chakra usage going back 1 hour per level are removed and sealed. Another technique (like Youso Fuuin no Jutsu) can be used to read and identify such Chakra. If the seal or the scroll containing it is destroyed, the traces are completely destroyed.
 
 Material Focus - A scroll with at least one empty page.
+
+<!-- page: 124 -->
 
 ## KAIRAI ENGEKI: KENGAKURYOKOU (PUPPET THEATER: FIELD TRIP)
 
@@ -241,6 +283,8 @@ This seal is created with any amount of Chakra (your choice, up to 1 per 2 level
 Seal Slots: 1.
 
 Scribe - Fuinjutsu DC 21, 5 minutes.
+
+<!-- page: 124 -->
 
 ## KEIYAKU HOUJIN (ALLY CONTRACT)
 
@@ -260,6 +304,8 @@ The scroll costs 4 Chakra, requires a Fuinjutsu check (DC 23) and 30 minutes to 
 
 Scribe - Fuinjutsu DC 23, 5 minutes. Requires some of the target's blood.
 
+<!-- page: 125 -->
+
 ## KEKKAI NO IN (BARRIER SEAL)
 
 Fuinjutsu (Advanced Seal) [Force]
@@ -272,6 +318,8 @@ The barrier cannot be seen, but an advanced seal will seem to float at its cente
 
 Material Focus - One advanced seal.
 
+<!-- page: 125 -->
+
 ## KETSUKAI HOUJIN (JOINT SEAL SQUARE BIND)
 
 Fuinjutsu
@@ -282,6 +330,8 @@ You lay out a web of connected exploding tags, ready to trigger upon the first u
 
 Expendable Components - Six exploding tags.
 
+<!-- page: 125 -->
+
 ## MISSHI (MESSAGE CARRIER)
 
 Fuinjutsu (Advanced Seal)
@@ -291,6 +341,8 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: 1 Minute; Comp
 You speak a message of up to 20 words, which is recorded in an advanced seal and keyed to a specific Chakra Signature, chosen when you perform the technique. The first time a creature with the chosen Chakra Signature touches the advanced seal, it will recite the recorded message exactly as spoken. When the seal recites its message, you are immediately aware of it, and the seal will fade into nothingness once the message has been delivered.
 
 Expendable Components - One advanced seal.
+
+<!-- page: 125 -->
 
 ## SEIHA FUUIN (SOUL DOMINATION SEAL)
 
@@ -306,6 +358,8 @@ Seal Slots: 1.
 
 Expendable Components - One advanced seal.
 
+<!-- page: 125 -->
+
 ## SEIHOUKEN FUUIN (LIFE PRESERVATION SEAL) Fuinjutsu
 
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, H; Range: Melee touch; Target: One creature; Duration: 1d/level; Save: Will negates; CR: Yes; Cost: 6
@@ -316,6 +370,8 @@ Seal Slots: 1.
 
 Scribe - Fuinjutsu DC 20, 1 round.
 
+<!-- page: 126 -->
+
 ## SHIKETSU NO IN (MEDICAL STABILIZATION SEAL)
 
 Fuinjutsu (Advanced Seal)
@@ -325,6 +381,8 @@ Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action;
 You touch the target with an advanced seal, which sticks to them until the duration expires or until they fall below 0 HP and are dying, at which point the seal immediately stabilizes the target. Once the seal triggers or its duration expires, it becomes a blank piece of paper and falls off.
 
 Material Focus - One advanced seal.
+
+<!-- page: 126 -->
 
 ## SHINSEI KEKKAI (LIFE BARRIER)
 
@@ -340,6 +398,8 @@ If the seal is moved or destroyed, the seal disintegrates, ending the technique.
 
 Material Focus - One advanced seal.
 
+<!-- page: 126 -->
+
 ## SHUNTORI FUIN (INSTANT RETRIEVAL SEAL)
 
 Fuinjutsu
@@ -352,6 +412,8 @@ The seal can be bound to one Huge, two Large, four Medium or eight Small or smal
 
 Scribe - Fuinjutsu DC 25, 5 minutes.
 
+<!-- page: 126 -->
+
 ## SOUKUBAKU FUUIN (IMPRISONMENT SEAL)
 
 Fuinjutsu (Advanced Seal)
@@ -361,6 +423,8 @@ Rank: 7 (S); Learn DC: 23, 5 successes; Perform: 11 (DC 27); Time: One round; Co
 You send an advanced seal towards the target, which expands and wraps itself around them, paralyzing and blinding them, as well as causing them to suffer a -4 penalty to Listen checks. They can still speak. Removing the advanced seal is simple and can be done by anyone (the target, being paralyzed, cannot do so).
 
 Material Focus - One advanced seal.
+
+<!-- page: 126 -->
 
 ## SUIHADO (WAY OF FLOWING WATER)
 
@@ -374,6 +438,8 @@ Seal Slots: 1.
 
 Scribe - Fuinjutsu DC 19, 1 minute.
 
+<!-- page: 126 -->
+
 ## TEIRYOKU NO IN (ENERGY ANCHOR SEAL)
 
 Fuinjutsu (Requires Fuinjutsu 4 ranks or Knowledge (Ninja Lore) 4 ranks)
@@ -384,7 +450,11 @@ This relatively obscure technique allows you to feed Chakra into a seal to incre
 
 As an instant action, you may make a Chakra Control check (DC 10 + 2 per point of Chakra removed) to reduce the Chakra contained within in the seal by up to 1 per 2 levels.
 
-Material Focus - One Small or larger object. Scribe - Fuinjutsu DC 17, 5 minutes.
+Material Focus - One Small or larger object.
+
+Scribe - Fuinjutsu DC 17, 5 minutes.
+
+<!-- page: 127 -->
 
 ## TOBIKIRI SAISEI NO JUTSU (GREATER REBIRTH TECHNIQUE)
 
@@ -400,6 +470,8 @@ Seal Slots: 1.
 
 Scribe - Fuinjutsu DC 29, 15 minutes.
 
+<!-- page: 127 -->
+
 ## TSUYOME NO IN (STRENGTHENING SEAL)
 
 Fuinjutsu (Advanced Seal)
@@ -412,6 +484,8 @@ You apply the seal to an object or surface, which grants the affected object 5 h
 
 Material Focus - One advanced seal.
 
+<!-- page: 127 -->
+
 ## USAGIDO (WAY OF THE RABBIT)
 
 Fuinjutsu
@@ -423,6 +497,8 @@ This seal is designed to conceal and contain a portion of a creature's strength.
 Seal Slots: 1.
 
 Scribe - Fuinjutsu DC 22, 1 minute.
+
+<!-- page: 127 -->
 
 ## YOUSO FUUIN NO JUTSU (ELEMENTAL SEAL TECHNIQUE)
 

@@ -1,254 +1,169 @@
-"""
-Utilities for deriving structured feat prerequisites from source text.
-"""
+"""Reconcile structured prerequisite rows with the current catalog."""
+from collections import defaultdict
 
-import re
-from dataclasses import dataclass
+from django.db import connection, transaction
 
-from apps.feats.models import Feat, FeatPrerequisite, FeatRequirement
+from apps.core.models import SourceBook
+from apps.feats import models
+from apps.feats import prerequisite_rules_v1 as rules
 
-_ABILITY_NAMES = {
-    'str': 'Strength',
-    'strength': 'Strength',
-    'dex': 'Dexterity',
-    'dexterity': 'Dexterity',
-    'con': 'Constitution',
-    'constitution': 'Constitution',
-    'int': 'Intelligence',
-    'intelligence': 'Intelligence',
-    'wis': 'Wisdom',
-    'wisdom': 'Wisdom',
-    'cha': 'Charisma',
-    'charisma': 'Charisma',
-}
+parse_non_feat_requirement = rules.parse_non_feat_requirement
+split_prerequisite_text = rules.split_prerequisite_text
 
 
-@dataclass(frozen=True)
-class ParsedRequirement:
-    type: str
-    name: str
-    value: int | None
-    raw_text: str
+def lock_catalog():
+    """Serialize writers until commit, even when there are no rows to lock.
 
-
-def normalize_name(value: str) -> str:
-    """Normalize source names for exact-but-case-insensitive matching."""
-    return re.sub(r'\s+', ' ', value).strip().casefold()
-
-
-def split_prerequisite_text(text: str) -> list[str]:
+    PostgreSQL still permits ordinary SELECTs. SQLite already serializes writes.
     """
-    Split comma-separated prerequisite text without splitting inside parens.
-    """
-    clauses = []
-    current = []
-    depth = 0
-
-    for char in text:
-        if char == '(':
-            depth += 1
-        elif char == ')' and depth:
-            depth -= 1
-
-        if char == ',' and depth == 0:
-            clause = ''.join(current).strip()
-            if clause:
-                clauses.append(clause)
-            current = []
-            continue
-
-        current.append(char)
-
-    clause = ''.join(current).strip()
-    if clause:
-        clauses.append(clause)
-
-    return clauses
+    if connection.vendor == 'postgresql':
+        table = connection.ops.quote_name(models.Feat._meta.db_table)
+        with connection.cursor() as cursor:
+            cursor.execute(f'LOCK TABLE {table} IN SHARE ROW EXCLUSIVE MODE')
 
 
-def parse_non_feat_requirement(raw_text: str) -> ParsedRequirement:
-    clean = raw_text.strip().rstrip('.')
-    req_type = FeatRequirement.RequirementType
+class Catalog:
+    """Feats by book and name, resolved along each chain of base books."""
 
-    ability_match = re.fullmatch(
-        r'(Str|Strength|Dex|Dexterity|Con|Constitution|Int|Intelligence|Wis|Wisdom|Cha|Charisma)\s+(\d+)\+?',
-        clean,
-        flags=re.IGNORECASE,
-    )
-    if ability_match:
-        return ParsedRequirement(
-            type=req_type.ABILITY_SCORE,
-            name=_ABILITY_NAMES[ability_match.group(1).casefold()],
-            value=int(ability_match.group(2)),
-            raw_text=raw_text,
-        )
+    def __init__(self):
+        self.books = SourceBook.objects.in_bulk()
+        self._lineages = SourceBook.objects.lineages()
+        self._by_name = defaultdict(dict)
 
-    bab_match = re.fullmatch(
-        r'(?:base attack bonus|bab)\s*\+?(\d+)\+?',
-        clean,
-        flags=re.IGNORECASE,
-    )
-    if bab_match:
-        return ParsedRequirement(
-            type=req_type.BASE_ATTACK_BONUS,
-            name='Base attack bonus',
-            value=int(bab_match.group(1)),
-            raw_text=raw_text,
-        )
+    @classmethod
+    def load(cls):
+        catalog = cls()
+        for feat in models.Feat.objects.all():
+            catalog.add(feat)
+        return catalog
 
-    skill_match = re.fullmatch(
-        r'(.+?)\s+(\d+)\s+ranks?',
-        clean,
-        flags=re.IGNORECASE,
-    )
-    if skill_match:
-        return ParsedRequirement(
-            type=req_type.SKILL_RANK,
-            name=skill_match.group(1).strip(),
-            value=int(skill_match.group(2)),
-            raw_text=raw_text,
-        )
+    def __iter__(self):
+        for entries in self._by_name.values():
+            yield from entries.values()
 
-    chakra_match = re.fullmatch(
-        r'Chakra Pool\s+(\d+)\+?',
-        clean,
-        flags=re.IGNORECASE,
-    )
-    if chakra_match:
-        return ParsedRequirement(
-            type=req_type.CHAKRA_POOL,
-            name='Chakra Pool',
-            value=int(chakra_match.group(1)),
-            raw_text=raw_text,
-        )
+    def add(self, feat):
+        entries = self._by_name[models.normalize_name(feat.name)]
+        current = entries.setdefault(feat.source_book_id, feat)
+        if current is not feat:
+            raise ValueError(
+                f'Ambiguous feat {feat.name!r}: IDs {current.pk}, {feat.pk}'
+            )
 
-    character_level_match = re.fullmatch(
-        r'(?:heroic character level|character level)\s+(\d+)(?:st|nd|rd|th)?\+?',
-        clean,
-        flags=re.IGNORECASE,
-    )
-    if character_level_match:
-        return ParsedRequirement(
-            type=req_type.CHARACTER_LEVEL,
-            name='Character level',
-            value=int(character_level_match.group(1)),
-            raw_text=raw_text,
-        )
+    def get(self, book_id, key):
+        return self._by_name.get(key, {}).get(book_id)
 
-    class_level_match = re.search(
-        r'(?:at least\s+)?(\d+|one|two|three)\s+levels?\s+in\s+the\s+(.+?)\s+class',
-        clean,
-        flags=re.IGNORECASE,
-    )
-    if class_level_match:
-        number_words = {'one': 1, 'two': 2, 'three': 3}
-        value_text = class_level_match.group(1).casefold()
-        value = (
-            number_words[value_text]
-            if value_text in number_words
-            else int(value_text)
-        )
-        return ParsedRequirement(
-            type=req_type.CLASS_LEVEL,
-            name=class_level_match.group(2).strip(),
-            value=value,
-            raw_text=raw_text,
-        )
-
-    if re.search(r'\bclass ability\b|\bability\b', clean, flags=re.IGNORECASE):
-        return ParsedRequirement(
-            type=req_type.CLASS_ABILITY,
-            name=clean,
-            value=None,
-            raw_text=raw_text,
-        )
-
-    if re.fullmatch(
-        r'any\s+\d+\s+.+?\s+feats?|any\s+.+?\s+feat',
-        clean,
-        flags=re.IGNORECASE,
-    ):
-        return ParsedRequirement(
-            type=req_type.FEAT_GROUP,
-            name=clean,
-            value=None,
-            raw_text=raw_text,
-        )
-
-    if 'bloodline' in clean.casefold():
-        return ParsedRequirement(
-            type=req_type.BLOODLINE,
-            name=clean,
-            value=None,
-            raw_text=raw_text,
-        )
-
-    return ParsedRequirement(
-        type=req_type.FREE_TEXT,
-        name=clean,
-        value=None,
-        raw_text=raw_text,
-    )
-
-
-def sync_feat_prerequisites(
-    feat: Feat,
-    feat_lookup: dict[str, Feat] | None = None,
-) -> None:
-    """
-    Rebuild structured prerequisites for a feat from its source text.
-
-    Exact feat-name matches become FeatPrerequisite rows. Everything else is
-    stored as a typed FeatRequirement, falling back to FREE_TEXT.
-    """
-    feat.feat_prerequisite_links.all().delete()
-    feat.requirements.all().delete()
-
-    prerequisite = feat.prerequisite.strip()
-    if not prerequisite or prerequisite.casefold() in {'none', 'n/a'}:
-        return
-
-    if feat_lookup is None:
-        feat_lookup = {
-            normalize_name(candidate.name): candidate
-            for candidate in Feat.objects.all()
+    def visible_from(self, book_id):
+        """Map each reachable name to its nearest feat, starting at the book."""
+        lineage = self._lineages[book_id]
+        return {
+            key: next(entries[pk] for pk in lineage if pk in entries)
+            for key, entries in self._by_name.items()
+            if not entries.keys().isdisjoint(lineage)
         }
 
-    seen_required_feats = set()
-    requirements = []
-    feat_links = []
+    def books_with(self, key):
+        return sorted(self.books[pk].name for pk in self._by_name.get(key, {}))
 
-    for order, clause in enumerate(split_prerequisite_text(prerequisite)):
-        raw_text = clause.strip()
-        lookup_key = normalize_name(raw_text.rstrip('.'))
-        required_feat = feat_lookup.get(lookup_key)
 
-        if required_feat and required_feat.pk != feat.pk:
-            if required_feat.pk in seen_required_feats:
-                continue
+def validate_prerequisite_text(text):
+    """Check derived field limits before accepting an Admin edit."""
+    rules.derive(models.Feat(prerequisite=text), {})
 
-            seen_required_feats.add(required_feat.pk)
-            feat_links.append(
-                FeatPrerequisite(
-                    feat=feat,
-                    required_feat=required_feat,
-                    raw_text=raw_text,
-                    order=order,
-                )
-            )
-            continue
 
-        parsed = parse_non_feat_requirement(raw_text)
-        requirements.append(
-            FeatRequirement(
-                feat=feat,
-                type=parsed.type,
-                name=parsed.name,
-                value=parsed.value,
-                raw_text=parsed.raw_text,
-                order=order,
-            )
+def _reconcile(model, existing, desired, fields, dry_run):
+    """Match equal rows one-to-one so even repeated clauses retain their IDs."""
+
+    def key(row):
+        return tuple(getattr(row, field) for field in fields)
+
+    pending = defaultdict(list)
+    for row in existing:
+        pending[key(row)].append(row.pk)
+    additions = []
+    for row in desired:
+        matches = pending.get(key(row))
+        if matches:
+            matches.pop()
+        else:
+            additions.append(row)
+    obsolete = [pk for ids in pending.values() for pk in ids]
+    if not dry_run:
+        if obsolete:
+            model.objects.filter(pk__in=obsolete).delete()
+        if additions:
+            model.objects.bulk_create(additions)
+    return f'{model._meta.model_name}: added={len(additions)} removed={len(obsolete)}'
+
+
+def _sync(feats, catalog, links, requirements, dry_run):
+    desired_links = []
+    desired_requirements = []
+    warnings = []
+    lookups = {}
+    for feat in feats:
+        book_id = feat.source_book_id
+        if book_id not in lookups:
+            lookups[book_id] = catalog.visible_from(book_id)
+        new_links, new_requirements = rules.derive(feat, lookups[book_id])
+        desired_links.extend(
+            models.FeatPrerequisite(feat=feat, **row._asdict())
+            for row in new_links
         )
+        for row in new_requirements:
+            desired_requirements.append(
+                models.FeatRequirement(feat=feat, **row._asdict())
+            )
+            key = models.normalize_name(row.raw_text.rstrip('.'))
+            books = catalog.books_with(key)
+            if books and key not in lookups[book_id]:
+                warnings.append(
+                    f'Warning: {feat.name} ({catalog.books[book_id].name}) '
+                    f'requires {row.raw_text!r}, found only in '
+                    f'{", ".join(books)}. Kept as text.'
+                )
+    link_report = _reconcile(
+        models.FeatPrerequisite,
+        links,
+        desired_links,
+        ('feat_id', *rules.Link._fields),
+        dry_run,
+    )
+    requirement_report = _reconcile(
+        models.FeatRequirement,
+        requirements,
+        desired_requirements,
+        ('feat_id', *rules.Requirement._fields),
+        dry_run,
+    )
+    return '\n'.join([link_report, requirement_report, *warnings])
 
-    FeatPrerequisite.objects.bulk_create(feat_links)
-    FeatRequirement.objects.bulk_create(requirements)
+
+@transaction.atomic
+def sync_feat_prerequisites(feat: models.Feat) -> None:
+    """Only persisted text may change structured rows."""
+    lock_catalog()
+    current = models.Feat.objects.get(pk=feat.pk)
+    _sync(
+        [current],
+        Catalog.load(),
+        current.feat_prerequisite_links.all(),
+        current.requirements.all(),
+        False,
+    )
+
+
+@transaction.atomic
+def sync_catalog(*, preview=None):
+    """A caller-supplied snapshot is only safe for read-only previews."""
+    if preview is None:
+        lock_catalog()
+        catalog = Catalog.load()
+    else:
+        catalog = preview
+    return _sync(
+        catalog,
+        catalog,
+        models.FeatPrerequisite.objects.all(),
+        models.FeatRequirement.objects.all(),
+        preview is not None,
+    )

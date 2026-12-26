@@ -1,9 +1,19 @@
 from django.db import models
 
-from apps.core.models import BaseModel
+from apps.core.models import BaseModel, SourceBook
+from apps.feats import prerequisite_rules_v1 as rules
+
+normalize_name = rules.normalize_name
 
 
 class Feat(BaseModel):
+    source_book = models.ForeignKey(
+        SourceBook,
+        on_delete=models.PROTECT,
+        related_name='feats',
+    )
+    page = models.PositiveIntegerField(null=True, blank=True)
+    normalized_name = models.TextField(editable=False)
     name = models.CharField(max_length=255, db_index=True)
     # TextFields should not use null=True in Django convention — only blank=True.
     # Using null=True creates two empty states (NULL and ""); blank=True suffices. (B3 fix)
@@ -23,6 +33,20 @@ class Feat(BaseModel):
         ordering = ['name']
         verbose_name = 'Feat'
         verbose_name_plural = 'Feats'
+        constraints = [
+            models.UniqueConstraint(
+                fields=['source_book', 'normalized_name'],
+                name='uniq_feat_source_book_name',
+            ),
+        ]
+
+    def save(self, **kwargs):
+        fields = kwargs.get('update_fields')
+        if fields is None or 'name' in fields:
+            self.normalized_name = normalize_name(self.name)
+            if fields is not None:
+                kwargs['update_fields'] = {*fields, 'normalized_name'}
+        super().save(**kwargs)
 
     def __str__(self):
         return self.name
@@ -64,18 +88,7 @@ class FeatPrerequisite(BaseModel):
 
 
 class FeatRequirement(BaseModel):
-    class RequirementType(models.TextChoices):
-        SKILL_RANK = 'skill_rank', 'Skill rank'
-        ABILITY_SCORE = 'ability_score', 'Ability score'
-        BASE_ATTACK_BONUS = 'base_attack_bonus', 'Base attack bonus'
-        CHAKRA_POOL = 'chakra_pool', 'Chakra pool'
-        CLASS_ABILITY = 'class_ability', 'Class ability'
-        CLASS_LEVEL = 'class_level', 'Class level'
-        CHARACTER_LEVEL = 'character_level', 'Character level'
-        BLOODLINE = 'bloodline', 'Bloodline'
-        TECHNIQUE = 'technique', 'Technique'
-        FEAT_GROUP = 'feat_group', 'Feat group'
-        FREE_TEXT = 'free_text', 'Free text'
+    RequirementType = rules.RequirementType
 
     feat = models.ForeignKey(
         Feat,

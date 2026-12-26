@@ -3,26 +3,19 @@ from rest_framework import viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
 
-from apps.techniques.api.filters import TechniqueFilter, TechniqueOrderingFilter
-from apps.techniques.api.schema import (
-    filter_options_schema,
-    technique_viewset_schema,
-)
-from apps.techniques.api.serializers import (
-    TechniqueListSerializer,
-    TechniqueSerializer,
-)
+from apps.techniques.api import filters, schema, serializers
 from apps.techniques.models import Technique
+from apps.techniques.querysets import DEFAULT_ORDERING
 
 
-@technique_viewset_schema
+@schema.technique_viewset_schema
 class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
     """
     API ViewSet for Technique model with advanced filtering and ordering.
 
     Supports:
     - Filtering: name search, type, subtype, rank, complexity, cost
-    - Ordering: name, type, subtype, rank, complexity, cost, learn_dc
+    - Ordering: id, name, type, subtype, rank, complexity, cost, learn_dc, source_book__name
     - Pagination: 25 items per page by default (max 100 via ?page_size=)
 
     Endpoints:
@@ -32,28 +25,19 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
     """
 
     queryset = Technique.objects.select_related('source_book')
-    serializer_class = TechniqueSerializer
-    filterset_class = TechniqueFilter
-    filter_backends = [DjangoFilterBackend, TechniqueOrderingFilter]
-    ordering_fields = [
-        'id',
-        'name',
-        'type',
-        'subtype',
-        'rank',
-        'complexity',
-        'cost',
-        'learn_dc',
-    ]
-    ordering = ['name', 'source_book__name', 'id']
+    serializer_class = serializers.TechniqueSerializer
+    filterset_class = filters.TechniqueFilter
+    filter_backends = [DjangoFilterBackend, filters.TechniqueOrderingFilter]
+    ordering_fields = filters.ORDERING_FIELDS
+    ordering = DEFAULT_ORDERING
 
     def get_serializer_class(self):
         """Use lightweight serializer for list view, full serializer for detail view."""
         if self.action == 'list':
-            return TechniqueListSerializer
-        return TechniqueSerializer
+            return serializers.TechniqueListSerializer
+        return serializers.TechniqueSerializer
 
-    @filter_options_schema
+    @schema.filter_options_schema
     @action(detail=False, methods=['get'])
     def filter_options(self, request):
         """
@@ -63,7 +47,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
         - all_types: List of unique technique types
         - all_subtypes: List of unique subtypes
         - all_ranks: List of unique ranks
-        - all_complexities: List of unique complexities in game order (E → Epic)
+        - all_complexities: Nonblank levels in game order, then unknown labels
 
         Example: GET /api/techniques/filter_options/
         """

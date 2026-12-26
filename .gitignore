@@ -15,6 +15,11 @@ wheels/
 .claude/
 PRPs/
 
+# AI assistant context files
+CLAUDE.md
+AGENTS.md
+docs/
+
 # Database
 db.sqlite3
 *.db
@@ -25,6 +30,7 @@ mediafiles/
 postgres_data/
 
 # PDF files
+/data_sources/pdf/
 *.pdf
 *.PDF
 

@@ -16,6 +16,13 @@ DATABASES = {
     }
 }
 
+# The manifest storage needs collectstatic, which only runs on deployment
+STORAGES = {
+    'staticfiles': {
+        'BACKEND': 'django.contrib.staticfiles.storage.StaticFilesStorage',
+    },
+}
+
 # Speed up password hashing during tests
 PASSWORD_HASHERS = [
     'django.contrib.auth.hashers.MD5PasswordHasher',

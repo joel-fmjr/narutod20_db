@@ -1,3 +1,5 @@
+<!-- page: 277 -->
+
 ## SHOUTEN NO JUTSU (SHAPESHIFTING TECHNIQUE)
 
 Ninjutsu [Akatsuki Kinjutsu]
@@ -16,6 +18,8 @@ The clone counts as 7 levels lower than the donor to determine its Challenge Rat
 
 If the clone is slain or the technique expires, it returns to its original form, and both you and the donor will know it has been slain after 1d4+1 rounds.
 
+<!-- page: 278 -->
+
 ## BAIKA NO JUTSU (MULTI-SIZE TECHNIQUE)
 
 Ninjutsu [Akimichi Clan Hijutsu]
@@ -30,6 +34,8 @@ You can refresh the duration of the technique by spending a move action and its 
 
 When used, you must eat twice as much food the following day or become fatigued. If used without having the Akimichi Toughness feat, you become exhausted.
 
+<!-- page: 278 -->
+
 ## BUBUN BAIKA NO JUTSU (PARTIAL MULTI-SIZE TECHNIQUE)
 
 Ninjutsu (Requires Baika no Jutsu (t)) [Akimichi Clan Hijutsu]
@@ -37,6 +43,8 @@ Ninjutsu (Requires Baika no Jutsu (t)) [Akimichi Clan Hijutsu]
 Rank: 6 (C); Learn DC: 19, 3 successes; Perform: 7 (DC 19); Time: attack action; Components: C, S; Range: *; Target: One creature; Duration: Instant; Save: None; Cost: 4
 
 You temporarily increase the size of your arm or leg to deliver a powerful strike against any creature, gaining 15 ft bonus reach while doing so. The attack is a Slam attack, dealing damage as though you were two sizes larger (a Medium-size human's normal Slam attack deals 1d3 damage, becoming 1d6 with this technique). If you do not have the Akimichi Toughness feat, you become fatigued.
+
+<!-- page: 278 -->
 
 ## CHOU BAIKA NO JUTSU (MEGA MULTI-SIZE TECHNIQUE)
 
@@ -50,6 +58,8 @@ You grow two sizes, and the bonuses and penalties increase to +8 Strength, -4 De
 
 When used, you must eat three times as much food the following day or become fatigued. If used without having the Akimichi Toughness feat, you become exhausted instead.
 
+<!-- page: 278 -->
+
 ## NIKUDAN SENSHA (MEAT TANK)
 
 Taijutsu (Strike; Requires Baika no Jutsu (t)) [Akimichi Clan Hijutsu]
@@ -60,6 +70,8 @@ This technique can only be used while you are affected by Baika no Jutsu. You ro
 
 Mastery - The first four steps increase the range by 5 ft each. The fifth step adds the Shapeable (S) effect to the area.
 
+<!-- page: 279 -->
+
 ## AME NO KISEKI (MIRACLE OF RAIN)
 
 Ninjutsu (Suiton) [Water, Amegakure Kinjutsu]
@@ -67,6 +79,8 @@ Ninjutsu (Suiton) [Water, Amegakure Kinjutsu]
 Rank: 11 (S); Learn DC: 27, 7 successes; Perform: 15 (DC 31); Time: 1 minute; Components: C, H; Range: Long; Area: 500 ft Spread; Duration: 30 min/level (D); Save: None; Cost: 16
 
 1d6 Minutes after this technique is used outside, clouds form over the area and pouring rain falls down.
+
+<!-- page: 279 -->
 
 ## KOURYUU NO JUTSU (RAIN DRAGON TECHNIQUE)
 
@@ -76,6 +90,8 @@ Rank: 3 (A); Learn DC: 18, 6 successes; Perform: 6 (DC 20); Time: Attack action;
 
 You infuse falling rain with Chakra, turning it into a dragon of rain that circles the area. Each round, you can direct the dragon to attack a creature within the area, making a touch attack at a +12 bonus, dealing 2d6+2 water damage. Creatures hit must save against poison (Fortitude DC 15, primary and secondary damage 1d4 temporary Wisdom damage). This technique can only be used in a rainy area.
 
+<!-- page: 279 -->
+
 ## KUUDENKOUU NO JUTSU (STATIC RAIN TECHNIQUE)
 
 Ninjutsu (Suiton) [Water, Amegakure Hijutsu]
@@ -83,6 +99,8 @@ Ninjutsu (Suiton) [Water, Amegakure Hijutsu]
 Rank: 3 (B); Learn DC: 17, 4 successes; Perform: 5 (DC 18); Time: Attack action; Components: H; Range: Close; Target: One creature; Duration: 1 Round; Save: Fortitude negates; CR: Yes; Cost: 4
 
 The target must be reasonably wet (such as standing in the rain) or immersed in water. The subject suffers a -2 penalty to saves against Raiton techniques, and such techniques deal 1 bonus damage to him per 2 Ranks (minimum +1).
+
+<!-- page: 279 -->
 
 ## SANSEIU NO JUTSU (ACID RAIN TECHNIQUE)
 
@@ -92,6 +110,8 @@ Rank: 5 (B); Learn DC: 19, 4 successes; Perform: 7 (DC 20); Time: Attack action;
 
 This technique can only be used if it is raining within the area of effect, and it turns the rain into acid for a short time, dealing 4d6 acid damage to creatures and structures in the area. Structures take double damage, and creatures can make a save for half damage.
 
+<!-- page: 279 -->
+
 ## TETSUKOUU NO JUTSU (IRON RAIN TECHNIQUE)
 
 Ninjutsu (Suiton) [Water, Amegakure Hijutsu]
@@ -99,6 +119,8 @@ Ninjutsu (Suiton) [Water, Amegakure Hijutsu]
 Rank: 7 (B); Learn DC: 21, 4 successes; Perform: 9 (DC 22); Time: Full-round action; Components: C, H; Range: Medium; Area: 40 ft radius, 80 ft high Cylinder; Duration: Instant; Save: Fortitude halves *; Cost: 7
 
 Rainfall within the area turns to iron for a short time, dealing 6d8 damage to all creatures and structures in the area (if there is no rain, nothing happens). Structures cannot make a save for half damage, and they take double damage if their entire width is encompassed by the area.
+
+<!-- page: 279 -->
 
 ## NINPOU: SHIGAI KAIJIN (NINJA ART: BODY DESTRUCTION)
 
@@ -111,6 +133,8 @@ This special technique is mainly used by ANBU and Hunter-Nin forces, and attempt
 Mastery - Each step improves the DC increase by +1, or +2 if performed in one minute.
 
 Material Focus - One disposal/forensics kit.
+
+<!-- page: 279 -->
 
 ## KIBAKU NENDO (EXPLODING CLAY)
 
@@ -134,6 +158,8 @@ As a free action on your turn, you can make any sculpture(s) you see explode, de
 
 Expendable Components - Enough clay to create the desired sculpture.
 
+<!-- page: 280 -->
+
 ## KIBAKU NENDO: C3 NO BAKUHATSU (EXPLODING CLAY: C3 EXPLOSION)
 
 Ninjutsu (Doton; Requires Kibaku Nendo (t)) [Earth, Fire, Deidara Kinjutsu]
@@ -144,6 +170,8 @@ You focus immense destructive power into a Small, flying bird sculpture, having 
 
 Expendable Components - 36 lbs of clay.
 
+<!-- page: 280 -->
+
 ## NIGEKI RENDAN - HANA (TWO-HIT COMBO - FLOWER)
 
 Taijutsu (Strike) [Haruno Sakura hijutsu]
@@ -153,6 +181,8 @@ Rank: 4 (C); Learn DC: 17, 3 successes; Perform: 5 (DC 17); Time: Full-round act
 The first step of a two-part combo, the user strikes the target with a single unarmed attack, dealing normal damage. If the target is hit, it must make a Fortitude save or be knocked back 30 ft and become unable to act for 1 round. This technique can be used once per encounter, and requires the Kairiki technique to be active on the user.
 
 Empower - Spend 1 Chakra to increase the save DC by 1 (maximum +5).
+
+<!-- page: 280 -->
 
 ## NIGEKI RENDAN - HARU NO SHUURAI (TWO-HIT COMBO - FALL OF THE BLOSSOM)
 
@@ -165,6 +195,8 @@ You charge a creature that failed its save against Nigeki Rendan - Hana on your 
 Make an unarmed charge attack against the target. On hit, the attack deals an additional 5d6 damage and knocks the target prone.
 
 Empower - Spend 3 Chakra to increase the damage by 2d6, up to 1d6 per level or 11d6 total.
+
+<!-- page: 280 -->
 
 ## CHIDORI (THOUSAND BIRDS)
 
@@ -182,6 +214,8 @@ In return, you can empower Chidori (see below). The chidori used for the attack 
 
 Empower - If you use the Ryuutsuki technique to make a charge attack with a chidori, you can spend 3 Chakra to increase its damage by 1d8 piercing and 1d6 electric (maximum 1 damage die per level or 7d8 piercing and 8d6 electric, whichever is lower).
 
+<!-- page: 281 -->
+
 ## RAIKIRI (LIGHTNING EDGE)
 
 Ninjutsu (Raiton; Requires Chidori (t)) [Electric, Hatake Kakashi Hijutsu]
@@ -196,6 +230,8 @@ Raikiri does not gain special bonuses when used with Taijutsu: Ougi - Rendan Kid
 
 When combined with Ryuutsuki, a Raikiri cannot be empowered, but it will deal triple damage on hit, or quadruple damage if it is a critical hit.
 
+<!-- page: 281 -->
+
 ## SUIKOUSANDAN NO JUTSU (TRIPLE SHARK WATER BLAST TECHNIQUE)
 
 Ninjutsu (Suiton; Requires Suikoudan no Jutsu (3)) [Hoshigake Kisame Hijutsu, Water]
@@ -208,6 +244,8 @@ Mastery - The fifth step increases the damage per shark to 8d6.
 
 Material Focus - At least 60 L of water nearby.
 
+<!-- page: 281 -->
+
 ## ITAMI NO RAKUIN (BRAND OF PAIN)
 
 Fuinjutsu [Hyuuga Clan Kinjutsu]
@@ -219,6 +257,8 @@ This powerful seal is used by the main house of the Hyuuga clan, to brand those 
 The seal takes up a seal slot, and can only be removed by someone with the same Chakra signature as the one who placed it. If the subject dies, its bloodline and templates (if any) become sealed, making it look as though they had no bloodline or template(s) at all.
 
 Scribe - Fuinjutsu DC 27, 10 minutes.
+
+<!-- page: 282 -->
 
 ## RAKUINSHOU NO KIZU (WOUNDS OF THE BRANDED)
 
@@ -233,6 +273,8 @@ This technique was created by the main house of the Hyuuga clan in conjunction w
 - Severe Pain: The subject suffers 5d6 damage (Fortitude halves).
 - Death Penalty: The subject must make a save against massive damage.
 
+<!-- page: 282 -->
+
 ## ISHI NO TEASHI (LIMBS OF STONE)
 
 Ninjutsu (Doton; Requires Ninjutsu 6 ranks) [Earth, Ishimaru Clan Hijutsu]
@@ -240,6 +282,8 @@ Ninjutsu (Doton; Requires Ninjutsu 6 ranks) [Earth, Ishimaru Clan Hijutsu]
 Rank: 1 (C); Learn DC: 14, 3 successes; Perform: 2 (DC 14); Time: One round; Components: C, H; Range: Personal; Duration: 1r/level; Cost: 6
 
 Your forearms, hands, shins and feet turn to stone, allowing your unarmed attacks to deal damage as though you were one size larger and deal lethal damage. You gain a +2 bonus to Strength checks made to break items or structures, as well as a +2 bonus to Climb checks, but take a -5 penalty to Move Silently and Swim checks. In the round this technique ends, you can spend a move action to refresh the duration, spending Chakra as though performing it to do so.
+
+<!-- page: 282 -->
 
 ## ISHIMARU RYU: NIDAN DACHI (ISHIMARU STYLE: SECOND STANCE)
 
@@ -249,6 +293,8 @@ Rank: 3 (C); Learn DC: 16, 3 successes; Perform: 4 (DC 16); Cost: 3
 
 As Ishimaru Ryu: Shodan Dachi, except as above, and you also gain a +2 competence bonus to unarmed attack rolls. If an unarmed attack made by you kills or disables an opponent (such as unconsciousness by lethal damage), you may make an attack of opportunity against any creature adjacent to you.
 
+<!-- page: 282 -->
+
 ## ISHIMARU RYU: SANDAN DACHI (ISHIMARU STYLE: THIRD STANCE)
 
 Taijutsu (Stance; Requires Ishimaru Ryu: Shodan Dachi (3) and Ishimary Ryu: Nidan Dachi (t)) [Ishimaru Clan Hijutsu]
@@ -256,6 +302,8 @@ Taijutsu (Stance; Requires Ishimaru Ryu: Shodan Dachi (3) and Ishimary Ryu: Nida
 Rank: 5 (B); Learn DC: 19, 4 successes; Perform: 7 (DC 20); Cost: 5
 
 As Ishimaru Ryu: Nidan Dachi. You gain a +4 bonus to attack rolls made to confirm critical hits with unarmed attacks.
+
+<!-- page: 282 -->
 
 ## ISHIMARU RYU: SHODAN DACHI (ISHIMARY STYLE: FIRST STANCE)
 
@@ -265,6 +313,8 @@ Rank: 1 (D); Learn DC: 13, 2 successes; Perform: 1 (DC 12); Time: Swift action; 
 
 You enter a special fighting stance, and gain a +2 competence bonus to unarmed damage rolls.
 
+<!-- page: 282 -->
+
 ## DAISUKEBEI NO KAZE (WIND OF THE GREAT LECHER)
 
 Ninjutsu (Fuuton) [Jiraiya Kinjutsu, Wind]
@@ -273,6 +323,8 @@ Rank: 3 (D); Learn DC: 15, 3 successes; Perform: 3 (DC 14); Time: Attack action;
 
 This supremely perverted technique has been forbidden by many a women's rights organisation. You focus Chakra around the target, causing a sharp wind to shred all of their non-mastercraft clothing, completely destroying them. Functional equipment like shuriken holsters is unaffected.
 
+<!-- page: 283 -->
+
 ## ENKA RASENGAN (BLAZING FIRE SPIRAL BLAST)
 
 Ninjutsu (Katon; Requires Rasengan (t)) [Fire, Jiraiya Hijutsu]
@@ -280,6 +332,8 @@ Ninjutsu (Katon; Requires Rasengan (t)) [Fire, Jiraiya Hijutsu]
 Rank: 6 (B); Learn DC: 20, 4 successes; Perform: 8 (DC 21); Time: Move action; Components: C, S; Range: Personal; Effect: Enhances a held Rasengan; Duration: Instant; Cost: 4
 
 You infuse a held Rasengan with fire Chakra, turning it into a fierce, blazing orb. The Rasengan's damage is increased by 1d6 and now deals fire damage. Targets hit catch on fire and deal 2d6 fire damage to any object or creature that comes within 5 ft of it while it is being knocked back by the Rasengan. A Reflex save (DC 15) can halve this proximity damage.
+
+<!-- page: 283 -->
 
 ## HARI JIZOU (HAIR NEEDLE GUARDIAN)
 
@@ -291,6 +345,8 @@ Your hair hardens and expands, encasing you in a protective shell granting you a
 
 While encased, you cannot attack or perform techniques, but you can make a touch attack when you move through an occupied square to deal 2d6 piercing damage.
 
+<!-- page: 283 -->
+
 ## TOUTON NO JUTSU (PEEPING TECHNIQUE)
 
 Ninjutsu [Jiraiya Hijutsu]
@@ -298,6 +354,8 @@ Ninjutsu [Jiraiya Hijutsu]
 Rank: 1 (E); Learn DC: 12, 2 successes; Perform: 1 (DC 11); Time: Attack action; Components: Mob; Range: Personal; Duration: 1r/level (D); Cost: 2
 
 Created by a young Jiraiya to spy on the women's baths, this technique nonetheless has some practical uses. You gain a +4 bonus to Spot checks, and can see 20 ft further before suffering range penalties to your Spot checks. As long as you remain within the square in which you used this technique, you gain a +2 bonus to Hide checks.
+
+<!-- page: 283 -->
 
 ## KOKURYUU BOUFUUSETSU (BLACK DRAGON SNOWSTORM)
 
@@ -309,6 +367,8 @@ A frozen spirit dragon flies from your outstretched hand, dealing 4d6 cold damag
 
 Empower - Spend 4 Chakra to increase the damage to 4d10 cold damage.
 
+<!-- page: 283 -->
+
 ## SOURYUU BOUFUUSETSU (RISING DRAGON SNOWSTORM)
 
 Ninjutsu (Hyouton) [Cold, Kazahana Clan Hijutsu]
@@ -319,6 +379,8 @@ Two ice dragons circle the area, creating a small tornado of freezing cold that 
 
 Empower - Spend 2 Chakra to increase the damage by 1d6, up to 1d6 per level or 10d6 total.
 
+<!-- page: 283 -->
+
 ## KAO UTSUSHI NO JUTSU (FACE COPY TECHNIQUE)
 
 Ninjutsu (Requires Face Masking (f) and Henge no Jutsu (3)) [Kedoui Clan Kinjutsu]
@@ -328,6 +390,8 @@ Rank: 6 (B); Learn DC: 20, 5 successes; Perform: 8 (DC 21); Time: One round; Com
 You touch a creature of the same size category as you, allowing your body to morph into an exact replica as you assume the target's appearance, voice and scent, and your Chakra signature seems identical to the target, though any item or ability requiring the target's Chakra Signature will not work for you. You may suffer penalties if they are missing a limb you would ordinarily have, but do not gain any ability scores or special benefits from their shape.
 
 While transformed, your body is less resistant to pain, incurring a -2 penalty to Fortitude saves and reducing your MAS by 15 (if it was 50) or 5. Creatures that can See (Through) Chakra can make a Spot check (DC 25) to see a pattern of Chakra around you, after which a Ninjutsu check (DC 21) identifies it as a transformation technique.
+
+<!-- page: 284 -->
 
 ## KETSUYOUJUTSU: ANSHI (BLOOD SORCERY: NIGHT VISION)
 
@@ -340,6 +404,8 @@ You carve glowing runes into your skin, granting you Darkvision out to 60 ft. Yo
 Seal Slots: 1.
 
 Material Focus - A dagger of power to carve the seals.
+
+<!-- page: 284 -->
 
 ## KETSUYOUJUTSU: EIBIN (BLOOD SORCERY: ACUITY)
 
@@ -354,6 +420,8 @@ Seal Slots: 1.
 Empower - Spend double the Chakra and double the damage dealt to yourself to double the bonuses granted. Doing so makes you unable to use this technique or Ketsuyoujutsu: Gouki for 24 hours.
 
 Material Focus - A dagger of power to carve the seals.
+
+<!-- page: 284 -->
 
 ## KETSUYOUJUTSU: FUJUTSU (BLOOD SORCERY: THAUMATURGY)
 
@@ -377,6 +445,8 @@ Empower - Double the Chakra cost and the damage dealt to yourself to allow for t
 
 Material Focus - A dagger of power to carve the seals.
 
+<!-- page: 284 -->
+
 ## KETSUYOUJUTSU: GETEKKI (BLOOD SORCERY: LESSER MASTERY)
 
 Fuinjutsu (Requires Blood Mage (f)) [Lost Kinjutsu]
@@ -390,6 +460,8 @@ Seal Slots: 1.
 Empower - Spend 2 Chakra to increase the bonus to +3
 
 Material Focus - A dagger of power to carve the seals.
+
+<!-- page: 284 -->
 
 ## KETSUYOUJUTSU: GOUKI (BLOOD SORCERY: FORTITUDE)
 
@@ -407,6 +479,8 @@ Empower - Spend double the Chakra and double the damage dealt to you to double t
 
 Material Focus - A dagger of power to carve the seals.
 
+<!-- page: 285 -->
+
 ## KETSUYOUJUTSU: HEBIGAN NO IN (BLOOD SORCERY: SNAKE EYE SEAL)
 
 Fuinjutsu (Requires Blood Mage (f)) [Lost Kinjutsu]
@@ -415,7 +489,11 @@ Rank: 2 (C); Learn DC: 15, 4 successes; Perform: 3 (DC 15); Time: Attack action;
 
 You carve glowing runes into your skin, which fade to black, granting you low-light vision. You take 1 damage every time you attempt to perform this technique.
 
-Seal Slots: 1. Material Focus - A dagger of power to carve the seals.
+Seal Slots: 1.
+
+Material Focus - A dagger of power to carve the seals.
+
+<!-- page: 285 -->
 
 ## KETSUYOUJUTSU: INKATSU (BLOOD SORCERY: SEAL BREAKER)
 
@@ -431,6 +509,8 @@ Empower - Spend 5 Chakra and deal yourself double damage to allow this seal to a
 
 Material Focus - A dagger of power to carve the seals.
 
+<!-- page: 285 -->
+
 ## KETSUYOUJUTSU: JOUTEKKI (BLOOD SORCERY: GREATER MASTERY)
 
 Fuinjutsu (Requires Blood Mage (f) and Ketsuyoujutsu: Getekki (t)) [Lost Kinjutsu]
@@ -442,6 +522,8 @@ This technique is identical to Ketsuyoujutsu: Getekki. The bonus granted is +4 a
 Empower - Spend 2 Chakra to increase the bonus to +5
 
 Material Focus - A dagger of power to carve the seals.
+
+<!-- page: 285 -->
 
 ## KETSUYOUJUTSU: KAISOKU (BLOOD SORCERY: CELERITY)
 
@@ -457,6 +539,8 @@ Empower - Spend double the Chakra and double the damage dealt to you to double t
 
 Material Focus - A dagger of power to carve the seals.
 
+<!-- page: 285 -->
+
 ## KETSUYOUJUTSU: KETSUEIKI (BLOOD SORCERY: BLOOD VIGOR)
 
 Fuinjutsu (Requires Blood Mage (f) and 3 Ketsuyoujutsu techniques) [Lost Kinjutsu]
@@ -470,6 +554,8 @@ Seal Slots: 1.
 Empower - Spend 1 Chakra and deal 1 additional damage to yourself to increase the temporary HP granted by 1. Doing so requires additional seal slots: A single seal slot (including the original) can store 5 HP.
 
 Material Focus - A dagger of power to carve the seals.
+
+<!-- page: 286 -->
 
 ## KETSUYOUJUTSU: KUDOU (BLOOD SORCERY: PATH OF PAIN)
 
@@ -485,6 +571,8 @@ Seal Slots: 3.
 
 Material Focus - A dagger of power to carve the seals and some magnesium powder.
 
+<!-- page: 286 -->
+
 ## KETSUYOUJUTSU: KUUIN (BLOOD SORCERY: VOID SEAL)
 
 Fuinjutsu (Requires Blood Mage (f) and 3 Ketsuyoujutsu techniques) [Lost Kinjutsu]
@@ -498,6 +586,8 @@ As a move action, you can cancel any number of these seals currently holding Cha
 Seal Slots: 1.
 
 Material Focus - A dagger of power to carve the seals.
+
+<!-- page: 286 -->
 
 ## KETSUYOUJUTSU: MA'ENDOU (BLOOD SORCERY: PATH OF THE FIENDFIRE)
 
@@ -515,6 +605,8 @@ This technique, leads to Path of the Fiendfire, an offensive branch of Blood Sor
 
 Expendable Components - A special concoction, composed of your blood, mixed with powdered basalt, coal and sulfur.
 
+<!-- page: 286 -->
+
 ## KETSUYOUJUTSU: RYOKU NO YOU (BLOOD SORCERY: BLADE OF POWER)
 
 Fuinjutsu (Requires Blood Mage (f)) [Lost Kinjutsu]
@@ -528,6 +620,8 @@ If you create a dagger of power this way while the previous one still exists, th
 XP- 50 XP.
 
 Material Focus - A dagger with a single weapon seal slot, which is occupied by a containment seal.
+
+<!-- page: 287 -->
 
 ## KETSUYOUJUTSU: SEIRYOKU (BLOOD SORCERY: POTENCE)
 
@@ -543,6 +637,8 @@ Empower - Spend double the Chakra and double the damage dealt to you to double t
 
 Material Focus - A dagger of power to carve the seals.
 
+<!-- page: 287 -->
+
 ## GOUKEN OUGI: OMOTE RENGE (IRON FIST SECRET SKILL: INITIAL LOTUS)
 
 Taijutsu (Strike; Requires Kage Buyou (t)) [Kick or Punch, Konoha Kinjutsu]
@@ -552,6 +648,8 @@ Rank: 6 (A); Learn DC: 21, 6 successes; Perform: 9 (DC 23); Time: Full-round act
 This technique must be used after successfully knocking a target into the air with Kage Buyou. Make an unarmed attack against the target, which gains a critical threat range increase of +1 and deals triple damage on hit. If hit, the target is stunned for 1d6 rounds (Fortitude negates), is thrown down to the ground and knocked prone, and may not make a Tumble check to reduce or avoid fall damage.
 
 You will land in a square adjacent to the target, and will become exhausted for the remainder of the encounter, plus 5 minutes afterwards. A Fortitude save (DC 21) allows you to be fatigued instead.
+
+<!-- page: 287 -->
 
 ## GOUKEN OUGI: URA RENGE (IRON FIST SECRET SKILL: EXTREME LOTUS)
 
@@ -563,6 +661,8 @@ This technique must be used after successfully knocking a target into the air wi
 
 You will become exhausted for the remainder of the encounter, plus 5 minutes afterwards. A Fortitude save (DC 21) allows you to be fatigued instead. In addition, you suffer 1d4 temporary Strength damage for 1 hour.
 
+<!-- page: 288 -->
+
 ## JIKOKU KAGE BUNSHIN NO JUTSU (INSTANT SHADOW REPLICATION TECHNIQUE)
 
 Ninjutsu (Requires Kage Bunshin no Jutsu (t)) [Konoha Kinjutsu]
@@ -570,6 +670,8 @@ Ninjutsu (Requires Kage Bunshin no Jutsu (t)) [Konoha Kinjutsu]
 Rank: 10 (A); Learn DC: 25, 6 successes; Perform: 13 (DC 27); Time: Attack action; Components: H; Range: Close; Effect: One clone; Duration: 1 Round; Cost: 8
 
 This technique functions like Kage Bunshin no Jutsu, except it creates a single clone that acts immediately, and disappears on your next turn. You can only create one such clone per round.
+
+<!-- page: 288 -->
 
 ## KAGE BUNSHIN SAI (SHADOW REPLICATION DESTRUCTION)
 
@@ -581,6 +683,8 @@ You cause a Kage Bunshin to explode, dealing 4d8 points of damage to creatures i
 
 Empower - Spend 6 Chakra to target an additional clone to explode (up to 1 clone per 2 levels total).
 
+<!-- page: 288 -->
+
 ## KOKUANGYOU NO JUTSU (ABSOLUTE DARKNESS TECHNIQUE)
 
 Genjutsu [Konoha Kinjutsu]
@@ -590,6 +694,8 @@ Rank: 8 (A); Learn DC: 23, 6 successes; Perform: 11 (DC 25); Time: Attack action
 The subject becomes shaken, and is caught in a zone of absolute darkness that radiates 50 ft away from it. Darkvision cannot pierce the darkness, and the subject can only see creatures it comes into direct contact with. Only the subject can 'see' the darkness. If the subject controls any clones, the clones are also affected by the darkness. Blind creatures are immune to this technique's effects.
 
 Every time the subject is damaged, you must make a Will save (DC 10 + damage done) to prevent the technique being dispelled. After the target is damaged four times, the technique dispels automatically. This technique can be dispelled.
+
+<!-- page: 288 -->
 
 ## KYOUKA KAGE BUNSHIN NO JUTSU (SHADOW REPLICATION REINFORCEMENT TECHNIQUE)
 
@@ -605,6 +711,8 @@ This technique's base cost equals one-third your current Chakra Pool, rounded up
 
 Empower - Spend any amount of Chakra to increase the clone's current and maximum Chakra by the same amount.
 
+<!-- page: 288 -->
+
 ## KYUUKYOKU ENKOUDATE (ULTIMATE FLAME SHIELD)
 
 Ninjutsu (Katon; Requires Enkoudate no Jutsu (t)) [Armor, Fire, Konoha Kinjutsu]
@@ -617,6 +725,8 @@ You gain a +4 deflection bonus to Defense, DR 15/and a Fire and Cold resistance 
 
 The technique ends when an attack breaches the DR.
 
+<!-- page: 288 -->
+
 ## MOKUTON: SHICHUUKA NO JUTSU (WOOD RELEASE: FOUR PILLAR HOME TECHNIQUE)
 
 Ninjutsu (Mokuton; Requires Craft (Structural) 6 ranks) [Wood, Konoha Hijutsu]
@@ -628,6 +738,8 @@ This technique can only be used on ground that is firm, soft or very soft, and c
 You can perform the technique again without needing to meet its Perform Requirements to renew its duration, before the duration expires. When the technique ends, any creatures inside suffer 3d8 damage and must make a Reflex save (DC 16) or become pinned underground, taking 1d6 nonlethal damage per round until it breaks free by making a Strength check (DC 14) as a full-round action.
 
 Mastery - The third step allows you to add simple furniture (such as a bookcase, table or chairs), costing 1 Chakra per 2 pieces of furniture. Like the mansion itself, they are shaped entirely of wood.
+
+<!-- page: 289 -->
 
 ## NINPOU: KAGEMUSHA (NINJA ART: SHADOW WARRIOR)
 
@@ -655,6 +767,8 @@ Energy Drain (Su): Attacks inflict 1 negative level on hit, which lasts for 1 mi
 
 Light Vulnerability (Ex): Light-based effects incur a 10 penalty to the kagemusha's saves against them, and there is a 50% chance that the kagemusha is instantly destroyed when targeted by such an effect.
 
+<!-- page: 289 -->
+
 ## SENNEI JASHUU (HIDDEN SNAKE HANDS)
 
 Ninjutsu (Spacetime; Requires Blood Pact (Snake) (f)) [Summoning, Konoha Kinjutsu]
@@ -671,6 +785,8 @@ The third step allows you to pay 4 additional Chakra and instead summon two snak
 
 The fifth step removes the Strength damage entirely.
 
+<!-- page: 289 -->
+
 ## SENNEI TAJASHUU (MANY HIDDEN SNAKE HANDS)
 
 Ninjutsu (Spacetime; Requires Blood Pact (Snake) (f) and Sennei Jashuu (3)) [Summoning, Konoha Kinjutsu]
@@ -683,6 +799,8 @@ Empower - Spend 2 Chakra to summon an additional snake, up to 1 per level or 15 
 
 Mastery - The first through fourth steps decrease the Fortitude save DC to avoid Strength damage by 1. The fifth step removes the Strength damage entirely.
 
+<!-- page: 289 -->
+
 ## SENNEN GOROSHI (THOUSAND YEARS OF PAIN)
 
 Taijutsu (Strike) [Punch, Konoha Hijutsu]
@@ -690,6 +808,8 @@ Taijutsu (Strike) [Punch, Konoha Hijutsu]
 Rank: 2 (D); Learn DC: 14, 2 successes; Perform: 2 (DC 13); Time: Attack action; Components: Mob; Range: Melee Attack; Target: One living creature; Duration: Instant *; Save: Fortitude partial * Cost: 3
 
 This technique is derived from the ancient art of Kancho, and is considered to be the most idiotic technique ever created. Make an unarmed melee attack against the target, which must be flat-footed and no more than one size category larger than you. On hit, the attack is an automatic critical hit that deals nonlethal damage. In addition, the target is knocked prone (Fortitude negates). Creatures immune to critical hits or sneak attacks are unaffected by this technique.
+
+<!-- page: 290 -->
 
 ## SOUJA SOUSAI NO JUTSU (DOUBLE SNAKE ASSASSINATION TECHNIQUE)
 
@@ -700,6 +820,8 @@ Rank: 7 (B); Learn DC: 21, 5 successes; Perform: 9 (DC 22); Time: Swift action; 
 This technique can only be used on a creature that you are currently in a grapple with. The target may make an Escape Artist or Dexterity check (DC 20) to avoid having you grip their hand and form a hand seal with it. If the target has no hands or discernable anatomy, this technique cannot be used.
 
 If the target fails, numerous snakes are summoned inside your body, which will burst out and bite the target. If the target fails it's save, it is reduced to -10 HP and will die. Otherwise, the target suffers 6d4 piercing damage and must make a Fortitude save against the snakes' poison (DC 18, primary and secondary damage 1d4 Constitution). Regardless of the outcome, you (the user) will die.
+
+<!-- page: 290 -->
 
 ## KAIGAN (EYES OF DIVINATION)
 
@@ -712,6 +834,8 @@ Created as a counter to Konoha's great eye-based bloodlines, this technique and 
 Your eye turns red, with a black iris and white pupil. Anyone looking into your eyes becomes shaken for 1 round (Will DC 15 negates), which counts as a gaze attack with a range of 30 feet. You also gain a +6 insight bonus to Defense, attack rolls, saves and skill checks, High Speed Sight 3, and treat any concealment as 25% lower. You gain Darkvision with a range of 60 ft, and a +8 bonus to Genjutsu checks to detect a Genjutsu.
 
 Once the technique ends, you suffer 1 temporary Wisdom damage for each round it was active (Fortitude DC 20 halves). If your Wisdom would be reduced to 0 due to this damage, you suffer 2 permanent Wisdom damage once you've recovered completely.
+
+<!-- page: 290 -->
 
 ## RAIJIN RIKI: RAIJUU NO SOU (MIGHT OF THE THUNDER GOD: RAIJUU'S CLAW)
 
@@ -727,6 +851,8 @@ You can dispel this technique by hitting the target with this technique a second
 
 Mastery - Each step grants a +2 attack bonus to the ray attack, as well as a +1 bonus to any opposed level checks to maintain the technique when the target suffers Chakra drain or damage.
 
+<!-- page: 290 -->
+
 ## SAIDO KAIIN (REDEMPTION UNSEALER)
 
 Fuinjutsu [Kumogakure Hijutsu]
@@ -734,6 +860,8 @@ Fuinjutsu [Kumogakure Hijutsu]
 Rank: 11 (A); Learn DC: 26, 5 successes; Perform: 14 (DC 28); Time: 1 Minute; Components: C; Range: Melee touch; Target: One creature *; Duration: Instant; Save: Will negates (unwilling); Cost: 10
 
 This technique will remove the brand left by Tenchuu.
+
+<!-- page: 290 -->
 
 ## TENCHUU (WRATH OF HEAVEN)
 
@@ -744,6 +872,8 @@ Rank: 9 (S); Learn DC: 25, 7 successes; Perform: 13 (DC 29); Time: Attack action
 This secret technique was widely used during the civil war in Kumogakure and the Thunder Country. Creatures caught in the area are struck by a bolt of lightning that deals 8d8 electric damage and applies a brand to them in the form of the Seal of Heaven (Ten no In), placed on their forehead. A successful Reflex save halves the damage and avoids the brand.
 
 A branded creature suffers 1 damage per minute, and becomes immune to any Medical technique of Rank 9 or lower. The brand persists for 1 hour per level. If a branded creature dies, the brand becomes permanent and cannot be removed.
+
+<!-- page: 291 -->
 
 ## KUSA KASUI NO JUTSU (GRASS SPIKES TECHNIQUE)
 
@@ -757,6 +887,8 @@ Each square counts as though it was covered in caltrops, which can be destroyed 
 
 Empower - Spend 1 Chakra to target an additional 5 ft square (up to 1 per level).
 
+<!-- page: 291 -->
+
 ## MOKUTON: FUTORISUGI NO JUTSU (WOOD RELEASE: PLANT OVERGROWTH TECHNIQUE)
 
 Ninjutsu (Mokuton) [Wood, Kusagakure Hijutsu]
@@ -764,6 +896,8 @@ Ninjutsu (Mokuton) [Wood, Kusagakure Hijutsu]
 Rank: 10 (A); Learn DC: 25, 5 successes; Perform: 13 (DC 27); Time: One round; Components: C, H; Range: Long; Area: 150 ft Spread (S); Duration: Instant; Cost: 10
 
 The target area must have bushes and trees for this technique to be effective. You send your Chakra into the area, causing living plants to grow wildly and out of control. The area becomes equivalent to a thicket or jungle, allowing creatures to move through it at only 5 ft per round (or 10 ft for Large or larger creatures).
+
+<!-- page: 291 -->
 
 ## MOKUTON: KIUGOKU NO JUTSU (WOOD RELEASE: TREE DISPLACEMENT TECHNIQUE)
 
@@ -776,6 +910,8 @@ By spending a full-round action concentrating, you can merge with a tree, which 
 While moving, you can freely 'jump' to other trees if their roots or branches are close to each other, and you cannot be damaged as you have no physical presence.
 
 If a tree you are currently occupying or traveling through takes damage, you take the same amount of damage. You can only 'resurface' once you reach the trunk of another tree. While occupying trees, it is possible to attack creatures standing adjacent to the tree you occupy, and you can easily hide inside a tree that can contain your body, making others suffer a -20 penalty to spot you.
+
+<!-- page: 291 -->
 
 ## MOKUTON: TSUTAKADO NO JUTSU (WOOD RELEASE: VINE CAPTURE TECHNIQUE)
 
@@ -793,6 +929,8 @@ Mastery - The second, fourth and fifth step grant a +1 bonus to the touch attack
 
 Material Focus - A tree one or more size categories larger than the target.
 
+<!-- page: 292 -->
+
 ## MOKUTON: TSUTAKAZURA ZOUDAI NO JUTSU (WOOD RELEASE: VINE GROWTH TECHNIQUE)
 
 Ninjutsu (Mokuton) [Wood, Kusagakure Hijutsu]
@@ -803,6 +941,8 @@ This technique can only affect an area of (very) soft or firm ground. Vines and 
 
 Each round on your turn, creatures in the area that aren't entangled by this technique must make a new save or become entangled as above.
 
+<!-- page: 292 -->
+
 ## OCHIBA AME NO JUTSU (RAIN OF FALLING LEAVES TECHNIQUE)
 
 Ninjutsu [Kusagakure Hijutsu]
@@ -811,6 +951,8 @@ Rank: 4 (B); Learn DC: 18, 4 successes; Perform: 6 (DC 19); Time: Attack action;
 
 You center this technique on a living tree that still has plenty of leaves. You imbue the foliage with Chakra, turning the leaves hard and sharp and having them fall down, dealing 3d4+1 slashing damage each round. After the technique finishes, the tree is left completely devoid of foliage.
 
+<!-- page: 292 -->
+
 ## SEISHUN NO CHIKARA!!! (POWER OF YOUTH!!!)
 
 Hachimon Tonkou (Requires Kyu-mon Kai (t)) [Maito Gai Hijutsu]
@@ -818,6 +960,8 @@ Hachimon Tonkou (Requires Kyu-mon Kai (t)) [Maito Gai Hijutsu]
 Rank: 6 (B); Learn DC: 20, 4 successes; Time: Attack action; Components: C; Range: Personal; Duration: 1r/level (D) *; Cost: 6
 
 You open and close the Heal Gate quickly, and are granted a burst of energy that allows you to ignore the fatigued and exhausted conditions, as well as granting you 2d6+2 temporary HP. This technique's effects are not cumulative. If used while the technique is still active, it does not refresh the duration.
+
+<!-- page: 292 -->
 
 ## TAIJUTSU: GOUKEN OUGI - ASA KUJAKU (TAIJUTSU: IRON FIST SECRET SKILL - MORNING PEACOCK)
 
@@ -828,6 +972,8 @@ Rank: 10 (S); Learn DC: 26, 6 successes; Perform: 14 (DC 30); Time: Full-round a
 One of Maito Gai's signature techniques, you punch or kick with extreme speed, causing friction that creates small fireballs to assault your enemies. Make an (ranged) unarmed touch attack at the target, using your Dexterity modifier instead of your Strength modifier for the attack roll. On hit, the attack deals 1d6+1 fire damage. You suffer a -4 penalty to Learn checks when learning this technique if you do not have the Gouken feat.
 
 Empower - Spend 2 Chakra to throw an additional fireball, up to 1 per level or 15 total, whichever is lower. Each fireball can target a creature in range (the same creature can be targeted multiple times), and requires an attack roll (as above).
+
+<!-- page: 292 -->
 
 ## MSR: REKKA KOHA (BLAZING DARK WINGS)
 
@@ -843,6 +989,8 @@ Mastery - The third step allows you to ignore the base damage you suffer (but no
 
 Material Focus - A held weapon.
 
+<!-- page: 293 -->
+
 ## MSR: REKKA SHIROHANE (WHITE FEATHERY BLAST)
 
 Ninjutsu (Katon) [Fire, Mibu Clan Kinjutsu]
@@ -856,6 +1004,8 @@ Empower - Spend 1 Chakra and 1 HP to increase the damage by 1d6, up to 1d6 per l
 Mastery - The third step allows you to ignore the base damage you suffer (but not the empower damage). The fifth step allows you to ignore the damage you would take when empowering this technique.
 
 Material Focus - A held weapon.
+
+<!-- page: 293 -->
 
 ## MSR: SEIFUU HOEKO (ROAR OF THE WIND TIGER)
 
@@ -873,6 +1023,8 @@ Mastery - The third step allows you to take no damage when creating a more power
 
 Material Focus - A held weapon.
 
+<!-- page: 293 -->
+
 ## MSR: SEIFUU MOUKO (WILD WIND TIGER INCARNATION)
 
 Ninjutsu (Fuuton) [Wind, Mibu Clan Kinjutsu]
@@ -886,6 +1038,8 @@ Empower - Spend 1 Chakra and 1 HP to increase the damage of the attack by 1d6, u
 Mastery - The third step allows you to take no damage when creating a more powerful attack. The fifth step allows you to ignore the damage you would take when empowering this technique.
 
 Material Focus - A held weapon.
+
+<!-- page: 293 -->
 
 ## MSR: SEIFUU SHICHIHOURYUU (SEVEN FLOWING WATER DRAGONS)
 
@@ -905,6 +1059,8 @@ The fifth step allows you to ignore the damage you would take when empowering th
 
 Material Focus - A held weapon and at least 20 Liters water.
 
+<!-- page: 294 -->
+
 ## MSR: SUIHA RYUUGOKUTOU (RAGING WATER DRAGON)
 
 Ninjutsu (Suiton) [Water, Mibu Clan Kinjutsu]
@@ -923,6 +1079,8 @@ The fifth step allows you to ignore the damage you would take when empowering th
 
 Material Focus - A held weapon and at least 20 Liters of water nearby.
 
+<!-- page: 294 -->
+
 ## MSR: TSUI NO HIKEN - BYAKKO (SUCCESSION TECHNIQUE BYAKKO)
 
 Ninjutsu (Fuuton) [Wind, Mibu Clan Kinjutsu]
@@ -936,6 +1094,8 @@ Empower - Spend 1 Chakra to increase the initial damage by 1d6, up to 1d6 per le
 Mastery - The third step allows you to take no damage when performing this technique. The fifth step allows you to ignore the damage you would take when empowering this technique.
 
 Material Focus - A held.
+
+<!-- page: 294 -->
 
 ## MSR: TSUI NO HIKEN - SEIRYUU (SUCCESSION TECHNIQUE SEIRYUU)
 
@@ -953,6 +1113,8 @@ The fifth step allows you to ignore the damage you would take when empowering th
 
 Material Focus - A held weapon and at least 200 Liters water.
 
+<!-- page: 294 -->
+
 ## MSR: TSUI NO HIKEN - SUZAKU (SUCCESSION TECHNIQUE SUZAKU)
 
 Ninjutsu (Katon) [Fire, Mibu Clan Kinjutsu]
@@ -968,6 +1130,8 @@ Mastery - The third step allows you to take no damage when performing this techn
 The fifth step allows you to ignore the damage you would take when empowering this technique.
 
 Material Focus - A held weapon.
+
+<!-- page: 295 -->
 
 ## SEKIREIGAN (WAGTAIL EYE)
 
@@ -987,6 +1151,8 @@ Mastery - Each step increases the number of times per day you can use this techn
 
 The first and third steps increase the maximum CR you can defend against by 5 each.
 
+<!-- page: 295 -->
+
 ## KAGE KUBISHIBARI NO JUTSU (SHADOW NECK BIND TECHNIQUE)
 
 Ninjutsu (Shadow; Requires Kage Mane no Jutsu (t)) [Nara Clan Hijutsu]
@@ -994,6 +1160,8 @@ Ninjutsu (Shadow; Requires Kage Mane no Jutsu (t)) [Nara Clan Hijutsu]
 Rank: 7 (A); Learn DC: 22, 5 successes; Perform: 10 (DC 24); Time: Attack action; Components: C, S; Target: Up to one creature/3 levels trapped in Kage Mane no Jutsu; Duration: Instant; Save: Fortitude halves *; CR: Yes; Cost: 12
 
 You stretch your shadows even further (not counting against Kage Mane's limit), and attempt to strangle the targets with your shadow, dealing 6d8 damage. Any creature suffering damage must also make a Massive Damage save.
+
+<!-- page: 295 -->
 
 ## KAGE MANE NO JUTSU (SHADOW IMITATION TECHNIQUE)
 
@@ -1021,6 +1189,8 @@ Mastery - Every step increases the technique's base range by 5 ft (does not affe
 
 The fifth step allows you to make a Concentration check (DC 20) to avoid taking damage when a subject takes damage, or to avoid having one or more subjects suffer damage when you take damage.
 
+<!-- page: 296 -->
+
 ## KAGE MANE YUSOU NO JUTSU (SHADOW IMITATION TRANSPORTATION TECHNIQUE)
 
 Ninjutsu (Shadow; Requires Kage Mane no Jutsu (t)) [Nara Clan Hijutsu]
@@ -1028,6 +1198,8 @@ Ninjutsu (Shadow; Requires Kage Mane no Jutsu (t)) [Nara Clan Hijutsu]
 Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10 (DC 23); Time: One round; Components: C; Range: Close; Duration: Instant; Cost: 4
 
 You merge with your shadow and move yourself behind a subject of your Kage Mane no Jutsu, arriving in the square directly behind them on your next turn. This movement does not provoke attacks of opportunity.
+
+<!-- page: 296 -->
 
 ## EDO FUUMETSU (SEALED APOCALYPSE)
 
@@ -1041,6 +1213,8 @@ Once it has caught a creature, the coffin sinks back into the ground. Each round
 
 If the target dies before it reaches 0 Charisma, the coffin surfaces and releases its corpse. If it reaches 0 Charisma before dying, it is completely healed of all damage caused by the technique and rises towards the surface, coming under your complete control for 1 hour per level.
 
+<!-- page: 296 -->
+
 ## FUUJA SAISEI (ART OF SNAKE REBIRTH)
 
 Ninjutsu (Requires Blood Pact (Snake) (f)) [Orochimaru Kinjutsu]
@@ -1053,6 +1227,8 @@ If you are unable to act normally, you can still activate this technique, though
 
 XP - 5,000 XP.
 
+<!-- page: 296 -->
+
 ## SHOUSHAGAN NO JUTSU (BODY MOLD TECHNIQUE)
 
 Ninjutsu [Orochimaru Kinjutsu]
@@ -1060,6 +1236,8 @@ Ninjutsu [Orochimaru Kinjutsu]
 Rank: 10 (S); Learn DC: 26, 7 successes; Perform: 14 (DC 30); Time: 1 One round; Components: C, H; Range: Personal; Duration: 1h/level (D); Save: None; Cost: 10
 
 You take on the guise of a creature you are familiar with, assuming its voice and gaining a +20 bonus to Disguise checks when impersonating that creature. If you have the creature's corpse available, you may double the Chakra cost to gain double the bonus to Disguise and also adopt the creature's Chakra Signature. As a result, the corpse's facial features will melt away.
+
+<!-- page: 297 -->
 
 ## BANKA NO JUTSU (RHAPSODY FOR THE FALLEN)
 
@@ -1073,6 +1251,8 @@ While performing the technique, you can freely make Perform checks using the ins
 
 Material Focus - A stringed instrument and sound amplifier.
 
+<!-- page: 297 -->
+
 ## KYOUMEISEN (VIBRATING SOUND DRILL)
 
 Ninjutsu [Sonic, Otogakure Hijutsu]
@@ -1083,6 +1263,8 @@ This complex technique deals 2d4+2 sonic damage to the target, and if it fails a
 
 Material Focus - A worn sound amplifier.
 
+<!-- page: 297 -->
+
 ## ONBYOU NO JUTSU (SOUND WAVE NAUSEA TECHNIQUE)
 
 Ninjutsu [Sonic, Otogakure Hijutsu]
@@ -1092,6 +1274,8 @@ Rank: 3 (C); Learn DC: 16, 3 successes; Perform: 4 (DC 16); Time: Attack action;
 You focus Chakra into your sound amplifier and touch the target with it, sending amplified sound waves into its body, nauseating them for 1d4 rounds.
 
 Material Focus - A worn sound amplifier.
+
+<!-- page: 297 -->
 
 ## OTOBAKUHA NO JUTSU (SOUND BLAST TECHNIQUE)
 
@@ -1104,6 +1288,8 @@ You focus Chakra through your sound amplifier, firing a powerful blast of sound 
 Empower - Spend 2 Chakra to increase the damage by 1d6, up to 1d6 per 2 levels or 10d6.
 
 Material Focus - A worn sound amplifier.
+
+<!-- page: 297 -->
 
 ## GATOTSU: ZEROSHIKI (PIERCING FANG: ZERO FORM)
 
@@ -1121,6 +1307,8 @@ Mastery - Each step grants you a +2 bonus to Strength checks made to maintain yo
 
 Material Focus - A held piercing or slashing weapon.
 
+<!-- page: 298 -->
+
 ## HOKAGE IZOU HIJUTSU: KUBIKIRI SHURIKEN - NIHAN! (HOKAGE'S SECRET LEGACY TECHNIQUE: DECAPITATING SHURIKEN - MARK II!)
 
 Ninjutsu (Requires Kubikiri Shuriken no Jutsu (3)) [Sandaime Hokage Hijutsu]
@@ -1137,6 +1325,8 @@ The fifth step allows you to increase the cost to 6 per shuriken to increase the
 
 Material Focus: 1 Shuriken per attack.
 
+<!-- page: 298 -->
+
 ## HOKAGE SHIKI JIJUN JUTSU: KAKUAN NITTEN SUISHU (HOKAGE STYLE RETIREMENT TECHNIQUE: DARKNESS SEALING PALM)
 
 Fuinjutsu [Shodaime Hokage Hijutsu]
@@ -1150,6 +1340,8 @@ If you concentrate on the technique, the subject is restrained, causing the targ
 Seal Slots: 1 on your body.
 
 Scribe - Fuinjutsu DC 28, 1 minute. Requires a bit of your blood.
+
+<!-- page: 298 -->
 
 ## KUBIKIRI SHURIKEN NO JUTSU (DECAPITATING SHURIKEN TECHNIQUE)
 
@@ -1165,6 +1357,8 @@ Mastery - The third step allows you to apply double your Strength modifier to da
 
 Material Focus - One shuriken.
 
+<!-- page: 298 -->
+
 ## SHURIKEN KAGE BUNSHIN NO JUTSU (SHURIKEN SHADOW REPLICATION TECHNIQUE)
 
 Ninjutsu [Sandaime Hokage Hijutsu]
@@ -1175,7 +1369,11 @@ This technique is based on Kage Bunshin, and allows you to create duplicates of 
 
 Bonus damage (such as from sneak attack, mastercraft, weapon seals, feats or class abilities) only applies once to each hit, rather than three times, and the Shuriken Expert abilities Precise Throw and Bullseye do not apply to attacks made with this technique.
 
-Empower - Spend 3 Chakra to increase the number of Shuriken Kage Bunshin by 1, up to 1 per 2 levels total. Material Focus - One small thrown weapon per Shuriken Kage Bunshin.
+Empower - Spend 3 Chakra to increase the number of Shuriken Kage Bunshin by 1, up to 1 per 2 levels total.
+
+Material Focus - One small thrown weapon per Shuriken Kage Bunshin.
+
+<!-- page: 299 -->
 
 ## TOMEGANE NO JUTSU (TELESCOPE TECHNIQUE)
 
@@ -1189,6 +1387,8 @@ The observations you make are all displayed through a crystal ball, upon which y
 
 Material Focus - A crystal ball (Purchase DC 27).
 
+<!-- page: 299 -->
+
 ## SATETSU (IRON SAND)
 
 Fuinjutsu [Sandaime Kazekage Kinjutsu]
@@ -1201,6 +1401,8 @@ Seal Slots: 3.
 
 Scribe - Fuinjutsu DC 29, 10 minutes.
 
+<!-- page: 299 -->
+
 ## HIEN JUTSU: IPPO (FLYING SWALLOW TECHNIQUE: FIRST STEP)
 
 Ninjutsu (Fuuton; Requires primary affinity (Wind)) [Sarutobi Asuma Hijutsu, Wind]
@@ -1211,6 +1413,8 @@ You channel a focused stream of wind Chakra into your held weapon(s). The Chakra
 
 Material Focus - One or more bladed weapons with a Containment weapon seal.
 
+<!-- page: 299 -->
+
 ## SHIROI KUMO NO JUTSU (WHITE CLOUD TECHNIQUE)
 
 Ninjutsu (Suiton) [Water, Shiroikumo Suzuyoshi Hijutsu]
@@ -1220,6 +1424,8 @@ Rank: 8 (B); Learn DC: 22, 4 successes; Perform: 10 (DC 23); Time: Attack action
 Developed by an elite Hidden Cloud assassin, this technique creates a thick, white fog that carries your Chakra. Any creature sensing Chakra immediately detects it, and the entire cloud has your Chakra Signature and counts as a Strong source. The fog obscures all sight beyond 5 ft and remains stationary once created, and counts as a dense fog for the purpose of concealment (D20 Modern, p146).
 
 By concentrating for a move action, you can increase the size of the cloud's radius or height by 5 ft, up to a total maximum of a 30 ft radius and 20 ft height. A moderate wind (11+ mph) disperses the cloud in 5 rounds, while a strong wind (21+ mph) does so in a single round. While within the cloud and sensing Chakra, you (and nobody else) can locate any creature or object within the fog, moving and attacking them as though you could see them clearly.
+
+<!-- page: 300 -->
 
 ## HYOUKENSEISOU (ETERNITY TRAPPED IN ICE)
 
@@ -1241,6 +1447,8 @@ Any cone or line attack used against the pillar(s) will also reflect back up to 
 
 Material Focus - At least 75 ft 3  snow or ice nearby.
 
+<!-- page: 300 -->
+
 ## MUHYOUGETEN (MIRAGE OF A FROZEN MOON IN THE HEAVENS)
 
 Ninjutsu (Hyouton) [Cold, Shiseiten no Akira Hijutsu]
@@ -1250,6 +1458,8 @@ Rank: 12 (S); Learn DC: 28, 6 successes; Perform: 16 (DC 32) *; Time: Full-round
 You can use this technique without hand seals if you wield a melee weapon. If you do, the technique can only affect an area adjacent to you, performing the technique does not provoke attacks of opportunity, and the Perform Requirements are increased by 6. Creatures within the area are trapped in prisons of ice (as with Hyourou no Jutsu, p166) and suffer 5d8 cold damage. A Strength check (DC 40) can be made to break a single square of ice, breaking free any creature trapped inside of it.
 
 As an instant action at any time, you can shatter one or more squares of the prison, freeing creatures held within those squares and dealing 6d8 cold damage to them (no save). The same thing happens when the technique ends. The ice prisons are immune to physical damage dealt by characters that don't have an active Strength Rank of 4 or higher, and have 200 HP each.
+
+<!-- page: 300 -->
 
 ## DAISAN NO ME (THIRD EYE)
 
@@ -1262,6 +1472,8 @@ Infusing a small bit of sand or dirt with Chakra, it forms into an eye that can 
 You can command the eye freely; it is a Fine construct with a fly speed of 30 ft (good maneuverability), a +16 Hide modifier, a +8 size bonus to Defense and has 1d4 HP. If it moves past the technique's range or is destroyed, it vanishes without a trace. The eye is subject to genjutsu and vision altering effects as though it were you.
 
 Material Focus - A handful of dirt, sand or soil.
+
+<!-- page: 300 -->
 
 ## TATSUMAKI NO JUTSU (TORNADO TECHNIQUE)
 
@@ -1283,6 +1495,8 @@ Knocked Down - The creature is knocked prone. Flying creatures are instead throw
 
 Checked - The creature is unable to move towards the tornado, or directly into the winds. Flying creatures are instead thrown back 1d6 x 5ft.
 
+<!-- page: 301 -->
+
 ## MIZUKIRI NO YAIBA (WATER EDGE BLADE)
 
 Ninjutsu (Suiton) [Water, Takigakure Hijutsu]
@@ -1292,6 +1506,8 @@ Rank: 6 (C); Learn DC: 19, 3 successes; Perform: 7 (DC 19); Time: Attack action;
 You infuse a small amount of water with Chakra, forming into a water blade that has the same characteristics as a ninja-to. You are automatically proficient with the blade, the blade deals 2 additional water damage and it counts as Chakra-enhanced when bypassing damage reductions. If the weapon leaves your grip, it immediately loses its shape.
 
 Material Focus - At least 10 Litres of water nearby.
+
+<!-- page: 301 -->
 
 ## TENSHUNREIKEN (HEAVENLY SPIRITUAL FIST)
 
@@ -1304,6 +1520,8 @@ This technique was designed by Tenshunreiken Zacki of the Hidden Cloud, to serve
 A creature hit by the charge takes 2d6 piercing, electrical and sonic damage (each, 6d6 total), and the target must save against being paralyzed for 1d3 rounds.
 
 Empower - Spend 1 Chakra to increase the damage of any one type by 1d6, up to 6d6 total damage per energy type. You cannot add more than 2 damage dice per 3 levels.
+
+<!-- page: 301 -->
 
 ## KAIRIKI (SUPERHUMAN STRENGTH)
 
@@ -1320,6 +1538,8 @@ Mastery - Each step increases the maximum possible bonus to weapon damage by +1.
 The first, third and fifth step increase the amount of Chakra you can spend when concentrating to gain charges, by 1 each.
 
 The fifth step requires ECL 12 to achieve, and allows you to ignore any hardness of 8 or lower while this technique is in effect.
+
+<!-- page: 302 -->
 
 ## SENNINRIKI (STRENGTH OF A THOUSAND)
 
@@ -1339,6 +1559,8 @@ Empower - Spend 1 Kairiki charge to improve your carrying capacity by 50%, and/o
 
 Mastery - The fifth step reduces the cost for the Attack action version to 1 strength charge per additional die of damage (and pushback).
 
+<!-- page: 302 -->
+
 ## TENSHU KYAKU (SKY-SPLITTING HEEL DROP)
 
 Chakra Control (Requires Hijutsu: Senninriki (t)) [Tsunade Hijutsu]
@@ -1346,6 +1568,8 @@ Chakra Control (Requires Hijutsu: Senninriki (t)) [Tsunade Hijutsu]
 Rank: 8 (B); Learn DC: 22, 4 successes; Perform: 10 (DC 23); Time: Attack action; Components: C, Mob; Range: Personal; Area: 20 ft Burst *; Duration: Instant; Save: *; Cost: 6
 
 You focus Chakra into a part of your body, which you use to strike the ground below you to create a powerful shockwave. Any creature finding itself underground and within 30 ft of the surface is thrown upwards 1d6 x 5 ft and takes 2d6 bludgeoning damage. Creatures standing on the ground are instead knocked prone (Reflex negates). You are unaffected by this technique.
+
+<!-- page: 302 -->
 
 ## UKE RENDAN (LUCKY COMBO)
 
@@ -1356,6 +1580,8 @@ Rank: 7 (A); Learn DC: 22, 5 successes; Perform: 10 (DC 24); Time: Full-round ac
 This technique is a wild card, a true random chance technique that can result in a very deadly combo or a very useless one. Roll d20 per level. Each time you roll a 7, you gain a cumulative +1 luck bonus to attack rolls made for this technique. Each time you roll a 13, you gain a cumu-lative -1 penalty to attack rolls made for this tech-nique. Each time you roll a 20, you can make an attack at your highest attack bonus against the target.
 
 If you roll two consecutive 1s, you cannot roll any more dice. Any other number rolled has no effect. Results for attack rolls will not grant the random effects this technique may grant.
+
+<!-- page: 302 -->
 
 ## GOUENKYUU (GREAT BLAZING SPHERE)
 
@@ -1368,6 +1594,8 @@ A powerful improved version of the classic Uchiha fireball technique, you fire a
 Empower - Spend 1 Chakra to increase the damage by 1d6, up to 1d6 per level of 18d6 (whichever is lower).
 
 Mastery - Increase the range by 5 ft per step, or increase the radius of the Burst by 5 ft per two steps (chosen when performing).
+
+<!-- page: 303 -->
 
 ## CHIDORI NAGASHI (THOUSAND BIRDS CURRENT)
 
@@ -1385,6 +1613,8 @@ The fifth step lets you spend 2 Chakra to increase the damage on hit to 1d10, an
 
 Material Focus - The weapon with a containment seal.
 
+<!-- page: 303 -->
+
 ## CHIDORI SENBON (THOUSAND BIRDS NEEDLES)
 
 Ninjutsu (Raiton; Requires Chakra Control 15 ranks and Chidori (5)) [Electric, Uchiha Sasuke Hijutsu] 
@@ -1395,6 +1625,8 @@ You must have a chidori or raikiri effect (or a derivative thereof) active. You 
 
 Empower - Spend 1 Chakra to fire an additional needle, up to 1 per level or 10 total (whichever is lower).
 
+<!-- page: 303 -->
+
 ## SHISHI RENDAN (LION COMBO)
 
 Taijutsu (Strike; Requires Kage Buyou (t)) [Kick, Uchiha Sasuke Hijutsu]
@@ -1404,6 +1636,8 @@ Rank: 4 (C); Learn DC: 17, 3 successes; Perform: 5 (DC 17); Time: Full-round act
 Make an unarmed Full Attack against the target. If at least one attack hits, you gain a free trip attempt against the target, for which you gain a +2 bonus to the check per attack that hit. If the trip attempt is successful, you may make an attack of opportunity against the target, which is made as though you performed Todome (p231).
 
 If used as a follow-up to Kage Buyou, the trip attempt automatically succeeds, and the target will be prone when it lands. If the target was knocked up high enough to take fall damage when landing, it cannot make a Tumble check to reduce or avoid that damage. You will land in a square adjacent to the target.
+
+<!-- page: 303 -->
 
 ## KUROI RASENGAN (DARK SPIRAL BLAST)
 
@@ -1416,6 +1650,8 @@ This improved version of Rasengan is made by infusing it with the Kyuubi's Chakr
 This technique creates the Kuroi Rasengan only, and it can then be used to attack with, much like the Rasengan. On hit, it deals 9d8+9 fire damage, pushes the target back 1d4 x 5 ft, and the target will catch on fire for 1d4+1 rounds.
 
 Empower - Spend 1 Chakra to increase the damage by 1d8+1, up to 16d8+16 total. Every 2 additional dice, increase the Perform Requirements by 1.
+
+<!-- page: 304 -->
 
 ## NARUTO RYU: SENJUTSU - HIRYAKU (NARUTO STYLE: TACTICS - EVASIVE MANEUVER)
 
@@ -1433,6 +1669,8 @@ Mastery - Each step allows you to use the technique an additional time per day, 
 
 The first step increases the maximum CR to 10. Each subsequent step increases the CR by an additional five (up to 25 at step four), but also increases the cost to do so by one per step (up to 7 Chakra at step four).
 
+<!-- page: 304 -->
+
 ## OODAMA RASENGAN (GREAT SPHERE SPIRAL BLAST)
 
 Ninjutsu (Requires Rasengan (3)) [Force, Uzumaki Naruto Hijutsu]
@@ -1442,6 +1680,8 @@ Rank: 10 (S); Learn DC: 26, 6 successes; Perform: 14 (DC 30); Save: Fortitude pa
 This technique is identical to Rasengan (p327), except as noted above, and the sphere is much greater, becoming a Force effect. On hit, the target is stunned for 1d4+1 rounds rather than being knocked back.
 
 Empower - As Rasengan, except you can empower up to 20d8 damage total, and the Perform Requirements do not increase when empowering.
+
+<!-- page: 304 -->
 
 ## RASENSHURIKEN (SPIRAL SHURIKEN)
 
@@ -1463,6 +1703,8 @@ Mastery - The first, third and fifth steps increase the duration of the vortex b
 
 Note: This technique is extremely powerful and should be denied to player characters.
 
+<!-- page: 305 -->
+
 ## SHUUGYOU: HOKAGE IZOU SHUUGYOU NO WAZA (TRAINING: METHOD OF HOKAGE LEGACY TRAINING)
 
 Training (Ninjutsu; Requires Kage Bunshin no Jutsu (5), Tajuu Kage Bunshin no Jutsu (5), One-Man Army (f) and Chakra Pool 145+) [Uzumaki Naruto Kinjutsu]
@@ -1474,6 +1716,8 @@ Using a host of clones to improve the efficiency of your training. When you star
 If used, you suffer 40d6 nonlethal damage at the end of the training day (or 20d6 if only half a day was spent), though the damage cannot exceed your maximum hp.
 
 Note: This training technique is extremely powerful and should be denied to player characters.
+
+<!-- page: 305 -->
 
 ## UZUMAKI NARUTO RENDAN (NARUTO UZUMAKI COMBO)
 
@@ -1489,6 +1733,8 @@ The target cannot be more than two size categories larger than you. If the targe
 
 If you are unable to reach the target, you will not attack it. It still suffers fall damage, though the DC to decrease fall damage is not increased.
 
+<!-- page: 305 -->
+
 ## SHINMETSU NO JUTSU (MIND RUIN TECHNIQUE)
 
 Ninjutsu (Requires Shintenshin no Jutsu (5)) [Yamanaka Clan Hijutsu]
@@ -1497,6 +1743,8 @@ Rank: 8 (A); Learn DC: 23, 5 successes; Perform: 11 (DC 25); Time: Attack action
 
 You damage the mind of a creature you currently possess with Shintenshin no Jutsu, dealing 3d6 damage and having it make a Will save to avoid 1d10 Charisma damage. This damage does not affect your own body and mind. The second time this technique is used within a 24 hour period, you are fatigued for the rest of the encounter. The third time leaves you exhausted for the rest of the encounter, and the possession ends immediately after using this technique. While exhausted, this technique cannot be used.
 
+<!-- page: 305 -->
+
 ## SHINRANSHIN NO JUTSU (BETRAYAL TECHNIQUE)
 
 Genjutsu (Compulsion) [Mind-Affecting, Yamanaka Clan Hijutsu]
@@ -1504,6 +1752,8 @@ Genjutsu (Compulsion) [Mind-Affecting, Yamanaka Clan Hijutsu]
 Rank: 11 (S); Learn DC: 27, 6 successes; Perform: 15 (DC 31); Time: Attack action; Components: C, H; Range: Close; Target: One living creature; Duration: Concentration (up to 1r/level); Save: Will negates; CR: Yes; Cost: 10
 
 You ensnare the mind of the subject, having it perform a command to the best of its ability (such as attacking a creature within its line of sight). The target's body will follow your order, but the subject's head (and thus, its mouth) remains under its own control. While under your control, the creature cannot use any techniques.
+
+<!-- page: 305 -->
 
 ## SHINTENSHIN NO JUTSU (MIND TRANSFER TECHNIQUE)
 
@@ -1533,6 +1783,8 @@ Mastery - Each step reduces the time it takes for your mind to return to your bo
 
 The third step increases the duration to 5r/level. The fifth step increases the duration to 1m/level.
 
+<!-- page: 306 -->
+
 ## HIRAISHIN NO JUTSU (FLYING THUNDER GOD TECHNIQUE)
 
 Ninjutsu (Spacetime; Requires Chakra Control 24 ranks, Ninjutsu 24 ranks, Shikei no In (t)) [Teleportation, Yondaime Hokage Hijutsu]
@@ -1540,6 +1792,8 @@ Ninjutsu (Spacetime; Requires Chakra Control 24 ranks, Ninjutsu 24 ranks, Shikei
 Rank: 11 (S); Learn DC: 27, 6 successes; Perform: 15 (DC 31); Time: Swift action; Components: C, Mob, S; Range: 1 Mile; Duration: Instant; Cost: 2
 
 You disappear in a flash of yellow Chakra and instantly appear in a square adjacent to a creature of your choice that is carrying your Shikei no In. When you arrive, you can make a hide check as a free action to attempt to remain undetected.
+
+<!-- page: 306 -->
 
 ## RASENGAN (SPIRAL BLAST)
 
@@ -1552,6 +1806,8 @@ An extremely powerful technique devised by the fourth Hokage, this complex techn
 A target hit by the rasengan takes 7d8 force damage, and will be pushed back a number of feet equal to half the damage dealt (rounded to the nearest 5 ft unit).
 
 Empower - Spend 1 Chakra to increase the damage by 1d8, up to 1d8 per level or 18d8 total, whichever is lower. For every 2 Chakra spent this way, the Perform Requirements of this technique increase by 1.
+
+<!-- page: 307 -->
 
 ## SHIKEI NO IN (CAPITAL PUNISHMENT SEAL)
 
@@ -1566,6 +1822,8 @@ In addition, you gain a +10 bonus to Spot checks to detect the target, or any cr
 Seal Slots: 1 (if the target is a creature).
 
 Expendable Component - One advanced seal.
+
+<!-- page: 307 -->
 
 ## SAKURA KAIHOU NO JUTSU (CHERRY BLOSSOM ESCAPE TECHNIQUE)
 

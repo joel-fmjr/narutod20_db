@@ -444,7 +444,7 @@
     "description": "A secret technique of the powerful Deidara of Akatsuki, this skill allows you to use your finesse and artful nature to create animated clay figurines that can take any animal form, such as a bird or a spider, and are highly explosive. The power, Chakra cost and the amount of clay required vary based on the size of the sculpture. The technique costs 2 Chakra per d8 of damage:\n\nTiny (3 lbs): The sculpture deals up to 7d8 fire damage in a single 5 ft square. It has a +15 bonus to Hide and Move Silently, a Defense of 17 and 6 HP.\n\nSmall (6 lbs): The sculpture deals up to 9d8 fire damage in a 10 ft Burst. It has a +9 bonus to Hide and Move Silently, a Defense of 14 and 9 HP.\n\nMedium (9 lbs): The sculpture deals up to 11d8 fire damage in a 20 ft Burst. It has a +4 bonus to Hide and Move Silently, a Defense of 11 and 17 HP.\n\nThe sculptures a created in your square or an adjacent one, and the sculptures can move up to 30 ft per round, by your mental command. You can spend three times the amount of clay required to allow a sculpted bird to fly 30 ft per round with clumsy maneuverability.\n\nAs chakra constructs, the sculptures carry as much Chakra as was used to create them. If a sculpture is killed, drained of all Chakra or if its duration expires, it becomes an inanimate, harmless clay sculpture. Sculptures are immune to mind-affecting effects, sneak attacks and critical hits.\n\nAs a free action on your turn, you can make any sculpture(s) you see explode, dealing their exploding damage. Creatures are allowed a Reflex save for half damage.",
     "mastery": "",
     "material_focus": "",
-    "expendable_component": "",
+    "expendable_component": "Enough clay to create the desired sculpture.",
     "empower": "",
     "defensive_maneuver": "",
     "scribe": "",
@@ -483,7 +483,7 @@
     "description": "You focus immense destructive power into a Small, flying bird sculpture, having statistics according to Kibaku Nendo, but its flight speed is doubled, and the explosion is a 100 ft Burst that deals 13d8 fire damage.",
     "mastery": "",
     "material_focus": "",
-    "expendable_component": "",
+    "expendable_component": "36 lbs of clay.",
     "empower": "",
     "defensive_maneuver": "",
     "scribe": "",
@@ -1198,7 +1198,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1.",
+    "seal_slots": "1",
     "page": 284
   },
   {
@@ -1235,7 +1235,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1.",
+    "seal_slots": "1",
     "page": 284
   },
   {
@@ -1272,7 +1272,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1.",
+    "seal_slots": "1",
     "page": 284
   },
   {
@@ -1309,7 +1309,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1.",
+    "seal_slots": "1",
     "page": 284
   },
   {
@@ -1338,7 +1338,7 @@
     "save": "",
     "cr": "",
     "cost": 4,
-    "description": "You carve glowing runes into your skin, creating a dormant seal that can be activated as an instant action. When activated, you gain a +2 competence bonus to a single Fortitude save, improved to +4 against a poison or disease effect, or DR 3/Chakra against a single physi- cal attack. The seal can be activated only if its bonus would be used immediately, and disappears afterwards.\n\nYou take 2 damage every time you attempt to perform this technique. Your body cannot carry more than one Fortitude seal.",
+    "description": "You carve glowing runes into your skin, creating a dormant seal that can be activated as an instant action. When activated, you gain a +2 competence bonus to a single Fortitude save, improved to +4 against a poison or disease effect, or DR 3/Chakra against a single physical attack. The seal can be activated only if its bonus would be used immediately, and disappears afterwards.\n\nYou take 2 damage every time you attempt to perform this technique. Your body cannot carry more than one Fortitude seal.",
     "mastery": "",
     "material_focus": "A dagger of power to carve the seals.",
     "expendable_component": "",
@@ -1346,7 +1346,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1.",
+    "seal_slots": "1",
     "page": 284
   },
   {
@@ -1377,13 +1377,13 @@
     "cost": 2,
     "description": "You carve glowing runes into your skin, which fade to black, granting you low-light vision. You take 1 damage every time you attempt to perform this technique.",
     "mastery": "",
-    "material_focus": "",
+    "material_focus": "A dagger of power to carve the seals.",
     "expendable_component": "",
     "empower": "",
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1. Material Focus - A dagger of power to carve the seals.",
+    "seal_slots": "1",
     "page": 285
   },
   {
@@ -1420,7 +1420,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1.",
+    "seal_slots": "1",
     "page": 285
   },
   {
@@ -1494,7 +1494,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1.",
+    "seal_slots": "1",
     "page": 285
   },
   {
@@ -1531,7 +1531,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1.",
+    "seal_slots": "1",
     "page": 285
   },
   {
@@ -1568,7 +1568,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "3.",
+    "seal_slots": "3",
     "page": 286
   },
   {
@@ -1605,7 +1605,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1.",
+    "seal_slots": "1",
     "page": 286
   },
   {
@@ -1637,7 +1637,7 @@
     "description": "This technique can only be used on a fire elemental that would grant you XP when defeated, whose current HP is below half its maximum and whose CP is higher than 30. You seal the target's essence in a special mixture, which must be consumed within 3 rounds. When consumed, you suffer 5 negative levels for 1 week, and are exhausted while they last, in addition to suffering from a blazing fever that causes a -4 penalty to Intelligence-, Wisdom- and Charisma-based checks, as well as Concentration checks, and you are unable to think clearly. Once the exhaustion clears, so does the fever. In addition, you are unable to take any action for 1d4 minutes after consuming the mixture as searing pain cripples your mind and body.\n\nOnce all the effects above subside, you lose all elemental affinities, gain the Ignis Vitae subtype (p345) and can no longer gain elemental affinities from any source other than the Ignis Vitae subtype.\n\nUp to four empty void seals (from Ketsuyoujutsu: Kuuin) can be used to absorb the shock, reducing the negative levels by 1 per empty seal. Any creature that isn't you can consume the mixture, but doing so has no effects (other than ingesting an exceptionally awfultasting gruel)\n\nThis technique, leads to Path of the Fiendfire, an offensive branch of Blood Sorcery which grants access to powerful techniques (p346).",
     "mastery": "",
     "material_focus": "",
-    "expendable_component": "",
+    "expendable_component": "A special concoction, composed of your blood, mixed with powdered basalt, coal and sulfur.",
     "empower": "",
     "defensive_maneuver": "",
     "scribe": "",
@@ -1716,7 +1716,7 @@
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1.",
+    "seal_slots": "1",
     "page": 287
   },
   {
@@ -2802,7 +2802,7 @@
     "cr": "",
     "cost": 8,
     "description": "Make a melee attack against the target, dealing damage as normal, except half the damage becomes wind damage as a tiger of wind rips the target to shreds. You can deal 3d6 damage to yourself to improve the attack's damage by 2d6 wind damage (Reflex negates).",
-    "mastery": "The third step allows you to take no dam- age when creating a more powerful attack. The fifth step allows you to ignore the damage you would take when empowering this technique.",
+    "mastery": "The third step allows you to take no damage when creating a more powerful attack. The fifth step allows you to ignore the damage you would take when empowering this technique.",
     "material_focus": "A held weapon.",
     "expendable_component": "",
     "empower": "Spend 1 Chakra and 1 HP to increase the damage of the attack by 1d6, up to 1d6 per level or 8d6 total.",
@@ -3478,8 +3478,8 @@
     "cr": "",
     "cost": 3,
     "description": "You make a Full Attack with shuriken, one of which enlarges mid-flight. An enlarged shuriken's weapon damage increases to 2d8, and you apply 1.5 times your Strength modifier to damage. You may choose to throw fewer shuriken than you are able. If you throw more than one shuriken, the attacks will not benefit from any thrown weapon specific benefits (such as feats or class abilities).",
-    "mastery": "The third step allows you to increase the cost to 4 per shuriken to increase the base damage to 3d8 and allowing the attacks to ignore up to onequarter cover.\n\nThe fifth step allows you to increase the cost to 6 per shuriken to increase the base damage to 4d8 and allowing the attacks to ignore up to one-half cover.\n\nMaterial Focus: 1 Shuriken per attack.",
-    "material_focus": "",
+    "mastery": "The third step allows you to increase the cost to 4 per shuriken to increase the base damage to 3d8 and allowing the attacks to ignore up to onequarter cover.\n\nThe fifth step allows you to increase the cost to 6 per shuriken to increase the base damage to 4d8 and allowing the attacks to ignore up to one-half cover.",
+    "material_focus": "1 Shuriken per attack.",
     "expendable_component": "",
     "empower": "Spend 3 Chakra to enlarge an additional thrown shuriken, up to 1 per 4 levels or 5 total.",
     "defensive_maneuver": "",
@@ -3522,7 +3522,7 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 28, 1 minute. Requires a bit of your blood.",
     "xp_cost": "",
-    "seal_slots": "1 on your body.",
+    "seal_slots": "1 on your body",
     "page": 298
   },
   {
@@ -3590,9 +3590,9 @@
     "cost": 6,
     "description": "This technique is based on Kage Bunshin, and allows you to create duplicates of a weapon after it's been thrown. The basic use of this technique creates two Shuriken Kage Bunshin, which each target a creature in the area. Make an attack roll for each Shuriken Kage Bunshin. On hit, the Shuriken Kage Bunshin deals damage as though three thrown weapons had hit, though you do not apply a Strength bonus beyond +1 (for example, if you have a Strength score of 14 and throw a kunai, a hit will deal 3d4+3 damage).\n\nBonus damage (such as from sneak attack, mastercraft, weapon seals, feats or class abilities) only applies once to each hit, rather than three times, and the Shuriken Expert abilities Precise Throw and Bullseye do not apply to attacks made with this technique.",
     "mastery": "",
-    "material_focus": "",
+    "material_focus": "One small thrown weapon per Shuriken Kage Bunshin.",
     "expendable_component": "",
-    "empower": "Spend 3 Chakra to increase the number of Shuriken Kage Bunshin by 1, up to 1 per 2 levels total. Material Focus - One small thrown weapon per Shuriken Kage Bunshin.",
+    "empower": "Spend 3 Chakra to increase the number of Shuriken Kage Bunshin by 1, up to 1 per 2 levels total.",
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
@@ -3670,7 +3670,7 @@
     "defensive_maneuver": "",
     "scribe": "Fuinjutsu DC 29, 10 minutes.",
     "xp_cost": "",
-    "seal_slots": "3.",
+    "seal_slots": "3",
     "page": 299
   },
   {
@@ -3738,7 +3738,7 @@
     "save": "",
     "cr": "",
     "cost": 8,
-    "description": "Developed by an elite Hidden Cloud assassin, this technique creates a thick, white fog that carries your Chakra. Any creature sensing Chakra immediately detects it, and the entire cloud has your Chakra Signature and counts as a Strong source. The fog obscures all sight beyond 5 ft and remains stationary once created, and counts as a dense fog for the purpose of concealment (D20 Modern, p146).\n\nBy concentrating for a move action, you can increase the size of the cloud's radius or height by 5 ft, up to a total maximum of a 30 ft radius and 20 ft height. A moderate wind (11+ mph) disperses the cloud in 5 rounds, while a strong wind (21+ mph) does so in a sin- gle round. While within the cloud and sensing Chakra, you (and nobody else) can locate any creature or object within the fog, moving and attacking them as though you could see them clearly.",
+    "description": "Developed by an elite Hidden Cloud assassin, this technique creates a thick, white fog that carries your Chakra. Any creature sensing Chakra immediately detects it, and the entire cloud has your Chakra Signature and counts as a Strong source. The fog obscures all sight beyond 5 ft and remains stationary once created, and counts as a dense fog for the purpose of concealment (D20 Modern, p146).\n\nBy concentrating for a move action, you can increase the size of the cloud's radius or height by 5 ft, up to a total maximum of a 30 ft radius and 20 ft height. A moderate wind (11+ mph) disperses the cloud in 5 rounds, while a strong wind (21+ mph) does so in a single round. While within the cloud and sensing Chakra, you (and nobody else) can locate any creature or object within the fog, moving and attacking them as though you could see them clearly.",
     "mastery": "",
     "material_focus": "",
     "expendable_component": "",
@@ -4491,7 +4491,7 @@
     "save": "",
     "cr": "",
     "cost": 4,
-    "description": "You must have four to eight physical clones adjacent to the target in order to use this technique, which will also require those clones to use their actions. Each of the clones make an unarmed attack at their highest attack bonus against the target, which deals normal damage and knocks the target up 5 ft per hit. Once the target is knocked off the ground, it loses its Dexterity bonus against further attacks. If the target is out of reach for a clone, the clone must make a Jump check (DC varies) to reach it and make its attack.\n\nAfter the clones have attacked the target, you launch yourself at the target, gaining a +4 bonus to the Jump check for each clone used (maximum +20). If the check is sufficient to reach the target, you make an unarmed attack against them, which deals double damage and smashes the target down to the ground, causing it to suffer 2d6 fall damage, as if it had fallen 20 ft.\n\nThe target cannot be more than two size categories larger than you. If the target attempts to reduce or ne- gate fall damage with the Tumble skill, the DC to do so increases by 10 (Jump cannot reduce this fall damage).\n\nIf you are unable to reach the target, you will not attack it. It still suffers fall damage, though the DC to decrease fall damage is not increased.",
+    "description": "You must have four to eight physical clones adjacent to the target in order to use this technique, which will also require those clones to use their actions. Each of the clones make an unarmed attack at their highest attack bonus against the target, which deals normal damage and knocks the target up 5 ft per hit. Once the target is knocked off the ground, it loses its Dexterity bonus against further attacks. If the target is out of reach for a clone, the clone must make a Jump check (DC varies) to reach it and make its attack.\n\nAfter the clones have attacked the target, you launch yourself at the target, gaining a +4 bonus to the Jump check for each clone used (maximum +20). If the check is sufficient to reach the target, you make an unarmed attack against them, which deals double damage and smashes the target down to the ground, causing it to suffer 2d6 fall damage, as if it had fallen 20 ft.\n\nThe target cannot be more than two size categories larger than you. If the target attempts to reduce or negate fall damage with the Tumble skill, the DC to do so increases by 10 (Jump cannot reduce this fall damage).\n\nIf you are unable to reach the target, you will not attack it. It still suffers fall damage, though the DC to decrease fall damage is not increased.",
     "mastery": "",
     "material_focus": "",
     "expendable_component": "",
@@ -4719,12 +4719,12 @@
     "description": "You make a touch attack in an attempt to leave a specially designed seal that merged with the target's body or substance, allowing them to be a subject for the Hiraishin no Jutsu technique. If the target moves at high speed or if a target object becomes damaged (it is thrown, or a melee weapon is blocked, for example), you immediately gain knowledge of it, as long as the target is within 1 mile.\n\nIn addition, you gain a +10 bonus to Spot checks to detect the target, or any creature wielding the target (if it is an object).",
     "mastery": "",
     "material_focus": "",
-    "expendable_component": "",
+    "expendable_component": "One advanced seal.",
     "empower": "",
     "defensive_maneuver": "",
     "scribe": "",
     "xp_cost": "",
-    "seal_slots": "1 (if the target is a creature).",
+    "seal_slots": "1 (if the target is a creature)",
     "page": 307
   },
   {

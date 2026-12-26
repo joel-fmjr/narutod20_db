@@ -1,3 +1,5 @@
+<!-- page: 265 -->
+
 ## CHOUNOURYOKU (EXTRA-SENSORY PERCEPTION)
 
 Chakra Control (Spirit) [Lost Hijutsu]
@@ -5,6 +7,8 @@ Chakra Control (Spirit) [Lost Hijutsu]
 Rank: 8 (A); Learn DC: 23, 5 successes; Perform: 11 (DC 25); Time: Attack action; Components: C; Range: Personal; Duration: Concentration, plus 1 round; Cost: 2;
 
 This very rare and useful technique allows you to enhance the senses, granting you the Detect Emotions ability and giving you a +2 competence bonus to Sense Motive checks.
+
+<!-- page: 265 -->
 
 ## FUSHI NO IN (SEAL OF IMMORTALITY)
 
@@ -18,6 +22,8 @@ Seal Slots: 3.
 
 Scribe - Fuinjutsu DC 29, 10 minutes.
 
+<!-- page: 265 -->
+
 ## FUTAE NO KIWAMI (DOUBLE PUNCH)
 
 Taijutsu (Strike) [Punch, Lost Hijutsu]
@@ -27,6 +33,8 @@ Rank: 9 (A); Learn DC: 24, 5 successes; Perform: 12 (DC 26); Time: Attack action
 You make an unarmed attack that deals one additional die of damage, and ignores up to 15 points of DR and any hardness of 15 or lower. On hit, the target takes an additional 2d6 damage and is knocked back 1d6 x 5 ft (Fortitude negates both). If the target collides with an object, it suffers 1d4 damage for every 10 ft of knockback it suffered and falls prone.
 
 If used more than once per minute, you must make a Fortitude save (DC 20) to avoid taking 1d6 temporary Strength damage. You suffer a -4 penalty to Learn checks when learning this technique unless you have the Gouken feat.
+
+<!-- page: 266 -->
 
 ## FUZEN SHINRUI FUUIN (MINOR BLOOD BOND SEAL)
 
@@ -42,6 +50,8 @@ Seal Slots: 1.
 
 Scribe - Fuinjutsu DC 24, 5 rounds.
 
+<!-- page: 266 -->
+
 ## GENHINA NO JUTSU (ILLUSORY DOLL TECHNIQUE)
 
 Genjutsu (Phantasm) [Mind-Affecting, Lost Hijutsu]
@@ -49,6 +59,8 @@ Genjutsu (Phantasm) [Mind-Affecting, Lost Hijutsu]
 Rank: 12 (A); Learn DC: 27, 5 successes; Perform: 15 (DC 29); Time: One round; Components: C, H; Range: Close; Effect: One illusory body double; Duration: 1r/level (D) *; Save: Will (disbelief); Cost: 16
 
 An illusory copy of you appears within range. Starting the round after you use this technique, you must maintain concentration on the double to keep it from disappearing at the end of the following round. The double acts and moves as you direct it, but cannot interact with physical objects or make any sound. In addition, you turn invisible to all creatures that could see you perform the technique. If the illusory clone is made to appear in your square, onlookers will not notice that you turned invisible as the illusion covers you. The invisibility breaks when you take offensive action or are damaged in any way.
+
+<!-- page: 266 -->
 
 ## GENRYUUDAN (ILLUSORY DRAGON BLAST)
 
@@ -60,6 +72,8 @@ You create an illusion that mimics the effects of a Ninjutsu of Rank 4 or lower 
 
 If the mimicked technique was not damaging, it has its normal effects against targets who did not disbelieve it. Objects remain unaffected by this technique.
 
+<!-- page: 266 -->
+
 ## HARADOU: AKU NO SOUSHIKI (WAY OF PURIFICATION:  FUNERAL FOR THE WICKED)
 
 Ninjutsu (Requires Concentration 12 ranks, cannot have Evil allegiance) [Death, Good, Lost Kinjutsu]
@@ -68,6 +82,8 @@ Rank: 9 (S); Learn DC: 25, 7 successes; Perform: 13 (DC 29); Time: Attack action
 
 You make a touch attack that has the power to reject evil influence. If the attack hits, the target must make a save to avoid being disintegrated, leaving behind only the items it was holding and/or wearing.
 
+<!-- page: 266 -->
+
 ## HARADOU: BAKU NO MOUKIN (WAY OF PURIFICATION:  SHACKLES OF THE PREDATOR)
 
 Ninjutsu (Requires Concentration 7 ranks) [Good, Lost Kinjutsu]
@@ -75,6 +91,8 @@ Ninjutsu (Requires Concentration 7 ranks) [Good, Lost Kinjutsu]
 Rank: 6 (A); Learn DC: 21, 6 successes; Perform: 9 (DC 23); Time: Attack action; Components: C; Range: Melee touch; Target: One evil creature; Duration: 1h/level; Save: Will negates; CR: Yes; Cost: 10
 
 Used by demon hunters to mark their prey, this technique leaves a cross-shaped seal on the target's body, which takes up a seal slot. While it lasts, the seal can be instantly detected and pinpointed by anyone sensing Chakra, as long as it is within range of the senses. Evil outsiders are unable to see, sense or feel the mark.
+
+<!-- page: 266 -->
 
 ## HARADOU: HAKUTOU (WAY OF PURIFICATION: WHITE SWORD)
 
@@ -88,6 +106,8 @@ If it hits an evil creature, a hakutou creates a brilliant glow for a moment. If
 
 Empower - Spend 3 Chakra to create an additional hakutou (up to 1 per 3 levels or 5 total, whichever is lower).
 
+<!-- page: 267 -->
+
 ## HARADOU: SEIKOUJIN (WAY OF PURIFICATION: SACRED LIFE BARRIER)
 
 Ninjutsu (Requires Concentration 12 ranks) [Good, Lost Hijutsu]
@@ -97,6 +117,8 @@ Rank: 9 (A); Learn DC: 24, 5 successes; Perform: 12 (DC 26); Time: Attack action
 A barrier of translucent energy surrounds you and moves with you. To any evil creature, the barrier is like a solid wall of force, but to objects or other creatures, it does not interfere with their movement. If an evil outsider touches the barrier, it suffers 1d4 holy damage, plus 1d4 holy damage each round it continues to touch the barrier.
 
 Once the technique ends, you become fatigued. If used while already fatigued or exhausted, you take 1d4 or 1d6 damage per round while concentrating on it, respectively.
+
+<!-- page: 267 -->
 
 ## HIRAMEKU (FLICKER)
 
@@ -112,6 +134,8 @@ Mastery - The third step allows you to make a Hide check while being observed as
 
 The fifth step of mastery allows you to be treated as though invisible while moving, allowing you to catch a foe unaware with your first attack after moving (up to once per encounter). Speed Sight 4 or greater allows a creature to see through the invisibility.
 
+<!-- page: 267 -->
+
 ## HIRYUUSEN (SOARING DRAGON FLASH)
 
 Taijutsu (Mobility; Requires Shunpo (t), Hirameku (t) and Speed Rank 5 (a)) [Lost Hijutsu]
@@ -121,6 +145,8 @@ Rank: 12 (A); Learn DC: 27, 5 successes; Perform: 15 (DC 29); Range: Long; Cost:
 This technique is identical to Hirameku except as above, and you count as invisible while moving (as the fifth step Mastery of Hirameku). High Speed Sight 7 or higher allows a creature to ignore the invisibility.
 
 Mastery - The third step allows you to make the movement as though you had a flight speed with perfect maneuverability.
+
+<!-- page: 267 -->
 
 ## HOMURA DAMA (BLAZING SPHERE)
 
@@ -134,6 +160,8 @@ Empower - Spend 2 Chakra to increase the damage by 1d6 (maximum 5d6 total).
 
 Material Focus - A held, bladed melee weapon of appropriate size for you.
 
+<!-- page: 267 -->
+
 ## IRYOU NINJUTSU: HIKEN – KYOUI CHUUSHI (MEDICAL NINJUTSU: SECRETS – MIRACLE STASIS)
 
 Ninjutsu (Medical; Requires Chakra Control 12 ranks and Knowledge (Earth and Life Sciences) 12 ranks) [Lost Kinjutsu]
@@ -146,6 +174,8 @@ round of the target's death. You must maintain physical contact while maintainin
 
 Each round you concentrate on this technique, you suffer 1 temporary Constitution damage, which can only be healed by resting. When the technique ends, you become exhausted until all the Constitution damage taken this way is healed.
 
+<!-- page: 268 -->
+
 ## KAGE ANSATSU NO JUTSU (SHADOW ASSASSINATION TECHNIQUE)
 
 Ninjutsu (Shadow) [Lost Kinjutsu]
@@ -155,6 +185,8 @@ Rank: 9 (S); Learn DC: 25, 7 successes; Perform: 13 (DC 29); Time: Attack action
 One of the third Hokage's original techniques, which attempts to deal a lethal blow by striking a creature's shadow. You must be able to see the shadow clearly, and its owner must be unaware of you. It has a Defense of 10, and if you hit, you deal normal damage to the shadow's owner, and it must save against being reduced to -1 HP and dying.
 
 This attack automatically bypasses the creature's damage reductions. Creatures immune to sneak attacks or critical hits are immune to this technique.
+
+<!-- page: 268 -->
 
 ## KAGEBAKU SHURIKEN NO JUTSU (SHADOW BINDING SHURIKEN TECHNIQUE)
 
@@ -172,6 +204,8 @@ If you hit, the target is completely immobilized, and cannot move or be moved as
 
 If the weapon used to bind them is removed from their shadow (or their shadow is no longer where the weapon struck), the technique also ends.
 
+<!-- page: 268 -->
+
 ## KAIZAN SHINJUTSU: ENMA NO KESSHIN (WORLD ENDING SUPREME TECHNIQUE: AVATAR OF THE KING OF HELL)
 
 Genjutsu (Phantasm) [Fear, Mind-Affecting, Lost Kinjutsu]
@@ -179,6 +213,8 @@ Genjutsu (Phantasm) [Fear, Mind-Affecting, Lost Kinjutsu]
 Rank: 12 (A); Learn DC: 27, 6 successes; Perform: 15 (DC 29); Time: Attack action; Components: C, H; Range: Personal; Duration: 1r/level (D); Save: Will negates *; CR: Yes; Cost: 12
 
 You cast an illusion upon yourself, making yourself appear slightly taller, gain crimson eyes and making your flesh seem deathly pale. Your aura becomes a visible, fiery and chaotic red and the ground beneath you seems to shake with an unearthly power. Your voice becomes booming and deep. Enemies within 50 ft of you become shaken for 2d6 rounds, ordinaries become panicked instead. If a creature leaves and re-enters the aura, it must make a new save. Allies within 50 ft of you instead gain a +1 morale bonus to attack rolls and saves. Enemies that correctly identify the technique or were warned about its effects gain a +8 bonus to saves to resist it.
+
+<!-- page: 268 -->
 
 ## KENSOKU: OUGI - SHIN IAIKEN (SWIFT FISTS: SECRET SKILL TRUE UNDODGEABLE FIST)
 
@@ -191,6 +227,8 @@ You make an unarmed attack that is truly difficult to see, and can hit a creatur
 This attack is difficult to see and is harder to perform without the appropriate clothing, as with Kensoku: Iaiken.
 
 Mastery - The fifth step extends the range by another 10 ft.
+
+<!-- page: 269 -->
 
 ## KETSUMEI NO TSURUGI (BLADE BLOOD OATH)
 
@@ -216,6 +254,8 @@ Seal Slots: Varies (see text and table above).
 
 Scribe - Fuinjutsu DC 25, 10 minutes per seal slot.
 
+<!-- page: 269 -->
+
 ## KIRITE NO JUTSU (EDGED HANDS TECHNIQUE)
 
 Ninjutsu (Requires Chakra Control 8 ranks) [Lost Kinjutsu]
@@ -228,6 +268,8 @@ Any objects held in the hand are dropped, and the transformed hand cannot be use
 
 Mastery - The first step allows you to make the blade one size smaller, reducing its damage and making it a light weapon.
 
+<!-- page: 269 -->
+
 ## KODACHI NITTOURYU: KAITEN KENBU ROKUREN (DUAL KODACHI STYLE: SIX SWIRLING SWORD DANCES)
 
 Taijutsu (Strike; Requires Two-Weapon Fighting (f), Kenjutsu: Kodachi Ryuu - Kaiten Kenbu (3) and Ryuusui no Ugoki (1)) [Armed, Lost Hijutsu]
@@ -237,6 +279,8 @@ Rank: 7 (B); Learn DC: 21, 4 successes; Perform: 9 (DC 22); Target: One creature
 This technique is identical to Kenjutsu: Kodachi Ryu Kaiten Kenbu, except as above, and the target must either be flat-footed or be under the effect of your Ryuusui no Ugoki. You make a Full Attack with both your weapons, gaining a +3 bonus to attack and damage rolls. The target loses its Dexterity bonus to Defense only against the first attack from each weapon.
 
 Material Focus - Two light slashing weapons.
+
+<!-- page: 269 -->
 
 ## KODACHI NITTOURYU: ONMYOU HASSHI (DUAL KODACHI STYLE: DUAL HAIR KILLER)
 
@@ -252,6 +296,8 @@ Mastery - The third step allows you to retrieve the weapon(s) by moving to a squ
 
 Material Focus - Two light slashing weapons.
 
+<!-- page: 270 -->
+
 ## KODACHI NITTOURYU: ONMYOU KOUSA (DUAL KODACHI STYLE: DUAL CROSS)
 
 Taijutsu (Strike; Requires Two-Weapon Fighting (f) and BaB +4) [Armed, Lost Hijutsu]
@@ -262,6 +308,8 @@ This technique can only be used if you wield two weapons and missed the target b
 
 Material Focus - Two light slashing weapons.
 
+<!-- page: 270 -->
+
 ## KODACHI RYU: KAITEN KENBU (KODACHI STYLE: SWIRLING SWORD DANCE)
 
 Taijutsu (Strike; Requires Ryuusui no Ugoki (t) and BaB +5) [Armed, Lost Hijutsu]
@@ -271,6 +319,8 @@ Rank: 5 (C); Learn DC: 18, 3 successes; Perform: 6 (DC 18); Time: Full-round act
 The target must be unable to pinpoint your location (such as while hidden, invisible of fully concealed). You make a Full Attack with your held weapon, gaining a +2 bonus to attack and damage rolls. The target is denied its Dexterity bonus to Defense against the first attack, and the attacks deal damage as though the weapon was one size category larger.
 
 Material Focus - A light slashing weapon.
+
+<!-- page: 270 -->
 
 ## KUURYUUSAN NO JUTSU (AIRFLOW MANIPULATION TECHNIQUE)
 
@@ -300,6 +350,8 @@ Tornado strength winds (175+ mph) cannot be made, but if you have Mastered this 
 
 Mastery - The fifth step allows you to create or reduce Hurricane winds, as well as allowing you to reduce Tornado strength winds.
 
+<!-- page: 271 -->
+
 ## KYOUSHITSU NO JUTSU (DREADFUL REALITY TECHNIQUE)
 
 Genjutsu (Requires Genjutsu 15 ranks) [Fear, Mind-Affecting, Lost Kinjutsu]
@@ -312,6 +364,8 @@ Even though the subject is blinded, it is still subject to gaze attacks (since t
 
 This technique can be dispelled, but counts as a Rank 12 technique for those attempting to do so.
 
+<!-- page: 271 -->
+
 ## MAGEN: GOUKYOU GENMU NO JUTSU (DEMONIC MIRAGE: PHANTASMAL TORTURE TECHNIQUE)
 
 Genjutsu (Requires Genjutsu 13 ranks) [Fear, Mind-Affecting, Lost Kinjutsu]
@@ -319,6 +373,8 @@ Genjutsu (Requires Genjutsu 13 ranks) [Fear, Mind-Affecting, Lost Kinjutsu]
 Rank: 7 (A); Learn DC: 22, 6 successes; Perform: 10 (DC 24); Time: Attack action; Components: C, H; Range: Touch; Target: One creature; Duration: 1r/2 levels (D); Save: Will negates; CR: Yes; Cost: 8
 
 The subject writhes in pain as they experience their flesh being ripped from its body and their flesh being burned and torn from their bones. The subject suffers 1d4+1 damage each round, and a -1 penalty to skill checks, ability checks and attack rolls that stacks up to eight times. Once the technique expires, these penalties persist, but are reduced by one each round until they disappear entirely. If the subject is reduced to 0 HP, it stops taking damage and becomes unable to act while the technique lasts. This technique can be dispelled.
+
+<!-- page: 271 -->
 
 ## MAGEN: MUGEN ONSA (DEMONIC MIRAGE: THRALL OF INFINITE  MELODIES)
 
@@ -329,6 +385,8 @@ Rank: 11 (S); Learn DC: 27, 7 successes; Perform: 15 (DC 31); Time: One round; C
 While concentrating on this technique, you must keep playing the musical instrument you've chosen to use for the technique. The subject will sit kneeling, subject to an illusion that it is bound by chains and subjected to terrible torture, though it remains completely aware of its surroundings. It will be unable to take any action, and takes 1d10 damage per round. Damage from an outside source immediately ends the technique.
 
 The technique can be dispelled, and a creature that cannot hear the music (e.g. because it is deaf) becomes immediately immune to the technique's effects.
+
+<!-- page: 271 -->
 
 ## MAJUTSU: BAKUHATSU (MYSTICAL ART: EXPLOSION)
 
@@ -344,6 +402,8 @@ If you are unable to see, there is a 20% chance you fail to perform the techniqu
 
 Mastery - When you perform this technique, you may choose to reduce the time it takes for the symbols to detonate by up to 1 round per step of mastery you have obtained.
 
+<!-- page: 271 -->
+
 ## MAJUTSU: KAIBAKU (MYSTICAL ARTS: MYSTICAL BIND)
 
 Genjutsu (Compulsion; Requires Concentration 10 ranks) [Mind-Affecting, Lost Hijutsu]
@@ -356,6 +416,8 @@ This technique can only be dispelled by a character with 10 or more ranks in the
 
 If you are unable to see, there is a 20% chance you fail to perform the technique, and you suffer a -4 penalty to Perform when your main hand is not free.
 
+<!-- page: 272 -->
+
 ## NAIJIN OUKA NO JUTSU (INNER SELF ABSORPTION TECHNIQUE)
 
 Ninjutsu [Lost Kinjutsu]
@@ -367,6 +429,8 @@ This extremely dangerous technique has been forbidden due to the high level of d
 You cannot use techniques, tactics or skills requiring concentration, and are completely oblivious to any creature that isn't your opponent, losing your Dexterity bonus to Defense against any creature you do not recognize as an enemy. You cannot make Listen or Spot checks to detect approaching enemies. While you are oblivious, you are not helpless.
 
 You will fight your opponents to the best of your ability. If there are no enemies left, or you are unable to reach or damage them, you will stand in the same place.
+
+<!-- page: 272 -->
 
 ## NINJUTSU NO WANA (NINJA ART TRAP)
 
@@ -384,6 +448,8 @@ When triggered, the technique contained in the seal is fired off at the target, 
 
 Expendable Component - One advanced seal.
 
+<!-- page: 272 -->
+
 ## REIKI (LAY ON HANDS)
 
 Chakra Control (Spirit; Requires Chakra Control 9 ranks) [Lost Hijutsu]
@@ -393,6 +459,8 @@ Rank: 3 (C); Learn DC: 16, 3 successes; Perform: 4 (DC 16); Time: 1 Minute; Comp
 The subject gains 2 Chakra. If you have 5 or more levels of Elementalist with a Doton specialization, you can use this technique to reverse most kinds of petrification. This technique cannot be used more than once per day per target.
 
 Mastery - The fifth step allows you to restore the target's Chakra Reserves by 2 instead, and if used on a target within 5 minutes of it having suffered Chakra depletion, it suffers none of the usual effects of that affliction.
+
+<!-- page: 272 -->
 
 ## RYUUSUI NO UGOKI (DECEITFUL WATER MOVEMENT)
 
@@ -410,6 +478,8 @@ The target can make a Spot check (opposed by your Hide check, to which you gain 
 
 Mastery - The fifth step allows you to increase the Chakra cost by 3 to increase the maximum duration by 1 round.
 
+<!-- page: 273 -->
+
 ## SAIMIN JUTSU: KAGE GUGEN NO JUTSU (HYPNOTISM TECHNIQUE: SHADOW INCARNATION TECHNIQUE)
 
 Genjutsu (Doujutsu) [Mind-Affecting, Lost Kinjutsu]
@@ -417,6 +487,8 @@ Genjutsu (Doujutsu) [Mind-Affecting, Lost Kinjutsu]
 Rank: 9 (A); Learn DC: 24, 6 successes; Perform: 12 (DC 26); Time: One round; Components: C, H; Range: Close; Target: One creature; Duration: 1r/level (D); Save: Will disbelieves; CR: Yes; Cost: 12
 
 You erase your own presence from the target's mind, granting you total concealment and making the subject unable to see or hear you (though it can still detect your scent if it isn't hidden). Instead, the subject constantly sees an image of the user to their side, no matter where they look, as if you were moving at impossible speeds.
+
+<!-- page: 273 -->
 
 ## SANDANGAMAE TENSHI (ELEMENTAL TRINITY)
 
@@ -428,6 +500,8 @@ You combine three basic elements into a single attack, dealing 5d6 damage three 
 
 To deal damage of a certain type, you must have the appropriate elemental affinity (katon for fire, etc). An elementalist increases the damage dealt by their specialized element. Range is not affected.
 
+<!-- page: 273 -->
+
 ## SANMAI NO JUTSU (ABSORPTION TECHNIQUE)
 
 Ninjutsu [Lost Kinjutsu]
@@ -437,6 +511,8 @@ Rank: 9 (S); Learn DC: 25, 7 successes; Perform: 13 (DC 29); Time: Attack action
 You sheathe your hand in offensive Chakra, touching the target to drain it of its energies. If hit, the target is drained of 1d6 Chakra, and you gain temporary HP equal to the amount drained.
 
 Empower - Spend 1 additional Chakra to increase the Chakra drain by 1 (maximum +1 per 3 levels, up to +5).
+
+<!-- page: 273 -->
 
 ## SEIGAE NO WAZA (METHOD OF LIFE EXCHANGE)
 
@@ -449,6 +525,8 @@ This technique allows for quick and effective healing of even deep wounds, but d
 Mastery - The first step decreases the damage you take to 1d4.
 
 The third step increases the healing to 1d6+1. The fifth step increases the healing to 1d6+3.
+
+<!-- page: 273 -->
 
 ## SEISHINKUGI (IMMORTAL SOUL SACRIFICE)
 
@@ -478,6 +556,8 @@ XP Cost - 500 XP (Faux body), 1,000 XP (Prepared receptacle), plus 500 XP (Contr
 
 Material Focus - One coffin or container, and either a faux body (Faux body) or drugs, inks and other components (Purchase DC 25 + 1 per day spend preparing the receptable) (Prepared receptacle).
 
+<!-- page: 274 -->
+
 ## SEKITAI NO JUTSU (ASTRAL BODY TECHNIQUE)
 
 Ninjutsu [Lost Kinjutsu]
@@ -493,6 +573,8 @@ While the spirit can use techniques, the perform time of any technique is increa
 The spirit cannot move more than 1,000 ft away from the point where it initially manifested.
 
 When the technique ends by any means, your spirit immediately travels back at a speed of 1,000 ft per round and is completely undetectable while doing so. Your body remains unresponsive until your spirit returns to it.
+
+<!-- page: 274 -->
 
 ## SHIKON NO JUTSU (DEAD SOUL TECHNIQUE)
 
@@ -510,6 +592,8 @@ Mastery - The fifth step increases the maximum HD of the corpses by 1.
 
 Material Focus - One or more corpses of Mediumsized humanoids, fresh or well-preserved.
 
+<!-- page: 275 -->
+
 ## SHIN GENRYUUDAN (TRUE ILLUSORY DRAGON BLAST)
 
 Genjutsu (Phantasm) [Mind-Affecting, Lost Hijutsu]
@@ -517,6 +601,8 @@ Genjutsu (Phantasm) [Mind-Affecting, Lost Hijutsu]
 Rank: 10 (S); Learn DC: 26, 6 successes; Perform: 14 (DC 30); Time: Attack action; Components: C, H; Range: *; Effect: *; Duration: *; Save: Will disbelieves *; CR: Yes; Cost: 12 *
 
 This technique functions the same as Genryuudan (p266), but allows you to recreate techniques of Rank 8 or lower, increases its base cost to 12 plus the cost of the recreated technique, and the save DC is calculated as though it were a Rank 10 genjutsu.
+
+<!-- page: 275 -->
 
 ## SHINOBI HIKEN: IKUSA - DENRAISEI (SHINOBI SECRET: WAR ANCESTRAL SPIRIT)
 
@@ -530,6 +616,8 @@ The technique's cost is equal to: 5 + the Base Attack Bonus gained by this techn
 
 When the technique ends, you become fatigued. If you were already fatigued, you become exhausted instead.
 
+<!-- page: 275 -->
+
 ## SHINOBI HIKEN: SAKKI JUTSU (SHINOBI SECRET: KILLING INTENT)
 
 Chakra Control (Spirit) [Lost Hijutsu]
@@ -541,6 +629,8 @@ You enhance yourself, emitting a murderous intent that makes you appear threaten
 Once per encounter, you can use this technique to cancel the effects of an opponent's use of Sakki Jutsu. This technique cannot be used more than once per day.
 
 Mastery - Unlike the usual case, mastery does not count toward your level to determine the save DC. The second and fourth steps increase the number of uses per day by one each.
+
+<!-- page: 275 -->
 
 ## SHUKUCHI HIGI: SHUNTENSATSU (WORLD BELITTLING SECRET TECHNIQUE: FATAL HEAVEN FLASH)
 
@@ -556,6 +646,8 @@ Mastery - The second and fourth steps each increase the uses per encounter by on
 
 Material Focus - A sheathed, one-handed sword.
 
+<!-- page: 275 -->
+
 ## SOUGOUKI NO JUTSU (MIND SYNTHESIS TECHNIQUE)
 
 Genjutsu (Phantasm) [Mind-Affecting, Lost Kinjutsu]
@@ -568,6 +660,8 @@ In addition, each time this happens the subject must make a Will save to avoid s
 
 This technique can be dispelled. When the illusion ends, the penalty incurred as well as any nonlethal damage dealt disappear.
 
+<!-- page: 276 -->
+
 ## TENNOIZOU: HAKUSHOUKA (HEAVEN'S LEGACY: SEARING WHITE FLAME)
 
 Ninjutsu (Katon; Requires Chakra Pool 70) [Fire, Lost Hijutsu]
@@ -575,6 +669,8 @@ Ninjutsu (Katon; Requires Chakra Pool 70) [Fire, Lost Hijutsu]
 Rank: 14 (SS); Learn DC: 31, 7 successes; Perform: 19 (DC 39); Time: Attack action; Components: C, H, P; Range: 10 ft; Area: 5ft wide Line; Duration: Instant; Save: Reflex halves; CR: Yes; Cost: 30
 
 Among the most powerful of fire techniques, this lost skill allows you to expel Chakra and superheat it, breathing it out as a short, white-hot stream of flames that deals 25d8 fire damage. Any creature damaged will also catch fire until it manages to put out the flames. Creatures immune to fire damage still take 5d8 damage, but will not catch fire.
+
+<!-- page: 276 -->
 
 ## TETSUKAWA NO JUTSU (IRON SKIN TECHNIQUE)
 
@@ -594,6 +690,8 @@ Your weight increases tenfold, you automatically sink in fluids, and you suffer 
 
 You suffer 3d6 damage and become fatigued for 1 hour after using this technique.
 
+<!-- page: 276 -->
+
 ## TETSUSHIN NO JUTSU (HEART OF STEEL TECHNIQUE)
 
 Ninjutsu [Lost Hijutsu]
@@ -603,6 +701,8 @@ Rank: 6 (B); Learn DC: 20, 4 successes; Perform: 8 (DC 21); Time: 1 Minute; Comp
 This technique was created in the Hidden Village of Steel, and is a particularly useful wartime skill that allows you to quickly create weaponry. You shape metal, allowing you to create simple, standard quality weapons. You make a Craft (Mechanical) check to craft the weapon(s), and halve the time required to do so. The weapons cannot be mastercrafted after being created.
 
 Material Focus - The components required.
+
+<!-- page: 276 -->
 
 ## TSUI NO HIKEN: KAGUZUCHI (SUCCESSION SECRET TECHNIQUE: GOD OF FIRE)
 
@@ -618,6 +718,8 @@ Empower - Spend 2 Chakra to increase the damage by 1d8, up to 5d8 plus 1d8 per 3
 
 Material Focus - A held piercing or slashing weapon.
 
+<!-- page: 277 -->
+
 ## YOUTON: IBARA NO KANMURI (DEMONIC RELEASE: CROWN OF THORNS)
 
 Ninjutsu [Evil, Lost Kinjutsu]
@@ -628,6 +730,8 @@ A spiked, crimson chain erupts from your outstretched hand and coils itself arou
 
 You can remove the chain easily, but others must succeed at a Strength check (DC 25) in order to do so. When removed, the chain instantly disappears.
 
+<!-- page: 277 -->
+
 ## YOUTON: KUSA JUUJI (DEMONIC RELEASE: CHAIN CROSS)
 
 Ninjutsu [Evil, Lost Kinjutsu]
@@ -637,6 +741,8 @@ Rank: 4 (C); Learn DC: 17, 4 successes; Perform: 5 (DC 17); Time: Attack action;
 This technique was designed to severely wound an enemy, or even cut it in half, and must be performed while you have at least two hands free. Make a single melee attack against the target, which deals 3d8 slashing damage as two wicked, crimson spiked chains erupt from your palms. If the target is hit, it will bleed for 1d6+1 rounds, taking 1d4 damage each round (Fortitude negates all bleeding).
 
 You suffer 2d6 damage when performing this technique. If you did not pay for this technique with demonic Chakra, you also suffer 1d4 temporary Strength damage.
+
+<!-- page: 277 -->
 
 ## YOUTON: OU NO ME (DEMONIC RELEASE: EYE OF THE EMPEROR)
 
