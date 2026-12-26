@@ -68,4 +68,13 @@ SOURCES = (
         book='community-compendium',
         markdown_file='community_compendium/chapter-08-techniques.md',
     ),
+    TechniqueSource(
+        'community_compendium_other_chapters',
+        CommunityCompendiumParser(),
+        None,
+        book='community-compendium',
+        markdown_file=(
+            'community_compendium/techniques-outside-chapter-08.md'
+        ),
+    ),
 )

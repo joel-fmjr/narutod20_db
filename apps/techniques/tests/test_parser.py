@@ -318,6 +318,20 @@ class TechniqueParserTest(SimpleTestCase):
                 ):
                     source.parser.parse(source.markdown)
 
+    def test_compendium_techniques_outside_chapter_8_belong_to_the_book(self):
+        source = self.write_source(
+            'community_compendium_other_chapters',
+            '<!-- page: 268 -->\n## KAMUI (WRATH)\n'
+            'Ninjutsu (Spacetime) (Requires Mangekyou Sharingan (a))\n'
+            'Rank: 14 (SS); Learn DC: 31, 8 success; Cost: (See Text)\nText.\n',
+        )
+        self.assertEqual(source.book, 'community-compendium')
+        (row,) = source.parser.parse(source.markdown)
+        self.assertEqual(
+            (row['subtype'], row['requires'], row['cost']),
+            ('Spacetime', 'Mangekyou Sharingan (a)', '*'),
+        )
+
     def test_stats_keep_details_printed_in_parentheses(self):
         stats = self.sources['ninjutsu'].parser.parse_stats(
             'Rank: 5 (C); Learn DC: 18, 2 Successes; '
