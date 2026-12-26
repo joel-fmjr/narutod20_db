@@ -1,3 +1,5 @@
+<!-- page: 234 -->
+
 ## CHAKRA NO SOKKOKU TANJOU (INSTANT CHAKRA FORMATION)
 
 Training (Chakra Control)
@@ -5,6 +7,8 @@ Training (Chakra Control)
 Rank: 8 (B); Learn DC: 22, 3 successes
 
 You gain a +4 bonus to Chakra Control checks made to tap your reserves.
+
+<!-- page: 234 -->
 
 ## CRAFT GREATER CHAKRA STORING GEM
 
@@ -14,6 +18,8 @@ Rank: 4 (B); Learn DC: 18, 4 successes
 
 You become able to craft Greater Chakra Storing Gems (see Craft (Calligraphy) skill). This is a Ninjutsu subtype if learned with Craft (Calligraphy) or a Fuinjutsu subtype if learned with Fuinjutsu.
 
+<!-- page: 234 -->
+
 ## CRAFT LEAST CHAKRA STORING GEM
 
 Training (Ninjutsu or Fuinjutsu; Requires Craft Sealed Item (f) and Craft (Calligraphy) or Fuinjutsu 4 ranks) [Lost Hijutsu]
@@ -21,6 +27,8 @@ Training (Ninjutsu or Fuinjutsu; Requires Craft Sealed Item (f) and Craft (Calli
 Rank: 2 (D); Learn DC: 14, 2 successes
 
 As Craft Greater Chakra Storing Gem, but you are able to craft Least Chakra Storing Gems instead.
+
+<!-- page: 234 -->
 
 ## CRAFT LESSER CHAKRA STORING GEM
 
@@ -30,6 +38,8 @@ Rank: 3 (C); Learn DC: 16, 3 successes
 
 As Craft Greater Chakra Storing Gem, but you are able to craft Lesser Chakra Storing Gems instead.
 
+<!-- page: 234 -->
+
 ## DANKOJI (UNWAVERING SPIRIT)
 
 Training (Genjutsu)
@@ -37,6 +47,8 @@ Training (Genjutsu)
 Rank: 7 (B); Learn DC: 21, 3 successes
 
 You gain a +1 bonus to identify Genjutsu, and a +1 bonus to Will saves against Genjutsu.
+
+<!-- page: 234 -->
 
 ## GEINAGE (COUNTER THROW)
 
@@ -48,6 +60,8 @@ You gain a +2 bonus to checks to defend against grapple, bull rush, trip and ove
 
 Mastery - The second and fourth steps increase the bonus by +1 each.
 
+<!-- page: 234 -->
+
 ## GODAN JOURYOKU (RANK FIVE STRENGTH)
 
 Training (Taijutsu; Requires Taijutsu 15 ranks, Strength Rank 4 (a), Taijutsu Adept (f) and Training (f))
@@ -58,6 +72,8 @@ As Shodan Jouryoku. You gain the Strength Rank 5 extraordinary ability. Mastery 
 
 Expendable Components: Muscle Growth Type II drug (p74).
 
+<!-- page: 234 -->
+
 ## GODAN KOUSOKU (RANK FIVE SPEED)
 
 Training (Taijutsu; Requires Speed Rank 4 (a), Taijutsu 15 ranks, Taijutsu Adept (f) and Training (f))
@@ -67,6 +83,8 @@ Rank: 12 (S); Learn DC: 28, 5 successes
 As Shodan Kousoku. You gain the Speed Rank 5 extraordinary ability. Mastery in this technique applies to Speed Rank 5 instead.
 
 Expendable Components: Muscle Growth Type II drug (p74).
+
+<!-- page: 234 -->
 
 ## JIKUURYOKU (STAMINA)
 
@@ -80,6 +98,8 @@ In addition, you gain a +1 bonus to Strength and Constitution checks, and the pe
 
 Material Focus - One Voidheart Cloak (p421).
 
+<!-- page: 234 -->
+
 ## JUTSU TAI (TECHNIQUE COUNTER)
 
 Training (Ninjutsu)
@@ -90,6 +110,8 @@ You gain a +1 insight bonus to saves against Ninjutsu techniques with you as the
 
 Material Focus - The Encyclopedia Shinobi (p62).
 
+<!-- page: 235 -->
+
 ## KINOBORI NO WAZA (METHOD OF TREE CLIMBING)
 
 Training (Chakra Control)
@@ -97,6 +119,8 @@ Training (Chakra Control)
 Rank: 4 (C); Learn DC: 17, 2 successes
 
 You repeatedly use the Kinobori technique to climb trees, which grants you a +1 bonus to Chakra Control checks to tap your reserves, and grants a +1 bonus to your maximum Chakra Pool and Chakra Reserves. If you did not know the Kinobori technique (p116), you learn it as part of this training.
+
+<!-- page: 235 -->
 
 ## KIBAKU FUUDA KOIUKA NO WAZA (METHOD OF PAPER BOMB REFINEMENT)
 
@@ -108,6 +132,8 @@ You gain a +4 bonus to Chakra Control checks to charge exploding tags of any kin
 
 Mastery - The first step increases the time an explosive tag that's charged by you remains charged to 10 minutes. The third step increases it to 30 minutes, and the fifth step further increases this to one hour.
 
+<!-- page: 235 -->
+
 ## KIRIHEI NO ENGI NO WAZA (METHOD OF MIST FIGHTING ADAPTATION)
 
 Training (Ninjutsu; Requires Spot 5 ranks)
@@ -117,6 +143,8 @@ Rank: 3 (C); Learn DC: 16, 2 successes; Components: Mas
 While in thick mist or smoke, you suffer no miss chance due to concealment against targets within 5 ft of you, and can see clearly for that distance.
 
 Mastery - The second step requires ECL 5 or higher and increases the range at which you can see through mist or fog to 10 ft. The fourth step requires ECL 10 or higher, and increases that range to 15 ft. Neither step increases the range at which you can ignore concealment.
+
+<!-- page: 235 -->
 
 ## KOEMANE NO JUTSU (VOICE MIMICRY TECHNIQUE)
 
@@ -128,6 +156,8 @@ You learn to mimic the voice, accent and speech patterns of another creature wit
 
 This training can be completed multiple times, allowing the mimicry of one specific voice each time. If you are not familiar with the owner of the voice you attempt to mimic, the training takes ten times as long to learn.
 
+<!-- page: 235 -->
+
 ## KUMA NO DAIRIKI (BEAR'S EXCEPTIONAL STRENGTH)
 
 Training (Taijutsu)
@@ -138,6 +168,8 @@ You gain a +1 inherent bonus to your Strength score.
 
 Expendable Components - Nutritional supplements (Purchase DC 20).
 
+<!-- page: 235 -->
+
 ## KYOUDO: NIDAN (INTENSITY: SECOND RANK)
 
 Training (Chakra Control; Requires Training (f) and Chakra Control 9 ranks)
@@ -145,6 +177,8 @@ Training (Chakra Control; Requires Training (f) and Chakra Control 9 ranks)
 Rank: 6 (C); Learn DC: 19, 2 successes
 
 This training is identical to Kyoudo: Shodan.
+
+<!-- page: 235 -->
 
 ## KYOUDO: SANDAN (INTENSITY: THIRD RANK)
 
@@ -154,6 +188,8 @@ Rank: 12 (B); Learn DC: 26, 3 successes
 
 This training is identical to Kyoudo: Shodan.
 
+<!-- page: 235 -->
+
 ## KYOUDO: SHODAN (INTENSITY: FIRST RANK)
 
 Training (Chakra Control; Requires Training (f) and Chakra Control 6 ranks)
@@ -161,6 +197,8 @@ Training (Chakra Control; Requires Training (f) and Chakra Control 6 ranks)
 Rank: 3 (D); Learn DC: 15, 1 success
 
 You must have ingested a Chakra Growth shinobi drug in order to complete this training, which grants you a +5 bonus to your maximum Chakra Pool.
+
+<!-- page: 235 -->
 
 ## MUGEN SHUNPO (INFINITE FLASH STEP)
 
@@ -170,6 +208,8 @@ Rank: 11 (B); Learn DC: 25, 3 successes
 
 While in the Shunpo stance, you gain an additional leap per move action if not hustling, or increase the amount of leaps granted while hustling by 50% (total 1.5 times your level).
 
+<!-- page: 235 -->
+
 ## NAKIMANE NO JUTSU (ANIMAL CRY IMITATION TECHNIQUE)
 
 Training (Genjutsu)
@@ -177,6 +217,8 @@ Training (Genjutsu)
 Rank: 1 (D); Learn DC: 13, 1 success
 
 You learn to replicate basic animal sounds, and can do so once every three rounds by making a Bluff check with a +4 bonus. Any creature listening can make an opposed Listen check to realize the cry is an imitation.
+
+<!-- page: 235 -->
 
 ## NEKO NO BINSOKU (CAT'S GRACEFUL ELEGANCE)
 
@@ -190,6 +232,8 @@ Expendable Components - Nutritional supplements
 
 (Purchase DC 22).
 
+<!-- page: 236 -->
+
 ## NIDAN JOURYOKU (RANK TWO STRENGTH)
 
 Training (Taijutsu; Requires Strength Rank 1 (a) and Taijutsu 7 ranks)
@@ -199,6 +243,8 @@ Rank: 4 (B); Learn DC: 18, 3 successes
 As Shodan Jouryoku. You gain the Strength Rank 2 extraordinary ability. Mastery in this technique applies to Strength Rank 2 instead.
 
 Expendable Components: Purchase DC 16 supplements
+
+<!-- page: 236 -->
 
 ## NIDAN KOUSOKU (RANK TWO SPEED)
 
@@ -210,6 +256,8 @@ As Shodan Kousoku. You gain the Speed Rank 2 extraordinary ability. Mastery in t
 
 Expendable Components: Purchase DC 16 supplements
 
+<!-- page: 236 -->
+
 ## NINJUTSU KENKYUU (NINJUTSU RESEARCH)
 
 Training (Ninjutsu)
@@ -220,6 +268,8 @@ You gain a +2 bonus to Ninjutsu checks made to identify techniques.
 
 Material Focus - An Encyclopedia Shinobi (p62).
 
+<!-- page: 236 -->
+
 ## NINKIDO: NIDAN (ENDURANCE: SECOND RANK)
 
 Training (Chakra Control; Requires Training (f) and Chakra Control 9 ranks)
@@ -227,6 +277,8 @@ Training (Chakra Control; Requires Training (f) and Chakra Control 9 ranks)
 Rank: 6 (C); Learn DC: 19, 2 successes
 
 This training is identical to Ninkido: Shodan.
+
+<!-- page: 236 -->
 
 ## NINKIDO: SANDAN (ENDURANCE: THIRD RANK)
 
@@ -236,6 +288,8 @@ Rank: 12 (B); Learn DC: 26, 3 successes
 
 This training is identical to Ninkido: Shodan.
 
+<!-- page: 236 -->
+
 ## NINKIDO: SHODAN (ENDURANCE: FIRST RANK)
 
 Training (Chakra Control; Requires Training (f) and Chakra Control 6 ranks)
@@ -243,6 +297,8 @@ Training (Chakra Control; Requires Training (f) and Chakra Control 6 ranks)
 Rank: 3 (D); Learn DC: 15, 1 success
 
 You must have ingested a Chakra Growth shinobi drug in order to complete this training. You receive a +5 bonus to your maximum Chakra Reserves.
+
+<!-- page: 236 -->
 
 ## SANDAN JOURYOKU (RANK THREE STRENGTH)
 
@@ -254,6 +310,8 @@ As Shodan Jouryoku. You gain the Strength Rank 3 extraordinary ability. Mastery 
 
 Expendable Components: Nutritional supplements (purchase DC 18).
 
+<!-- page: 236 -->
+
 ## SANDAN KOUSOKU (RANK THREE SPEED)
 
 Training (Taijutsu; Requires Speed Rank 2 (a) and Taijutsu 9 ranks)
@@ -263,6 +321,8 @@ Rank: 6 (A); Learn DC: 21, 4 successes
 As Shodan Kousoku. You gain the Speed Rank 3 extraordinary ability. Mastery in this technique applies to Speed Rank 3 instead.
 
 Expendable Components: Nutritional supplements (purchase DC 18).
+
+<!-- page: 236 -->
 
 ## SHODAN JOURYOKU (RANK ONE STRENGTH)
 
@@ -276,6 +336,8 @@ Mastery - The fifth step of mastery allows you to have Strength Rank 1 active fo
 
 Expendable Components - Nutritional supplements (Purchase DC 14).
 
+<!-- page: 236 -->
+
 ## SHODAN KOUSOKU (RANK ONE SPEED)
 
 Training (Taijutsu; Requires Taijutsu 5 ranks)
@@ -288,6 +350,8 @@ Mastery - The fifth step of mastery allows you to have Speed Rank 1 active for u
 
 Expendable Components - Nutritional supplements (Purchase DC 14).
 
+<!-- page: 236 -->
+
 ## SUIMEN HOKOU NO WAZA (METHOD OF WATER WALKING)
 
 Training (Chakra Control)
@@ -295,6 +359,8 @@ Training (Chakra Control)
 Rank: 6 (B); Learn DC: 20, 3 successes
 
 You gain a +1 bonus to Chakra Control checks to tap your reserves, and a +2 bonus to your maximum Chakra Pool and Chakra Reserves. If you did not know the Tadayou technique (p118), you learn it immediately.
+
+<!-- page: 236 -->
 
 ## YONDAN JOURYOKU (RANK FOUR STRENGTH)
 
@@ -305,6 +371,8 @@ Rank: 8 (A); Learn DC: 23, 4 successes;
 As Shodan Jouryoku. You gain the Strength Rank 4 extraordinary ability. Mastery in this technique applies to Strength Rank 4 instead.
 
 Expendable Components: Muscle Growth Type I drug.
+
+<!-- page: 237 -->
 
 ## YONDAN KOUSOKU (RANK FOUR SPEED)
 
@@ -317,6 +385,8 @@ As Shodan Kousoku. You gain the Speed Rank 4 extraordinary ability. Mastery in t
 Expendable Components: Muscle Growth Type I
 
 drug.
+
+<!-- page: 237 -->
 
 ## YUKINADARE NO WAZA (METHOD OF SNOW STRIDING)
 

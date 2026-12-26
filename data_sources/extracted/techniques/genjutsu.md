@@ -1,3 +1,5 @@
+<!-- page: 129 -->
+
 ## AKUMU NO JUTSU (NIGHTMARE TECHNIQUE)
 
 Genjutsu (Phantasm; Requires Genjutsu 12 ranks) [Mind-Affecting Fear]
@@ -10,6 +12,8 @@ The target may receive a bonus or penalty to their save based on how well you kn
 
 This technique cannot be dispelled, and cannot be used on a creature more than once per week.
 
+<!-- page: 129 -->
+
 ## BOUSHIYOU NO JUTSU (DREAM APPLICATION TECHNIQUE)
 
 Genjutsu (Phantasm) [Mind-Affecting]
@@ -18,6 +22,8 @@ Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: One round; Com
 
 The next time the target sleeps for at least one hour, it will experience a dream communicating a message of your choice that it will remember perfectly upon wak ing. The message does not respond to any questions or actions, and if the subject does not speak your language it will not understand the message.
 
+<!-- page: 130 -->
+
 ## BYOURETSU NO JUTSU (VIOLENT SICKNESS TECHNIQUE)
 
 Genjutsu (Compulsion) [Mind-Affecting]
@@ -25,6 +31,8 @@ Genjutsu (Compulsion) [Mind-Affecting]
 Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action; Components: C, H; Range: Close; Target: One creature; Duration: 1r/3 levels; Save: Will negates; CR: Yes; Cost: 4
 
 You manipulate the target's brain, causing them to become violently ill and be nauseated. This effect can be dispelled.
+
+<!-- page: 130 -->
 
 ## CHIYOKUBOU NO JUTSU (BLOODLUST TECHNIQUE)
 
@@ -36,6 +44,8 @@ This potent technique encourages the feral instinct of man and beast alike, requ
 
 Subjects also receive a +2 enhancement bonus to Strength and Dexterity, a +2 morale bonus to Will saves, and become unable to use spells, powers, spelllike abilities or techniques, as well as any Charisma-, Dexterity- and Intelligence-based skills (except Balance, Escape Artist, Intimidate and Ride), as well as being unable to use the Chakra Control and Concentration skills, or actions requiring patience or concentrations. Creatures with an Intelligence of 3 or less do not get a save to resist the technique.
 
+<!-- page: 130 -->
+
 ## CHOUFUNRAN NO JUTSU (GREAT CONFUSION TECHNIQUE)
 
 Genjutsu (Requires Genjutsu 13 ranks)
@@ -43,6 +53,8 @@ Genjutsu (Requires Genjutsu 13 ranks)
 Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10 (DC 23); Time: Attack action; Components: C, H; Range: Medium; Target: One creature; Duration: 1r/level (D); Save: Will negates *; CR: Yes; Cost: 7
 
 The subject's sense of balance is completely disrupted, and they must make a Concentration check (DC 11) each round. If they fail, they suffer a -4 penalty to attack rolls, ability checks and skill checks while the technique lasts. This is a sound-based illusion.
+
+<!-- page: 130 -->
 
 ## DOMORI NO JUTSU (SPEECH IMPEDIMENT TECHNIQUE)
 
@@ -56,6 +68,8 @@ The subject slowly loses the ability to comprehend language in any way. They can
 - Third Round: Subject loses the ability to speak and sign its non-native language(s).
 - Fifth Round: Subject loses the ability to read and write its native language(s).
 - Seventh Round: Subject loses the ability to speak and sign its native language(s).
+
+<!-- page: 130 -->
 
 ## DOUTA NO JUTSU (HAND MOTION CONFUSION TECHNIQUE)
 
@@ -71,6 +85,8 @@ Confusion: You seem to perform a different technique you are familiar with, as l
 
 This technique can be dispelled and does not provoke attacks of opportunity.
 
+<!-- page: 130 -->
+
 ## ESAGASHI NO JUTSU (HIDDEN VERSE TECHNIQUE)
 
 Genjutsu (Phantasm) [Mind-Affecting]
@@ -78,6 +94,8 @@ Genjutsu (Phantasm) [Mind-Affecting]
 Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: One round, 10m or 20m *; Components: C, S; Range: Melee touch; Target: One object weighing up to 5 lbs.; Duration: 8h/level (D); Cost: 2 (blank) or 6 (forged).
 
 You place an illusion on an object, either removing all text written on it, or forging text by using the Forgery skill (10 minutes for a simple forgery, 20 minutes for a moderate forgery). The illusion radiates a faint Chakra Signature. A creature can spend 1 Chakra and make a Chakra Control check (DC 15) to dispel the illusion.
+
+<!-- page: 131 -->
 
 ## ESEFUKASHI NO WAZA (METHOD OF FALSE INVISIBILITY)
 
@@ -88,6 +106,8 @@ Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: One round; Co
 An illusionary field surrounds you, making you seem unimportant and unworthy of attention. Creatures automatically avert their gaze from you and subconsciously avoid contact with you. Creatures who are specifically looking for someone with your general appearance or creatures looking for any creature around them (such as someone on guard, does not count if in a crowd) suffer a -4 penalty to Spot checks made to detect you.
 
 Creatures with an Intelligence score of 3 or lower and Ordinaries of level 10 or lower do not get a save.
+
+<!-- page: 131 -->
 
 ## FUNRAN NO JUTSU (CONFUSION TECHNIQUE)
 
@@ -100,6 +120,8 @@ You confuse one of three senses of all creatures in the area. This technique can
 - Hearing: The creatures become deaf.
 - Sight: The creatures suffer a -4 penalty to Spot checks and attack rolls. Blind creatures are unaffected.
 - Smell: The creatures cannot use the Scent ability.
+
+<!-- page: 131 -->
 
 ## GENZOU JISHIN NO JUTSU (ILLUSIONARY EARTHQUAKE TECHNIQUE)
 
@@ -117,6 +139,8 @@ Open Ground: Subjects see fissures open all over the ground, and have a 25% chan
 
 Pinned Beneath Rubble: A creature that is pinned beneath rubble takes an extra 4d6 nonlethal damage. When used, the technique does not affect you.
 
+<!-- page: 131 -->
+
 ## HASAMIUCHI (FLANKING STRIKE)
 
 Genjutsu (Phantasm) [Mind-Affecting]
@@ -125,6 +149,8 @@ Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action;
 
 You create a short-lived shadow image of yourself, distracting the opponent. You make a melee attack with a +4 attack bonus, which benefits from Kawarimi Defense 1. This technique does not provoke attack of opportunity. The target must both identify and make a successful save to negate the technique's effects, in which case you still make the attack, but do not gain any bonuses.
 
+<!-- page: 131 -->
+
 ## HICHISHI KYOUBU NO JUTSU (NONLETHAL BRUTALITY TECHNIQUE)
 
 Genjutsu [Fear, Mind-Affecting]
@@ -132,6 +158,8 @@ Genjutsu [Fear, Mind-Affecting]
 Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action; Components: C, H; Range: Close; Target: One creature; Duration: Instant; Save: Will halves; CR: Yes; Cost: 10
 
 A powerful illusion causes the creature to believe it has sustained serious damage. The subject takes 8d10 nonlethal damage (or 8d6 if using the cumulative nonlethal damage variant).
+
+<!-- page: 131 -->
 
 ## IKAKU NO JUTSU (INTIMIDATION TECHNIQUE)
 
@@ -143,6 +171,8 @@ You gain a +4 bonus to Intimidation checks, as you seem bigger and more threaten
 
 Any creature seeing you or interacting with you can make a save to deny you the bonus against them.
 
+<!-- page: 132 -->
+
 ## ISHIKIKA KASSEIKA NO JUTSU (SUBCONSCIOUS TRIGGER TECHNIQUE)
 
 Genjutsu (Compulsion; Requires Genjutsu 9 ranks) [Mind-Affecting]
@@ -150,6 +180,8 @@ Genjutsu (Compulsion; Requires Genjutsu 9 ranks) [Mind-Affecting]
 Rank: 5 (A); Learn DC: 20, 4 successes; Perform: 8 (DC 22); Time: One round; Components: C, H; Range: Touch; Target: One creature; Duration: 1d/level; Save: Will negates (unwilling); CR: Yes (unwilling); Cost: 6
 
 You insert a trigger into the target's mind, causing it to perform a specific action when the trigger is met. The target is unaware of this trigger, and the condition must be a simple one (such as someone speaking a certain code word or phrase). When the subject's trigger is activated, it will perform a simple action that is not harmful to itself (such as speaking a short phrase), without being aware of it, unless someone later reminds them of it.
+
+<!-- page: 132 -->
 
 ## JISOKU NO JUTSU (PRETENSE OF SPEED TECHNIQUE)
 
@@ -161,6 +193,8 @@ You cast an illusion of shifting light and Chakra upon yourself, making it seem 
 
 Creatures who can See Through Chakra ignore this miss chance, and any other creature can make a save to disbelieve the illusion when it makes an attack against you, which does not remove the miss chance but does allow the effect to be dispelled from the creature. Once dispelled from a creature, that creature remains unaffected by this technique until it is used again.
 
+<!-- page: 132 -->
+
 ## JOUGENZOU NO JUTSU (ADVANCED ILLUSION TECHNIQUE)
 
 Genjutsu (Phantasm) [Mind-Affecting]
@@ -168,6 +202,8 @@ Genjutsu (Phantasm) [Mind-Affecting]
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Cost: 6
 
 This technique is identical to Shougenzou no Jutsu (p141), except as above, and instead you get to make 1 minor change per level, or 1 advanced change per 3 levels. An advanced change is a significant detail, such as the color of a room or adding/removing a reasonably sized feature like a door or tree. It can also be used to make objects of Medium size or smaller appear or disappear. As with minor changes, such illusions cannot affect or harm creatures directly.
+
+<!-- page: 132 -->
 
 ## JUKUSUI NO JUTSU (SLEEP TECHNIQUE)
 
@@ -181,6 +217,8 @@ If, at any time while affected, the subject takes damage equal to its Constituti
 
 This technique can be dispelled, and creatures with 8 or more HD gain a +2 bonus to saves made against it.
 
+<!-- page: 132 -->
+
 ## JUUKI NO JUTSU (ANIMAL MIND TECHNIQUE) 
 
 Genjutsu (Requires Genjutsu and Chakra Control 8 ranks)
@@ -189,6 +227,8 @@ Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: One round; Com
 
 Your Chakra signature is disguised, making it seem like an animal's signature to anyone Sensing Chakra. Creatures that detect your Signature can make a save to see through the illusion. Using any Chakra will cancel the technique's effects.
 
+<!-- page: 132 -->
+
 ## JUUSUJI (ANIMAL FURY)
 
 Genjutsu (Compulsion; Requires Mikan Seiha no Jutsu (t)) [Mind-Affecting]
@@ -196,6 +236,8 @@ Genjutsu (Compulsion; Requires Mikan Seiha no Jutsu (t)) [Mind-Affecting]
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: One round; Components: C, S; Range: 30 ft.; Target: One Medium-sized animal; Duration: 1r/level (D); Save: Will negates; CR: Yes; Cost: 8
 
 You make the subject focus on a single target it would normally attack and is within sight range of the subject. The subject attacks the creature its focused on to the best of its ability until knocked out or killed (or until the duration expires), gaining a +1 bonus to attack and damage rolls while doing so.
+
+<!-- page: 133 -->
 
 ## KAGEKOMU NO JUTSU (SHADOWMELD TECHNIQUE)
 
@@ -209,6 +251,8 @@ Certain conditions may make the field ineffective, such as standing alone in a n
 
 This technique cannot be dispelled.
 
+<!-- page: 133 -->
+
 ## KAIGO NO JUTSU (REMORSE TECHNIQUE)
 
 Genjutsu (Compulsion) [Mind-Affecting]
@@ -218,6 +262,8 @@ Rank: 8 (B); Learn DC: 22, 3 successes; Perform: 10 (DC 23); Time: Attack action
 You cause the target to relive bad memories from all those it has killed. If the target has never killed anyone, it is therefore immune to this technique. The subject must save each round to avoid suffering a cumulative -1 morale penalty to attack rolls, skill checks and saves, and a cumulative +1 rage bonus to weapon damage rolls against you.
 
 The morale penalties persist for 1 minute after the technique ends, though the rage bonus ends when the technique does.
+
+<!-- page: 133 -->
 
 ## KANGENZOU NO JUTSU (PERFECT ILLUSION TECHNIQUE)
 
@@ -229,6 +275,8 @@ This technique is identical to Jougenzou no Jutsu (p132), except as above, and i
 
 objects of a Large size or smaller appear or disappear. As with minor changes, such illusions cannot affect or harm creatures directly.
 
+<!-- page: 133 -->
+
 ## KANKIWAMARU NO JUTSU (OVERWHELMING EMOTIONS TECHNIQUE)
 
 Genjutsu (Compulsion) [Mind-Affecting]
@@ -236,6 +284,8 @@ Genjutsu (Compulsion) [Mind-Affecting]
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, H; Range: Close; Target: One creature; Duration: 1r/level (D); Save: Will negates; CR: Yes; Cost: 4
 
 If the subject is free thinking or at peace with itself, it will fall prone and laugh continuously. It is not helpless, but cannot take any actions. A brooding or remorseful subject will instead be panicked.
+
+<!-- page: 133 -->
 
 ## KENSEI NO JUTSU (DIVERSION TECHNIQUE)
 
@@ -245,6 +295,8 @@ Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Move action; C
 
 You make a feint attempt against a creature with which you are engaged in melee. This technique does not provoke attacks of opportunity when performed in a threatened area.
 
+<!-- page: 133 -->
+
 ## KOURI SAIMIN NO JUTSU (AUTOHYPNOSIS TECHNIQUE)
 
 Genjutsu
@@ -252,6 +304,8 @@ Genjutsu
 Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action; Components: C, H; Range: Personal; Duration: 1r/level; Cost: 4
 
 You hypnotize yourself, becoming convinced you are completely invincible and indestructible, standing up to any enemy, fearless and confident. You gain a +6 morale bonus to Will saves against feat effects, and a +2 morale bonus to attack and weapon damage rolls, Defense and skill checks.
+
+<!-- page: 133 -->
 
 ## KUCHIJOUZU NO JUTSU (DIPLOMACY TECHNIQUE)
 
@@ -261,6 +315,8 @@ Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: One round; Compo
 
 You gain a +4 bonus on your next Bluff or Diplomacy check against the subject. Using this technique in certain kinds of negotiations may be punished if detected.
 
+<!-- page: 133 -->
+
 ## KYOUGAKU NO JUTSU (FRIGHT TECHNIQUE)
 
 Genjutsu (Doujutsu) [Fear, Mind-Affecting]
@@ -268,6 +324,8 @@ Genjutsu (Doujutsu) [Fear, Mind-Affecting]
 Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; Components: C, S; Range: Melee touch; Duration: 1r/level (D); Save: Will disbelief; CR: Yes; Cost: 3
 
 The touched subject begins to worry that something is wrong, though they cannot pinpoint what, and suffer a -1 penalty to attack rolls and skill checks due to this uncertainty. This technique can be dispelled.
+
+<!-- page: 134 -->
 
 ## KYOUHAKU WARAI NO JUTSU (COMPELLED LAUGHTER TECHNIQUE)
 
@@ -279,6 +337,8 @@ You look the target in the eye and attempt to send it such horrifying visions th
 
 For 2 rounds after this behavior fades, the subject becomes shaken.
 
+<!-- page: 134 -->
+
 ## MAGEN: ANRAKUSHI (DEMONIC MIRAGE: ENDGAME RELIEF)
 
 Genjutsu (Phantasm) [Mind-Affecting]
@@ -286,6 +346,8 @@ Genjutsu (Phantasm) [Mind-Affecting]
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: C, H; Range: Close; Target: One creature; Duration: 1 round; Save: Will negates; CR: Yes; Cost: 4
 
 The subject is shown an illusion catering to its greatest desire in this moment (reinforcements, death of an enemy, etc.), losing their Dexterity bonus to Defense or losing their next turn (your choice). You are not aware of what illusions they experience. Once the technique ends, the illusion falls away, and the subject takes 2d6 damage as its hopes are crushed. This damage cannot reduce their HP below 0.
+
+<!-- page: 134 -->
 
 ## MAGEN: CHITAIBAKUSHI (DEMONIC MIRAGE: EARTHBOUND DEATH)
 
@@ -303,6 +365,8 @@ The illusion is broken if the target suffers a powerful emotion or instinctual n
 
 This technique can be dispelled. Creatures with 8 or more levels/HD gain a +4 bonus to saves to resist this technique.
 
+<!-- page: 134 -->
+
 ## MAGEN: GOUSENJIN (DEMONIC MIRAGE: TORTURE OF A THOUSAND SWORDS)
 
 Genjutsu (Compulsion) [Mind-Affecting]
@@ -313,6 +377,8 @@ The subject feels as if its body is being torn apart by and feels excruciating p
 
 This technique can be dispelled, but there is a 50% chance that any dispel attempt will fail.
 
+<!-- page: 134 -->
+
 ## MAGEN: JAGAN (DEMONIC MIRAGE: EVIL EYE)
 
 Genjutsu (Doujutsu) [Mind-Affecting]
@@ -320,6 +386,8 @@ Genjutsu (Doujutsu) [Mind-Affecting]
 Rank: 9 (A); Learn DC: 24, 4 successes; Perform: 12 (DC 26); Time: Attack action; Components: C; Range: Close; Target: One living creature; Duration: 1 Minute; Save: Will negates; CR: Yes; Cost: 12
 
 The subject is caught in a strange illusion, and is completely unaware of its surroundings (and, thus, is also entirely unresponsive). If the subject is hit by an offensive action, the illusion is immediately ended. This technique cannot be used on the same creature more than once every 24 hours, and can be dispelled.
+
+<!-- page: 134 -->
 
 ## MAGEN: JIBAKU SATSU (DEMONIC MIRAGE: TREE BINDING DEATH)
 
@@ -329,6 +397,8 @@ Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action;
 
 You create the illusion that the subject is bound by a tree that grows around it as you vanish from its senses. The subject becomes immobilized and cannot detect you through smell, sight, taste, hearing or touch. You
 are considered as an invisible attacker if you choose to attack the subject. This technique ends if the subject is attacked or damaged, and blind creatures are not affected.
+
+<!-- page: 135 -->
 
 ## MAGEN: JIGOKU KOUKA NO JUTSU (DEMONIC MIRAGE: HELL'S DESCENT TECHNIQUE)
 
@@ -342,6 +412,8 @@ Creatures immune to fire are unaffected, as are creatures that cannot use their 
 
 This technique can be dispelled.
 
+<!-- page: 135 -->
+
 ## MAGEN: JIGOKU TENSHI NO JUTSU (DEMONIC MIRAGE: HELL'S ELEMENT TECHNIQUE)
 
 Genjutsu (Requires Genjutsu 7 ranks) [Mind-Affecting]
@@ -352,6 +424,8 @@ You create an illusion of yourself throwing a ball of elementally charged Chakra
 
 Creatures without use of their sense of sight, smell, touch and hearing are immune to this illusion as well, and creatures warned about its effects gain a +8 bonus on their save to resist it (identifying does not grant this bonus).
 
+<!-- page: 135 -->
+
 ## MAGEN: KARASUGAN NO KYOUEN (DEMONIC MIRAGE: FEAST FOR CROWS)
 
 Genjutsu (Phantasm) [Mind-Affecting]
@@ -361,6 +435,8 @@ Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action;
 The subjects see a murder of crows descend upon them and assault them. They suffer a -10 penalty to Spot and Listen checks, must make a Concentration check (DC 15) to use any action requiring concentration, and lose their Dexterity bonus to Defense against the first attack made against them. If attacked, the illusion immediately fades.
 
 A creature cannot be affected by this technique more than once per hour.
+
+<!-- page: 135 -->
 
 ## MAGEN: KUCHIRAKU NO JUTSU (DEMONIC MIRAGE: MOUTH OF HELL TECHNIQUE)
 
@@ -380,6 +456,8 @@ Note: If using optional rules for stacking nonlethal damage, the technique deals
 
 While under the illusion, the subject is likely to scream and thrash about. If it takes any damage from a source other than this technique, the illusion immediately breaks. Blind creatures are immune to this technique. This technique can be dispelled.
 
+<!-- page: 136 -->
+
 ## MAGEN: MUGEN DOUTEI (DEMONIC MIRAGE: ENDLESS JOURNEY)
 
 Genjutsu (Phantasm) [Mind-Affecting]
@@ -395,6 +473,8 @@ Second round: The subject wanders around, making little progress towards it dest
 Third round: The subject moves with numerous turns and twists and becomes unable to wander more than 200 ft from the location it started its turn in for the rest of this technique's duration.
 
 This technique can be dispelled.
+
+<!-- page: 136 -->
 
 ## MAGEN: NARAKUMI NO JUTSU (DEMONIC MIRAGE: LIVING HELL TECHNIQUE)
 
@@ -416,6 +496,8 @@ Fear (Overwhelming): If the subject is completely terrified, it suffers a short 
 
 If the target succeeds at their save, they are instead cowering for 1 round.
 
+<!-- page: 136 -->
+
 ## MAGEN: SHINKEI NIGAI (DEMONIC MIRAGE: NERVOUS CONVULSIONS)
 
 Genjutsu (Compulsion; Requires Genjutsu 12 ranks) [Mind-Affecting]
@@ -430,6 +512,8 @@ If dispelled, any penalties suffered by the subject will remain in effect for 1d
 
 Empower - Spend 6 Chakra to bypass the first five rounds and immediately send the subject into the coma. Can be empowered only once per day.
 
+<!-- page: 136 -->
+
 ## MAGEN: SHIROMANE NO JUTSU (DEMONIC MIRAGE: CASTLE IMITATION TECHNIQUE)
 
 Genjutsu (Phantasm; Requires Jougenzou no Jutsu (1)) [Mind-Affecting]
@@ -437,6 +521,8 @@ Genjutsu (Phantasm; Requires Jougenzou no Jutsu (1)) [Mind-Affecting]
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: One round; Components: C, H; Range: Close; Area: One 10 ft. cube per level (S); Duration: 1m/level (D) *; Save: Will disbelieves; CR: Yes; Cost: 6 *
 
 You create an illusory setting, changing the appearance of the environment completely, though you cannot hide creatures, structures and equipment. As usual, the illusion is merely aesthetic and provides no actual protection or cover. If you move more than 1,000 ft. from the illusion, it automatically fades.
+
+<!-- page: 137 -->
 
 ## MAGEN: SHITSUENJOU NO JUTSU (DEMONIC MIRAGE: REALITY REVISION TECHNIQUE)
 
@@ -450,6 +536,8 @@ These effects are, in fact, illusory, and only change the perception of creature
 
 This technique can be dispelled.
 
+<!-- page: 137 -->
+
 ## MEMAI NO JUTSU (VERTIGO TECHNIQUE)
 
 Genjutsu (Doujutsu) [Fear, Mind-Affecting]
@@ -457,6 +545,8 @@ Genjutsu (Doujutsu) [Fear, Mind-Affecting]
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, S; Range: Close; Target: One creature; Duration: 2 rounds *; Save: Will negates *; CR: Yes; Cost: 5
 
 The subject suddenly experiences itself being high up in the air, and suffers a sensation as though it were falling, becoming unable to act for one round, and must make a second Will save next round to avoid falling prone and becoming nauseated for 1 round. This technique cannot be dispelled, and cannot be used on the same creature more than once per 24 hours.
+
+<!-- page: 137 -->
 
 ## MIKKAI NO JUTSU (PRIVACY FIELD TECHNIQUE)
 
@@ -472,6 +562,8 @@ Cannot be dispelled.
 
 Mastery - The first, third and fifth steps increase the radius of the zone by 10 ft.
 
+<!-- page: 137 -->
+
 ## MORISHOUHEKI NO JUTSU (FOREST BARRIER TECHNIQUE)
 
 Genjutsu (Compulsion) [Mind-Affecting]
@@ -479,6 +571,8 @@ Genjutsu (Compulsion) [Mind-Affecting]
 Rank: 12 (S); Learn DC: 28, 5 successes; Perform: 16 (DC 32); Time: Full-round action; Components: C, H; Range: Long; Effect: 80 ft. tall, 100 ft. wide wall; Duration: 1r/level (D); Save: Will disbelieves *; CR: Yes; Cost: 10
 
 You create an illusory barrier of trees and plant growth, which seems completely real in all ways, acting as a physical barrier that obscures vision. The wall cannot be destroyed, and prevents affected creatures from passing through or attacking a creature beyond the barrier intentionally (an area attack that aims to destroy the wall may 'accidentally' affect a creature beyond it) Creatures who make their Will save still cannot see through the barrier, but can move through without any issues. This technique can be dispelled.
+
+<!-- page: 137 -->
 
 ## MUON JUNAN NO JUTSU (SOUNDLESS AGONY TECHNIQUE)
 
@@ -488,6 +582,8 @@ Rank: 8 (A); Learn DC: 23, 4 successes; Perform: 11 (DC 25); Time: Attack action
 
 Subjects believe that they must remain completely silent, and will not speak, shout, scream or otherwise try to make no sound. They can still move their lips (to allow for lip reading). Can be dispelled.
 
+<!-- page: 137 -->
+
 ## NEHAN SHOUJA NO JUTSU (TEMPLE OF NIRVANA TECHNIQUE)
 
 Genjutsu (Requires Jukusui no Jutsu (t)) [Mind-Affecting, Sleep]
@@ -495,6 +591,8 @@ Genjutsu (Requires Jukusui no Jutsu (t)) [Mind-Affecting, Sleep]
 Rank: 6 (A); Learn DC: 21, 4 successes; Perform: 9 (DC 23); Time: One round; Components: C, H; Range: Medium; Area: 40 ft. Emanation (S); Duration: Instant plus 1m/level *; Save: Will negates *; CR: Yes; Cost: 9 This technique functions like Jukusui no Jutsu, except it affects all creatures in the area, who see the illusion of white feathers falling from the sky. Creatures gain a +1
 
 bonus to their save for every 5 HD or levels they have over 5 (up to +3 at level 20). This technique can be dispelled.
+
+<!-- page: 138 -->
 
 ## NINPOU: KAGEMUKU GENJUTSU NO WAZA (NINJA ART: DOUBLE-LAYERED METHOD OF GENJUTSU)
 
@@ -508,6 +606,8 @@ Once per day, you can use this technique as an instant action immediately after 
 
 Mastery - The second and fourth step allow you to use this technique as an instant action one additional time per day.
 
+<!-- page: 138 -->
+
 ## NINSEI (SEMBLANCE OF PERSONALITY)
 
 Genjutsu
@@ -516,6 +616,8 @@ Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: One round; Com
 
 You create the illusion that you are exhausted, sick or suffer from some kind of debilitation or condition, or one that hides such effects. This illusion affects sight and hearing, cannot be dispelled, and it cannot be seen through. Anyone interacting with you can identify and disbelieve the illusion as normal.
 
+<!-- page: 138 -->
+
 ## NOUYA SHOURETSU NO JUTSU (MIND DISRUPTION TECHNIQUE)
 
 Genjutsu (Doujutsu)
@@ -523,6 +625,8 @@ Genjutsu (Doujutsu)
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: H; Range: Close; Target: One creature; Duration: 1r/level (D); Save: Will disbelieves; CR: Yes; Cost: 8
 
 This technique affects the subject's bond to any creatures it controls by will (such as various types of clones, but not puppets or summoned creatures) When the subject sends mental orders to such creatures, they have a 50% chance of being ignored, resulting in the clone either continuing its previous actions or simply taking no actions instead. This technique can be dispelled.
+
+<!-- page: 138 -->
 
 ## ONPA BUNSHIN NO JUTSU (SOUND WAVE CLONE TECHNIQUE)
 
@@ -536,6 +640,8 @@ The clones seem real, creating illusions around them to make it seem like the en
 
 Empower - Spend 1 Chakra to create an additional clone. You cannot control more than 1 clone per level.
 
+<!-- page: 138 -->
+
 ## ONWAKU NO JUTSU (AURAL DELUSION TECHNIQUE)
 
 Genjutsu (Compulsion) [Mind-Affecting]
@@ -546,6 +652,8 @@ You manipulate sound waves and send them into the target's ears, triggering a me
 
 Material Focus - A worn sound amplifier.
 
+<!-- page: 138 -->
+
 ## SAIMIN JUTSU: KAGE KIAI (HYPNOTISM TECHNIQUE: OTHERWORLDLY SCREAM)
 
 Genjutsu (Doujutsu) [Mind-Affecting]
@@ -553,6 +661,8 @@ Genjutsu (Doujutsu) [Mind-Affecting]
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C, H; Range: Close; Target: One creature; Duration: Instant *; Save: Will negates; CR: Yes; Cost: 5
 
 You make the subject hear an extremely loud, highpitched scream, which stuns them for 1d4 rounds. While stunned this way, the subject takes a -20 penalty to Listen checks.
+
+<!-- page: 139 -->
 
 ## SAIMIN JUTSU: MUSOU NO JUTSU (HYPNOTISM TECHNIQUE: MIND BLANK TECHNIQUE)
 
@@ -562,6 +672,8 @@ Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Attack action;
 
 You ensnare the target's senses, making them completely unable to detect you by sight, hearing or smell. You are treated as invisible to the target. This technique can be dispelled, and the Kaigan technique completely nullifies its effects. If you attack or otherwise harm the target, the technique ends.
 
+<!-- page: 139 -->
+
 ## SAIMIN JUTSU: YOKEN NO JUTSU (HYPNOTISM TECHNIQUE: FORESIGHT TECHNIQUE)
 
 Genjutsu (Doujutsu) [Mind-Affecting]
@@ -570,6 +682,8 @@ Rank: 7 (B); Learn DC: 21, 3 successes; Perform: 9 (DC 22); Time: Attack action;
 
 The subject's mind is forced into a distinct thought pattern, allowing you to more easily anticipate its movements, granting you a +2 insight bonus to attack rolls, skill checks and Defense against the subject. This technique can only affect a single target at a time, and can be dispelled once it is detected (the subject may be able to realize it is subjected to a trick).
 
+<!-- page: 139 -->
+
 ## SAIMIN NO JUTSU (HYPNOTISM TECHNIQUE)
 
 Genjutsu (Doujutsu) [Mind-Affecting]
@@ -577,6 +691,8 @@ Genjutsu (Doujutsu) [Mind-Affecting]
 Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action; Components: C; Range: Close; Target: One creature; Duration: Instant *; Save: Will negates; CR: Yes; Cost: 4
 
 You instill an idea into the subject that you are not threatening to it. You make a Diplomacy check against the target to improve its attitude towards you, and gain a +15 bonus to Diplomacy checks against the subject to do so, and while its attitude is still improved. The improved attitude is shaky at best, and will be undone as soon as you take any action that will obviously affect the subject in a negative manner, provided it has an Intelligence of 3 or greater.
+
+<!-- page: 139 -->
 
 ## SAKURA NO YUME (DREAMS OF CHERRY BLOSSOMS)
 
@@ -588,6 +704,8 @@ You trap the minds of subjects in the area within a dream-like illusion, causing
 
 This technique can be dispelled, and immediately ends for any creature that is moved outside of the area of effect.
 
+<!-- page: 139 -->
+
 ## SAKURAGENZOU NO JUTSU (MIRAGE OF CHERRY BLOSSOMS TECHNIQUE)
 
 Genjutsu (Doujutsu; Requires Genjutsu 12 ranks) [Mind-Affecting]
@@ -598,6 +716,8 @@ The subject sees a swirl of cherry blossoms swarm around it, briefly obscuring s
 
 You may decide to have the subject become unable to make sense of any speech in the area, having them hear it as gibberish. This technique can be dispelled, though counts as a Rank 9 technique for the purpose of being identified and/or dispelled.
 
+<!-- page: 139 -->
+
 ## SHIKISOSOU NO JUTSU (DEMOTIVATION TECHNIQUE)
 
 Genjutsu (Compulsion) [Mind-Affecting]
@@ -605,6 +725,8 @@ Genjutsu (Compulsion) [Mind-Affecting]
 Rank: 3 (D); Learn DC: 15, 1 success; Perform: 3 (DC 14); Time: Attack action; Components: C, H; Save: Will negates; CR: Yes; Cost: 2 Range: Long; Target: One creature; Duration: 1m/level;
 
 You make the target feel a sudden drop in morale, making it suffer a penalty to its next attack roll, ability, skill or initiative check equal to half your level, rounded down.
+
+<!-- page: 139 -->
 
 ## SHIMENUCHI (ATTACK FROM ALL SIDES)
 
@@ -618,6 +740,8 @@ If you can use the Shiden technique (p226), you may increase the Chakra Cost by 
 
 This technique counts as a Rank 12 genjutsu technique for the purpose of identifying it.
 
+<!-- page: 140 -->
+
 ## SHINHEKI NO JUTSU (MIND REND TECHNIQUE)
 
 Genjutsu (Doujutsu)
@@ -625,6 +749,8 @@ Genjutsu (Doujutsu)
 Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action; Components: C, S; Range: 30 ft.; Target: One creature; Duration: Instant; Save: Fortitude and Will partial; CR: Yes; Cost: 3
 
 You attempt to shock the target's brain, dazing it for one round (Fortitude negates) and dealing 2d6 nonlethal damage to them (Will negates). A target cannot be dazed by this technique more than once per 24 hours.
+
+<!-- page: 140 -->
 
 ## SHINKUJUU NO JUTSU (MENTAL AFFLICTION TECHNIQUE)
 
@@ -641,6 +767,8 @@ You implant a powerful aversion in the subject's brain, the effects of which dep
 
 The subject tries its best to follow this behavior, but will not put itself in danger to do so. If forced to take an action involving the thing it is averse to, it takes a -2 penalty to attack rolls, ability checks and skill checks for that action. The aversion counts as a weak source of fear for the purpose of the Magen: Narakumi no Jutsu technique (p136). This technique can be dispelled.
 
+<!-- page: 140 -->
+
 ## SHINODOKU (POISON OF THE MIND)
 
 Genjutsu (Compulsion; Requires Genjutsu 10 ranks) [Mind-Affecting]
@@ -651,6 +779,8 @@ The subject believes it has been poisoned, and acts as though it has suffered 2d
 
 There is no secondary damage, and the penalties fade immediately when the technique ends. A creature cannot be affected by more than one instance of this technique at the same time.
 
+<!-- page: 140 -->
+
 ## SHINSHIN FUNKYUU NO JUTSU (MIND AND BODY DISORDER TECHNIQUE)
 
 Genjutsu
@@ -658,6 +788,8 @@ Genjutsu
 Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Full-round action; Components: C, H; Range: Medium; Target: One creature; Duration: 1m/level; Save: Will negates; CR: Yes; Cost: 4
 
 You place some restraints in the subject's mind, making it difficult for them to move normally. The subject suffers a -4 penalty to attack and weapon damage, skill checks and Defense. This technique can be dispelled.
+
+<!-- page: 140 -->
 
 ## SHITSUKENTOU NO JUTSU (DISORIENTATION TECHNIQUE)
 
@@ -667,6 +799,8 @@ Rank: 1 (D); Learn DC: 13, 1 success; Perform: 1 (DC 12); Time: Attack action; C
 
 The subject's mind drifts between thoughts, leaving the subject dazed.
 
+<!-- page: 140 -->
+
 ## SHITSUNEN NO JUTSU (MIND LAPSE TECHNIQUE)
 
 Genjutsu (Compulsion; Requires Genjutsu 6 ranks)
@@ -674,6 +808,8 @@ Genjutsu (Compulsion; Requires Genjutsu 6 ranks)
 Rank: 1 (C); Learn DC: 14, 2 successes; Perform: 2 (DC 14); Time: Attack action; Components: C, H; Range: Medium; Target: One creature; Duration: 1 Round; Save: Will negates; CR: Yes; Cost: 3
 
 The subject's thoughts loop around, forcing it to repeat the actions it took on its previous turn during its next turn. If the situation no longer allows the subject to do so (no room, its previous target is dead or gone, etc.), it will simply take no action instead. The subject can still defend itself normally.
+
+<!-- page: 141 -->
 
 ## SHOUGENZOU NO JUTSU (MINOR ILLUSION TECHNIQUE)
 
@@ -687,6 +823,8 @@ A creature interacting with an object created by the technique will immediately 
 
 This technique can be dispelled, which renders the affected creature immune to that instance of the technique.
 
+<!-- page: 141 -->
+
 ## TAIBAKUDOU NO JUTSU (BODY BINDING STARE TECHNIQUE)
 
 Genjutsu (Doujutsu) [Fear, Mind-Affecting]
@@ -694,6 +832,8 @@ Genjutsu (Doujutsu) [Fear, Mind-Affecting]
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: C, H; Range: 20 ft.; Effect: Gaze attack; Duration: 1 Round; Save: Will negates; CR: Yes; Cost: 3
 
 Any creature that is caught in your frightful gaze will cower for 1 round. You cannot use this technique if you are blinded.
+
+<!-- page: 141 -->
 
 ## TENKYOU NO JUTSU (INSANITY TECHNIQUE)
 
@@ -717,6 +857,8 @@ The subject will make attacks of opportunity as normal against any creature it h
 
 This technique can be dispelled.
 
+<!-- page: 141 -->
+
 ## TSUTAKAZURA GENZOU NO JUTSU (ILLUSORY VINES TECHNIQUE)
 
 Genjutsu
@@ -724,6 +866,8 @@ Genjutsu
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: One round; Components: H; Range: Close; Area: 20ft Emanation (D); Duration: 1r/level (D); Save: Will disbelieves *; CR: Yes; Cost: 3
 
 Up to one creature per level inside the area will see vines bursting forth from all around, causing them to act as though entangled. This effect lasts for as long as those creatures remain within the area. This technique can be dispelled.
+
+<!-- page: 141 -->
 
 ## ZOKUYUUIN NO JUTSU (CROWD ENTICEMENT TECHNIQUE)
 

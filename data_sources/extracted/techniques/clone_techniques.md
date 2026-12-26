@@ -1,3 +1,5 @@
+<!-- page: 308 -->
+
 ## ISHI BUNSHIN NO JUTSU (STONE REPLICATION TECHNIQUE)
 
 Ninjutsu (Doton) [Iwagakure Kinjutsu, Earth]
@@ -30,6 +32,8 @@ Mastery - The fifth step improves the clone's hardness to 6, and lets the clone 
 
 In addition, the clone gains a slam attack dealing lethal damage as though one size larger than it is (if you are a Medium humanoid, it deals 1d4 base damage).
 
+<!-- page: 308 -->
+
 ## KAGE BUNSHIN NO JUTSU (SHADOW REPLICATION TECHNIQUE)
 
 Ninjutsu [All Villages Kinjutsu]
@@ -54,6 +58,8 @@ Combat: Shadow clones cannot make more than two attacks per round, and can perfo
 Defeat and Dismissal: When a shadow clone is ended (its duration ends, is reduced to 0 hp, etc) it disappears in a puff of smoke, and you become immediately aware of anything it experienced.
 
 Empower - Spend 2 Chakra per clone to create additional clones. Each clone created deals damage to you, as noted in the technique description. You cannot control more than 1 shadow clone per character level at the same time.
+
+<!-- page: 309 -->
 
 ## KASUMI BUNSHIN NO JUTSU (MIST REPLICATION TECHNIQUE)
 
@@ -82,6 +88,8 @@ Material Focus - A 5 ft square filled with fog or mist per clone created.
 
 Mastery - The fifth step improves the clones' flight speed to equal your base land speed, with poor maneuverability.
 
+<!-- page: 309 -->
+
 ## KUU BUNSHIN NO HAETORI (VOID REPLICATION DEATH TRAP)
 
 Ninjutsu [Lost Kinjutsu]
@@ -109,6 +117,8 @@ If the clone takes damage, the creature trapped inside suffers double that damag
 As a free action while holding a creature, the clone can blow itself up, dealing 3d6 force damage in a 30ft. radius around it (Reflex halves, CR applies). The creature trapped inside the clone takes double damage, and cannot make a save to escape the blast.
 
 Defeat and Dismissal: When a void clone is ended (its duration ends, is reduced to 0 hp, etc) it disappears in a puff of smoke. Any creature still trapped inside is freed, reappearing on the square the clone was in with no further ill effects.
+
+<!-- page: 309 -->
 
 ## MIZU BUNSHIN NO JUTSU (WATER REPLICATION TECHNIQUE)
 
@@ -142,6 +152,8 @@ Mastery - The first step lets you create clones one size category smaller than y
 
 The fifth step lets you alter the appearance of the clones at will, including changing their equipment. You can only replicate simple equipment in this manner, (GM's discretion).
 
+<!-- page: 310 -->
+
 ## TAJUU KAGE BUNSHIN NO JUTSU (MULTIPLE SHADOW REPLICATION TECHNIQUE)
 
 Ninjutsu (Requires Kage Bunshin no Jutsu (t)) [Konoha Kinjutsu]
@@ -166,6 +178,8 @@ Combat: Mass shadow clones cannot make more than one attack per round.
 Empower - Spend 1 Chakra per clone to create additional clones. Each clone created deals damage to you, as noted in the technique description. You cannot control more than 3 mass shadow clones per character level at the same time.
 
 Mastery - The fifth step increases the maximum number of mass shadow clones you can control to 4 per character level.
+
+<!-- page: 310 -->
 
 ## YUKI BUNSHIN NO JUTSU (SNOW REPLICATION TECHNIQUE)
 

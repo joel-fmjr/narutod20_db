@@ -1,3 +1,5 @@
+<!-- page: 113 -->
+
 ## AKARI (TRUE LIGHT)
 
 Chakra Control (Spirit)
@@ -6,6 +8,8 @@ Rank: 3 (C); Learn DC: 15, 2 successes; Perform: 4 (DC 16); Time: Attack action;
 
 You cause a touched body part or object to shine like a torch, shedding bright light in a 30 ft. radius, and dim light for 20 ft. after that.
 
+<!-- page: 113 -->
+
 ## BOUENKYOU SHIKAKU NO JUTSU (TELESCOPIC VISION TECHNIQUE)
 
 Chakra Control (Spirit)
@@ -13,6 +17,8 @@ Chakra Control (Spirit)
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: attack action; Components: C; Range: Long *; Target: You; Duration: Concentration (up to 1r/level); Save: None; Cost: 2
 
 You focus Chakra into your eyes, improving sight by allowing you to ignore any distance penalties to Spot checks up to the technique's range. While focused on long range vision, you take a -2 penalty to Spot checks and attack rolls with thrown weapons against creatures and objects within 20 ft.
+
+<!-- page: 113 -->
 
 ## CHAKRA GOMUMARI (CHAKRA SUPER BALL)
 
@@ -25,6 +31,8 @@ You fire a concentrated ball of Chakra that seeks out the highest Chakra signatu
 If two or more Chakra signatures are even, determine which is hit first randomly.
 
 Empower - Spend 1 Chakra to increase the damage by 1d6 and the number of secondary targets by 1 (maximum 8d6 damage and 7 secondary targets).
+
+<!-- page: 113 -->
 
 ## CHAKRA KANSHOUKI (CHAKRA BUFFER)
 
@@ -42,6 +50,8 @@ Technique: The Chakra can be used to perform a Chakra Control, Genjutsu or Ninju
 
 If the buffer is empty at the end of your turn or when its duration ends, the technique ends and any remaining Chakra dissipates.
 
+<!-- page: 113 -->
+
 ## CHAKRA NO HIKARI (CHAKRA LIGHT)
 
 Chakra Control (Spirit)
@@ -51,6 +61,8 @@ Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Attack action; C
 A simple exercise in Chakra control, you create a glowing orb, shedding bright light in a 30 ft. radius, and dim light for 20 ft. after that. As a move action, you can move the light anywhere within the technique's range.
 
 Alternatively, you can make your hand emit the same amount of light for 1 minute per level.
+
+<!-- page: 113 -->
 
 ## CHAKRA NO KOGASU (CHAKRA BURN)
 
@@ -66,6 +78,8 @@ Mastery - Each step allows you to use this technique an additional time per day 
 
 Each additional step increases the maximum CR by 5.
 
+<!-- page: 114 -->
+
 ## CHAKRA UTSUSHI NO JUTSU (CHAKRA REVEALING TECHNIQUE)
 
 Chakra Control
@@ -73,6 +87,8 @@ Chakra Control
 Rank: 3 (B); Learn DC: 17, 3 successes; Perform: 5 (DC 18); Time: Attack action; Components: C; Range: Melee Touch; Target: An object or creature animated with Chakra Threads; Duration: 1 round; Save: Will partial; CR: Yes; Cost: 2
 
 The Chakra Threads animating the target light up and become more clearly visible, granting anyone trying to see than a +8 bonus to the Spot check to do so. The creature who created the Threads can make a save to reduce the bonus to +2.
+
+<!-- page: 114 -->
 
 ## CHIBIZUKU NO JUTSU (COMPRESSION TECHNIQUE)
 
@@ -95,6 +111,8 @@ Your equipment does not shrink with you.
 
 Mastery - Each step grants a +1 bonus to Concentration checks made to avoid losing control of the technique. The third step allows you to increase the Cost to 3 to change the duration to 1m/level (D). The fifth step allows you to increase the Cost to 6 to change the duration to 10m/level (D).
 
+<!-- page: 114 -->
+
 ## CHOUYAKU NO JUTSU (JUMP TECHNIQUE)
 
 Chakra Control (Body)
@@ -103,6 +121,8 @@ Rank: 1 (D); Learn DC: 13, 1 successes; Perform: 1 (DC 12); Time: Swift action; 
 
 A basic technique taught to most academy students, granting you a +4 enhancement bonus to Jump checks and a 5 ft. movement speed increase, which does not stack with other non-permanent movement speed increases. If you benefit from a running start, the Jump bonus increases to +5.
 
+<!-- page: 114 -->
+
 ## DAI GAMIYARI (GREAT PAPER LANCE)
 
 Chakra Control
@@ -110,6 +130,8 @@ Chakra Control
 Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action; Components: C, S; Cost: 5
 
 As Gamiyari, but you can harden up to 5 sheets of paper per level, and can harden 1 piece of Chakra-bearing paper per 3 levels (up to 5).
+
+<!-- page: 114 -->
 
 ## DAICHOUYAKU NO JUTSU (GREATER LEAP TECHNIQUE)
 
@@ -121,6 +143,8 @@ Gathering Chakra in your feet, you gain a +20 bonus to Jump checks.
 
 Mastery - The third step allows you to perform this technique as a Swift action instead.
 
+<!-- page: 114 -->
+
 ## DENSETSU NO REIKI (AURA OF LEGEND)
 
 Chakra Control (Spirit)
@@ -129,6 +153,8 @@ Rank: 4 (D); Learn DC: 16, 1 success; Perform: 4 (DC 15); Time: One round; Compo
 
 Your effective Chakra Signature appears to be one category higher than it really is for creatures Sensing Chakra (up to Overwhelming). You cannot Suppress Chakra while this technique is in effect.
 
+<!-- page: 114 -->
+
 ## DOKU HAKKEN NO JUTSU (POISON DETECTION TECHNIQUE)
 
 Chakra (Spirit)
@@ -136,6 +162,8 @@ Chakra (Spirit)
 Rank: 1 (C); Learn DC: 14, 2 successes;  Perform: 2 (DC13); Time: Attack action; Components: C; Range: Close; Duration: 1r/level (D); Cost: 1
 
 You focus your senses and become able to immediately tell if a creature in range is poisoned or not by reading their body's functions. A successful Wisdom check (DC 20) can determine which kind of poison is affecting such a target.
+
+<!-- page: 114 -->
 
 ## GAMIYARI (PAPER LANCE)
 
@@ -147,6 +175,8 @@ You turn 3 Diminutive or Tiny paper objects per level into solid and sharp impro
 
 This technique cannot solidify more than one Chakra-bearing object (like an exploding tag or advanced seal) among the objects it affects. If such an object is thrown and hits a creature, they are denied a Reflex save against the object, unless it is removed before it activates.
 
+<!-- page: 115 -->
+
 ## GEKITAI NO JUTSU (REPULSION TECHNIQUE)
 
 Chakra Control (Body)
@@ -157,6 +187,8 @@ You create a current of spinning Chakra in your hand which knocks a touched crea
 
 Empower - Spend 1 Chakra to increase the knockback distance by 5 ft. (maximum 50 ft., or 25 ft. for a held object) and increase the Strength check DC to keep hold of an object by 1. Every 3 Chakra spent on this technique (total) increases its Perform Requirements by 1.
 
+<!-- page: 115 -->
+
 ## GENJUTSU JOUKAI (GREATER ILLUSION DISPEL)
 
 Chakra Control (Spirit; Requires Genjutsu Kai (3))
@@ -166,6 +198,8 @@ Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Cost: 4
 This technique functions as Genjutsu Kai. The bonus to the dispel check is up to +15.
 
 Mastery - Each step increases the maximum bonus to the dispel check by +2. The fifth step allows you to pay double the cost to make two dispel checks, either against the same effect or two separate ones. Obtaining mastery requires you to be ECL 8 for the first step, +2 for each additional step.
+
+<!-- page: 115 -->
 
 ## GENJUTSU KAI (ILLUSION DISPEL)
 
@@ -183,6 +217,8 @@ You can use this technique dispel techniques that you've performed yourself with
 
 Mastery - The fifth step allows you to pay double the cost to make two dispel checks, either against the same effect or two separate ones.
 
+<!-- page: 115 -->
+
 ## GISHI NO JUTSU (FEIGN DEATH)
 
 Chakra Control (Body)
@@ -190,6 +226,8 @@ Chakra Control (Body)
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: One round; Components: C; Range: Personal; Duration: 1r/level (D); Cost: 2
 
 You bring yourself into a kind of artificial hibernation. Your pulse slows to an imperceptibly low pace, your body temperature starts to go down and you are paralyzed while the technique lasts. In effect, you appear to be dead, though a Treat Injury check (DC 35) can reveal that you are merely pretending. You can dismiss the technique as a move action.
+
+<!-- page: 115 -->
 
 ## HAKKEN NO JUTSU (DETECTION TECHNIQUE)
 
@@ -199,6 +237,8 @@ Rank: 2 (C); Learn DC: 15, 2 successes; Perform: 3 (DC 15); Time: Attack action;
 
 You focus Chakra into your nostrils, gaining the Scent Extraordinary quality, when you come within 5 ft. of the source of a scent, you must make a Wisdom check (DC 15) to pinpoint it.
 
+<!-- page: 116 -->
+
 ## HANTEN CHOUYAKU (LEAP TO THE SKY)
 
 Chakra Control (Body; Requires Daichouyaku no Jutsu (t))
@@ -206,6 +246,8 @@ Chakra Control (Body; Requires Daichouyaku no Jutsu (t))
 Rank: 5 (B); Learn DC: 19, 3 successes; Perform: 7 (DC 20); Time: Attack action; Components: C; Range: Personal; Duration: 1 Round; Cost: 5
 
 You concentrate Chakra in your legs to propel yourself upward, gaining a +40 bonus to Jump checks and becoming unrestricted in jump height.
+
+<!-- page: 116 -->
 
 ## INUHANA NO JUTSU (DOG'S NOSE TECHNIQUE)
 
@@ -217,6 +259,8 @@ You focus Chakra into your nose to amplify your sense of smell, gaining the abil
 
 You gain an ability similar to Scent, but it's range is reduced to 10 ft. (20 ft. upwind, 0 ft. downwind). A particularly odorous source can be detected downwind at 10 ft. (strong scent) or 15 ft. (overpowering scent). When you come within 5 ft. of the source, you must make a Wisdom check (DC 20) in order to pinpoint its location. You are also not capable of tracking by smell.
 
+<!-- page: 116 -->
+
 ## KAKUSU NIOI (CONCEAL ODOR)
 
 Chakra Control (Body)
@@ -226,6 +270,8 @@ Rank: 4 (B); Learn DC: 18, 3 successes; Perform: 6 (DC 19); Time: Attack action;
 You conceal your scent, and make a Hide check using your Intelligence bonus rather than your Dexterity bonus, which can be retried once every 5 minutes as a full-round action (you must use the new result).
 
 Any creature attempting to detect or locate you using Scent must make a Survival check, opposed by the last Hide check made for this technique (they take a -8 penalty if they cannot track by scent) in order to do so successfully. If a creature has at least 10 HD less than you, it cannot detect your scent at all.
+
+<!-- page: 116 -->
 
 ## KAMEHAMEHA (TURTLE WAVE BLAST)
 
@@ -239,6 +285,8 @@ Make a ray attack against the target. If it hits, the ray explodes in a burst of
 
 Empower - Spend 2 Chakra to increase the damage by 1d6, up to 1d6 per level or 13d6. Doing so increases the perform time to one round, and increases the Burst radius by 5ft for every 2 additional damage dice.
 
+<!-- page: 116 -->
+
 ## KAWA NO YOROI (SKIN ARMOR)
 
 Chakra Control (Body)
@@ -247,6 +295,8 @@ Rank: 2 (D); Learn DC: 14, 1 success; Perform: 2 (DC 13); Time: Attack action; C
 
 You force Chakra through the pores of your skin, hardening it for protection and gaining a +1 natural armor bonus to Defense.
 
+<!-- page: 116 -->
+
 ## KAYOU YUUGYOU NO WAZA (METHOD OF RAPID SWIMMING)
 
 Chakra Control (Body)
@@ -254,6 +304,8 @@ Chakra Control (Body)
 Rank: 5 (D); Learn DC: 17, 1 success; Perform: 5 (DC 16); Time: Attack action; Components: C; Range: Personal; Duration: 1m/level (D); Cost: 4
 
 While swimming, you do not need to make a skill check in calm waters, and move up to half your speed as a move action, or your full speed as a full-round action. If the waters are not calm, the Swim check DC is reduced by 5.
+
+<!-- page: 116 -->
 
 ## KINOBORI (TREE CLIMBING TECHNIQUE)
 
@@ -271,6 +323,8 @@ When you land on a wall or similar surface, you can use this technique as a free
 
 On the round this technique would end, you can spend a free action and pay the technique's Cost to extend its duration, as if you had just used it again.
 
+<!-- page: 117 -->
+
 ## MUGEN IBUKI NO JUTSU (AIR SUPPLY TECHNIQUE)
 
 Chakra Control (Body)
@@ -283,6 +337,8 @@ You are immune to strangulation, drowning and suffocation, and can run at your m
 
 In the last round of the technique's duration, you can perform the technique again as a move-equivalent action to renew its duration.
 
+<!-- page: 117 -->
+
 ## RANSHINSOU (CHAOTIC MENTAL COLLISION)
 
 Chakra Control (Body)
@@ -291,6 +347,8 @@ Rank: 6 (B); Learn DC: 20, 3 successes; Perform: 8 (DC 21); Time: Attack action;
 
 If hit, the subject becomes paralyzed for the duration of this technique. Each round, the subject can make an Intelligence check (DC 15) to take either a move or attack action normally, or take its full turn as normal if it beat the DC by 5 or more. Two consecutive successful checks will end the effect. Creatures without a discernible anatomy (such as oozes) and those immune to sneak attacks or critical hits are immune to this effect.
 
+<!-- page: 117 -->
+
 ## REIKIHA (AURA WAVE)
 
 Chakra Control (Spirit; Requires Seishou Bakuha (3)) [Fire, Force]
@@ -298,6 +356,8 @@ Chakra Control (Spirit; Requires Seishou Bakuha (3)) [Fire, Force]
 Rank: 5 (C); Learn DC: 18, 2 successes; Perform: 6 (DC 18); Time: Attack action; Components: C, Mob; Range: Medium; Area: 5ft Burst; Duration: Instant; Save: Fortitude halves; CR: Yes; Cost: 4
 
 You send out a burst of Chakra that deals 3d6 force and 1d6 fire damage. The explosion damages unattended objects, though will not set fire to them, and it will blow out small fires (such as candles) within 15 ft. of the center of the blast.
+
+<!-- page: 117 -->
 
 ## REIRETSU (SPIRITUAL FURY)
 
@@ -308,6 +368,8 @@ Rank: 6 (C); Learn DC: 19, 2 successes; Perform: 7 (DC 19); Time: Attack action;
 You push out a mass of wild Chakra, knocking back all creatures 1d4+1 x 5ft away from you and having them fall prone. This technique registers as a Strong Chakra activity for those sensing Chakra.
 
 Empower - Spend 4 Chakra once to deal 2d6 force damage to all creatures in the area (no save).
+
+<!-- page: 117 -->
 
 ## RYOKUJUN NO JUTSU (ENERGY SHIELD TECHNIQUE)
 
@@ -323,6 +385,8 @@ Mastery - Each step allows you to use this technique an additional time per day 
 
 Each additional step increases the maximum CR by 5.
 
+<!-- page: 117 -->
+
 ## SAIHOU NO JUTSU (SEWING TECHNIQUE)
 
 Chakra Control
@@ -331,6 +395,8 @@ Rank: 1 (E); Learn DC: 12, 1 success; Perform: 1 (DC 11); Time: One round; Compo
 
 You repair torn or damaged fabric, recovering it for 1 HP each round while touching it. This technique cannot mend complex fabrics, nor can it restore clothing or fabric that was completely destroyed.
 
+<!-- page: 117 -->
+
 ## SEIREIHA (SOUL EDGE)
 
 Chakra Control (Spirit; Requires Wis 13 and Chakra Control 6 ranks)
@@ -338,6 +404,8 @@ Chakra Control (Spirit; Requires Wis 13 and Chakra Control 6 ranks)
 Rank: 3 (C); Learn DC: 16, 2 successes; Perform: 4 (DC 16); Time: Attack action; Components: C; Effect: One soul edge; Duration: 1m/level (D); Cost: 4
 
 You create a weightless blade of Chakra which appears in your hand, and instantly dissipates if it leaves your grasp. The blade has the same statistics as a short sword made for a creature of your size. It is a Chakraenhanced weapon, has 4 HP and 6 hardness. and can only be damaged by Chakra-enhanced attacks.
+
+<!-- page: 118 -->
 
 ## SEISHOU BAKUHA (ENERGY EXPLOSION)
 
@@ -353,6 +421,8 @@ Empower - Spend 1 additional Chakra to increase the damage bonus by +1, up to +1
 
 Mastery - The fifth step grants an additional +1 damage to the attack, and increases the amount to which you can empower it by +1 as well.
 
+<!-- page: 118 -->
+
 ## SHINOBI HIKEN: CHAKRA TOUSHI (SHINOBI SECRET: CHAKRA SIGHT)
 
 Chakra Control (Body; Requires Doujutsu bloodline)
@@ -361,6 +431,8 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5 (DC 17); Time: Attack action;
 
 You focus Chakra into your body, partially activating your bloodline. Your eyes change in appearance as if the bloodline were active, and if your bloodline can gain the ability to See Chakra, you are capable of doing so while the technique lasts. This does not grant any other benefits, nor does it activate the bloodline or allow you to activate it for free.
 
+<!-- page: 118 -->
+
 ## SORAPO NO JUTSU (AIR WALKING TECHNIQUE)
 
 Chakra Control (Body; Requires Hanten Chouyaku (t))
@@ -368,6 +440,8 @@ Chakra Control (Body; Requires Hanten Chouyaku (t))
 Rank: 7 (A); Learn DC: 22, 4 successes; Perform: 10 (DC 24); Time: Attack action; Components: C; Range: Personal; Duration: 1 Round; Cost: 7
 
 You can effortlessly leap into the sky, and gain a +60 bonus to Jump checks. In addition, the maximum height cap on jumps is removed while this technique is active.
+
+<!-- page: 118 -->
 
 ## SUMI NAMARU NO JUTSU  (INK CONCEALMENT TECHNIQUE)
 
@@ -378,6 +452,8 @@ Rank: 4 (C); Learn DC: 17, 2 successes; Perform: 5
 (DC 17); Time: 1 Minute; Components: C; Range: Melee Touch; Target: One page or scroll; Duration: Permanent *; Cost: 3
 
 Often used by couriers carrying vital documents, this technique turns the target page or scroll into a basic, blank version of itself, removing all writing, imagery, watermarks and other identifying features. A creature with the same Chakra Signature as the one who used this technique can concentrate for a fullround action while holding the object to restore it to its previous state. Any information put onto the scroll after it was erased will be removed to make way for the original contents.
+
+<!-- page: 118 -->
 
 ## TADAYOU (WATER STRIDER)
 
@@ -395,6 +471,8 @@ When you would fall into or land on water, you can use this technique as an inst
 
 On the round this technique ends, you may spend a free action and pay the Cost to renew its duration.
 
+<!-- page: 118 -->
+
 ## UNKI TATE NO JUTSU (WARMTH SHIELD TECHNIQUE)
 
 Chakra Control (Requires Ryokujun no Jutsu (t))
@@ -405,6 +483,8 @@ You surround yourself with a thin layer of insulating Chakra to shield you from 
 
 Mastery - Each step decreases the minimum temperature at which this technique works by 2°F (-1°C), down to 0°F (-17°C).
 
+<!-- page: 119 -->
+
 ## YUKIGUTSU (SNOW WALKING)
 
 Chakra Control (Body)
@@ -414,6 +494,8 @@ Rank: 3 (E); Learn DC: 14, 1 success; Perform: 3 (DC 13); Time: Move action; Com
 A basic traversal and Chakra Control technique in the category of Kinobori or Tadayou, this basic skill lets you walk on snow or ice without hindrance.
 
 When walking on snow or ice, you suffer no movement penalties and need not make Tumble checks to move across a slippery surface of ice. You still leave tracks in the snow. When used in conjunction with Kinobori, you can even walk up ice-covered surfaces. Should the Koori Tanjou no Jutsu technique be used, you do not need to make a Balance check to remain standing on the surface it creates.
+
+<!-- page: 119 -->
 
 ## ZENSHIN FUZUI NO JUTSU (COMPLETE PARALYSIS TECHNIQUE)
 

@@ -38,9 +38,7 @@ class Command(BaseCommand):
 
     def resolve_source_book(self, json_file):
         filename = Path(json_file).name
-        slug = SOURCE_BOOK_BY_FILENAME.get(
-            filename, 'naruto-d20-redux-v1-3'
-        )
+        slug = SOURCE_BOOK_BY_FILENAME.get(filename, 'naruto-d20-redux-v1-3')
 
         try:
             return SourceBook.objects.get(slug=slug)
@@ -80,7 +78,16 @@ class Command(BaseCommand):
                             descriptors_key, []
                         )
 
-                    # Create or update technique
+                    page = self.get_int_or_none(tech_data.get('page'))
+                    if not page or page < 1:
+                        self.stderr.write(
+                            self.style.WARNING(
+                                f"Missing or invalid page for {tech_data['name']} "
+                                f'in {json_file}. Keeping any existing page.'
+                            )
+                        )
+                        page = None
+
                     technique, created = Technique.objects.update_or_create(
                         name=tech_data['name'],
                         source_book=source_book,
@@ -97,9 +104,7 @@ class Command(BaseCommand):
                                 tech_data.get('rank'), 0
                             ),
                             'complexity': tech_data.get('complexity', ''),
-                            'page': self.get_int_or_none(
-                                tech_data.get('page')
-                            ),
+                            **({'page': page} if page is not None else {}),
                             'learn_dc': self.get_int_or_none(
                                 tech_data.get('learn_dc'), 0
                             ),
@@ -115,8 +120,16 @@ class Command(BaseCommand):
                             'time': tech_data.get('time', ''),
                             'components': (
                                 tech_data['components']
-                                if isinstance(tech_data.get('components'), list)
-                                else [c.strip() for c in (tech_data.get('components') or '').split(',') if c.strip()]
+                                if isinstance(
+                                    tech_data.get('components'), list
+                                )
+                                else [
+                                    c.strip()
+                                    for c in (
+                                        tech_data.get('components') or ''
+                                    ).split(',')
+                                    if c.strip()
+                                ]
                             ),
                             'range_value': tech_data.get('range', ''),
                             'target': tech_data.get('target', ''),

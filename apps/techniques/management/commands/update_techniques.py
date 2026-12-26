@@ -28,6 +28,7 @@ PARSER_MAP = {
 }
 
 INPUT_FILE_MAP = {
+    'people_org_hijutsu_kinjutsu': 'data_sources/extracted/techniques/clan_org_hijutsu_kinjutsu.md',
     'community_compendium': os.path.join(
         'data_sources/extracted/techniques/community_compendium',
         'chapter-08-techniques.md',
@@ -35,6 +36,7 @@ INPUT_FILE_MAP = {
 }
 
 OUTPUT_FILE_MAP = {
+    'people_org_hijutsu_kinjutsu': 'data_sources/json/techniques/clan_org_hijutsu_kinjutsu.json',
     'community_compendium': os.path.join(
         'data_sources/json/techniques', 'community_compendium.json'
     ),
@@ -92,46 +94,27 @@ class Command(BaseCommand):
             self.print_help('manage.py', 'update_techniques')
             return
 
-        # Process all types
-        if technique_type == 'all':
+        types = (
+            list(PARSER_MAP) if technique_type == 'all' else [technique_type]
+        )
+        # Validate every source before replacing any JSON or starting a load.
+        outputs = [
+            self._process_type(key, show_stats, skip_references)
+            for key in types
+        ]
+        for output_file, techniques in outputs:
+            os.makedirs(os.path.dirname(output_file), exist_ok=True)
+            with open(output_file, 'w', encoding='utf-8') as f:
+                json.dump(techniques, f, indent=2, ensure_ascii=False)
             self.stdout.write(
-                self.style.SUCCESS('Processing all technique types...')
+                self.style.SUCCESS(
+                    f'Saved {len(techniques)} techniques to {output_file}.'
+                )
             )
-            for tech_type in PARSER_MAP.keys():
-                try:
-                    self._process_type(tech_type, show_stats, skip_references)
-                except Exception as e:
-                    self.stdout.write(
-                        self.style.ERROR(f'Error processing {tech_type}: {e}')
-                    )
 
-            # Load all if requested
-            if auto_load:
-                self.stdout.write(
-                    self.style.SUCCESS(
-                        '\nLoading all techniques into database...'
-                    )
-                )
-                call_command('load_techniques', '--all')
-        else:
-            # Process single type
-            self._process_type(technique_type, show_stats, skip_references)
-
-            # Load if requested
-            if auto_load:
-                output_file = OUTPUT_FILE_MAP.get(
-                    technique_type,
-                    os.path.join(
-                        'data_sources/json/techniques',
-                        f'{technique_type}.json',
-                    ),
-                )
-                self.stdout.write(
-                    self.style.SUCCESS(
-                        f'\nLoading {technique_type} into database...'
-                    )
-                )
-                call_command('load_techniques', output_file)
+        if auto_load:
+            target = '--all' if technique_type == 'all' else outputs[0][0]
+            call_command('load_techniques', target)
 
     def _resolve_references(self, json_techniques: list) -> tuple[list, int]:
         """
@@ -193,6 +176,7 @@ class Command(BaseCommand):
                 continue
 
             # Copy stats from referenced technique (preserve name, description, subtype, descriptors)
+            original_page = technique.get('page')
             original_name = technique['name']
             original_japanese_name = technique.get('japanese_name', '')
             original_english_name = technique.get('english_name', '')
@@ -204,6 +188,7 @@ class Command(BaseCommand):
             technique.update(ref_technique)
 
             # Restore original identifying fields
+            technique['page'] = original_page
             technique['name'] = original_name
             technique['japanese_name'] = original_japanese_name
             technique['english_name'] = original_english_name
@@ -293,21 +278,12 @@ class Command(BaseCommand):
                     )
                 )
 
-        # Ensure output directory exists
-        os.makedirs(os.path.dirname(output_file), exist_ok=True)
+        for technique in json_techniques:
+            if not technique.get('page'):
+                raise CommandError(
+                    f"Missing page marker for {technique['name']} in {input_file}."
+                )
 
-        # Save to file
-        self.stdout.write(f'Saving to {output_file}...')
-        with open(output_file, 'w', encoding='utf-8') as f:
-            json.dump(json_techniques, f, indent=2, ensure_ascii=False)
-
-        self.stdout.write(
-            self.style.SUCCESS(
-                f'\nSuccessfully processed {len(json_techniques)} '
-                f'{technique_type} techniques'
-            )
-        )
-
-        # Show statistics if requested
         if show_stats:
             parser.print_statistics(json_techniques)
+        return output_file, json_techniques
