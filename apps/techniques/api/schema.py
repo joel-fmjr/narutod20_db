@@ -4,17 +4,16 @@ OpenAPI schema configuration for Technique API endpoints.
 Separates API documentation from view logic for cleaner code.
 """
 
+from drf_spectacular import utils
 from drf_spectacular.types import OpenApiTypes
-from drf_spectacular.utils import (
-    OpenApiParameter,
-    OpenApiResponse,
-    extend_schema,
-    extend_schema_view,
-)
+from drf_spectacular.utils import OpenApiParameter, OpenApiResponse
+
+from apps.techniques.api import filters
+from apps.techniques.constants import COMPLEXITY_ORDER
 
 # ViewSet-level schema configuration
-technique_viewset_schema = extend_schema_view(
-    list=extend_schema(
+technique_viewset_schema = utils.extend_schema_view(
+    list=utils.extend_schema(
         summary='List techniques',
         description=(
             'List all Naruto D20 techniques with filtering, ordering, '
@@ -22,7 +21,7 @@ technique_viewset_schema = extend_schema_view(
         ),
         parameters=[
             OpenApiParameter(
-                name='name',
+                name='search',
                 type=OpenApiTypes.STR,
                 description=(
                     'Filter by technique name '
@@ -71,24 +70,49 @@ technique_viewset_schema = extend_schema_view(
                 name='complexity',
                 type=OpenApiTypes.STR,
                 description='Filter by complexity level (game order: E < D < C < B < A < S < SS < Epic)',
-                enum=['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'Epic'],
+                enum=list(COMPLEXITY_ORDER),
             ),
             OpenApiParameter(
                 name='cost',
-                type=OpenApiTypes.INT,
-                description='Filter by chakra cost',
+                type=OpenApiTypes.DOUBLE,
+                description='Exact numeric chakra cost. Non-numeric costs do not match numeric filters.',
+            ),
+            OpenApiParameter(
+                name='cost_min',
+                type=OpenApiTypes.DOUBLE,
+                description='Minimum numeric chakra cost (inclusive).',
+            ),
+            OpenApiParameter(
+                name='cost_max',
+                type=OpenApiTypes.DOUBLE,
+                description='Maximum numeric chakra cost (inclusive).',
             ),
             OpenApiParameter(
                 name='ordering',
                 type=OpenApiTypes.STR,
                 description=(
-                    'Order results by field (e.g., name, type, rank). '
-                    'Prefix with - for descending order.'
+                    f'Comma-separated fields in priority order ({", ".join(filters.ORDERING_FIELDS)}). '
+                    'Prefix a field with - for descending order, e.g. complexity,-cost,name. '
+                    'Unknown fields are ignored and the first occurrence wins. '
+                    'Non-numeric costs and unknown complexities sort last in either direction. '
+                    'Ties and the default order use name, source book name and ID.'
                 ),
+            ),
+            OpenApiParameter(
+                name='order_by',
+                type=OpenApiTypes.STR,
+                enum=list(filters.LEGACY_ORDERING_FIELDS),
+                description='Legacy single field. Overrides ordering. Invalid fields use the default order.',
+            ),
+            OpenApiParameter(
+                name='direction',
+                type=OpenApiTypes.STR,
+                enum=['asc', 'desc'],
+                description='Legacy direction for order_by. Defaults to ascending.',
             ),
         ],
     ),
-    retrieve=extend_schema(
+    retrieve=utils.extend_schema(
         summary='Retrieve technique',
         description='Get detailed information about a specific technique by ID.',
     ),
@@ -96,7 +120,7 @@ technique_viewset_schema = extend_schema_view(
 
 
 # Custom action schema configuration
-filter_options_schema = extend_schema(
+filter_options_schema = utils.extend_schema(
     summary='Get filter options',
     description=(
         'Returns all available filter options for building '
@@ -125,7 +149,7 @@ filter_options_schema = extend_schema(
                         'description': 'Complexities in game order: E < D < C < B < A < S < SS < Epic',
                         'items': {
                             'type': 'string',
-                            'enum': ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'Epic'],
+                            'enum': list(COMPLEXITY_ORDER),
                         },
                     },
                     'all_components': {

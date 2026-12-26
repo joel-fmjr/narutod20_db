@@ -339,8 +339,28 @@ Supported URL parameters:
 - `?complexity=<level>` - Exact complexity (E/D/C/B/A/S/SS/Epic)
 - `?complexity_min=<level>` / `?complexity_max=<level>` - Complexity range
 - `?cost=<n>` / `?cost_min=<n>` / `?cost_max=<n>` - Numeric cost filters
-- `?ordering=<field>` or `?ordering=-<field>` - Sort (prefix `-` for descending)
+- `?ordering=complexity,-cost,name` - Sort by game progression, then descending numeric cost, then name
+- `?order_by=rank&direction=desc` - Legacy single-field ordering
 - `?page=<n>&page_size=<n>` - Pagination (default 25, max 100)
+
+### Technique ordering and pagination
+
+Use comma-separated fields in priority order. Supported fields are `id`,
+`name`, `type`, `subtype`, `rank`, `complexity`, `cost` and `learn_dc`.
+Prefix a field with `-` to reverse it. Unknown fields are ignored and the
+first occurrence of a repeated field wins. A nonempty legacy `order_by`
+takes priority and accepts one of the same fields except `id`. Only
+`direction=desc` reverses that field.
+
+The default order is name, source book name and ID. The API appends any
+missing tie-breakers after the requested fields, preserving their explicit
+directions. This keeps page boundaries stable while the catalog is unchanged.
+
+Complexity follows `E < D < C < B < A < S < SS < Epic`. Unknown or blank
+levels and non-numeric costs sort last for their respective field in either
+direction. Numeric cost filters accept finite decimal values, including
+zero. They exclude variable and blank costs. Invalid or non-finite filter
+values return no matches.
 
 ## Docker
 
