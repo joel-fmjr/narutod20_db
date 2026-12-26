@@ -12,6 +12,7 @@ LEGACY_ORDERING_FIELDS = (
     'complexity',
     'cost',
     'learn_dc',
+    'source_book__name',
 )
 ORDERING_FIELDS = ('id', *LEGACY_ORDERING_FIELDS)
 

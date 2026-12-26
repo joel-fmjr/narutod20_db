@@ -1,4 +1,5 @@
 from math import isfinite
+from operator import ge, le
 
 from django.db import models
 from django.db.models import Case, F, FloatField, IntegerField, When
@@ -58,9 +59,15 @@ class TechniqueQuerySet(models.QuerySet):
         level = normalize_complexity(value)
         if level is None:
             return self.none()
-        return self.alias(complexity_position=complexity_order()).filter(
-            **{f'complexity_position__{lookup}': COMPLEXITY_ORDER[level]}
-        )
+        # Compare the eight levels in Python so SQL can use the column index.
+        matches = {'gte': ge, 'lte': le}[lookup]
+        limit = COMPLEXITY_ORDER[level]
+        levels = [
+            label
+            for label, position in COMPLEXITY_ORDER.items()
+            if matches(position, limit)
+        ]
+        return self.filter(complexity__in=levels)
 
     def ordered_for_catalog(self, *fields):
         """Apply validated fields in order, then break ties for pagination."""

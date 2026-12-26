@@ -50,8 +50,8 @@ class TechniqueOrderingTest(TestCase):
             ({'ordering': 'name,-cost'}, [self.alpha.pk, alternate.pk]),
             ({'ordering': 'name'}, [alternate.pk, self.alpha.pk]),
             (
-                {'ordering': '-source_book__name'},
-                [alternate.pk, self.alpha.pk],
+                {'ordering': 'name,-source_book__name'},
+                [self.alpha.pk, alternate.pk],
             ),
             (
                 {'order_by': 'id', 'direction': 'desc', 'ordering': '-name'},
@@ -63,6 +63,31 @@ class TechniqueOrderingTest(TestCase):
                 self.assertEqual(
                     [row['id'] for row in self.rows(**params)[:2]], expected
                 )
+
+    def test_book_ordering_groups_by_display_name_in_both_formats(self):
+        # Slug and insertion order disagree with the book's display name.
+        book = make_source_book(name='A Compendium', slug='zzz')
+        make_technique(name='Echo', source_book=book)
+        make_technique(name='Charlie', source_book=book)
+        first = ['Charlie', 'Echo']
+        second = ['Alpha', 'Beta', 'Delta', 'Zulu']
+        for prefix, direction, expected in [
+            ('', 'asc', first + second),
+            ('-', 'desc', second + first),
+        ]:
+            with self.subTest(direction=direction):
+                self.assertEqual(
+                    self.names(ordering=prefix + 'source_book__name'), expected
+                )
+                self.assertEqual(
+                    self.names(
+                        order_by='source_book__name', direction=direction
+                    ),
+                    expected,
+                )
+        self.assertEqual(
+            self.names(ordering='-source_book__slug'), self.names()
+        )
 
     def test_legacy_priority_and_direction(self):
         for field in (
@@ -219,9 +244,18 @@ class TechniqueOrderingSchemaTest(SimpleTestCase):
                 'complexity',
                 'cost',
                 'learn_dc',
+                'source_book__name',
             },
         )
         self.assertEqual(
             set(params['direction']['schema']['enum']), {'asc', 'desc'}
         )
         self.assertEqual(params['ordering']['schema']['type'], 'string')
+
+    def test_filter_options_allow_unrecognized_complexity_labels(self):
+        schema = SchemaGenerator().get_schema(public=True)
+        operation = schema['paths']['/api/techniques/filter_options/']['get']
+        response = operation['responses']['200']['content']['application/json']
+        items = response['schema']['properties']['all_complexities']['items']
+        self.assertEqual(items['type'], 'string')
+        self.assertNotIn('enum', items)

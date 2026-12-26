@@ -146,11 +146,11 @@ filter_options_schema = utils.extend_schema(
                     },
                     'all_complexities': {
                         'type': 'array',
-                        'description': 'Complexities in game order: E < D < C < B < A < S < SS < Epic',
-                        'items': {
-                            'type': 'string',
-                            'enum': list(COMPLEXITY_ORDER),
-                        },
+                        'description': (
+                            'Nonblank levels in game order (E through Epic), '
+                            'followed by unrecognized labels in alphabetical order.'
+                        ),
+                        'items': {'type': 'string'},
                     },
                     'all_components': {
                         'type': 'array',

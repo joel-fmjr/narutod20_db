@@ -15,7 +15,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
 
     Supports:
     - Filtering: name search, type, subtype, rank, complexity, cost
-    - Ordering: id, name, type, subtype, rank, complexity, cost, learn_dc
+    - Ordering: id, name, type, subtype, rank, complexity, cost, learn_dc, source_book__name
     - Pagination: 25 items per page by default (max 100 via ?page_size=)
 
     Endpoints:
@@ -47,7 +47,7 @@ class TechniqueViewSet(viewsets.ReadOnlyModelViewSet):
         - all_types: List of unique technique types
         - all_subtypes: List of unique subtypes
         - all_ranks: List of unique ranks
-        - all_complexities: List of unique complexities in game order (E → Epic)
+        - all_complexities: Nonblank levels in game order, then unknown labels
 
         Example: GET /api/techniques/filter_options/
         """
