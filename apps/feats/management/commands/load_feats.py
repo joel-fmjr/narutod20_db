@@ -11,6 +11,9 @@ class Command(BaseCommand):
         parser.add_argument('json_file', nargs='?')
         parser.add_argument('--all', action='store_true')
         parser.add_argument(
+            '--source-book', help='Book slug for an unregistered file.'
+        )
+        parser.add_argument(
             '--dry-run',
             action='store_true',
             help='Preview changes without writing.',
@@ -19,7 +22,10 @@ class Command(BaseCommand):
     def handle(self, *args, **options):
         try:
             batch = importer.read_batch(
-                options['json_file'], options['all'], self.stderr.write
+                options['json_file'],
+                options['all'],
+                options['source_book'],
+                self.stderr.write,
             )
             return importer.import_entries(
                 importer.validate_batch(batch), dry_run=options['dry_run']

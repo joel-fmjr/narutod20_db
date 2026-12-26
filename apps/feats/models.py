@@ -1,13 +1,19 @@
 from django.db import models
 
-from apps.core.models import BaseModel
+from apps.core.models import BaseModel, SourceBook
 from apps.feats import prerequisite_rules_v1 as rules
 
 normalize_name = rules.normalize_name
 
 
 class Feat(BaseModel):
-    normalized_name = models.TextField(unique=True, editable=False)
+    source_book = models.ForeignKey(
+        SourceBook,
+        on_delete=models.PROTECT,
+        related_name='feats',
+    )
+    page = models.PositiveIntegerField(null=True, blank=True)
+    normalized_name = models.TextField(editable=False)
     name = models.CharField(max_length=255, db_index=True)
     # TextFields should not use null=True in Django convention — only blank=True.
     # Using null=True creates two empty states (NULL and ""); blank=True suffices. (B3 fix)
@@ -27,6 +33,12 @@ class Feat(BaseModel):
         ordering = ['name']
         verbose_name = 'Feat'
         verbose_name_plural = 'Feats'
+        constraints = [
+            models.UniqueConstraint(
+                fields=['source_book', 'normalized_name'],
+                name='uniq_feat_source_book_name',
+            ),
+        ]
 
     def save(self, **kwargs):
         fields = kwargs.get('update_fields')

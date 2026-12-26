@@ -5,7 +5,7 @@ from contextlib import nullcontext
 
 from django.db import transaction
 
-from apps.core.services.imports import staged_outputs
+from apps.core.services.imports import BatchFile, staged_outputs
 
 from . import importer
 from .sources import JSON_DIR, SOURCES
@@ -92,7 +92,7 @@ def generate(source, skip_references, stats):
             raise ValueError(f'{source.markdown}: {exc}') from exc
     if stats:
         source.parser.print_statistics(rows)
-    return importer.BatchFile(source.output, source.book, rows)
+    return BatchFile(source.output, source.book, rows)
 
 
 def update_sources(key, *, load, dry_run, skip_references, stats, warn):

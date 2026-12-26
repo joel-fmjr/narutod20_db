@@ -11,7 +11,11 @@ class Command(BaseCommand):
     )
 
     def add_arguments(self, parser):
-        parser.add_argument('--type', choices=(*SOURCES, 'all'), required=True)
+        parser.add_argument(
+            '--type',
+            choices=(*(source.key for source in SOURCES), 'all'),
+            required=True,
+        )
         parser.add_argument(
             '--stats', action='store_true', help='Show parser statistics.'
         )

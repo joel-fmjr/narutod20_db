@@ -1,42 +1,23 @@
 """Validate a complete batch before reconciling it with the feat catalog."""
-import json
-from dataclasses import dataclass
-from pathlib import Path
-
 from django.db import transaction
 
-from apps.core.services.imports import ImportReport
+from apps.core.services import imports
+from apps.core.services.imports import ImportReport, get_books
 from apps.feats.models import Feat, normalize_name
 
-from .prerequisites import catalog, lock_catalog, sync_catalog
-from .sources import JSON_DIR, SOURCES, warn_extra_files
+from .prerequisites import Catalog, lock_catalog, sync_catalog
+from .sources import BOOKS_WITHOUT_PAGES, JSON_DIR, SOURCES
 
 
-@dataclass
-class BatchFile:
-    path: Path
-    rows: list[dict]
-
-
-def read_batch(filename, all_files, warn):
-    if all_files:
-        if filename:
-            raise ValueError('--all cannot be combined with a filename.')
-        warn_extra_files(warn)
-        paths = [JSON_DIR / f'{name}.json' for name in SOURCES]
-    else:
-        path = Path(filename or 'feats.json')
-        if path.parent == Path('.') and not str(filename).startswith('./'):
-            path = JSON_DIR / path
-        paths = [path]
-    batch = []
-    for path in paths:
-        try:
-            rows = json.loads(path.read_text(encoding='utf-8'))
-        except (ValueError, OSError) as exc:
-            raise ValueError(f'{path}: {exc}') from exc
-        batch.append(BatchFile(path, rows))
-    return batch
+def read_batch(filename, all_files, book, warn):
+    return imports.read_batch(
+        filename if all_files else filename or 'feats.json',
+        all_files,
+        book,
+        sources=SOURCES,
+        directory=JSON_DIR,
+        warn=warn,
+    )
 
 
 def validate_batch(batch):
@@ -61,12 +42,22 @@ def validate_batch(batch):
                 if not isinstance(value, str) or '\x00' in value:
                     raise ValueError(f'{origin}: invalid {field}')
                 fields[field] = value
-            key = normalize_name(fields['name'])
-            if not key or len(fields['name']) > 255:
+            name = normalize_name(fields['name'])
+            if not name or len(fields['name']) > 255:
                 raise ValueError(f'{origin}: invalid name')
+            # An omitted page never erases one that was already recorded.
+            if 'page' in row or file.book not in BOOKS_WITHOUT_PAGES:
+                page = row.get('page')
+                if type(page) is not int or not 0 < page < 2**31:
+                    raise ValueError(
+                        f'{origin} ({fields["name"]}): missing or invalid page'
+                    )
+                fields['page'] = page
+            key = (file.book, name)
             if key in origins:
                 raise ValueError(
-                    f'Duplicate feat {key!r}: {origins[key]} and {origin}'
+                    f'Duplicate feat {name!r} in {file.book}: '
+                    f'{origins[key]} and {origin}'
                 )
             origins[key] = origin
             entries[key] = fields
@@ -75,14 +66,18 @@ def validate_batch(batch):
 
 @transaction.atomic
 def import_entries(entries, *, dry_run=False):
+    """Import fields keyed by book slug and normalized name."""
     if not dry_run:
         lock_catalog()
-    lookup = catalog()
+    books = get_books(slug for slug, _ in entries)
+    catalog = Catalog.load()
     report = ImportReport()
-    for key, fields in entries.items():
-        feat = lookup.get(key)
+    for (slug, key), fields in entries.items():
+        book = books[slug]
+        feat = catalog.get(book.pk, key)
         if feat is None:
-            feat = lookup[key] = Feat(**fields, normalized_name=key)
+            feat = Feat(**fields, source_book=book, normalized_name=key)
+            catalog.add(feat)
             report.new += 1
         elif any(getattr(feat, k) != v for k, v in fields.items()):
             for k, v in fields.items():
@@ -93,5 +88,5 @@ def import_entries(entries, *, dry_run=False):
             continue
         if not dry_run:
             feat.save()
-    changes = sync_catalog(preview=lookup if dry_run else None)
+    changes = sync_catalog(preview=catalog if dry_run else None)
     return f'{report}\n{changes}'

@@ -3,27 +3,28 @@ from contextlib import nullcontext
 
 from django.db import transaction
 
-from apps.core.services.imports import staged_outputs
+from apps.core.services import imports
 
 from .feats_parser import FeatsParser
-from .importer import BatchFile, import_entries, validate_batch
-from .sources import JSON_DIR, MARKDOWN_DIR, SOURCES, warn_extra_files
+from .importer import import_entries, validate_batch
+from .sources import JSON_DIR, SOURCES
 
 
-def generate(key, stats):
-    source = MARKDOWN_DIR / f'{key}.md'
+def generate(source, stats):
     parser = FeatsParser()
-    rows = parser.parse(source)
+    rows = parser.parse(source.markdown)
     if stats:
         parser.print_statistics(rows)
-    return BatchFile(JSON_DIR / f'{key}.json', rows)
+    return imports.BatchFile(source.output, source.book, rows)
 
 
 def update_sources(key, *, load, dry_run, stats, warn):
     if key == 'all':
-        warn_extra_files(warn)
+        imports.warn_extra_files(SOURCES, JSON_DIR, warn)
     batch = [
-        generate(name, stats) for name in (SOURCES if key == 'all' else [key])
+        generate(source, stats)
+        for source in SOURCES
+        if key in ('all', source.key)
     ]
     entries = validate_batch(batch)
     if dry_run:
@@ -32,7 +33,7 @@ def update_sources(key, *, load, dry_run, stats, warn):
             if load
             else f'validated={len(entries)}'
         )
-    with staged_outputs(batch, JSON_DIR) as publish:
+    with imports.staged_outputs(batch, JSON_DIR) as publish:
         with transaction.atomic() if load else nullcontext():
             report = (
                 import_entries(entries)

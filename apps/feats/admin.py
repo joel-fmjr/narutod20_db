@@ -15,17 +15,22 @@ class FeatForm(forms.ModelForm):
             raise forms.ValidationError(str(exc)) from exc
         return text
 
-    def clean_name(self):
-        name = self.cleaned_data['name']
+    def clean(self):
+        data = super().clean()
+        name, book = data.get('name'), data.get('source_book')
         if (
-            Feat.objects.filter(normalized_name=normalize_name(name))
+            name
+            and book
+            and Feat.objects.filter(
+                source_book=book, normalized_name=normalize_name(name)
+            )
             .exclude(pk=self.instance.pk)
             .exists()
         ):
-            raise forms.ValidationError(
-                'A feat with this name already exists.'
+            self.add_error(
+                'name', 'This source book already has a feat with this name.'
             )
-        return name
+        return data
 
 
 class DerivedInline(admin.TabularInline):
@@ -53,7 +58,9 @@ class FeatRequirementInline(DerivedInline):
 @admin.register(Feat)
 class FeatAdmin(admin.ModelAdmin):
     form = FeatForm
-    list_display = ('name', 'prerequisite', 'benefit')
+    list_display = ('name', 'source_book', 'page', 'prerequisite', 'benefit')
+    list_filter = ('source_book',)
+    list_select_related = ('source_book',)
     search_fields = ('name', 'benefit')
     inlines = (FeatPrerequisiteInline, FeatRequirementInline)
 

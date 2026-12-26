@@ -3,9 +3,22 @@ from rest_framework import filters, viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
 
+from apps.core.models import SourceBook
+from apps.core.serializers import SourceBookSerializer
 from apps.feats.api.filters import FeatFilter
-from apps.feats.api.serializers import FeatSerializer
+from apps.feats.api.serializers import FeatSerializer, SimpleFeatSerializer
 from apps.feats.models import Feat, FeatRequirement
+
+
+class FeatOrderingFilter(filters.OrderingFilter):
+    """Homonyms need a stable order for pagination."""
+
+    TIE_BREAKERS = ('name', 'source_book__name', 'id')
+
+    def get_ordering(self, request, queryset, view):
+        ordering = list(super().get_ordering(request, queryset, view) or ())
+        used = {field.lstrip('-') for field in ordering}
+        return ordering + [f for f in self.TIE_BREAKERS if f not in used]
 
 
 class FeatViewSet(viewsets.ReadOnlyModelViewSet):
@@ -14,7 +27,8 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
 
     Supports:
     - Full-text search across name, prerequisite, benefit, special and structured requirements (?search=)
-    - Ordering by name (?ordering=name)
+    - Filtering by source book slug (?source_book=, ?source_book__in=)
+    - Ordering by name or book (?ordering=name, ?ordering=source_book__name)
     - Pagination: 25 items per page by default (max 100 via ?page_size=)
 
     Endpoints:
@@ -23,15 +37,15 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
     - GET /api/feats/filter_options/ - Get filter options for dropdowns
     """
 
-    queryset = Feat.objects.prefetch_related(
+    queryset = Feat.objects.select_related('source_book').prefetch_related(
         'requirements',
-        'feat_prerequisite_links__required_feat',
+        'feat_prerequisite_links__required_feat__source_book',
     )
     serializer_class = FeatSerializer
     filterset_class = FeatFilter
     filter_backends = [
         DjangoFilterBackend,
-        filters.OrderingFilter,
+        FeatOrderingFilter,
         filters.SearchFilter,
     ]
     # Q4 fix: removed filterset_fields (exact match on TextFields is almost never useful).
@@ -46,7 +60,7 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
         'requirements__raw_text',
         'prerequisite_feats__name',
     ]
-    ordering_fields = ['name']
+    ordering_fields = ['name', 'source_book__name']
     ordering = ['name']
 
     @action(detail=False, methods=['get'])
@@ -55,6 +69,7 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
         Custom endpoint to return filter options for dropdowns.
 
         Returns:
+        - all_source_books: Books with at least one feat
         - all_required_feats: Feats referenced by other feats as prerequisites
         - all_requirement_types: Structured prerequisite types present in data
         - all_requirement_names: Structured prerequisite names present in data
@@ -64,12 +79,19 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
         """
         return Response(
             {
-                'all_required_feats': list(
-                    Feat.objects.filter(required_by_links__isnull=False)
-                    .values('id', 'name')
+                'all_source_books': SourceBookSerializer(
+                    SourceBook.objects.filter(feats__isnull=False)
                     .distinct()
-                    .order_by('name')
-                ),
+                    .order_by('name'),
+                    many=True,
+                ).data,
+                'all_required_feats': SimpleFeatSerializer(
+                    Feat.objects.filter(required_by_links__isnull=False)
+                    .select_related('source_book')
+                    .distinct()
+                    .order_by('name', 'source_book__name', 'id'),
+                    many=True,
+                ).data,
                 'all_requirement_types': list(
                     FeatRequirement.objects.values_list('type', flat=True)
                     .distinct()

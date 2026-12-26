@@ -103,7 +103,9 @@ class TechniqueSourceBookIdentityTest(TestCase):
         )
 
         self._make_technique(name='Rasengan', source_book=redux)
-        technique = self._make_technique(name='Rasengan', source_book=compendium)
+        technique = self._make_technique(
+            name='Rasengan', source_book=compendium
+        )
 
         self.assertEqual(technique.source_book, compendium)
 
@@ -140,7 +142,9 @@ class TechniqueSourceBookIdentityTest(TestCase):
             ['Community Compendium 2022', 'Naruto d20 Redux v1.3'],
         )
 
-    def test_factory_does_not_create_redux_book_when_source_book_is_explicit(self):
+    def test_factory_does_not_create_redux_book_when_source_book_is_explicit(
+        self,
+    ):
         SourceBook.objects.update(base_book=None)
         SourceBook.objects.all().delete()
         custom_book = make_source_book(

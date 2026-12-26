@@ -11,6 +11,7 @@ from django.db import IntegrityError, transaction
 from django.test import TestCase
 
 from apps.feats.models import Feat, FeatPrerequisite, FeatRequirement
+from apps.feats.tests.factories import bind_admin_form, make_book, make_feat
 
 ROOT = Path('data_sources').resolve()
 DIR = Path('data_sources/json/feats')
@@ -138,16 +139,25 @@ class FeatImportTest(TestCase):
         self.assertEqual(snapshot(), loaded)
 
     def test_unique_normalized_identity(self):
-        Feat.objects.create(name='Power Attack')
+        make_feat(name='Power Attack')
         with self.assertRaises(IntegrityError), transaction.atomic():
-            Feat.objects.create(name='POWER  attack')
+            make_feat(name='POWER  attack')
 
     def test_admin_recomputes_links_and_protects_derivatives(self):
         model_admin = admin.site._registry[Feat]
-        obj = Feat(name='Cleave', prerequisite='Power Attack')
+        obj = Feat(
+            name='Cleave',
+            prerequisite='Power Attack',
+            source_book=make_book(),
+        )
         model_admin.save_model(None, obj, None, False)
         self.assertEqual(obj.requirements.get().raw_text, 'Power Attack')
-        model_admin.save_model(None, Feat(name='Power Attack'), None, False)
+        model_admin.save_model(
+            None,
+            Feat(name='Power Attack', source_book=make_book()),
+            None,
+            False,
+        )
         self.assertTrue(obj.feat_prerequisite_links.exists())
         self.assertFalse(obj.requirements.exists())
         for model in (FeatRequirement, FeatPrerequisite):
@@ -175,9 +185,9 @@ class FeatImportTest(TestCase):
         )
 
     def test_admin_validates_duplicate_before_writing(self):
-        Feat.objects.create(name='Power Attack')
-        form = admin.site._registry[Feat].get_form(None)(
-            data={'name': 'Power  ATTACK'}
+        make_feat(name='Power Attack')
+        form = bind_admin_form(
+            **{'name': 'Power  ATTACK', 'source_book': make_book().pk}
         )
         self.assertIn('name', form.errors)
 
@@ -237,9 +247,7 @@ class FeatImportTest(TestCase):
             self.command('load_feats', self.last.name, '--dry-run')
 
     def test_admin_rejects_unstorable_clause_before_save(self):
-        form = admin.site._registry[Feat].get_form(None)(
-            data={'name': 'Cleave', 'prerequisite': 'x' * 256}
-        )
+        form = bind_admin_form(**{'name': 'Cleave', 'prerequisite': 'x' * 256})
         self.assertIn('prerequisite', form.errors)
 
     def test_standalone_sync_failure_restores_previous_rows(self):

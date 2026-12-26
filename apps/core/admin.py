@@ -10,6 +10,7 @@ class SourceBookAdmin(admin.ModelAdmin):
         'slug',
         'base_book',
         'technique_count',
+        'feat_count',
         'created_at',
     )
     list_select_related = ('base_book',)
@@ -20,3 +21,7 @@ class SourceBookAdmin(admin.ModelAdmin):
     @admin.display(description='Techniques')
     def technique_count(self, obj):
         return obj.techniques.count()
+
+    @admin.display(description='Feats')
+    def feat_count(self, obj):
+        return obj.feats.count()

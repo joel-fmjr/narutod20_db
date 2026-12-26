@@ -36,7 +36,7 @@ class FeatsParserTest(SimpleTestCase):
         )
 
     def test_d20_modern_is_registered_and_source_exists(self):
-        self.assertIn('d20_modern', SOURCES)
+        self.assertIn('d20_modern', [source.key for source in SOURCES])
         self.assertTrue(
             Path('data_sources/extracted/feats/d20_modern.md').exists()
         )
