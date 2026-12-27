@@ -1,3 +1,4 @@
+from django.db.models import Prefetch
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework import filters, viewsets
 from rest_framework.decorators import action
@@ -7,7 +8,7 @@ from apps.core.models import SourceBook
 from apps.core.serializers import SourceBookSerializer
 from apps.feats.api.filters import FeatFilter
 from apps.feats.api.serializers import FeatSerializer, SimpleFeatSerializer
-from apps.feats.models import Feat, FeatRequirement
+from apps.feats.models import Feat, FeatPrerequisite, FeatRequirement
 
 
 class FeatOrderingFilter(filters.OrderingFilter):
@@ -38,8 +39,18 @@ class FeatViewSet(viewsets.ReadOnlyModelViewSet):
     """
 
     queryset = Feat.objects.select_related('source_book').prefetch_related(
-        'requirements',
-        'feat_prerequisite_links__required_feat__source_book',
+        # Rows are grouped by feat, so the default order by feat name is a
+        # needless join.
+        Prefetch(
+            'requirements',
+            FeatRequirement.objects.order_by('order', 'type', 'name'),
+        ),
+        Prefetch(
+            'feat_prerequisite_links',
+            FeatPrerequisite.objects.select_related(
+                'required_feat__source_book'
+            ).order_by('order', 'required_feat__name'),
+        ),
     )
     serializer_class = FeatSerializer
     filterset_class = FeatFilter
