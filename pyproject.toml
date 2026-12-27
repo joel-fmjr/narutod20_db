@@ -20,5 +20,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "blue>=0.9.1",
+    "django-silk>=5.6.0",
+    "django-zeal>=2.3.0",
     "isort>=7.0.0",
 ]

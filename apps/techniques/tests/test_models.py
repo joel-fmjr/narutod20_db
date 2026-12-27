@@ -3,8 +3,9 @@ Tests for the Technique model: fields, properties, QuerySet methods.
 """
 
 from django.apps import apps
-from django.db import IntegrityError, transaction
+from django.db import IntegrityError, connection, transaction
 from django.test import TestCase
+from django.test.utils import CaptureQueriesContext
 
 from apps.core.models import SourceBook
 from apps.techniques.models import ComplexityChoices, Technique
@@ -232,3 +233,15 @@ class TechniqueQuerySetTest(TestCase):
         make_technique(name='No Complexity', complexity='')
         complexities = list(Technique.objects.all_complexities())
         self.assertNotIn('', complexities)
+
+    def test_all_components_reads_each_combination_once(self):
+        for name in ('One', 'Two', 'Three'):
+            make_technique(name=name, components=['H', 'C *'])
+        make_technique(name='Four', components=['H', 'M'])
+        make_technique(name='Five', components=[])
+        with CaptureQueriesContext(connection) as queries:
+            components = Technique.objects.all_components()
+        self.assertEqual(components, ['C', 'H', 'M'])
+        with connection.cursor() as cursor:
+            cursor.execute(queries[0]['sql'])
+            self.assertEqual(len(cursor.fetchall()), 2)

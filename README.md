@@ -68,6 +68,30 @@ python manage.py runserver
 
 6. API available at http://localhost:8000/api/ — docs at http://localhost:8000/api/docs/
 
+## Profiling
+
+Silk records each request with its SQL, and Zeal logs N+1 queries. Both live in
+the `dev` group and only run with `settings_profile`, against a separate copy of
+the development database. Stop the `web` container before copying, because
+PostgreSQL refuses to copy a database in use.
+
+```bash
+docker compose -f docker-compose.dev.yml up -d db
+docker compose -f docker-compose.dev.yml exec db \
+  psql -U naruto -d postgres -c "CREATE DATABASE naruto_profile TEMPLATE naruto_techniques"
+
+export DJANGO_SETTINGS_MODULE=naruto_techniques.settings_profile
+.venv/bin/python manage.py migrate
+.venv/bin/python manage.py runserver 8011   # then open http://localhost:8011/silk/
+```
+
+Time every search and count its queries, with the tools off so they do not
+inflate the results:
+
+```bash
+PROFILE_TOOLS=false DEBUG=false .venv/bin/python scripts/profile_api.py
+```
+
 ## Data Pipeline
 
 The project uses a three-stage data pipeline to extract, parse, and load technique data:
