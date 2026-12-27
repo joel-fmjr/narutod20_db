@@ -49,10 +49,22 @@ class FeatPrerequisiteInline(DerivedInline):
     fk_name = 'feat'
     fields = ('required_feat', 'raw_text', 'order')
 
+    def get_queryset(self, request):
+        # Each row shows the names of both feats.
+        return (
+            super()
+            .get_queryset(request)
+            .select_related('feat', 'required_feat')
+        )
+
 
 class FeatRequirementInline(DerivedInline):
     model = FeatRequirement
     fields = ('type', 'name', 'value', 'raw_text', 'order')
+
+    def get_queryset(self, request):
+        # Each row shows the name of its feat.
+        return super().get_queryset(request).select_related('feat')
 
 
 @admin.register(Feat)

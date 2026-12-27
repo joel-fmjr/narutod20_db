@@ -122,8 +122,12 @@ class TechniqueQuerySet(models.QuerySet):
         )
 
     def all_components(self):
-        all_vals = self.exclude(components=[]).values_list(
-            'components', flat=True
+        # Clear the default order, or DISTINCT would also compare names.
+        all_vals = (
+            self.exclude(components=[])
+            .order_by()
+            .values_list('components', flat=True)
+            .distinct()
         )
         seen = set()
         result = []
